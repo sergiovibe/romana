@@ -21,8 +21,8 @@ export function tasks(day) {
   if (day.new) t.push({ k: 'w', t: `${day.new} нових слів і всі повторення`, s: `Сьогодні нових: ${l.new || 0} з ${day.new}`, href: '#/train', auto: (l.new || 0) >= day.new, ic: 'cards' });
   else t.push({ k: 'w', t: 'Повторити картки', s: 'Нових слів сьогодні нема', href: '#/train', auto: (l.rev || 0) >= 30, ic: 'cards' });
   t.push({ k: 's', t: 'Скласти 10 речень', s: `Зроблено: ${Math.min(10, l.sent || 0)} з 10`, href: '#/sentences/practice', auto: (l.sent || 0) >= 10, ic: 'puzzle' });
-  t.push({ k: 'd', t: 'Відповісти вголос на 5 запитань', s: 'Діалог: ' + day.dialog, href: '#/oral/dialog', auto: (l.oral || 0) >= 5, ic: 'mic' });
-  t.push({ k: 'm', t: 'Розповісти монолог', s: day.monolog, href: '#/oral/monolog', auto: (l.mono || 0) >= 1, ic: 'mic' });
+  t.push({ k: 'd', t: 'Відповісти вголос на 5 запитань', s: 'Діалог: ' + day.dialog, href: '#/oral/dialog/' + (day.dq || 'go'), auto: (l.oral || 0) >= 5, ic: 'mic' });
+  t.push({ k: 'm', t: 'Розповісти монолог', s: day.monolog, href: '#/oral/monolog' + (day.mq ? '/' + day.mq : ''), auto: (l.mono || 0) >= 1, ic: 'mic' });
   if (day.exam) t.push({ k: 'e', t: 'Пробний іспит з граматики', s: 'На час, з розбором помилок', href: '#/exam', auto: !!l.exam, ic: 'test' });
   if (day.oralexam) t.push({ k: 'oe', t: 'Симуляція усного іспиту', s: 'Випадкові запитання і тема', href: '#/exam/oral', auto: !!l.oralexam, ic: 'test' });
   for (const n of day.opt || []) { const x = D.topics.get(n); t.push({ k: 'g' + n, t: x.title, s: `За бажанням, тема ${n}`, href: x.file ? '#/grammar/' + n : null, auto: S.topics[n]?.best >= 0.7, opt: true, ic: 'book' }); }

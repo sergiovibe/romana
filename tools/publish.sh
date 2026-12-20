@@ -4,6 +4,7 @@ set -e
 export PYTHONIOENCODING=utf-8 GIT_TERMINAL_PROMPT=0
 python tools/build_grammar.py
 python tools/build_sentences.py
+python tools/build_oral.py
 python tools/build_content.py
 python tools/validate.py
 npm test 2>&1 | grep -E '^(not ok|# (pass|fail))|^    not ok|error:' || true

@@ -10,7 +10,7 @@ import build_vocab as bv, ro
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 CYR = re.compile('[а-яіїєґ]', re.I)
 TOK = re.compile('[A-Za-zăâîșțĂÂÎȘȚ]+')
-SKIP = {'id', 'rule', 'file', 'to', 'd', 'c1', 'c2', 'kind'}
+SKIP = {'id', 'rule', 'file', 'to', 'd', 'c1', 'c2', 'kind', 'dq', 'mq'}
 TYPES = {'choice', 'input', 'order', 'tr', 'table'}
 LOOSE = {'bad', 'opts', 'extra'}          # тут бувають навмисні помилки
 

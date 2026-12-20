@@ -404,7 +404,7 @@ def validate():
             if re.search('[şţŞŢ]', txt):
                 err(e['ro'], 'седиль ş/ţ замість ș/ț')
             for k in need.get(file, ('ro', 'ua', 'pr')):
-                if not e.get(k):
+                if not e.get(k) and not (k == 'src' and e.get('extra')):
                     err(file, e['ro'], 'порожнє поле', k)
             if re.search('[ыэъё]', e['ua']):
                 err(file, e['ro'], 'російські літери у перекладі:', e['ua'])

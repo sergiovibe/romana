@@ -374,5 +374,9 @@
 {"ro":"celebru","forme":["celebru","celebră","celebri","celebre"],"tip":4,"ua":"знаменитий","pr":"челе́бру","prf":["челе́бру","челе́брə","челе́брі","челе́бре"],"src":[{"b":"c2","u":18,"p":175}],"id":"a-celebru"},
 {"ro":"situat","forme":["situat","situată","situați","situate"],"tip":4,"ua":"розташований","pr":"сітуа́т","prf":["сітуа́т","сітуа́тə","сітуа́ць","сітуа́те"],"src":[{"b":"c2","u":18,"p":175}],"id":"a-situat"},
 {"ro":"folositor","forme":["folositor","folositoare","folositori","folositoare"],"tip":3,"ua":"корисний","pr":"фолосіто́р","prf":["фолосіто́р","фолосітоа́ре","фолосіто́рь","фолосітоа́ре"],"src":[{"b":"c2","u":19,"p":182}],"id":"a-folositor"},
-{"ro":"împrumutat","forme":["împrumutat","împrumutată","împrumutați","împrumutate"],"tip":4,"ua":"позичений","pr":"импрумута́т","prf":["импрумута́т","импрумута́тə","импрумута́ць","импрумута́те"],"src":[{"b":"c2","u":20,"p":194}],"id":"a-împrumutat"}
+{"ro":"împrumutat","forme":["împrumutat","împrumutată","împrumutați","împrumutate"],"tip":4,"ua":"позичений","pr":"импрумута́т","prf":["импрумута́т","импрумута́тə","импрумута́ць","импрумута́те"],"src":[{"b":"c2","u":20,"p":194}],"id":"a-împrumutat"},
+{"ro":"alergic","forme":["alergic","alergică","alergici","alergice"],"tip":4,"ua":"алергічний, який має алергію","pr":"але́рджік","prf":["але́рджік","але́рджікə","але́рджічь","але́рджіче"],"src":[],"extra":true,"id":"a-alergic"},
+{"ro":"oral","forme":["oral","orală","orali","orale"],"tip":4,"ua":"усний","pr":"ора́л","prf":["ора́л","ора́лə","ора́ль","ора́ле"],"src":[],"extra":true,"id":"a-oral"},
+{"ro":"unit","forme":["unit","unită","uniți","unite"],"tip":4,"ua":"дружний; об'єднаний","pr":"уні́т","prf":["уні́т","уні́тə","уні́ць","уні́те"],"src":[],"extra":true,"id":"a-unit"},
+{"ro":"simpatic","forme":["simpatic","simpatică","simpatici","simpatice"],"tip":4,"ua":"приємний, симпатичний","pr":"сімпа́тік","prf":["сімпа́тік","сімпа́тікə","сімпа́тічь","сімпа́тіче"],"src":[],"extra":true,"id":"a-simpatic"}
 ]

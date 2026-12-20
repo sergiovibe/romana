@@ -1,0 +1,232 @@
+// Формат описано в tools/build_oral.py
+
+# prezentare | Prezentați-vă | Розкажіть про себе
+## Вступ
+Bună ziua! | Добрий день! | bună ziua
+Mă numesc {nume} și am {varsta}. | Мене звати {nume}, мені {varsta_ua}. | numesc … am … ani
+Sunt {ucrainean|ucraineancă} și sunt din orașul {oras}. | Я {українець|українка}, я з міста {oras}. | {ucrainean|ucraineancă} … oraș
+## Основна частина
+Acum locuiesc în România, la Suceava. | Зараз я живу в Румунії, у Сучаві. | acum … Suceava
+Sunt {student|studentă} și învăț limba română. | Я {студент|студентка} і вчу румунську мову. | {student|studentă} … învăț
+Vorbesc ucraineana și engleza, dar limba română este nouă pentru mine. | Я розмовляю українською та англійською, але румунська для мене нова. | vorbesc … dar … nouă
+Familia mea este în Ucraina. | Моя родина в Україні. | familia
+Vorbesc cu mama și cu tata în fiecare zi. | Я щодня розмовляю з мамою і татом. | mama … tata … zi
+Dimineața merg la universitate, iar seara învăț cuvinte noi. | Зранку я йду до університету, а ввечері вчу нові слова. | dimineața … seara
+În timpul liber ascult muzică și mă plimb prin oraș. | У вільний час я слухаю музику й гуляю містом. | timpul liber … muzică
+Îmi place Suceava, pentru că este un oraș frumos și liniștit. | Мені подобається Сучава, бо це гарне й спокійне місто. | îmi place … pentru că
+## Висновок
+Vreau să vorbesc bine românește și să am mulți prieteni aici. | Я хочу добре говорити румунською і мати тут багато друзів. | vreau … prieteni
+Vă mulțumesc! | Дякую Вам! | mulțumesc
+
+# familie | Familia mea | Моя родина
+## Вступ
+Bună ziua! Vreau să vă povestesc despre familia mea. | Добрий день! Я хочу розповісти Вам про свою родину. | povestesc … familia
+Familia mea nu este mare: mama, tata, fratele meu și eu. | Моя родина невелика: мама, тато, мій брат і я. | nu … mare … mama, tata, fratele
+## Основна частина
+Mama mea se numește Maria și are cincizeci de ani. | Мою маму звати Марія, їй п'ятдесят років. | mama … are … ani
+Ea este profesoară și lucrează la o școală. | Вона вчителька і працює в школі. | profesoară … școală
+Este o femeie bună și veselă. | Вона добра й весела жінка. | bună … veselă
+Tatăl meu este inginer și muncește mult. | Мій тато інженер і багато працює. | tatăl … inginer
+Fratele meu are optsprezece ani și este elev. | Моєму братові вісімнадцять років, він школяр. | fratele … elev
+El este înalt și îi place sportul. | Він високий, і йому подобається спорт. | înalt … sportul
+Familia mea locuiește în Ucraina, în orașul {oras}. | Моя родина живе в Україні, у місті {oras}. | locuiește … orașul
+Avem o casă frumoasă și un câine. | У нас гарний дім і собака. | casă … câine
+Seara vorbim la telefon și le povestesc despre universitate. | Увечері ми розмовляємо телефоном, і я розповідаю їм про університет. | seara … telefon
+Vara mergem împreună la mare sau la bunici. | Влітку ми разом їздимо на море або до бабусі з дідусем. | vara … mare … bunici
+## Висновок
+Mi-e dor de familia mea, pentru că suntem departe. | Я сумую за своєю родиною, бо ми далеко одне від одного. | mi-e dor … departe
+Îmi iubesc familia foarte mult. | Я дуже люблю свою родину. | iubesc
+Vă mulțumesc! | Дякую Вам! | mulțumesc
+
+# zi | O zi obișnuită | Мій звичайний день
+## Вступ
+Bună ziua! Vreau să vă povestesc despre o zi obișnuită din viața mea. | Добрий день! Я хочу розповісти Вам про звичайний день свого життя. | povestesc … zi obișnuită
+## Основна частина
+De obicei mă trezesc la ora șapte. | Зазвичай я прокидаюся о сьомій. | mă trezesc … șapte
+Mă spăl, mă îmbrac și iau micul dejun. | Я вмиваюся, одягаюся і снідаю. | mă spăl … mă îmbrac … micul dejun
+Dimineața beau o cafea și mănânc pâine cu brânză. | Зранку я п'ю каву і їм хліб із сиром. | cafea … pâine
+La ora șapte și jumătate plec la universitate cu autobuzul. | О пів на восьму я їду до університету автобусом. | plec … autobuzul
+Cursurile încep la ora opt și se termină la ora două. | Заняття починаються о восьмій і закінчуються о другій. | încep … se termină
+După cursuri iau masa la cantină cu colegii. | Після занять я обідаю в їдальні з колегами. | după … cantină
+După-amiaza merg la bibliotecă și îmi fac temele. | Після обіду я йду до бібліотеки й роблю домашні завдання. | bibliotecă … temele
+La ora șase mă întorc acasă. | О шостій я повертаюся додому. | mă întorc
+Seara gătesc, ascult muzică și vorbesc cu familia mea. | Увечері я готую, слухаю музику і розмовляю зі своєю родиною. | gătesc … ascult … vorbesc
+Înainte de culcare învăț cuvinte noi în limba română. | Перед сном я вчу нові румунські слова. | înainte … cuvinte
+Mă culc la ora unsprezece. | Я лягаю спати об одинадцятій. | mă culc
+În weekend dorm mai mult și mă plimb prin oraș. | У вихідні я сплю довше і гуляю містом. | weekend … dorm … mă plimb
+## Висновок
+Îmi place programul meu, pentru că am timp și pentru studiu, și pentru prieteni. | Мені подобається мій розклад, бо я маю час і на навчання, і на друзів. | îmi place … timp
+Vă mulțumesc! | Дякую Вам! | mulțumesc
+
+# oras | Orașul meu | Моє місто
+## Вступ
+Bună ziua! Vreau să vă povestesc despre orașul meu. | Добрий день! Я хочу розповісти Вам про своє місто. | povestesc … orașul
+Orașul meu se numește {oras} și este în Ucraina. | Моє місто називається {oras}, воно в Україні. | se numește … Ucraina
+## Основна частина
+Este un oraș vechi și foarte frumos. | Це старе й дуже гарне місто. | vechi … frumos
+În centru sunt clădiri vechi, cafenele mici și multe flori. | У центрі старі будівлі, маленькі кав'ярні й багато квітів. | centru … clădiri … cafenele
+În oraș sunt un teatru, câteva muzee, parcuri și o universitate. | У місті є театр, кілька музеїв, парки й університет. | teatru … muzee … universitate
+Lângă casa mea este un parc mare. | Біля мого дому великий парк. | lângă … parc
+În parc copiii se joacă, iar oamenii se plimbă. | У парку діти граються, а люди гуляють. | copiii … oamenii
+Vara orașul este verde, iar iarna totul este alb. | Влітку місто зелене, а взимку все біле. | vara … iarna
+Transportul este bun: avem autobuze și troleibuze. | Транспорт добрий: у нас є автобуси і тролейбуси. | transportul … autobuze
+Oamenii sunt buni și veseli. | Люди добрі й веселі. | oamenii
+Locul meu preferat este centrul, pentru că acolo mă întâlnesc cu prietenii. | Моє улюблене місце — центр, бо там я зустрічаюся з друзями. | locul … preferat … prietenii
+Acum locuiesc la Suceava, dar mi-e dor de orașul meu. | Зараз я живу в Сучаві, але сумую за своїм містом. | acum … mi-e dor
+## Висновок
+Vă invit să vizitați orașul meu! | Запрошую Вас відвідати моє місто! | vă invit
+Vă mulțumesc! | Дякую Вам! | mulțumesc
+
+# anotimp | Anotimpul preferat | Улюблена пора року
+## Вступ
+Bună ziua! Astăzi vorbesc despre anotimpul meu preferat. | Добрий день! Сьогодні я говорю про свою улюблену пору року. | astăzi … anotimpul
+Un an are patru anotimpuri: primăvara, vara, toamna și iarna. | У році чотири пори року: весна, літо, осінь і зима. | patru … primăvara …
+Toate sunt frumoase, dar eu prefer vara. | Усі гарні, але я більше люблю літо. | toate … prefer vara
+## Основна частина
+Lunile de vară sunt iunie, iulie și august. | Літні місяці — червень, липень і серпень. | lunile … iunie …
+Vara este cald și zilele sunt lungi. | Влітку тепло, і дні довгі. | cald … lungi
+Copacii sunt verzi și sunt multe flori. | Дерева зелені, і багато квітів. | copacii … flori
+Îmi place vara, pentru că am vacanță și mult timp liber. | Я люблю літо, бо в мене канікули і багато вільного часу. | pentru că … vacanță
+Port haine subțiri: tricouri și {pantaloni scurți|rochii}. | Я ношу легкий одяг: футболки і {шорти|сукні}. | port haine …
+Mănânc multe fructe: cireșe, piersici și pepene. | Я їм багато фруктів: черешні, персики й кавун. | fructe …
+În iulie merg la mare cu familia mea. | У липні я їду на море зі своєю родиною. | iulie … mare
+Înot, stau la soare și mă plimb pe plajă. | Я плаваю, засмагаю і гуляю пляжем. | înot … soare … plajă
+Seara mă întâlnesc cu prietenii în parc. | Увечері я зустрічаюся з друзями в парку. | seara … prietenii
+Iarna nu-mi place, pentru că este frig și zilele sunt scurte. | Зима мені не подобається, бо холодно і дні короткі. | iarna … frig … scurte
+## Висновок
+Pentru mine, vara este cel mai frumos anotimp. | Для мене літо — найгарніша пора року. | cel mai frumos
+Vă mulțumesc! | Дякую Вам! | mulțumesc
+
+# mancare | Mâncarea preferată | Улюблена страва
+## Вступ
+Bună ziua! Vreau să vă vorbesc despre mâncarea mea preferată. | Добрий день! Я хочу поговорити з Вами про свою улюблену страву. | vorbesc … mâncarea
+Îmi place să mănânc bine și îmi place să gătesc. | Я люблю смачно їсти і люблю готувати. | să mănânc … să gătesc
+## Основна частина
+Mâncarea mea preferată este borșul ucrainean. | Моя улюблена страва — український борщ. | borșul
+Este o supă roșie cu multe legume. | Це червоний суп із багатьма овочами. | supă … legume
+Pentru borș cumpăr sfeclă, varză, cartofi, morcovi, ceapă și carne. | Для борщу я купую буряк, капусту, картоплю, моркву, цибулю і м'ясо. | cumpăr … sfeclă … carne
+Mai întâi fierb carnea, apoi tai legumele. | Спочатку я варю м'ясо, потім ріжу овочі. | mai întâi … apoi
+Pun legumele în oală și gătesc borșul o oră. | Я кладу овочі в каструлю і варю борщ годину. | pun … oală … o oră
+Borșul este foarte bun cu smântână și pâine neagră. | Борщ дуже смачний зі сметаною і чорним хлібом. | smântână … pâine
+Mama mea face cel mai bun borș din lume. | Моя мама готує найкращий борщ у світі. | mama … cel mai bun
+În România am mâncat sarmale și mămăligă. | У Румунії я {їв|їла} голубці та мамалигу. | România … sarmale
+Îmi plac foarte mult și papanașii cu smântână și dulceață. | Мені дуже подобаються і папанаші зі сметаною та варенням. | papanașii
+Nu-mi place mâncarea foarte grasă. | Мені не подобається дуже жирна їжа. | nu-mi place … grasă
+## Висновок
+Dacă veniți în Ucraina, trebuie să mâncați borșul nostru! | Якщо приїдете в Україну, мусите скуштувати наш борщ! | dacă … trebuie
+Vă mulțumesc! | Дякую Вам! | mulțumesc
+
+# weekend | Weekendul meu | Мої вихідні
+## Вступ
+Bună ziua! Astăzi vă povestesc despre weekendul meu. | Добрий день! Сьогодні я розповім Вам про свої вихідні. | weekendul
+În timpul săptămânii am multe cursuri și sunt {ocupat|ocupată}. | Протягом тижня в мене багато занять, і я {зайнятий|зайнята}. | în timpul săptămânii … cursuri
+## Основна частина
+Sâmbăta mă trezesc târziu, la ora zece. | Щосуботи я прокидаюся пізно, о десятій. | sâmbăta … târziu
+Beau o cafea și vorbesc cu familia mea la telefon. | Я п'ю каву і розмовляю з родиною телефоном. | cafea … telefon
+Apoi fac curățenie și merg la cumpărături. | Потім прибираю і йду за покупками. | curățenie … cumpărături
+După-amiaza mă întâlnesc cu prietenii. | Після обіду я зустрічаюся з друзями. | mă întâlnesc
+Ne plimbăm prin centru sau mergem la o cafenea. | Ми гуляємо центром або йдемо до кав'ярні. | ne plimbăm … cafenea
+Seara ne uităm la un film sau gătim împreună. | Увечері ми дивимося фільм або разом готуємо. | film … gătim
+Duminica este o zi liniștită. | Неділя — спокійний день. | duminica … liniștită
+Dacă vremea este frumoasă, alerg în parc. | Якщо погода гарна, я бігаю в парку. | dacă … alerg
+Dacă plouă, stau acasă și citesc o carte. | Якщо йде дощ, я сиджу вдома і читаю книжку. | plouă … citesc
+Weekendul trecut am fost la Cetatea de Scaun și mi-a plăcut mult. | Минулих вихідних я {був|була} в Сучавській фортеці, і мені дуже сподобалося. | trecut … cetatea
+## Висновок
+Îmi place weekendul, pentru că mă odihnesc și am timp pentru prieteni. | Я люблю вихідні, бо відпочиваю і маю час на друзів. | pentru că … mă odihnesc
+Vă mulțumesc! | Дякую Вам! | mulțumesc
+
+# planuri | Planurile mele | Мої плани
+## Вступ
+Bună ziua! Vreau să vă vorbesc despre planurile mele. | Добрий день! Я хочу розповісти Вам про свої плани. | planurile
+Acum sunt {student|studentă} și vreau să învăț bine limba română. | Зараз я {студент|студентка} і хочу добре вивчити румунську мову. | {student|studentă} … limba română
+## Основна частина
+Astăzi am examen și sper să iau o notă bună. | Сьогодні в мене іспит, і я сподіваюся отримати добру оцінку. | examen … notă
+După examen o să mă odihnesc câteva zile. | Після іспиту я кілька днів відпочиватиму. | după … mă odihnesc
+În vacanță o să merg acasă, la familia mea. | На канікулах я поїду додому, до своєї родини. | vacanță … acasă
+Apoi o să mă întorc la Suceava, la cursuri. | Потім я повернуся до Сучави, на заняття. | mă întorc
+În fiecare zi o să citesc și o să vorbesc românește. | Щодня я читатиму і говоритиму румунською. | în fiecare zi
+La vară vreau să călătoresc prin România. | Влітку я хочу подорожувати Румунією. | la vară … călătoresc
+Vreau să văd marea, munții și capitala. | Я хочу побачити море, гори і столицю. | să văd …
+După facultate o să caut un loc de muncă bun. | Після навчання я шукатиму добру роботу. | loc de muncă
+Aș vrea să lucrez cu oameni și să vorbesc mai multe limbi. | Я б {хотів|хотіла} працювати з людьми і говорити кількома мовами. | aș vrea … oameni … limbi
+Cel mai mult îmi doresc pace în Ucraina și sănătate pentru familia mea. | Найбільше я бажаю миру в Україні та здоров'я своїй родині. | îmi doresc … pace … sănătate
+## Висновок
+Știu că trebuie să muncesc mult, dar îmi place. | Я знаю, що треба багато працювати, але мені це подобається. | trebuie … dar
+Vă mulțumesc! | Дякую Вам! | mulțumesc
+
+# studii | Studiile mele | Моє навчання
+## Вступ
+Bună ziua! Vreau să vă povestesc despre studiile mele. | Добрий день! Я хочу розповісти Вам про своє навчання. | studiile
+Sunt {student|studentă} la Universitatea „Ștefan cel Mare” din Suceava. | Я {студент|студентка} Університету імені Штефана чел Маре в Сучаві. | Universitatea … Suceava
+## Основна частина
+În Ucraina am terminat facultatea, iar acum studiez în România. | В Україні я {закінчив|закінчила} університет, а зараз навчаюся в Румунії. | am terminat … acum
+Anul acesta învăț limba română. | Цього року я вчу румунську мову. | anul acesta
+Am cursuri de luni până vineri. | У мене заняття з понеділка до п'ятниці. | luni … vineri
+La cursuri citim texte, facem exerciții și vorbim mult. | На заняттях ми читаємо тексти, робимо вправи й багато розмовляємо. | citim … facem … vorbim
+Profesorii sunt buni și explică foarte clar. | Викладачі добрі й пояснюють дуже зрозуміло. | profesorii … clar
+În grupa mea sunt studenți din mai multe țări. | У моїй групі студенти з різних країн. | grupa … țări
+Îmi plac textele, dar gramatica este mai grea. | Мені подобаються тексти, але граматика важча. | textele … gramatica
+După cursuri merg la bibliotecă sau învăț acasă. | Після занять я йду до бібліотеки або вчуся вдома. | după … bibliotecă
+În fiecare zi învăț zece cuvinte noi. | Щодня я вчу десять нових слів. | zece cuvinte
+La început a fost foarte greu, dar acum înțeleg mai bine. | Спочатку було дуже важко, але тепер я розумію краще. | la început … acum
+## Висновок
+Vreau să vorbesc bine românește, pentru că locuiesc și studiez aici. | Я хочу добре говорити румунською, бо живу і навчаюся тут. | vreau … pentru că
+Vă mulțumesc! | Дякую Вам! | mulțumesc
+
+# prieten | Prietenul meu | Мій друг
+## Вступ
+Bună ziua! Vreau să vă vorbesc despre prietenul meu cel mai bun. | Добрий день! Я хочу розповісти Вам про свого найкращого друга. | prietenul … cel mai bun
+Prietenul meu se numește Andrei și are douăzeci și trei de ani. | Мого друга звати Андрій, йому двадцять три роки. | Andrei … ani
+## Основна частина
+Ne cunoaștem de zece ani, pentru că am fost colegi de școală. | Ми знайомі десять років, бо були однокласниками. | zece ani … școală
+Andrei este înalt, are părul scurt și ochii verzi. | Андрій високий, у нього коротке волосся й зелені очі. | înalt … părul … ochii
+Este un om vesel, deștept și bun. | Він весела, розумна й добра людина. | vesel … deștept
+El locuiește în Ucraina și este programator. | Він живе в Україні, він програміст. | programator
+Îi plac muzica, filmele și fotbalul. | Йому подобаються музика, фільми і футбол. | îi plac …
+Când suntem împreună, ne plimbăm, râdem și vorbim mult. | Коли ми разом, то гуляємо, сміємося й багато розмовляємо. | împreună … râdem
+Andrei mă ajută mereu când am o problemă. | Андрій завжди допомагає мені, коли в мене проблема. | mă ajută … problemă
+Acum suntem departe, dar vorbim în fiecare zi pe internet. | Зараз ми далеко, але щодня спілкуємося в інтернеті. | departe … internet
+Vara viitoare o să vină la mine, la Suceava. | Наступного літа він приїде до мене в Сучаву. | vara viitoare
+O să-i arăt orașul și universitatea. | Я покажу йому місто й університет. | o să-i arăt
+## Висновок
+Sunt {fericit|fericită} că am un prieten atât de bun. | Я {щасливий|щаслива}, що маю такого доброго друга. | {fericit|fericită} … prieten
+Vă mulțumesc! | Дякую Вам! | mulțumesc
+
+# calatorie | O călătorie | Подорож
+## Вступ
+Bună ziua! Vreau să vă povestesc despre o călătorie frumoasă. | Добрий день! Я хочу розповісти Вам про одну гарну подорож. | călătorie
+Vara trecută am fost la mare cu doi prieteni. | Минулого літа я {був|була} на морі з двома друзями. | vara trecută … mare
+## Основна частина
+Am plecat dimineața devreme, cu trenul. | Ми поїхали рано-вранці, поїздом. | am plecat … trenul
+Drumul a fost lung, dar am vorbit și am ascultat muzică. | Дорога була довга, але ми розмовляли і слухали музику. | drumul … muzică
+Am stat o săptămână la un hotel mic, aproape de plajă. | Ми прожили тиждень у маленькому готелі біля пляжу. | o săptămână … hotel
+Vremea a fost frumoasă: a fost cald și soare. | Погода була гарна: тепло й сонячно. | vremea
+În fiecare zi am înotat și am stat la soare. | Щодня ми плавали й засмагали. | am înotat … soare
+Într-o zi am vizitat un oraș vechi și un muzeu. | Одного дня ми відвідали старе місто й музей. | am vizitat … muzeu
+Am mâncat pește și multe fructe. | Ми їли рибу і багато фруктів. | pește … fructe
+Seara ne-am plimbat pe plajă și am făcut fotografii. | Увечері ми гуляли пляжем і фотографували. | ne-am plimbat … fotografii
+Am cunoscut oameni noi și am râs mult. | Ми познайомилися з новими людьми й багато сміялися. | oameni noi … am râs
+Am cumpărat cadouri pentru familia mea. | Я {купив|купила} подарунки для своєї родини. | cadouri
+## Висновок
+Mi-a plăcut foarte mult, pentru că m-am odihnit bine. | Мені дуже сподобалося, бо я добре {відпочив|відпочила}. | mi-a plăcut … m-am odihnit
+Anul acesta vreau să merg la munte, în România. | Цього року я хочу поїхати в гори, у Румунії. | anul acesta … munte
+Vă mulțumesc! | Дякую Вам! | mulțumesc
+
+# casa | Casa mea | Мій дім
+## Вступ
+Bună ziua! Vreau să vă vorbesc despre casa mea. | Добрий день! Я хочу розповісти Вам про свій дім. | casa
+Familia mea are o casă în Ucraina, în orașul {oras}. | Моя родина має дім в Україні, у місті {oras}. | o casă … orașul
+## Основна частина
+Casa nu este foarte mare, dar este frumoasă și luminoasă. | Дім не дуже великий, але гарний і світлий. | nu … mare … luminoasă
+Are trei camere, o bucătărie și o baie. | У ньому три кімнати, кухня і ванна. | trei camere …
+În sufragerie sunt o canapea, o masă mare și un televizor. | У вітальні диван, великий стіл і телевізор. | sufragerie … canapea
+În bucătărie sunt o masă, un frigider și un aragaz. | На кухні стіл, холодильник і плита. | bucătărie … frigider
+În camera mea sunt un pat, un dulap și un birou. | У моїй кімнаті ліжко, шафа і письмовий стіл. | camera … pat … birou
+Pe birou sunt cărțile mele și o lampă. | На столі мої книжки й лампа. | cărțile … lampă
+În fața casei este o grădină cu flori. | Перед домом є сад із квітами. | în fața … grădină
+Locul meu preferat este bucătăria, pentru că acolo mâncăm și vorbim împreună. | Моє улюблене місце — кухня, бо там ми разом їмо і розмовляємо. | locul preferat … bucătăria
+Acum locuiesc la cămin, la Suceava. | Зараз я живу в гуртожитку, у Сучаві. | cămin
+Camera mea este mică, dar curată și liniștită. | Моя кімната маленька, але чиста й тиха. | mică … curată
+## Висновок
+Mi-e dor de casa mea, dar îmi place și aici. | Я сумую за своїм домом, але мені подобається і тут. | mi-e dor … aici
+Vă mulțumesc! | Дякую Вам! | mulțumesc

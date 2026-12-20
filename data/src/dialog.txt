@@ -1,0 +1,566 @@
+// Формат описано в tools/build_oral.py
+
+# intro | Знайомство: про себе
+? d01 | Cum vă numiți? | Як Вас звати?
+- Mă numesc {nume}. | Мене звати {nume}.
+- Numele meu este {nume}. | Моє ім'я — {nume}.
+= Mă numesc ___.
+
+? d02 | De unde sunteți? | Звідки Ви?
+- Sunt din Ucraina. | Я з України.
+- Sunt din Ucraina, din orașul {oras}. | Я з України, з міста {oras}.
+= Sunt din ___, din orașul ___.
+
+? d03 | Câți ani aveți? | Скільки Вам років?
+- Am {varsta}. | Мені {varsta_ua}.
+= Am ___ de ani.
+
+? d04 | Ce naționalitate aveți? | Яка у Вас національність?
+- Sunt {ucrainean|ucraineancă}. | Я {українець|українка}.
+- Sunt {ucrainean|ucraineancă} și vorbesc ucraineana. | Я {українець|українка} і розмовляю українською.
+= Sunt ___.
+
+? d05 | Unde locuiți acum? | Де Ви зараз живете?
+- Acum locuiesc la Suceava. | Зараз я живу в Сучаві.
+- Locuiesc la Suceava, într-un cămin, aproape de universitate. | Я живу в Сучаві, у гуртожитку, недалеко від університету.
+= Acum locuiesc la ___, într-un / într-o ___.
+
+? d06 | Ce faceți în România? | Що Ви робите в Румунії?
+- Sunt {student|studentă}. | Я {студент|студентка}.
+- Sunt {student|studentă} la Suceava și învăț limba română. | Я {студент|студентка} в Сучаві і вчу румунську мову.
+= Sunt ___ la ___ și învăț ___.
+
+? d07 | Ce limbi vorbiți? | Якими мовами Ви розмовляєте?
+- Vorbesc ucraineana și engleza. | Я розмовляю українською та англійською.
+- Vorbesc ucraineana și engleza, iar acum învăț limba română. | Я розмовляю українською та англійською, а зараз вчу румунську.
+= Vorbesc ___ și ___.
+
+? d08 | De ce învățați limba română? | Чому Ви вчите румунську мову?
+- Pentru că locuiesc în România. | Бо я живу в Румунії.
+- Învăț limba română, pentru că vreau să studiez aici și să am prieteni români. | Я вчу румунську, бо хочу тут навчатися і мати друзів-румунів.
+= Învăț limba română, pentru că ___.
+
+? d09 | Aveți frați sau surori? | У Вас є брати чи сестри?
+- Da, am un frate. | Так, у мене є брат.
+- Da, am o soră. Ea este studentă în Ucraina. | Так, у мене є сестра. Вона студентка в Україні.
+- Nu, nu am frați. | Ні, у мене нема братів.
+= Da, am ___. / Nu, nu am ___.
+
+? d10 | Ce vă place să faceți în timpul liber? | Що Ви любите робити у вільний час?
+- Îmi place să citesc. | Мені подобається читати.
+- Îmi place să ascult muzică și să mă plimb prin oraș. | Мені подобається слухати музику й гуляти містом.
+= Îmi place să ___ și să ___.
+
+? d11 | Vă place Suceava? | Вам подобається Сучава?
+- Da, îmi place. | Так, подобається.
+- Da, îmi place foarte mult, pentru că este un oraș frumos și liniștit. | Так, дуже подобається, бо це гарне й спокійне місто.
+= Da, îmi place, pentru că ___.
+
+? d12 | Ce faceți dimineața? | Що Ви робите зранку?
+- Dimineața beau o cafea și merg la universitate. | Зранку я п'ю каву і йду до університету.
+- Dimineața mănânc, beau o cafea și merg la cursuri cu autobuzul. | Зранку я їм, п'ю каву і їду на заняття автобусом.
+= Dimineața ___ și merg la ___.
+
+# fam | Сім'я
+? fam1 | Aveți o familie mare? | У Вас велика родина?
+- Nu, am o familie mică. | Ні, у мене мала родина.
+- Nu, familia mea este mică: mama, tata și eu. | Ні, моя родина мала: мама, тато і я.
+- Familia mea nu este mare, dar este foarte unită. | Моя родина невелика, але дуже дружна.
+= Familia mea este ___: ___ și eu.
+
+? fam2 | Cu ce se ocupă părinții dumneavoastră? | Чим займаються Ваші батьки?
+- Mama este profesoară, iar tata este inginer. | Мама — вчителька, а тато — інженер.
+- Mama mea lucrează la o școală, iar tatăl meu lucrează la o firmă. | Моя мама працює в школі, а мій тато працює у фірмі.
+= Mama este ___, iar tata este ___.
+
+? fam3 | Cum îl cheamă pe fratele dumneavoastră? | Як звати Вашого брата?
+- Fratele meu se numește Ion. | Мого брата звати Йон.
+- Îl cheamă Ion. Are douăzeci de ani și este student. | Його звати Йон. Йому двадцять років, він студент.
+- Nu am frate, dar am o soră. O cheamă Ana. | У мене нема брата, але є сестра. Її звати Ана.
+= Fratele meu se numește ___ și are ___ ani.
+
+? fam4 | Unde locuiește familia dumneavoastră? | Де живе Ваша родина?
+- Familia mea locuiește în Ucraina. | Моя родина живе в Україні.
+- Părinții mei locuiesc în Ucraina, în orașul {oras}, iar eu locuiesc la Suceava. | Мої батьки живуть в Україні, у місті {oras}, а я живу в Сучаві.
+= Familia mea locuiește în ___, iar eu locuiesc la ___.
+
+? fam5 | Vorbiți des cu familia? | Ви часто розмовляєте з родиною?
+- Da, vorbesc cu mama în fiecare zi. | Так, я щодня розмовляю з мамою.
+- Da, vorbim la telefon în fiecare seară. Le povestesc despre universitate. | Так, ми щовечора розмовляємо телефоном. Я розповідаю їм про університет.
+= Da, vorbesc cu ___ în fiecare ___.
+
+? fam6 | Cum este mama dumneavoastră? | Яка Ваша мама?
+- Mama mea este bună și frumoasă. | Моя мама добра й гарна.
+- Mama mea are cincizeci de ani. Este înaltă și are ochii albaștri. | Моїй мамі п'ятдесят років. Вона висока, і в неї сині очі.
+- Mama mea este o femeie harnică și veselă. Semăn mult cu ea. | Моя мама — працьовита й весела жінка. Я дуже {схожий|схожа} на неї.
+= Mama mea este ___ și ___. Are ochii ___.
+
+? fam7 | Ce faceți împreună cu familia? | Що Ви робите разом із родиною?
+- Mâncăm împreună și vorbim mult. | Ми їмо разом і багато розмовляємо.
+- Vara mergem împreună la mare sau la munte. | Влітку ми разом їздимо на море або в гори.
+- De sărbători gătim împreună și mergem la bunici. | На свята ми разом готуємо і їдемо до бабусі з дідусем.
+= Împreună cu familia ___ și ___.
+
+? fam8 | Sunteți {căsătorit|căsătorită}? | Ви {одружений|заміжня}?
+- Nu, nu sunt {căsătorit|căsătorită}. | Ні, я не {одружений|заміжня}.
+- Nu, sunt {necăsătorit|necăsătorită} și nu am copii. | Ні, я {неодружений|незаміжня}, і дітей у мене нема.
+- Da, sunt {căsătorit|căsătorită} și am un copil. | Так, я {одружений|заміжня}, і в мене є дитина.
+= Nu, nu sunt ___. / Da, sunt ___ și am ___.
+
+# studii | Навчання та розклад
+? stud1 | Unde studiați? | Де Ви навчаєтеся?
+- Studiez la Suceava. | Я навчаюся в Сучаві.
+- Sunt {student|studentă} la Universitatea „Ștefan cel Mare” din Suceava. | Я {студент|студентка} Університету імені Штефана чел Маре в Сучаві.
+= Sunt {student|studentă} la ___.
+
+? stud2 | Ce studiați acum? | Що Ви зараз вивчаєте?
+- Acum studiez limba română. | Зараз я вивчаю румунську мову.
+- Sunt {student|studentă} la master și învăț limba română. | Я навчаюся в магістратурі та вчу румунську мову.
+= Acum studiez ___ și învăț ___.
+
+? stud3 | Ce cursuri aveți astăzi? | Які заняття у Вас сьогодні?
+- Astăzi am un curs de limba română. | Сьогодні в мене заняття з румунської мови.
+- Astăzi am două cursuri: gramatică și conversație. | Сьогодні в мене два заняття: граматика і розмовна практика.
+- Astăzi nu am cursuri, am examen. | Сьогодні в мене нема занять, у мене іспит.
+= Astăzi am ___ cursuri: ___ și ___.
+
+? stud4 | La ce oră încep cursurile? | О котрій починаються заняття?
+- Cursurile încep la ora opt. | Заняття починаються о восьмій.
+- Cursurile încep la ora opt dimineața și se termină la ora două după-amiaza. | Заняття починаються о восьмій ранку і закінчуються о другій дня.
+= Cursurile încep la ora ___ și se termină la ora ___.
+
+? stud5 | Este grea limba română? | Румунська мова важка?
+- Da, este puțin grea. | Так, трохи важка.
+- Gramatica este grea, dar cuvintele sunt interesante. | Граматика важка, але слова цікаві.
+- La început a fost foarte grea, dar acum înțeleg mai bine. | Спочатку було дуже важко, але тепер я розумію краще.
+= ___ este grea, dar ___.
+
+? stud6 | Cum învățați limba română? | Як Ви вчите румунську мову?
+- Învăț cuvinte noi în fiecare zi. | Я щодня вчу нові слова.
+- Învăț cuvinte noi, fac exerciții și vorbesc cu colegii români. | Я вчу нові слова, роблю вправи й розмовляю з колегами-румунами.
+- În fiecare seară repet lecția, ascult muzică românească și scriu propoziții. | Щовечора я повторюю урок, слухаю румунську музику і пишу речення.
+= În fiecare zi ___ și ___.
+
+? stud7 | Vă plac colegii și profesorii? | Вам подобаються колеги й викладачі?
+- Da, îmi plac foarte mult. | Так, дуже подобаються.
+- Da, colegii mei sunt simpatici, iar profesorii explică bine. | Так, мої колеги приємні, а викладачі добре пояснюють.
+= Da, colegii mei sunt ___, iar profesorii ___.
+
+? stud8 | Ce aveți în geantă? | Що у Вас у сумці?
+- În geantă am un caiet și un pix. | У сумці в мене зошит і ручка.
+- În geantă am o carte, două caiete, un pix, telefonul și cheile. | У сумці в мене книжка, два зошити, ручка, телефон і ключі.
+= În geantă am ___, ___ și ___.
+
+# zi | Мій день
+? zi1 | La ce oră vă treziți? | О котрій Ви прокидаєтеся?
+- Mă trezesc la ora șapte. | Я прокидаюся о сьомій.
+- De obicei mă trezesc la ora șapte, dar sâmbăta dorm mai mult. | Зазвичай я прокидаюся о сьомій, але в суботу сплю довше.
+= De obicei mă trezesc la ora ___, dar sâmbăta ___.
+
+? zi2 | Ce mâncați la micul dejun? | Що Ви їсте на сніданок?
+- Mănânc pâine cu brânză și beau cafea. | Я їм хліб із сиром і п'ю каву.
+- De obicei mănânc două ouă și beau un ceai fără zahăr. | Зазвичай я їм два яйця і п'ю чай без цукру.
+- Dimineața nu mănânc, beau doar o cafea. | Зранку я не їм, п'ю тільки каву.
+= Mănânc ___ și beau ___.
+
+? zi3 | Cum mergeți la universitate? | Як Ви добираєтеся до університету?
+- Merg pe jos. | Я ходжу пішки.
+- Merg cu autobuzul, pentru că universitatea este departe. | Я їжджу автобусом, бо університет далеко.
+- Merg pe jos, pentru că locuiesc aproape. | Я ходжу пішки, бо живу близько.
+= Merg ___, pentru că ___.
+
+? zi4 | Ce faceți după cursuri? | Що Ви робите після занять?
+- După cursuri merg acasă. | Після занять я йду додому.
+- După cursuri iau masa la cantină, apoi merg la bibliotecă. | Після занять я обідаю в їдальні, потім іду до бібліотеки.
+- După cursuri mă întâlnesc cu prietenii sau fac cumpărături. | Після занять я зустрічаюся з друзями або роблю покупки.
+= După cursuri ___, apoi ___.
+
+? zi5 | Ce faceți seara? | Що Ви робите ввечері?
+- Seara fac temele și mă uit la un film. | Увечері я роблю домашні завдання і дивлюся фільм.
+- Seara gătesc, vorbesc cu familia și citesc puțin. | Увечері я готую, розмовляю з родиною і трохи читаю.
+= Seara ___ și ___.
+
+? zi6 | La ce oră vă culcați? | О котрій Ви лягаєте спати?
+- Mă culc la ora unsprezece. | Я лягаю спати об одинадцятій.
+- De obicei mă culc la ora unsprezece, dar înainte de examen mă culc mai devreme. | Зазвичай я лягаю об одинадцятій, але перед іспитом лягаю раніше.
+= De obicei mă culc la ora ___.
+
+? zi7 | Ce ați făcut ieri? | Що Ви робили вчора?
+- Ieri am fost la cursuri. | Вчора я {був|була} на заняттях.
+- Ieri am fost la cursuri, am învățat și m-am plimbat prin oraș. | Вчора я {був|була} на заняттях, {вчився|вчилася} і {гуляв|гуляла} містом.
+- Ieri m-am trezit târziu, am făcut curățenie și am gătit. | Вчора я пізно {прокинувся|прокинулася}, {прибирав|прибирала} і {готував|готувала}.
+= Ieri am ___, am ___ și m-am ___.
+
+# oras | Місто
+? oras1 | Cum este orașul dumneavoastră? | Яке Ваше місто?
+- Orașul meu este frumos. | Моє місто гарне.
+- Orașul meu se numește {oras}. Este un oraș vechi și foarte frumos. | Моє місто називається {oras}. Це старе й дуже гарне місто.
+= Orașul meu se numește ___. Este un oraș ___ și ___.
+
+? oras2 | Ce se poate vizita la Suceava? | Що можна відвідати в Сучаві?
+- Se poate vizita Cetatea de Scaun. | Можна відвідати Сучавську фортецю.
+- La Suceava puteți vizita Cetatea de Scaun, muzeele și mănăstirile din apropiere. | У Сучаві можна відвідати фортецю, музеї та монастирі поблизу.
+= La Suceava puteți vizita ___ și ___.
+
+? oras3 | Ce este lângă casa dumneavoastră? | Що є біля Вашого дому?
+- Lângă casa mea este un magazin. | Біля мого дому є магазин.
+- Lângă casa mea sunt un magazin, o farmacie și un parc. | Біля мого дому є магазин, аптека і парк.
+= Lângă casa mea este ___.
+
+? oras4 | Nu vă supărați, cum ajung la gară? | Вибачте, як мені дістатися до вокзалу?
+- Mergeți drept înainte, apoi la dreapta. | Ідіть прямо, потім праворуч.
+- Luați autobuzul și coborâți la gară. | Сідайте на автобус і виходьте на вокзалі.
+- Gara este aproape. Mergeți pe jos cinci minute, până la semafor, apoi la stânga. | Вокзал близько. Ідіть пішки п'ять хвилин до світлофора, потім ліворуч.
+= Mergeți ___, apoi la ___.
+
+? oras5 | Vă place mai mult la oraș sau la țară? | Вам більше подобається в місті чи в селі?
+- Îmi place mai mult la oraș. | Мені більше подобається в місті.
+- Îmi place mai mult la oraș, pentru că sunt multe magazine, cafenele și teatre. | Мені більше подобається в місті, бо тут багато магазинів, кав'ярень і театрів.
+- Îmi place mai mult la țară, pentru că este liniște și aerul este curat. | Мені більше подобається в селі, бо там тихо і повітря чисте.
+= Îmi place mai mult la ___, pentru că ___.
+
+? oras6 | Cum mergeți prin oraș, pe jos sau cu autobuzul? | Як Ви пересуваєтеся містом, пішки чи автобусом?
+- Merg pe jos. | Я ходжу пішки.
+- De obicei merg pe jos, dar când plouă iau autobuzul. | Зазвичай я ходжу пішки, але коли дощ, сідаю на автобус.
+= De obicei merg ___, dar când ___ iau ___.
+
+? oras7 | Ce nu vă place în oraș? | Що Вам не подобається в місті?
+- Nu-mi place zgomotul. | Мені не подобається шум.
+- Nu-mi place că sunt multe mașini și este zgomot. | Мені не подобається, що багато машин і шумно.
+= Nu-mi place că ___.
+
+# vreme | Погода й пори року
+? vr1 | Cum este vremea astăzi? | Яка сьогодні погода?
+- Astăzi este frig. | Сьогодні холодно.
+- Astăzi este frig și ninge. | Сьогодні холодно, і йде сніг.
+- Astăzi este frumos: este soare și nu bate vântul. | Сьогодні гарно: сонячно, і вітру нема.
+= Astăzi este ___ și ___.
+
+? vr2 | Ce anotimp vă place? | Яка пора року Вам подобається?
+- Îmi place vara. | Мені подобається літо.
+- Îmi place vara, pentru că este cald și am vacanță. | Мені подобається літо, бо тепло і в мене канікули.
+- Anotimpul meu preferat este toamna. Îmi plac culorile și nu este prea cald. | Моя улюблена пора року — осінь. Мені подобаються кольори, і не надто жарко.
+= Anotimpul meu preferat este ___, pentru că ___.
+
+? vr3 | Cum este iarna în Ucraina? | Яка зима в Україні?
+- Iarna este frig și ninge. | Взимку холодно, і йде сніг.
+- Iarna este foarte frig, dar orașul este frumos sub zăpadă. | Взимку дуже холодно, але місто під снігом гарне.
+= Iarna este ___ și ___.
+
+? vr4 | Ce haine purtați iarna? | Який одяг Ви носите взимку?
+- Iarna port o haină groasă și cizme. | Взимку я ношу тепле пальто й чоботи.
+- Iarna port o haină groasă, căciulă, fular și mănuși. | Взимку я ношу тепле пальто, шапку, шарф і рукавиці.
+= Iarna port ___, ___ și ___.
+
+? vr5 | Care sunt lunile de vară? | Які місяці літні?
+- Iunie, iulie și august. | Червень, липень і серпень.
+- Lunile de vară sunt iunie, iulie și august. | Літні місяці — це червень, липень і серпень.
+= Lunile de ___ sunt ___, ___ și ___.
+
+? vr6 | Ce faceți când plouă? | Що Ви робите, коли йде дощ?
+- Când plouă, stau acasă. | Коли йде дощ, я сиджу вдома.
+- Când plouă, stau acasă, beau un ceai cald și citesc. | Коли йде дощ, я сиджу вдома, п'ю гарячий чай і читаю.
+- Când plouă, iau umbrela și merg la cursuri. | Коли йде дощ, я беру парасольку і йду на заняття.
+= Când plouă, ___ și ___.
+
+? vr7 | Ce zi este astăzi? | Який сьогодні день?
+- Astăzi este marți. | Сьогодні вівторок.
+- Astăzi este marți, nouăsprezece ianuarie. | Сьогодні вівторок, дев'ятнадцяте січня.
+= Astăzi este ___, ___ ianuarie.
+
+# mancare | Їжа і ресторан
+? man1 | Ce mâncare vă place? | Яку їжу Ви любите?
+- Îmi place supa. | Я люблю суп.
+- Îmi place mâncarea ucraineană, mai ales borșul. | Я люблю українську їжу, особливо борщ.
+- Îmi plac legumele și peștele, dar nu-mi place carnea grasă. | Я люблю овочі й рибу, але не люблю жирного м'яса.
+= Îmi place ___, dar nu-mi place ___.
+
+? man2 | Ce mâncăruri românești cunoașteți? | Які румунські страви Ви знаєте?
+- Cunosc sarmalele și mămăliga. | Я знаю голубці й мамалигу.
+- Cunosc sarmalele, mămăliga și papanașii. Cel mai mult îmi plac papanașii. | Я знаю голубці, мамалигу й папанаші. Найбільше мені подобаються папанаші.
+= Cunosc ___ și ___. Cel mai mult îmi place ___.
+
+? man3 | Știți să gătiți? | Ви вмієте готувати?
+- Da, știu să gătesc. | Так, я вмію готувати.
+- Da, știu să gătesc borș, cartofi și paste. | Так, я вмію готувати борщ, картоплю й макарони.
+- Nu gătesc foarte bine, dar știu să fac omletă. | Я не дуже добре готую, але вмію робити омлет.
+= Știu să gătesc ___ și ___.
+
+? man4 | Ce doriți să comandați? | Що бажаєте замовити?
+- Aș vrea o supă și un pahar de apă, vă rog. | Я б {хотів|хотіла} суп і склянку води, будь ласка.
+- Aș vrea o ciorbă de legume, pește cu cartofi și un suc de mere, vă rog. | Я б {хотів|хотіла} овочевий суп, рибу з картоплею і яблучний сік, будь ласка.
+= Aș vrea ___ și ___, vă rog.
+
+? man5 | Ce beți dimineața? | Що Ви п'єте зранку?
+- Dimineața beau cafea. | Зранку я п'ю каву.
+- Dimineața beau cafea cu lapte, iar seara beau ceai. | Зранку я п'ю каву з молоком, а ввечері — чай.
+= Dimineața beau ___, iar seara beau ___.
+
+? man6 | Mergeți des la restaurant? | Ви часто ходите до ресторану?
+- Nu, merg rar la restaurant. | Ні, я рідко ходжу до ресторану.
+- Nu merg des, pentru că este scump. De obicei gătesc acasă. | Ходжу нечасто, бо це дорого. Зазвичай готую вдома.
+- Da, sâmbăta merg la restaurant cu prietenii. | Так, щосуботи я ходжу до ресторану з друзями.
+= Merg ___ la restaurant, pentru că ___.
+
+? man7 | Cum cereți nota de plată? | Як Ви попросите рахунок?
+- Nota de plată, vă rog! | Рахунок, будь ласка!
+- Puteți să-mi aduceți nota de plată, vă rog? Plătesc cu cardul. | Можете принести мені рахунок, будь ласка? Я плачу карткою.
+= Puteți să-mi aduceți ___, vă rog?
+
+# hobby | Хобі та вихідні
+? hob1 | Ce vă place să faceți în weekend? | Що Ви любите робити у вихідні?
+- În weekend îmi place să mă odihnesc. | У вихідні я люблю відпочивати.
+- Sâmbăta fac curățenie și cumpărături, iar duminica mă plimb cu prietenii. | Щосуботи я прибираю й роблю покупки, а щонеділі гуляю з друзями.
+= Sâmbăta ___, iar duminica ___.
+
+? hob2 | Faceți sport? | Ви займаєтеся спортом?
+- Da, alerg în parc. | Так, я бігаю в парку.
+- Da, merg la sală de două ori pe săptămână. | Так, я ходжу до спортзалу двічі на тиждень.
+- Nu fac sport, dar merg mult pe jos. | Я не займаюся спортом, але багато ходжу пішки.
+= Da, ___ de ___ ori pe săptămână.
+
+? hob3 | Ce muzică ascultați? | Яку музику Ви слухаєте?
+- Ascult muzică ucraineană. | Я слухаю українську музику.
+- Ascult multă muzică ucraineană, iar acum ascult și muzică românească. | Я слухаю багато української музики, а тепер слухаю і румунську.
+= Ascult muzică ___ și ___.
+
+? hob4 | Ce film ați văzut ultima dată? | Який фільм Ви дивилися останнім?
+- Am văzut o comedie. | Я {дивився|дивилася} комедію.
+- Săptămâna trecută am văzut o comedie românească. Mi-a plăcut, dar nu am înțeles tot. | Минулого тижня я {дивився|дивилася} румунську комедію. Мені сподобалося, але я не все {зрозумів|зрозуміла}.
+= Am văzut ___. Mi-a plăcut, pentru că ___.
+
+? hob5 | Vă place să citiți? | Ви любите читати?
+- Da, îmi place să citesc. | Так, я люблю читати.
+- Da, îmi place să citesc. Acum citesc o carte despre istoria României. | Так, я люблю читати. Зараз я читаю книжку про історію Румунії.
+- Nu citesc mult, prefer filmele. | Я читаю небагато, більше люблю фільми.
+= Da, îmi place să citesc. Acum citesc ___.
+
+? hob6 | Cu cine vă petreceți timpul liber? | З ким Ви проводите вільний час?
+- Cu prietenii. | З друзями.
+- Îmi petrec timpul liber cu prietenii. Mergem la film sau la cafenea. | Я проводжу вільний час із друзями. Ми ходимо в кіно або до кав'ярні.
+= Îmi petrec timpul liber cu ___. Mergem la ___.
+
+? hob7 | Ce ați făcut weekendul trecut? | Що Ви робили минулих вихідних?
+- Am stat acasă și m-am odihnit. | Я {був|була} вдома й {відпочивав|відпочивала}.
+- Weekendul trecut m-am întâlnit cu prietenii și am fost la film. | Минулих вихідних я {зустрівся|зустрілася} з друзями, і ми були в кіно.
+= Weekendul trecut am ___ și m-am ___.
+
+# planuri | Плани на майбутнє
+? pl1 | Ce o să faceți după examen? | Що Ви робитимете після іспиту?
+- O să mă odihnesc. | Я відпочиватиму.
+- După examen o să merg acasă, la familia mea, și o să mă odihnesc. | Після іспиту я поїду додому, до своєї родини, і відпочиватиму.
+= După examen o să ___ și o să ___.
+
+? pl2 | Ce planuri aveți pentru vacanță? | Які у Вас плани на канікули?
+- O să merg acasă. | Я поїду додому.
+- În vacanță o să călătoresc prin România cu prietenii mei. | На канікулах я подорожуватиму Румунією зі своїми друзями.
+= În vacanță o să ___ cu ___.
+
+? pl3 | Unde vreți să locuiți în viitor? | Де Ви хочете жити в майбутньому?
+- Vreau să locuiesc într-un oraș mare. | Я хочу жити у великому місті.
+- Nu știu încă. Poate în România, poate în Ucraina. | Ще не знаю. Може, в Румунії, а може, в Україні.
+= În viitor vreau să locuiesc ___, pentru că ___.
+
+? pl4 | Unde vreți să lucrați? | Де Ви хочете працювати?
+- Vreau să lucrez la o firmă mare. | Я хочу працювати у великій фірмі.
+- După facultate vreau să găsesc un loc de muncă bun și să lucrez cu oameni. | Після навчання я хочу знайти добру роботу і працювати з людьми.
+= Vreau să lucrez ___, pentru că ___.
+
+? pl5 | De ce este importantă limba română pentru dumneavoastră? | Чому румунська мова важлива для Вас?
+- Pentru că studiez și locuiesc aici. | Бо я навчаюся і живу тут.
+- Este importantă, pentru că vreau să studiez, să lucrez și să vorbesc cu oamenii de aici. | Вона важлива, бо я хочу навчатися, працювати й говорити з тутешніми людьми.
+= Este importantă, pentru că vreau să ___ și să ___.
+
+? pl6 | Ce o să faceți mâine? | Що Ви робитимете завтра?
+- Mâine am un examen. | Завтра в мене іспит.
+- Mâine am examen oral: o să prezint un monolog. | Завтра в мене усний іспит: я розповідатиму монолог.
+= Mâine o să ___.
+
+? pl7 | Ce vă doriți cel mai mult? | Чого Ви бажаєте найбільше?
+- Îmi doresc pace în Ucraina. | Я бажаю миру в Україні.
+- Îmi doresc sănătate pentru familia mea și pace în Ucraina. | Я бажаю здоров'я своїй родині та миру в Україні.
+= Îmi doresc ___ și ___.
+
+# haine | Покупки та одяг
+? ha1 | Cu ce vă pot ajuta? | Чим можу Вам допомогти?
+- Caut o pereche de pantofi. | Я шукаю пару туфель.
+- Caut o bluză albă. Pot să o probez? | Я шукаю білу блузку. Можна її приміряти?
+= Caut ___. Pot să ___ probez?
+
+? ha2 | Ce mărime purtați? | Який розмір Ви носите?
+- Port mărimea treizeci și opt. | Я ношу тридцять восьмий розмір.
+- Port mărimea patruzeci. Aveți acești pantofi și pe negru? | Я ношу сороковий розмір. Чи є у Вас ці туфлі також чорні?
+= Port mărimea ___.
+
+? ha3 | De unde faceți cumpărături? | Де Ви робите покупки?
+- De la supermarket. | У супермаркеті.
+- De obicei cumpăr mâncare de la supermarket, iar fructe de la piață. | Зазвичай я купую їжу в супермаркеті, а фрукти — на ринку.
+= De obicei cumpăr ___ de la ___.
+
+? ha4 | Ce haine purtați astăzi? | Що на Вас сьогодні вдягнено?
+- Port blugi și un pulover. | На мені джинси і светр.
+- Astăzi port o cămașă albă, pantaloni negri și pantofi negri. | Сьогодні на мені біла сорочка, чорні штани і чорні туфлі.
+= Astăzi port ___ și ___.
+
+? ha5 | Plătiți cu cardul sau cu bani gheață? | Ви платите карткою чи готівкою?
+- Plătesc cu cardul. | Я плачу карткою.
+- De obicei plătesc cu cardul, dar la piață plătesc cu bani gheață. | Зазвичай я плачу карткою, але на ринку плачу готівкою.
+= De obicei plătesc ___.
+
+? ha6 | Ce culoare vă place? | Який колір Вам подобається?
+- Îmi place culoarea albastră. | Мені подобається синій колір.
+- Culoarea mea preferată este albastru, pentru că este culoarea cerului și a mării. | Мій улюблений колір — синій, бо це колір неба й моря.
+= Culoarea mea preferată este ___, pentru că ___.
+
+? ha7 | Ce cumpărați când mergeți la magazin? | Що Ви купуєте, коли йдете до магазину?
+- Cumpăr pâine, lapte și ouă. | Я купую хліб, молоко і яйця.
+- Cumpăr pâine, lapte, ouă și fructe, iar uneori cumpăr ciocolată. | Я купую хліб, молоко, яйця і фрукти, а іноді — шоколад.
+= Cumpăr ___, ___ și ___.
+
+# medic | Здоров'я: у лікаря
+? med1 | Ce vă doare? | Що у Вас болить?
+- Mă doare capul. | У мене болить голова.
+- Mă doare gâtul și am febră. | У мене болить горло і температура.
+- Mă doare capul, tușesc și nu am dormit bine. | У мене болить голова, я кашляю і погано {спав|спала}.
+= Mă doare ___ și ___.
+
+? med2 | De când vă simțiți rău? | Відколи Ви погано почуваєтеся?
+- De ieri. | Від учора.
+- De două zile. Ieri am avut febră. | Два дні. Вчора в мене була температура.
+= De ___ zile. Ieri am avut ___.
+
+? med3 | Ați luat medicamente? | Ви приймали ліки?
+- Da, am luat o pastilă. | Так, я {випив|випила} таблетку.
+- Am luat un sirop, dar nu mă simt mai bine. | Я {приймав|приймала} сироп, але мені не краще.
+- Nu, nu am luat nimic. | Ні, я нічого не {приймав|приймала}.
+= Am luat ___, dar ___.
+
+? med4 | Sunteți {alergic|alergică} la ceva? | У Вас є на щось алергія?
+- Nu, nu sunt {alergic|alergică}. | Ні, у мене нема алергії.
+- Da, sunt {alergic|alergică} la antibiotice. | Так, у мене алергія на антибіотики.
+= Da, sunt ___ la ___.
+
+? med5 | Ce faceți când sunteți {răcit|răcită}? | Що Ви робите, коли {застуджений|застуджена}?
+- Beau ceai cald și dorm mult. | П'ю гарячий чай і багато сплю.
+- Stau acasă și beau ceai cu lămâie. Dacă am febră, merg la medic. | Я сиджу вдома і п'ю чай з лимоном. Якщо є температура, іду до лікаря.
+= Când sunt ___, ___ și ___.
+
+? med6 | Ce faceți pentru sănătate? | Що Ви робите для здоров'я?
+- Mănânc fructe și legume. | Я їм фрукти й овочі.
+- Mănânc sănătos, dorm opt ore și merg mult pe jos. | Я здорово харчуюся, сплю вісім годин і багато ходжу пішки.
+= Mănânc ___, dorm ___ ore și ___.
+
+? med7 | Cum vă simțiți astăzi? | Як Ви сьогодні почуваєтеся?
+- Mă simt bine, mulțumesc. | Почуваюся добре, дякую.
+- Am puține emoții, dar mă simt bine. Și dumneavoastră? | Трохи хвилююся, але почуваюся добре. А Ви?
+= Mă simt ___. Și dumneavoastră?
+
+# compar | Румунія та Україна
+? com1 | De când sunteți în România? | Відколи Ви в Румунії?
+- Sunt aici de patru luni. | Я тут чотири місяці.
+- Sunt în România de patru luni. Am venit în septembrie. | Я в Румунії чотири місяці. Я {приїхав|приїхала} у вересні.
+= Sunt în România de ___ luni. Am venit în ___.
+
+? com2 | Ce vă place în România? | Що Вам подобається в Румунії?
+- Îmi plac oamenii. | Мені подобаються люди.
+- Îmi plac oamenii, mâncarea și natura. Munții sunt foarte frumoși. | Мені подобаються люди, їжа і природа. Гори дуже гарні.
+= Îmi plac ___, ___ și ___.
+
+? com3 | Ce este diferit în România? | Що інакше в Румунії?
+- Limba este diferită. | Мова інша.
+- Limba este diferită, dar multe tradiții sunt asemănătoare. | Мова інша, але багато традицій схожі.
+= ___ este diferit, dar ___.
+
+? com4 | Ce orașe din România cunoașteți? | Які міста Румунії Ви знаєте?
+- Cunosc Suceava și București. | Я знаю Сучаву і Бухарест.
+- Am fost la Iași și la Cluj. Vreau să merg și la București. | Я {був|була} в Яссах і в Клужі. Хочу поїхати ще й до Бухареста.
+= Am fost la ___ și la ___. Vreau să merg și la ___.
+
+? com5 | Care este capitala României? | Яка столиця Румунії?
+- Capitala României este București. | Столиця Румунії — Бухарест.
+- Capitala României este București. Este cel mai mare oraș din țară. | Столиця Румунії — Бухарест. Це найбільше місто в країні.
+= Capitala României este ___, iar capitala Ucrainei este ___.
+
+? com6 | Vă este dor de casă? | Ви сумуєте за домівкою?
+- Da, mi-e dor de casă. | Так, я сумую за домівкою.
+- Da, mi-e dor de familie și de prieteni, dar vorbim des la telefon. | Так, я сумую за родиною і друзями, але ми часто розмовляємо телефоном.
+= Da, mi-e dor de ___ și de ___.
+
+? com7 | Ce îmi puteți spune despre Ucraina? | Що Ви можете розповісти мені про Україну?
+- Ucraina este o țară mare și frumoasă. | Україна — велика й гарна країна.
+- Ucraina este o țară mare. Capitala este Kiev. Avem munți, mare și oameni buni. | Україна — велика країна. Столиця — Київ. У нас є гори, море і добрі люди.
+= Ucraina este o țară ___. Avem ___ și ___.
+
+# calatorii | Подорожі
+? cal1 | Vă place să călătoriți? | Ви любите подорожувати?
+- Da, îmi place să călătoresc. | Так, я люблю подорожувати.
+- Da, îmi place foarte mult, pentru că văd locuri noi și cunosc oameni noi. | Так, дуже люблю, бо бачу нові місця і знайомлюся з новими людьми.
+= Da, îmi place, pentru că ___.
+
+? cal2 | Ce țări ați vizitat? | Які країни Ви відвідали?
+- Am fost în Polonia. | Я {був|була} в Польщі.
+- Am fost în Polonia și acum locuiesc în România. Vreau să merg și în Italia. | Я {був|була} в Польщі, а зараз живу в Румунії. Хочу поїхати ще й до Італії.
+= Am fost în ___ și în ___. Vreau să merg și în ___.
+
+? cal3 | Cu ce vă place să călătoriți? | Чим Ви любите подорожувати?
+- Cu trenul. | Поїздом.
+- Îmi place să călătoresc cu trenul, pentru că este comod și văd natura. | Я люблю подорожувати поїздом, бо це зручно і видно природу.
+= Îmi place să călătoresc cu ___, pentru că ___.
+
+? cal4 | Unde ați fost vara trecută? | Де Ви були минулого літа?
+- Vara trecută am fost la mare. | Минулого літа я {був|була} на морі.
+- Vara trecută am fost la mare cu familia. Am înotat și am stat la soare. | Минулого літа я {був|була} на морі з родиною. Я {плавав|плавала} і {засмагав|засмагала} на сонці.
+- Vara trecută am stat acasă și am lucrat. | Минулого літа я {був|була} вдома і {працював|працювала}.
+= Vara trecută am fost la ___ cu ___.
+
+? cal5 | Preferați marea sau muntele? | Ви більше любите море чи гори?
+- Prefer marea. | Я більше люблю море.
+- Prefer marea, pentru că îmi place să înot. | Я більше люблю море, бо люблю плавати.
+- Prefer muntele, pentru că îmi place să mă plimb prin pădure. | Я більше люблю гори, бо люблю гуляти лісом.
+= Prefer ___, pentru că îmi place să ___.
+
+? cal6 | Ce luați în bagaj? | Що Ви берете в багаж?
+- Iau haine și pașaportul. | Беру одяг і паспорт.
+- Iau pașaportul, banii, haine și o carte pentru drum. | Беру паспорт, гроші, одяг і книжку в дорогу.
+= Iau ___, ___ și ___.
+
+? cal7 | Unde vreți să călătoriți? | Куди Ви хочете поїхати?
+- Vreau să merg în Italia. | Я хочу поїхати до Італії.
+- Vreau să merg în Italia, pentru că îmi plac istoria și mâncarea italiană. | Я хочу поїхати до Італії, бо мені подобаються історія та італійська їжа.
+= Vreau să merg în ___, pentru că îmi place ___.
+
+# casa | Дім і квартира
+? cas1 | Locuiți la casă, la bloc sau la cămin? | Ви живете в будинку, у квартирі чи в гуртожитку?
+- Locuiesc la cămin. | Я живу в гуртожитку.
+- Locuiesc la cămin, la etajul doi, cu {doi colegi|două colege}. | Я живу в гуртожитку, на другому поверсі, з {двома колегами|двома колежанками}.
+= Locuiesc la ___, la etajul ___, cu ___.
+
+? cas2 | Câte camere are casa dumneavoastră? | Скільки кімнат у Вашому домі?
+- Casa mea are trei camere. | У моєму домі три кімнати.
+- Casa părinților mei are patru camere, o bucătărie și o baie. | У домі моїх батьків чотири кімнати, кухня і ванна.
+= Casa mea are ___ camere, ___ și ___.
+
+? cas3 | Ce este în camera dumneavoastră? | Що є у Вашій кімнаті?
+- În camera mea sunt un pat și o masă. | У моїй кімнаті є ліжко і стіл.
+- În camera mea sunt un pat, un birou, un dulap și un scaun. Pe birou este laptopul meu. | У моїй кімнаті є ліжко, письмовий стіл, шафа і стілець. На столі мій ноутбук.
+= În camera mea sunt ___, ___ și ___.
+
+? cas4 | Cum este camera dumneavoastră? | Яка Ваша кімната?
+- Camera mea este mică. | Моя кімната маленька.
+- Camera mea este mică, dar curată și liniștită. Are o fereastră mare. | Моя кімната маленька, але чиста й тиха. У ній велике вікно.
+= Camera mea este ___, dar ___.
+
+? cas5 | Cu cine locuiți? | З ким Ви живете?
+- Locuiesc {singur|singură}. | Я живу {сам|сама}.
+- Locuiesc cu {un coleg|o colegă} din Moldova. Ne înțelegem foarte bine. | Я живу з {колегою|колежанкою} з Молдови. Ми дуже добре ладнаємо.
+= Locuiesc cu ___ din ___.
+
+? cas6 | Cine face curățenie? | Хто прибирає?
+- Eu fac curățenie. | Прибираю я.
+- Facem curățenie împreună, în fiecare sâmbătă. | Ми прибираємо разом щосуботи.
+= ___ face curățenie în fiecare ___.
+
+? cas7 | Care este camera dumneavoastră preferată? | Яка Ваша улюблена кімната?
+- Camera mea preferată este bucătăria. | Моя улюблена кімната — кухня.
+- Camera mea preferată este bucătăria, pentru că îmi place să gătesc. | Моя улюблена кімната — кухня, бо я люблю готувати.
+= Camera mea preferată este ___, pentru că ___.

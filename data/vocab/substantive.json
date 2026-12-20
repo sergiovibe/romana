@@ -1715,5 +1715,15 @@
 {"ro":"urmare","g":"f","pl":"urmări","ua":"наслідок; продовження","sgd":"urmarea","pld":"urmările","pr":"урма́ре","prpl":"урмə́рь","prd":"урма́реа","prpd":"урмə́ріле","src":[{"b":"c2","u":21,"p":202}],"id":"n-urmare"},
 {"ro":"omletă","g":"f","pl":"omlete","ua":"омлет","sgd":"omleta","pld":"omletele","pr":"омле́тə","prpl":"омле́те","prd":"омле́та","prpd":"омле́теле","src":[{"b":"c2","u":21,"p":206}],"id":"n-omletă"},
 {"ro":"cor","g":"n","pl":"coruri","ua":"хор","sgd":"corul","pld":"corurile","pr":"кор","prpl":"ко́рурь","prd":"ко́рул","prpd":"ко́руріле","src":[{"b":"c2","u":22,"p":214}],"id":"n-cor"},
-{"ro":"căldură","g":"f","pl":"călduri","ua":"тепло, спека","sgd":"căldura","pld":"căldurile","pr":"кəлду́рə","prpl":"кəлду́рь","prd":"кəлду́ра","prpd":"кəлду́ріле","src":[{"b":"c2","u":22,"p":221}],"id":"n-căldură"}
+{"ro":"căldură","g":"f","pl":"călduri","ua":"тепло, спека","sgd":"căldura","pld":"căldurile","pr":"кəлду́рə","prpl":"кəлду́рь","prd":"кəлду́ра","prpd":"кəлду́ріле","src":[{"b":"c2","u":22,"p":221}],"id":"n-căldură"},
+{"ro":"apropiere","g":"f","pl":"apropieri","ua":"близькість; în apropiere — поблизу","sgd":"apropierea","pld":"apropierile","pr":"апропʼє́ре","prpl":"апропʼє́рь","prd":"апропʼє́реа","prpd":"апропʼє́ріле","src":[],"extra":true,"id":"n-apropiere"},
+{"ro":"cafenea","g":"f","pl":"cafenele","ua":"кав'ярня","sgd":"cafeneaua","pld":"cafenelele","pr":"кафенеа́","prpl":"кафене́ле","prd":"кафенеа́уа","prpd":"кафене́леле","src":[],"extra":true,"id":"n-cafenea"},
+{"ro":"master","g":"n","pl":"mastere","ua":"магістратура","sgd":"masterul","pld":"masterele","pr":"ма́стер","prpl":"ма́стере","prd":"ма́стерул","prpd":"ма́стереле","src":[],"extra":true,"id":"n-master"},
+{"ro":"monolog","g":"n","pl":"monologuri","ua":"монолог","sgd":"monologul","pld":"monologurile","pr":"моноло́ґ","prpl":"моноло́ґурь","prd":"моноло́ґул","prpd":"моноло́ґуріле","src":[],"extra":true,"id":"n-monolog"},
+{"ro":"mărime","g":"f","pl":"mărimi","ua":"розмір","sgd":"mărimea","pld":"mărimile","pr":"мəрі́ме","prpl":"мəрі́мь","prd":"мəрі́меа","prpd":"мəрі́міле","src":[],"extra":true,"id":"n-mărime"},
+{"ro":"natură","g":"f","pl":"naturi","ua":"природа","sgd":"natura","pld":"naturile","pr":"нату́рə","prpl":"нату́рь","prd":"нату́ра","prpd":"нату́ріле","src":[],"extra":true,"id":"n-natură"},
+{"ro":"pace","g":"f","pl":null,"ua":"мир","sgd":"pacea","pld":null,"pr":"па́че","prd":"па́ча","src":[],"extra":true,"id":"n-pace"},
+{"ro":"tradiție","g":"f","pl":"tradiții","ua":"традиція","sgd":"tradiția","pld":"tradițiile","pr":"траді́ціє","prpl":"траді́цій","prd":"траді́ція","prpd":"траді́цііле","src":[],"extra":true,"id":"n-tradiție"},
+{"ro":"sfeclă","g":"f","pl":"sfecle","ua":"буряк","sgd":"sfecla","pld":"sfeclele","pr":"сфе́клə","prpl":"сфе́кле","prd":"сфе́кла","prpd":"сфе́клеле","src":[],"extra":true,"id":"n-sfeclă"},
+{"ro":"programator","g":"m","pl":"programatori","ua":"програміст","sgd":"programatorul","pld":"programatorii","pr":"проґрамато́р","prpl":"проґрамато́рь","prd":"проґрамато́рул","prpd":"проґрамато́рій","src":[],"extra":true,"id":"n-programator"}
 ]

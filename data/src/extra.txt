@@ -1,0 +1,18 @@
+# Слова, яких нема у двох підручниках. У словнику мають позначку «додатково».
+@dop
+a|alErgic|alergică|alergici|alergice|алергічний, який має алергію|0
+n|apropiEre|f|apropieri|близькість; în apropiere — поблизу|0
+n|cafeneA|f|cafenele|кав'ярня|0
+n|mAster|n|mastere|магістратура|0
+n|monolOg|n|monologuri|монолог|0
+n|mărIme|f|mărimi|розмір|0
+n|natUră|f|naturi|природа|0
+a|orAl|orală|orali|orale|усний|0
+n|pAce|f|-|мир|0
+v|a prezentA|I|prezInt,prezInți,prezIntă,prezentĂm,prezentAți,prezIntă|prezInte|prezentat|представляти; розповідати|0
+n|tradIție|f|tradiții|традиція|0
+a|luminOs|luminoasă|luminoși|luminoase|світлий|0
+a|unIt|unită|uniți|unite|дружний; об'єднаний|0
+a|simpAtic|simpatică|simpatici|simpatice|приємний, симпатичний|0
+n|sfEclă|f|sfecle|буряк|0
+n|programatOr|m|programatori|програміст|0
