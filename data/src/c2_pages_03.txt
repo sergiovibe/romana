@@ -1,0 +1,32 @@
+P 41 29 V ex
+L bunic, părinte, weekend, concert, Anul Nou, aer, în aer liber, oră
+P 42 30 V ex
+L Iordania, azi, încă, afară, frig
+P 43 31 VI t
+T Adjectivele interogative cât, câtă, câți, câte; Numeral + substantiv: cu/fără prepoziția de
+L cât, câtă, câți, câte, sticlă, litru, făină, jumătate, kilogram, gem, orez, ulei, unt, zahăr, apă, brânză, carne, dulceață, miere, smântână, kilometru
+P 44 32 VI t
+T Exprimarea datei; De când? (din, de la, de); Exprimarea orei: și
+L dată, ieri, alaltăieri, aseară, minut, sfert, ceas, În ce dată suntem?, întâi
+P 45 33 VI t
+T Exprimarea orei: fără
+L fără, pachet, clătită, cană, borcan, până la, după, pauză, dormitor, bunică, niciun, nicio
+P 46 34 VI ex
+L metru, pagină, spectacol, piscină
+P 47 35 VII t
+T Articolul nehotărât un, o, niște; într-un, într-o, dintr-un, dintr-o; Articolul hotărât: masculin singular
+L într-un, într-o, dintr-un, dintr-o, sat, Europa, acvariu
+P 48 36 VII t
+T Articolul hotărât: masculin plural; Articolul hotărât: neutru singular
+L secretariat, bicicletă, aglomerat, a costa
+P 49 37 VII t
+T Articolul hotărât: neutru plural, feminin singular, feminin plural
+L românesc, lemn, supă, dungă
+P 50 38 VII t
+T Articolul: tabel recapitulativ
+L
+P 51 39 VII t
+T Prepoziție + substantiv (cu / fără articol hotărât)
+L turist, sportiv, telefon, mănușă, haină, gros, prosop, piață
+P 52 40 VII ex
+L ban, solist, filarmonică, pacient, cabinet, chiuvetă

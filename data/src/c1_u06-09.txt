@@ -1,0 +1,513 @@
+@c1
+n|salvAre|f|salvări|швидка допомога|52
+n|parcAre|f|parcări|парковка|52
+n|informAție|f|informații|інформація|52
+n|pOștă|f|poște|пошта|52
+n|sOră|f|surori|сестра|53
+n|famIlie|f|familii|сім'я, родина|54
+n|canapeA|f|canapele|диван|54
+n|discotEcă|f|discoteci|дискотека|56
+n|pisIcă|f|pisici|кішка|56
+n|prăjitUră|f|prăjituri|тістечко, випічка|53
+n|nUme|n|nume|ім'я, прізвище|58
+n|vÂrstă|f|vârste|вік|58
+n|profEsie|f|profesii|професія|58
+n|^Asia|f|-|Азія|58
+a|mobIl|mobilă|mobili|mobile|мобільний, рухомий|53
+a|lOgic|logică|logici|logice|логічний|51
+d|înaInte|вперед, прямо; раніше|53
+d|zIlnic|щодня|58
+n|problEmă|f|probleme|проблема|59
+n|prezEnță|f|prezențe|присутність; перекличка|59
+n|verb|n|verbe|дієслово|59
+n|text|n|texte|текст|59
+n|mUzică|f|-|музика|59
+n|ceas|n|ceasuri|годинник; година|59
+n|plăcEre|f|plăceri|задоволення|59
+n|treAbă|f|treburi|справа, робота|60
+n|povEste|f|povești|історія, казка|60
+n|măr|n|mere|яблуко|60
+n|sfârșIt|n|sfârșituri|кінець|60
+n|începUt|n|începuturi|початок|60
+n|sertAr|n|sertare|шухляда|60
+n|raft|n|rafturi|полиця|60
+n|sfert|n|sferturi|чверть|60
+n|jumătAte|f|jumătăți|половина|61
+n|deșteptătOr|n|deșteptătoare|будильник|61
+n|buzunAr|n|buzunare|кишеня|61
+n|clIpă|f|clipe|мить|61
+n|secUndă|f|secunde|секунда|61
+n|ambasAdă|f|ambasade|посольство|63
+n|Operă|f|opere|опера; твір|63
+n|mInge|f|mingi|м'яч|63
+n|pat|n|paturi|ліжко|63
+n|vecIn|m|vecini|сусід|63
+n|acoperIș|n|acoperișuri|дах|63
+n|scAră|f|scări|сходи; драбина|63
+n|terAsă|f|terase|тераса|63
+n|pahAr|n|pahare|склянка, келих|63
+n|vin|n|vinuri|вино|63
+n|Apă|f|ape|вода|65
+n|bărbAt|m|bărbați|чоловік|65
+n|fruct|n|fructe|фрукт|65
+n|legUmă|f|legume|овоч|65
+n|supermArket|n|supermarketuri|супермаркет|66
+n|portocAlă|f|portocale|апельсин|66
+n|lift|n|lifturi|ліфт|66
+n|bloc|n|blocuri|багатоквартирний будинок|67
+n|prUnă|f|prune|слива|68
+a|tÂnăr|tânără|tineri|tinere|молодий|59
+a|fericIt|fericită|fericiți|fericite|щасливий|59
+a|mecAnic|mecanică|mecanici|mecanice|механічний|61
+a|electrOnic|electronică|electronici|electronice|електронний|61
+a|gros|groasă|groși|groase|товстий|64
+a|tAre|tare|tari|tari|твердий; міцний; гучний|64
+d|împreUnă|разом|59
+d|puțIn|трохи, мало|59
+d|românEște|по-румунськи, румунською|59
+d|cumvA|якось; часом, бува|59
+d|totdeaUna|завжди|60
+d|întotdeaUna|завжди|59
+d|devrEme|рано|59
+d|deseOri|часто|60
+d|uneOri|іноді|60
+d|rareOri|рідко|60
+d|niciodAtă|ніколи|60
+d|frecvEnt|часто|60
+d|câteodAtă|інколи|60
+d|adEsea|часто|60
+d|decÂt|лише (у запереченні); ніж|60
+d|destUl de|досить|67
+d|încEt|повільно; тихо|74
+c|așadAr|отже|60
+c|prin urmAre|отже, таким чином|60
+c|dUpă ce|після того як|59
+c|că|що (сполучник)|59
+c|dAcă|якщо; чи|67
+c|când|коли (сполучник)|59
+r|dEspre|про|59
+r|fĂră|без|60
+r|de pe|з (поверхні)|60
+r|prin|через, крізь; по|65
+f|Cu plăcere!|Будь ласка! (у відповідь на подяку)|60
+f|Mulțumesc!|Дякую!|60
+f|Hai să mergem!|Ходімо!|59
+f|de obicei|зазвичай|60
+f|de multe ori|багато разів, часто|60
+f|din când în când|час від часу|60
+f|în concluzie|на завершення, отже|60
+f|Cât e ceasul?|Котра година?|60
+f|Ce oră este?|Котра година?|60
+f|La ce oră?|О котрій годині?|60
+f|Este ora două fix.|Рівно друга година.|60
+f|și jumătate|і половина (пів на…)|61
+f|fără un sfert|за чверть (без чверті)|60
+f|și un sfert|і чверть (п'ятнадцять хвилин на…)|61
+f|Așa este!|Так і є!|59
+f|Ce bine!|Як добре!|59
+v|a putEa|II|pot,poți,poAte,putem,puteți,pot|poată|putut|могти|63
+v|a vreA|II|vreau,vrei,vrea,vrem,vreți,vor|vrea|vrut|хотіти|62
+v|a terminA|I|tErmin,termini,termină,terminăm,terminați,termină|termine|terminat|закінчувати|59
+v|a încEpe|III|încEp,începi,începe,începem,începeți,încep|înceapă|început|починати(ся)|59
+v|a intrA|I|Intru,intri,intră,intrăm,intrați,intră|intre|intrat|входити|59
+v|a înțelEge|III|înțelEg,înțelegi,înțelege,înțelegem,înțelegeți,înțeleg|înțeleagă|înțeles|розуміти|59
+v|a ridicA|I|ridIc,ridici,ridică,ridicăm,ridicați,ridică|ridice|ridicat|піднімати|59
+v|a întrebA|I|întrEb,întrebi,întreabă,întrebăm,întrebați,întreabă|întrebe|întrebat|запитувати|59
+v|a explicA|I|explIc,explici,explică,explicăm,explicați,explică|explice|explicat|пояснювати|59
+v|a conjugA|I|conjUg,conjugi,conjugă,conjugăm,conjugați,conjugă|conjuge|conjugat|відмінювати (дієслово)|59
+v|a da|I|dau,dai,dă,dăm,dați,dau|dea|dat|давати|62
+v|a sta|I|stau,stai,stă,stăm,stați,stau|stea|stat|стояти; сидіти; перебувати; жити|60
+v|a luA|I|iAu,iei,ia,luăm,luați,iau|ia|luat|брати|62
+v|a deschIde|III|deschId,deschizi,deschide,deschidem,deschideți,deschid|deschidă|deschis|відчиняти, відкривати|59
+v|a închIde|III|închId,închizi,închide,închidem,închideți,închid|închidă|închis|зачиняти, закривати|60
+v|a vorbI|IV-esc|vorbit|говорити, розмовляти|59
+v|a ascultA|I|ascUlt,asculți,ascultă,ascultăm,ascultați,ascultă|asculte|ascultat|слухати|59
+v|a sfârșI|IV-esc|sfârșit|закінчувати|60
+v|a pUne|III|pun,pui,pune,punem,puneți,pun|pună|pus|класти, ставити|60
+v|a alergA|I|alErg,alergi,aleargă,alergăm,alergați,aleargă|alerge|alergat|бігати|61
+v|a plecA|I|plec,pleci,pleacă,plecăm,plecați,pleacă|plece|plecat|їхати геть, вирушати|61
+v|a urcA|I|urc,urci,urcă,urcăm,urcați,urcă|urce|urcat|підніматися; сідати (в транспорт)|61
+v|a plimbA|I|plimb,plimbi,plimbă,plimbăm,plimbați,plimbă|plimbe|plimbat|вигулювати|61
+v|a lucrA|I-ez|lucrat|працювати|61
+v|a studiA|I-ez|studiat|вивчати, навчатися|61
+v|a beA|II|beau,bei,bea,bem,beți,beau|bea|băut|пити|61
+v|a vedeA|II|văd,vezi,vede,vedem,vedeți,văd|vadă|văzut|бачити; дивитися|61
+v|a cădeA|II|cad,cazi,cade,cădem,cădeți,cad|cadă|căzut|падати|61
+v|a tăceA|II|tac,taci,tace,tăcem,tăceți,tac|tacă|tăcut|мовчати|61
+v|a plăceA|II|plac,placi,place,plăcem,plăceți,plac|placă|plăcut|подобатися|61
+v|a Umple|III|Umplu,umpli,umple,umplem,umpleți,umplu|umple|umplut|наповнювати|61
+v|a fugI|IV|fug,fugi,fuge,fugim,fugiți,fug|fugă|fugit|бігти, тікати|61
+v|a iubI|IV-esc|iubit|кохати, любити|61
+v|a pregătI|IV-esc|pregătit|готувати|61
+v|a coborÎ|IV|cobOr,cobori,coboară,coborâm,coborâți,coboară|coboare|coborât|спускатися; виходити (з транспорту)|61
+v|a omorÎ|IV|omOr,omori,omoară,omorâm,omorâți,omoară|omoare|omorât|убивати|61
+v|a hotărÎ|IV-ăsc|hotărât|вирішувати|61
+v|a urÎ|IV-ăsc|urât|ненавидіти|61
+v|a doborÎ|IV|dobOr,dobori,doboară,doborâm,doborâți,doboară|doboare|doborât|валити, збивати|61
+v|a ocărÎ|IV-ăsc|ocărât|лаяти, сварити|61
+v|a pârÎ|IV-ăsc|pârât|доносити, ябедничати|61
+v|a vInde|III|vând,vinzi,vinde,vindem,vindeți,vând|vândă|vândut|продавати|62
+v|a numărA|I|nUmăr,numeri,numără,numărăm,numărați,numără|numere|numărat|рахувати|62
+v|a cumpărA|I|cUmpăr,cumperi,cumpără,cumpărăm,cumpărați,cumpără|cumpere|cumpărat|купувати|62
+v|a încercA|I|încErc,încerci,încearcă,încercăm,încercați,încearcă|încerce|încercat|пробувати, намагатися|62
+v|a apăreA|II|apAr,apari,apare,apărem,apăreți,apar|apară|apărut|з'являтися|62
+v|a aflA|I|Aflu,afli,află,aflăm,aflați,află|afle|aflat|дізнаватися; знаходитися (a se afla)|62
+v|a oprI|IV-esc|oprit|зупиняти(ся)|63
+v|a spălA|I|spăl,speli,spală,spălăm,spălați,spală|spele|spălat|мити, прати|66
+v|a rÂde|III|râd,râzi,râde,râdem,râdeți,râd|râdă|râs|сміятися|68
+v|a ști|IV|știu,știi,știe,știm,știți,știu|știe|știut|знати|71
+n|referAt|n|referate|реферат|69
+n|revIstă|f|reviste|журнал|69
+n|fișiEr|n|fișiere|картотека; файл|69
+n|tItlu|n|titluri|назва, заголовок|69
+n|autOr|m|autori|автор|69
+n|fIșă|f|fișe|картка, бланк|69
+n|bibliotecAr|m|bibliotecari|бібліотекар|70
+n|bibliotecAră|f|bibliotecare|бібліотекарка|69
+n|lectUră|f|lecturi|читання|69
+n|artIcol|n|articole|стаття; артикль|69
+n|substAnță|f|substanțe|речовина|69
+n|lucrAre|f|lucrări|робота (письмова)|69
+n|echIpă|f|echipe|команда|69
+n|ajutOr|n|ajutoare|допомога|69
+n|ieșIre|f|ieșiri|вихід|69
+n|intrAre|f|intrări|вхід|69
+n|Artă|f|arte|мистецтво|69
+n|sat|n|sate|село|69
+n|exponAt|n|exponate|експонат|69
+n|regiUne|f|regiuni|регіон|69
+n|întâmplAre|f|întâmplări|подія, випадок|69
+n|reAcție|f|reacții|реакція|70
+n|formUlă|f|formule|формула|70
+n|cOtă|f|cote|шифр; частка|70
+n|volUm|n|volume|том; обсяг|70
+n|ziAr|n|ziare|газета|70
+n|sănătAte|f|-|здоров'я|70
+n|pachEt|n|pachete|пачка, пакунок|70
+n|lIniște|f|-|тиша, спокій|70
+n|gălăgIe|f|-|галас|70
+n|zgOmot|n|zgomote|шум|70
+n|eroAre|f|erori|помилка|70
+n|evenimEnt|n|evenimente|подія|70
+n|mUncă|f|munci|праця|70
+n|activitAte|f|activități|діяльність, заняття|70
+n|putEre|f|puteri|сила, потужність|70
+n|fOrță|f|forțe|сила|70
+n|compUnere|f|compuneri|твір (шкільний)|74
+n|nOtă|f|note|оцінка; нотатка|74
+n|bEre|f|beri|пиво|74
+n|geam|n|geamuri|шибка, вікно|74
+n|test|n|teste|тест|74
+n|vacAnță|f|vacanțe|канікули, відпустка|74
+n|excUrsie|f|excursii|екскурсія, поїздка|74
+n|librărIe|f|librării|книгарня|74
+n|cub|n|cuburi|кубик, куб|75
+n|bArcă|f|bărci|човен|75
+n|lac|n|lacuri|озеро|75
+n|explicAție|f|explicații|пояснення|76
+n|pantOf|m|pantofi|туфля, черевик|76
+n|formulAr|n|formulare|бланк|77
+n|diEtă|f|diete|дієта|77
+n|lUme|f|-|світ; люди|77
+n|fOtbal|n|-|футбол|78
+n|sAndviș|n|sandvișuri|бутерброд|78
+n|suc|n|sucuri|сік|78
+n|salAm|n|salamuri|ковбаса (салямі)|78
+n|brÂnză|f|brânzeturi|сир|78
+n|rOșie|f|roșii|помідор|78
+a|Util|utilă|utili|utile|корисний|69
+a|necesAr|necesară|necesari|necesare|необхідний|69
+a|inutIl|inutilă|inutili|inutile|непотрібний|70
+a|chImic|chimică|chimici|chimice|хімічний|69
+a|populAr|populară|populari|populare|народний; популярний|69
+a|vEsel|veselă|veseli|vesele|веселий|69
+a|vechi|veche|vechi|vechi|старий (про речі)|69
+a|amuzAnt|amuzantă|amuzanți|amuzante|кумедний|69
+a|excelEnt|excelentă|excelenți|excelente|чудовий|69
+a|rapId|rapidă|rapizi|rapide|швидкий|70
+a|trist|tristă|triști|triste|сумний|70
+a|hArnic|harnică|harnici|harnice|працьовитий|71
+a|deștEpt|deșteaptă|deștepți|deștepte|розумний|71
+a|cumInte|cuminte|cuminți|cuminți|слухняний|71
+a|obrAznic|obraznică|obraznici|obraznice|нечемний, зухвалий|71
+a|lEneș|leneșă|leneși|leneșe|ледачий|71
+a|corEct|corectă|corecți|corecte|правильний|74
+a|colorAt|colorată|colorați|colorate|кольоровий|75
+a|minerAl|minerală|minerali|minerale|мінеральний|75
+p|acEsta|цей (після іменника або сам)|71
+p|aceAsta|ця|71
+p|acEștia|ці (чол.)|71
+p|acEstea|ці (жін. / сер.)|71
+p|acEst|цей (перед іменником)|71
+p|aceAstă|ця (перед іменником)|71
+p|acEști|ці (перед іменником, чол.)|71
+p|acEste|ці (перед іменником, жін. / сер.)|71
+p|Ăsta|цей (розм.)|72
+p|Asta|ця; це (розм.)|72
+p|Ăștia|ці (розм., чол.)|72
+p|Astea|ці (розм., жін.)|72
+p|tot|весь, усе (чол. / сер.)|72
+p|toAtă|вся (жін.)|72
+p|mult|багато (чол. / сер. одн.)|72
+p|mUltă|багато (жін. одн.)|72
+p|puțInă|мало, трохи (жін. одн.)|72
+d|imediAt|негайно, одразу|69
+d|dejA|вже|69
+d|gAta|готово, готовий|69
+c|ca să|щоб|69
+c|în timp ce|у той час як|70
+f|pe jos|пішки|69
+f|Mulțumim frumos!|Щиро дякуємо!|69
+f|Vă rog!|Будь ласка! (прошу Вас)|76
+f|Haideți!|Ходімо! Нумо! (до кількох / ввічливо)|69
+f|în jur de|близько, приблизно|70
+f|micul dejun|сніданок|78
+f|masa de prânz|обід|75
+f|a lua loc|сідати, займати місце|69
+f|cu atenție|уважно|71
+v|a căutA|I|cAut,cauți,caută,căutăm,căutați,caută|caute|căutat|шукати|69
+v|a găsI|IV-esc|găsit|знаходити|69
+v|a dictA|I-ez|dictat|диктувати|69
+v|a cEre|III|cer,ceri,cere,cerem,cereți,cer|ceară|cerut|просити, вимагати|69
+v|a primI|IV-esc|primit|отримувати|69
+v|a scoAte|III|scot,scoți,scoAte,scoatem,scoateți,scot|scoată|scos|виймати, діставати|69
+v|a tradUce|III|tradUc,traduci,traduce,traducem,traduceți,traduc|traducă|tradus|перекладати|69
+v|a corectA|I-ez|corectat|виправляти|69
+v|a adăugA|I|adAug,adaugi,adaugă,adăugăm,adăugați,adaugă|adauge|adăugat|додавати|69
+v|a redactA|I-ez|redactat|складати, набирати (текст)|69
+v|a finalizA|I-ez|finalizat|завершувати|69
+v|a înapoiA|I-ez|înapoiat|повертати (річ)|69
+v|a mulțumI|IV-esc|mulțumit|дякувати|69
+v|a întâlnI|IV-esc|întâlnit|зустрічати|69
+v|a vizitA|I-ez|vizitat|відвідувати|69
+v|a zIce|III|zic,zici,zice,zicem,ziceți,zic|zică|zis|казати|69
+v|a întârziA|I|întÂrzii,întârzii,întârzie,întârziem,întârziați,întârzie|întârzie|întârziat|запізнюватися|69
+v|a plătI|IV-esc|plătit|платити|69
+v|a privI|IV-esc|privit|дивитися|69
+v|a fotografiA|I-ez|fotografiat|фотографувати|69
+v|a fumA|I-ez|fumat|курити|69
+v|a povestI|IV-esc|povestit|розповідати|69
+v|a muncI|IV-esc|muncit|працювати (фізично, тяжко)|70
+v|a restituI|IV-esc|restituit|повертати (річ)|70
+v|a greșI|IV-esc|greșit|помилятися|70
+v|a discutA|I|discUt,discuți,discută,discutăm,discutați,discută|discute|discutat|обговорювати|70
+v|a împInge|III|împIng,împingi,împinge,împingem,împingeți,împing|împingă|împins|штовхати|70
+v|a trAge|III|trag,tragi,trage,tragem,trageți,trag|tragă|tras|тягнути|70
+v|a stInge|III|sting,stingi,stinge,stingem,stingeți,sting|stingă|stins|гасити, вимикати|70
+v|a aprInde|III|aprInd,aprinzi,aprinde,aprindem,aprindeți,aprind|aprindă|aprins|запалювати, вмикати|70
+v|a băgA|I|bag,bagi,bagă,băgăm,băgați,bagă|bage|băgat|засовувати|70
+v|a preparA|I|prepAr,prepari,prepară,preparăm,preparați,prepară|prepare|preparat|готувати|70
+v|a decIde|III|decId,decizi,decide,decidem,decideți,decid|decidă|decis|вирішувати|70
+v|a rugA|I|rog,rogi,roAgă,rugăm,rugați,roagă|roage|rugat|просити, благати|70
+v|a copiA|I-ez|copiat|копіювати, списувати|70
+v|a locuI|IV-esc|locuit|жити, мешкати|70
+v|a construI|IV-esc|construit|будувати|70
+v|a pescuI|IV-esc|pescuit|рибалити|70
+v|a dormI|IV|dorm,dormi,doArme,dormim,dormiți,dorm|doarmă|dormit|спати|72
+v|a rezolvA|I|rezOlv,rezolvi,rezolvă,rezolvăm,rezolvați,rezolvă|rezolve|rezolvat|розв'язувати, вирішувати|72
+v|a telefonA|I-ez|telefonat|телефонувати|74
+v|a patinA|I-ez|patinat|кататися на ковзанах|75
+v|a aruncA|I|arUnc,arunci,aruncă,aruncăm,aruncați,aruncă|arunce|aruncat|кидати, викидати|76
+v|a adUce|III|adUc,aduci,aduce,aducem,aduceți,aduc|aducă|adus|приносити|76
+v|a cunoAște|III|cunOsc,cunoști,cunoAște,cunoaștem,cunoașteți,cunosc|cunoască|cunoscut|знати, бути знайомим|77
+v|a jucA|I|joc,joci,joAcă,jucăm,jucați,joacă|joace|jucat|грати|78
+n|cumpărătUri|f|cumpărături|покупки (мн.)|79|-
+n|căruciOr|n|cărucioare|візок|79
+n|prodUs|n|produse|продукт, товар|79
+n|covrIg|m|covrigi|бублик|79
+n|pUngă|f|pungi|пакет, кульок|79
+n|fursEc|n|fursecuri|печиво|79
+n|surprIză|f|surprize|сюрприз|79
+n|coș|n|coșuri|кошик|79
+n|gram|n|grame|грам|79
+n|stIclă|f|sticle|пляшка; скло|79
+n|bucAtă|f|bucăți|шматок|79
+n|unt|n|-|масло|79
+n|făInă|f|-|борошно|79
+n|lItru|m|litri|літр|79
+n|lApte|n|-|молоко|79|laptele
+n|zAhăr|n|-|цукор|79
+n|musafIr|m|musafiri|гість|79
+n|pAră|f|pere|груша|79
+n|energIe|f|energii|енергія|79
+n|ciocolAtă|f|ciocolate|шоколад|79
+n|castravEte|m|castraveți|огірок|79
+n|ardEi|m|ardei|перець (овоч)|79
+n|discUție|f|discuții|розмова, обговорення|79
+n|casiEr|m|casieri|касир|79
+n|casiEră|f|casiere|касирка|79
+n|portofEl|n|portofele|гаманець|79
+n|trEcere|f|treceri|перехід|80
+n|pietOn|m|pietoni|пішохід|80
+n|sosIre|f|sosiri|прибуття|80
+n|plecAre|f|plecări|відправлення, від'їзд|80
+n|cumpărătOr|m|cumpărători|покупець|80
+n|vânzătOr|m|vânzători|продавець|80
+n|livAdă|f|livezi|фруктовий сад|80
+n|pădUre|f|păduri|ліс|80
+n|caIsă|f|caise|абрикос|80
+n|piErsică|f|piersici|персик|80
+n|vIșină|f|vișine|вишня|80
+n|alUnă|f|alune|лісовий горіх; арахіс|80
+n|căpșUnă|f|căpșune|полуниця|80
+n|strUgure|m|struguri|виноград|80
+n|gutUie|f|gutui|айва|80
+n|zmEură|f|-|малина|80
+n|mUră|f|mure|ожина|80
+n|frAgă|f|fragi|суниця|80
+n|coAcăză|f|coacăze|смородина|80
+n|pEpene|m|pepeni|диня; pepene roșu — кавун|80
+n|mAngo|n|mango|манго|81|mangoul|-
+n|grEpfrut|n|grepfruturi|грейпфрут|81
+n|mandarInă|f|mandarine|мандарин|81
+n|curmAlă|f|curmale|фінік|81
+n|rOdie|f|rodii|гранат|81
+n|ananAs|m|ananași|ананас|81
+n|lămÂie|f|lămâi|лимон|81
+n|avocAdo|n|avocado|авокадо|81|avocadoul|-
+n|pomElo|n|pomelouri|помело|81
+n|cartOf|m|cartofi|картопля|81
+n|mOrcov|m|morcovi|морква|81
+n|vÂnătă|f|vinete|баклажан|81
+n|spanAc|n|-|шпинат|81
+n|ridIche|f|ridichi|редиска|81
+n|fasOle|f|fasole|квасоля|81
+n|mAzăre|f|-|горох|81
+n|vArză|f|verze|капуста|81
+n|țElină|f|țeline|селера|81
+n|păstârnAc|m|păstârnaci|пастернак|81
+n|lInte|f|-|сочевиця|81
+n|usturOi|m|-|часник|81
+n|bAmă|f|bame|бамія|81
+n|gogoșAr|m|gogoșari|солодкий круглий перець|81
+n|dovleAc|m|dovleci|гарбуз|81
+n|dovlecEl|m|dovlecei|кабачок|81
+n|conopIdă|f|conopide|цвітна капуста|81
+n|cArne|f|cărnuri|м'ясо|82
+n|șUncă|f|șunci|шинка|82
+n|cozonAc|m|cozonaci|солодкий хліб (паска)|82
+n|pEște|m|pești|риба|82
+n|cârnAt|m|cârnați|ковбаска|82
+n|vItă|f|vite|худоба; яловичина (carne de vită)|82
+n|cașcavAl|n|cașcavaluri|твердий сир|82
+n|mălAi|n|-|кукурудзяне борошно|82
+n|crEnvurșt|m|crenvurști|сосиска|82
+n|patEu|n|pateuri|паштет; листковий пиріжок|82
+n|ficAt|m|ficați|печінка|82
+n|consErvă|f|conserve|консерва|82
+n|compOt|n|compoturi|компот|82
+n|iaUrt|n|iaurturi|йогурт|82
+n|briOșă|f|brioșe|кекс, мафін|82
+n|muștAr|n|-|гірчиця|82
+n|gem|n|gemuri|джем|82
+n|dulceAță|f|dulcețuri|варення|82
+n|smântÂnă|f|-|сметана|82
+n|pAste|f|paste|макарони (мн.)|82|-
+n|mici|m|mici|мічі (ковбаски-гриль, мн.)|82|-
+n|pipEr|n|-|перець (спеція)|82
+n|miEre|f|-|мед|82
+n|băutUră|f|băuturi|напій|82
+n|verdeAță|f|verdețuri|зелень|83
+n|pătrunjEl|m|-|петрушка|83
+n|mărAr|m|-|кріп|83
+n|leușteAn|m|-|любисток|83
+n|cImbru|m|-|чебрець|83
+n|busuiOc|m|-|базилік|83
+n|tarhOn|m|-|естрагон, тархун|83
+n|oțEt|n|oțeturi|оцет|83
+n|măslInă|f|măsline|маслина, оливка|83
+n|palmiEr|m|palmieri|пальма|83
+n|sOia|f|-|соя|83|soia
+n|vAcă|f|vaci|корова|83
+n|cApră|f|capre|коза|83
+n|țUică|f|țuici|цуйка (сливова горілка)|83
+n|plAntă|f|plante|рослина|83
+n|mușețEl|m|-|ромашка|83
+n|alcoOl|n|-|алкоголь|83
+n|blUză|f|bluze|блузка|84
+n|sport|n|sporturi|спорт|86
+n|adevĂr|n|adevăruri|правда|87
+n|cămAșă|f|cămăși|сорочка|87
+n|păr|n|-|волосся|87
+n|alEe|f|alei|алея|88
+n|fUstă|f|fuste|спідниця|89
+n|vitamInă|f|vitamine|вітамін|89
+n|ghid|n|ghiduri|довідник, путівник|89
+n|conversAție|f|conversații|розмова|89
+n|^Africa|f|-|Африка|89
+n|rOchie|f|rochii|сукня|90
+n|cabAnă|f|cabane|хатина в горах|90
+n|turn|n|turnuri|вежа|91
+n|alimEnt|n|alimente|продукт харчування|92
+n|pOrție|f|porții|порція|92
+n|pIzza|f|pizze|піца|92|pizza
+n|sUpă|f|supe|суп|92
+a|feliAt|feliată|feliați|feliate|нарізаний скибками|79
+a|sărAt|sărată|sărați|sărate|солоний|79
+a|dUlce|dulce|dulci|dulci|солодкий|79
+a|copt|coaptă|copți|coapte|стиглий; печений|79
+a|aromAt|aromată|aromați|aromate|ароматний|79
+a|amAr|amară|amari|amare|гіркий|79
+a|mAre|mare|mari|mari|великий|79
+a|asortAt|asortată|asortați|asortate|асорті, підібраний|79
+a|săptămânAl|săptămânală|săptămânali|săptămânale|щотижневий|79
+a|relaxAt|relaxată|relaxați|relaxate|розслаблений|80
+a|odihnIt|odihnită|odihniți|odihnite|відпочилий|80
+a|gol|goală|goi|goale|порожній; голий|80
+a|picAnt|picantă|picanți|picante|гострий, пікантний|80
+a|Acru|acră|acri|acre|кислий|80
+a|iUte|iute|iuți|iuți|гострий (перець); швидкий|81
+a|gras|grasă|grași|grase|жирний; товстий|81
+a|rOșu|roșie|roșii|roșii|червоний|81
+a|vErde|verde|verzi|verzi|зелений|81
+a|rotUnd|rotundă|rotunzi|rotunde|круглий|83
+a|integrAl|integrală|integrali|integrale|цільнозерновий; повний|83
+a|dietEtic|dietetică|dietetici|dietetice|дієтичний|83
+a|sec|seacă|seci|seci|сухий (про вино)|83
+a|brun|brună|bruni|brune|темний, брюнет|83
+a|blond|blondă|blonzi|blonde|світлий, білявий|83
+a|marO|maro|maro|maro|коричневий (незмінний)|83
+a|gri|gri|gri|gri|сірий (незмінний)|83
+a|mov|mov|mov|mov|фіолетовий (незмінний)|83
+a|roz|roz|roz|roz|рожевий (незмінний)|83
+a|bej|bej|bej|bej|бежевий (незмінний)|83
+a|bleu|bleu|bleu|bleu|блакитний (незмінний)|84
+a|bleumarIn|bleumarin|bleumarin|bleumarin|темно-синій (незмінний)|84
+a|kakI|kaki|kaki|kaki|хакі (незмінний)|84
+a|portocalIu|portocalie|portocalii|portocalii|помаранчевий|83
+a|vișinIu|vișinie|vișinii|vișinii|вишневий|84
+a|subțIre|subțire|subțiri|subțiri|тонкий|84
+a|fierbInte|fierbinte|fierbinți|fierbinți|гарячий|84
+a|rupt|ruptă|rupți|rupte|порваний, зламаний|85
+a|sIngur|singură|singuri|singure|сам, самотній|86
+a|politicOs|politicoasă|politicoși|politicoase|ввічливий|90
+a|deschIs|deschisă|deschiși|deschise|відкритий|90
+q|cât|скільки? (чол. / сер. одн.)|83
+q|cÂtă|скільки? (жін. одн.)|83
+d|mai întÂi|спочатку|79
+d|probAbil|мабуть, імовірно|88
+d|delOc|зовсім не, аніскільки|89
+r|Înspre|у бік, до|79
+f|Cât costă?|Скільки коштує?|83
+f|Felicitări!|Вітаю! (з успіхом)|79
+f|Succes!|Успіхів!|79
+f|în continuare|далі, надалі|79
+f|casa de marcat|каса|79
+f|Ce surpriză!|Який сюрприз!|79
+f|apă plată|негазована вода|75
+v|a slăbI|IV-esc|slăbit|худнути|79
+v|a sosI|IV-esc|sosit|прибувати|80
+v|a achitA|I|achIt,achiți,achită,achităm,achitați,achită|achite|achitat|сплачувати|80
+v|a solicitA|I|solIcit,soliciți,solicită,solicităm,solicitați,solicită|solicite|solicitat|запитувати, просити (офіційно)|80
+v|a dorI|IV-esc|dorit|бажати|80
+v|a rUpe|III|rup,rupi,rupe,rupem,rupeți,rup|rupă|rupt|рвати, ламати|85
+v|a frIge|III|frig,frigi,frige,frigem,frigeți,frig|frigă|fript|смажити (на грилі)|85
+v|a fiErbe|III|fiErb,fiErbi,fiErbe,fiErbem,fiErbeți,fiErb|fiarbă|fiert|варити, кипіти|85
+v|a spArge|III|sparg,spargi,sparge,spargem,spargeți,sparg|spargă|spart|розбивати|85
+v|a coAce|III|coc,coci,coAce,coacem,coaceți,coc|coacă|copt|пекти|85
+v|a lăsA|I|las,lași,lasă,lăsăm,lăsați,lasă|lase|lăsat|залишати, дозволяти|91
+v|a piErde|III|piErd,piErzi,piErde,piErdem,piErdeți,piErd|piardă|pierdut|губити, втрачати; запізнитися на|91
+v|a uitA|I|uit,uiți,uită,uităm,uitați,uită|uite|uitat|забувати|91
+v|a sunA|I|sun,suni,sună,sunăm,sunați,sună|sune|sunat|дзвонити|91
+v|a auzI|IV|aUd,auzi,aude,auzim,auziți,aud|audă|auzit|чути|91
+v|a urmărI|IV-esc|urmărit|стежити|91

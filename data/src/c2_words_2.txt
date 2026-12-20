@@ -1,0 +1,235 @@
+@c2
+v|a contemplA|I|contEmplu,contempli,contemplă,contemplăm,contemplați,contemplă|contemple|contemplat|споглядати|73
+v|a încuiA|I|încUi,încui,încuie,încuiem,încuiați,încuie|încuie|încuiat|замикати на ключ|73
+v|a descuiA|I|descUi,descui,descuie,descuiem,descuiați,descuie|descuie|descuiat|відмикати|75
+v|a curățA|I|cUrăț,cureți,curăță,curățăm,curățați,curăță|curețe|curățat|чистити|74
+v|a iertA|I|iert,ierți,iArtă,iertăm,iertați,iartă|ierte|iertat|пробачати|74
+v|a zburA|I|zbor,zbori,zboAră,zburăm,zburați,zboară|zboare|zburat|літати|74
+v|a aplaudA|I|aplAud,aplauzi,aplaudă,aplaudăm,aplaudați,aplaudă|aplaude|aplaudat|аплодувати|75
+v|a apropiA|I|aprOpii,apropii,apropie,apropiem,apropiați,apropie|apropie|apropiat|наближати; a se apropia — наближатися|75
+v|a creA|I|creEz,creezi,creează,creăm,creați,creează|creeze|creat|створювати|75
+v|a dialogA|I-ez|dialogat|вести діалог|75
+v|a expediA|I-ez|expediat|відправляти (поштою)|75
+v|a mângâiA|I|mÂngâi,mângâi,mângâie,mângâiem,mângâiați,mângâie|mângâie|mângâiat|гладити, пестити|75
+v|a periA|I|pErii,perii,perie,periem,periați,perie|perie|periat|чистити щіткою|75
+v|a umflA|I|Umflu,umfli,umflă,umflăm,umflați,umflă|umfle|umflat|надувати|75
+v|a aterizA|I-ez|aterizat|приземлятися|76
+v|a decolA|I-ez|decolat|злітати (про літак)|102
+v|a calculA|I-ez|calculat|обчислювати, рахувати|76
+v|a controlA|I-ez|controlat|перевіряти, контролювати|76
+f|a da bună ziua|вітатися|76
+f|a da un exemplu|наводити приклад|76
+v|a dirijA|I-ez|dirijat|керувати, диригувати|76
+v|a formA|I-ez|format|утворювати, формувати|76
+f|a lua parte la|брати участь (у)|76
+v|a păstrA|I-ez|păstrat|зберігати|76
+v|a semnA|I-ez|semnat|підписувати|76
+v|a subliniA|I-ez|subliniat|підкреслювати|76
+v|a urA|I-ez|urat|бажати (комусь)|76
+v|a visA|I-ez|visat|мріяти; бачити сон|76
+v|a îmbrățișA|I-ez|îmbrățișat|обіймати|76
+f|a sta la masă|сидіти за столом|77
+v|a dispăreA|II|dispAr,dispari,dispare,dispărem,dispăreți,dispar|dispară|dispărut|зникати|83
+v|a ședeA|II|șed,șezi,șAde,ședem,ședeți,șed|șadă|șezut|сидіти|83
+v|a prevedeA|II|prevĂd,prevezi,prevede,prevedem,prevedeți,prevăd|prevadă|prevăzut|передбачати|84
+v|a revedeA|II|revĂd,revezi,revede,revedem,revedeți,revăd|revadă|revăzut|знову бачити; переглядати|84
+v|a transcrIe|III|transcrIu,transcrii,transcrie,transcriem,transcrieți,transcriu|transcrie|transcris|переписувати|84
+v|a rescrIe|III|rescrIu,rescrii,rescrie,rescriem,rescrieți,rescriu|rescrie|rescris|переписувати заново|95
+v|a coAse|III|cos,coși,coAse,coasem,coaseți,cos|coasă|cusut|шити|85
+v|a compUne|III|compUn,compui,compune,compunem,compuneți,compun|compună|compus|складати, писати (музику)|85
+v|a culEge|III|culEg,culegi,culege,culegem,culegeți,culeg|culeagă|cules|збирати (врожай, плоди)|85
+v|a rAde|III|rad,razi,rade,radem,radeți,rad|radă|ras|голити; a se rade — голитися|85
+v|a tUnde|III|tund,tunzi,tunde,tundem,tundeți,tund|tundă|tuns|стригти|86
+v|a depUne|III|depUn,depui,depune,depunem,depuneți,depun|depună|depus|здавати, вносити; класти|88
+v|a contribuI|IV|contrIbui,contribui,contribuie,contribuim,contribuiți,contribuie|contribuie|contribuit|сприяти, робити внесок|91
+v|a descoperI|IV|descOpăr,descoperi,descoperă,descoperim,descoperiți,descoperă|descopere|descoperit|відкривати, виявляти|91
+v|a suferI|IV|sUfăr,suferi,suferă,suferim,suferiți,suferă|sufere|suferit|страждати|91
+v|a suI|IV|sui,sui,suie,suim,suiți,suie|suie|suit|підніматися (вгору)|91
+v|a devenI|IV|devIn,devii,devine,devenim,deveniți,devin|devină|devenit|ставати (кимось)|92
+v|a mințI|IV|mint,minți,minte,mințim,mințiți,mint|mintă|mințit|брехати|92
+v|a mirosI|IV|mirOs,miroși,miroAse,mirosim,mirosiți,miros|miroasă|mirosit|пахнути; нюхати|92
+v|a prevenI|IV|prevIn,previi,previne,prevenim,preveniți,previn|prevină|prevenit|попереджати, запобігати|92
+v|a intervenI|IV|intervIn,intervii,intervine,intervenim,interveniți,intervin|intervină|intervenit|втручатися|98
+v|a sărI|IV|sar,sari,sare,sărim,săriți,sar|sară|sărit|стрибати|92
+v|a pipăI|IV|pIpăi,pipăi,pipăie,pipăim,pipăiți,pipăie|pipăie|pipăit|мацати, обмацувати|93
+v|a trăI|IV-esc|trăit|жити|93
+v|a înlocuI|IV-esc|înlocuit|замінювати|93
+v|a alcătuI|IV-esc|alcătuit|складати, створювати|94
+v|a amintI|IV-esc|amintit|нагадувати; a-și aminti — пригадувати|94
+v|a dăruI|IV-esc|dăruit|дарувати|94
+v|a folosI|IV-esc|folosit|використовувати|94
+v|a glumI|IV-esc|glumit|жартувати|94
+v|a obosI|IV-esc|obosit|втомлюватися|94
+v|a sfătuI|IV-esc|sfătuit|радити|94
+v|a Arde|III|ard,arzi,arde,ardem,ardeți,ard|ardă|ars|горіти; палити|99
+v|a adunA|I|adUn,aduni,adună,adunăm,adunați,adună|adune|adunat|збирати; додавати|109
+v|a desfAce|III|desfAc,desfaci,desface,desfacem,desfaceți,desfac|desfacă|desfăcut|розв'язувати, розкривати|109
+v|a obțIne|III|obțIn,obții,obține,obținem,obțineți,obțin|obțină|obținut|отримувати, здобувати|119
+a|grăbIt|grăbită|grăbiți|grăbite|який поспішає, поспішний|120
+n|pianIst|m|pianiști|піаніст|120
+n|răbdAre|f|-|терпіння|120
+v|a scuzA|I|scuz,scuzi,scuză,scuzăm,scuzați,scuză|scuze|scuzat|вибачати|121
+f|domnule!|пане! (звертання)|121
+c|să|щоб; частка кон'юнктива|121
+v|a interzIce|III|interzIc,interzici,interzice,interzicem,interziceți,interzic|interzică|interzis|забороняти|126
+v|a recomandA|I|recomAnd,recomanzi,recomandă,recomandăm,recomandați,recomandă|recomande|recomandat|рекомендувати|126
+v|a refuzA|I|refUz,refuzi,refuză,refuzăm,refuzați,refuză|refuze|refuzat|відмовляти(ся)|126
+v|a sugerA|I-ez|sugerat|пропонувати, натякати|126
+f|apă minerală|мінеральна вода|126
+a|imposIbil|imposibilă|imposibili|imposibile|неможливий|126
+a|posIbil|posibilă|posibili|posibile|можливий|126
+n|vOie|f|-|дозвіл|126
+a|descuiAt|descuiată|descuiați|descuiate|незамкнений|127
+n|dentIst|m|dentiști|стоматолог, дантист|128
+n|felicitAre|f|felicitări|вітальна листівка; вітання|128
+n|rezumAt|n|rezumate|короткий виклад, резюме|128
+n|dirEctor|m|directori|директор|129
+a|stimAt|stimată|stimați|stimate|шановний|129
+n|amEndă|f|amenzi|штраф|131
+v|a obișnuI|IV-esc|obișnuit|мати звичку; a se obișnui — звикати|132
+q|ce fel de|який? якого типу?|132
+n|dEltă|f|delte|дельта (річки)|132
+n|invitAție|f|invitații|запрошення|133
+n|recitAl|n|recitaluri|сольний концерт, виступ|133
+a|scris|scrisă|scriși|scrise|письмовий; написаний|133
+p|cinevA|хтось|139
+n|educatoAre|f|educatoare|вихователька (дитсадка)|139
+n|spectatOr|m|spectatori|глядач|139
+d|îndelUng|довго|139
+n|depărtAre|f|depărtări|далечінь, відстань|140
+n|papagAl|m|papagali|папуга|141
+v|a atrAge|III|atrAg,atragi,atrage,atragem,atrageți,atrag|atragă|atras|приваблювати|142
+n|literatUră|f|literaturi|література|143
+v|a pasionA|I-ez|pasionat|захоплювати (Mă pasionează… — я захоплююся…)|144
+v|a usturA|I|-,-,Ustură,-,-,ustură|usture|usturat|пекти, щипати (про біль)|144
+a|vIdeo|video|video|video|відео- (jocuri video — відеоігри)|144
+f|SMS (un SMS, două SMS-uri)|СМС, текстове повідомлення|145
+v|a felicitA|I|felIcit,feliciți,felicită,felicităm,felicitați,felicită|felicite|felicitat|вітати (зі святом, успіхом)|145
+r|înaInte de|перед, до|146
+n|bisErică|f|biserici|церква|147
+f|de mult timp|давно, протягом довгого часу|148
+n|recEpție|f|recepții|рецепція; прийом|148
+n|gastroenterolOg|m|gastroenterologi|гастроентеролог|149
+n|orelIst|m|oreliști|лор (вухо-горло-ніс)|149
+v|a bărbierI|IV-esc|bărbierit|голити; a se bărbieri — голитися|154
+v|a practicA|I|prActic,practici,practică,practicăm,practicați,practică|practice|practicat|займатися (спортом), практикувати|154
+v|a se amuzA|I|amUz,amuzi,amuză,amuzăm,amuzați,amuză|amuze|amuzat|розважатися, веселитися|154
+v|a transportA|I|transpOrt,transporți,transportă,transportăm,transportați,transportă|transporte|transportat|перевозити|154
+a|neatEnt|neatentă|neatenți|neatente|неуважний|154
+n|noutAte|f|noutăți|новина, новинка|154
+n|vOrbă|f|vorbe|слово, розмова|154
+v|a comentA|I-ez|comentat|коментувати|155
+v|a respectA|I|respEct,respecți,respectă,respectăm,respectați,respectă|respecte|respectat|поважати; дотримуватися|155
+v|a se abțIne|III|abțIn,abții,abține,abținem,abțineți,abțin|abțină|abținut|утримуватися (від)|155
+v|a se bazA|I-ez|bazat|покладатися (на), спиратися|155
+v|a se cuvenI|IV|-,-,cuvIne,-,-,-|cuvină|cuvenit|годитися, личити (se cuvine să… — годиться…)|155
+v|a se ivI|IV-esc|ivit|з'являтися|155
+v|a se mândrI|IV-esc|mândrit|пишатися (cu — кимось)|155
+v|a se răzgândI|IV-esc|răzgândit|передумати|155
+v|a se tEme|III|tem,temi,teme,temem,temeți,tem|teamă|temut|боятися (de — чогось)|155
+v|a se înnoptA|I|-,-,înnopteAză,-,-,-|înnopteze|înnoptat|сутеніти, настає ніч|155
+v|a se înnorA|I|-,-,înnoreAză,-,-,-|înnoreze|înnorat|хмаритися|155
+v|a se înserA|I|-,-,însereAză,-,-,-|însereze|înserat|вечоріти|155
+n|orAr|n|orare|розклад|155
+n|semEstru|n|semestre|семестр|155
+v|a se uscA|I|usUc,usuci,usucă,uscăm,uscați,usucă|usuce|uscat|сохнути, сушитися|156
+f|mecanic auto|автомеханік|156
+v|a lăudA|I|lAud,lauzi,laudă,lăudăm,lăudați,laudă|laude|lăudat|хвалити|158
+v|a împlinI|IV-esc|împlinit|виповнюватися (… років); здійснювати|158
+a|literAr|literară|literari|literare|літературний|158
+a|frigurOs|friguroasă|friguroși|friguroase|холодний; мерзлякуватий|160
+n|florărIe|f|florării|квітковий магазин|161
+f|grădină botanică|ботанічний сад|162
+n|păpUșă|f|păpuși|лялька|162
+n|stop|n|stopuri|світлофор; стоп|162
+n|ceainărIe|f|ceainării|чайна|163
+f|desene animate|мультфільми|163
+n|provErb|n|proverbe|прислів'я|163
+a|învățAt|învățată|învățați|învățate|вчений, навчений|163
+f|an pregătitor|підготовчий рік|164
+n|antrenamEnt|n|antrenamente|тренування|164
+n|brichEtă|f|brichete|запальничка|164
+a|căldurOs|călduroasă|călduroși|călduroase|теплий|164
+v|a călcA|I|calc,calci,calcă,călcăm,călcați,calcă|calce|călcat|прасувати; наступати|165
+v|a interpretA|I-ez|interpretat|виконувати (музику), тлумачити|165
+n|chiOșc|n|chioșcuri|кіоск|165
+n|decAn|m|decani|декан|165
+n|funcționAră|f|funcționare|службовиця, працівниця|165
+n|ghișEu|n|ghișee|віконце (у банку, на пошті), каса|165
+n|pescuIt|n|-|риболовля|165
+n|posesOr|m|posesori|власник|167
+f|agenție de turism|туристична агенція|169
+n|asistEnt|m|asistenți|асистент|170
+n|biciclIst|m|bicicliști|велосипедист|170
+n|congrEs|n|congrese|конгрес, з'їзд|170
+r|cu excEpția|за винятком (+ родовий)|170
+r|cu scOpul|з метою (+ родовий)|170
+r|din pArtea|від імені, з боку (+ родовий)|170
+n|influEnță|f|influențe|вплив|170
+n|participAre|f|participări|участь|170
+n|statUie|f|statui|статуя|170
+n|tAbără|f|tabere|табір|170
+r|în drEptul|навпроти, на рівні (+ родовий)|170
+r|în jOsul|вниз по (+ родовий)|170
+r|în sUsul|вгору по (+ родовий)|170
+r|în lOcul|замість (+ родовий)|170
+r|în nUmele|від імені (+ родовий)|170
+r|în privInța|щодо (+ родовий)|170
+r|în tImpul|під час (+ родовий)|170
+a|îngrijIt|îngrijită|îngrijiți|îngrijite|доглянутий|170
+v|a afirmA|I|afIrm,afirmi,afirmă,afirmăm,afirmați,afirmă|afirme|afirmat|стверджувати|171
+v|a verificA|I|verIfic,verifici,verifică,verificăm,verificați,verifică|verifice|verificat|перевіряти|171
+f|a doua zi|наступного дня|171
+r|la sfârșItul|наприкінці (+ родовий)|171
+r|la începUtul|на початку (+ родовий)|171
+r|în vÂrful|на вершині (+ родовий)|171
+d|înapOi|назад|171
+n|comentAriu|n|comentarii|коментар|173
+n|conservatOr|n|conservatoare|консерваторія|173
+n|copilărIe|f|-|дитинство|173
+d|zIua|удень|174
+a|celEbru|celebră|celebri|celebre|знаменитий|175
+n|drapEl|n|drapele|прапор|175
+a|situAt|situată|situați|situate|розташований|175
+v|a sărbătorI|IV-esc|sărbătorit|святкувати|176
+d|abiA|щойно, ледве|177
+n|absEnță|f|absențe|відсутність, пропуск (занять)|177
+f|certificat medical|медична довідка|177
+n|dreptAte|f|-|справедливість, правда|177
+n|galerIe|f|galerii|галерея|178
+n|joAcă|f|-|гра, забава (дитяча)|178
+v|a procedA|I-ez|procedat|діяти, чинити|179
+n|destinatAr|m|destinatari|одержувач, адресат|179
+v|a dedicA|I|dedIc,dedici,dedică,dedicăm,dedicați,dedică|dedice|dedicat|присвячувати|180
+v|a cedA|I-ez|cedat|поступатися (місцем)|181
+v|a comunicA|I|comUnic,comunici,comunică,comunicăm,comunicați,comunică|comunice|comunicat|повідомляти, спілкуватися|181
+v|a indicA|I|indIc,indici,indică,indicăm,indicați,indică|indice|indicat|вказувати|181
+v|a transmIte|III|transmIt,transmiți,transmite,transmitem,transmiteți,transmit|transmită|transmis|передавати|181
+p|cuivA|комусь|181
+v|a se comportA|I|compOrt,comporți,comportă,comportăm,comportați,comportă|comporte|comportat|поводитися|182
+r|asEmenea|подібно до, як (+ давальний)|182
+n|cititOr|m|cititori|читач|182
+a|folositOr|folositoare|folositori|folositoare|корисний|182
+d|întOcmai|точно, саме так|182
+n|cunoștInță|f|cunoștințe|знайомство; знайомий (людина); знання|192
+f|ghid de conversație|розмовник|194
+a|împrumutAt|împrumutată|împrumutați|împrumutate|позичений|194
+p|cĂrui|якому? котрому? (+ іменник ч. / сер. р.)|199
+p|cĂruia|якому? котрому? (без іменника, ч. / сер. р.)|199
+p|Își|собі (3-тя особа)|199
+f|a-și aduce aminte|пригадувати, згадувати (îmi aduc aminte)|201
+f|a-și aminti|пригадувати, пам'ятати (îmi amintesc)|201
+f|a-și da seama|усвідомлювати, розуміти (îmi dau seama)|202
+f|a-și lua rămas-bun|прощатися (îmi iau rămas-bun)|202
+v|a-și închipuI|IV|închIpui,închipui,închipuie,închipuim,închipuiți,închipuie|închipuie|închipuit|уявляти собі|202
+n|oAspete|m|oaspeți|гість|202
+n|reîntâlnIre|f|reîntâlniri|нова зустріч, возз'єднання|202
+n|urmAre|f|urmări|наслідок; продовження|202
+p|cĂreia|якій? котрій? (без іменника, ж. р.)|205
+p|cĂrora|яким? котрим? (без іменника, мн.)|205
+n|omlEtă|f|omlete|омлет|206
+v|a voI|IV-esc|voit|хотіти (частіше в імперфекті: voiam)|211
+n|cor|n|coruri|хор|214
+f|de câte ori|щоразу, коли; скільки разів|214
+n|căldUră|f|călduri|тепло, спека|221
+f|hai!|давай! ходімо!|221

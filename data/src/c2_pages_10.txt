@@ -1,0 +1,32 @@
+P 131 113 XV ex
+L amendă
+P 132 114 XV ex
+L ce fel de, a obișnui, deltă
+P 133 115 XV ex
+L scris, meniu, invitație, timp, recital, filarmonică
+P 134 116 XV ex
+L
+P 135 117 XVI t
+T Pronumele personal în acuzativ: forme accentuate (mine, tine…); forme neaccentuate (mă, te, îl, o…) la prezent
+L mine, tine, mă, te, îl, o, ne, vă, îi, le
+P 136 118 XVI t
+T Pronumele în acuzativ la perfect compus, viitor și conjunctiv
+L a invita
+P 137 119 XVI t
+T Pronumele în acuzativ la imperativ; tabel recapitulativ
+L
+P 138 120 XVI t
+T Folosirea formelor accentuate și neaccentuate; Acuzativul personal: pe cine?
+L pe cine
+P 139 121 XVI t
+T Verbe + complement direct persoană (pe cine?); persoane neindividualizate
+L a admira, a anunța, spectator, îndelung, verișoară, educatoare, cineva
+P 140 122 XVI t
+T Acuzativul nepersonal (ce?): înlocuirea cu îl, o, îi, le; Construirea cu prepoziția pe
+L depărtare
+P 141 123 XVI t
+T Dubla exprimare a complementului direct
+L papagal, matematică, serios, a scoate
+P 142 124 XVI t
+T Verbe cu pronume în acuzativ: a-l atrage, a-l chema
+L a atrage

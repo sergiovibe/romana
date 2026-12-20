@@ -1,0 +1,30 @@
+P 80 65 X ex
+L răsărit, necunoscut, colet, piesă de teatru, mănăstire, seminar, scenă, printre, poștaș, primit, cartier, cerere
+P 81 66 X ex
+L cămin, a lua notițe, dulciuri, ciorbă, înghețată, paste, legumă, de ce, la țară, nepot, văr, cumnată, fiică
+P 82 67 X ex
+L naștere, ziua de naștere
+P 83 68 XI t
+T Conjugarea a II-a: a vedea; alternanțe fonetice
+L a apărea, a dispărea, a părea, a ședea, a ninge, piesă, bine, că, laborator, chimie, parter, jos, sus
+P 84 69 XI t
+T a putea + infinitiv; Verbele neregulate a bea, a vrea; Conjugarea a III-a: a face
+L a prevedea, a revedea, a scădea, a bea, a vrea, limonadă, desert, ceva, notă, plimbare, călătorie, cumpărături, excursie, a umple, a scrie, a descrie, a prescrie, a transcrie, pe de rost, a face curat
+P 85 70 XI t
+T Conjugarea a III-a: desinențe și alternanțe fonetice
+L a coase, a cunoaște, a întoarce, a vinde, a aduce, a conduce, a duce, a traduce, a trece, a zice, a crede, a închide, a rade, a răspunde, a râde, a pierde, a alege, a culege, a înțelege, a merge, a plânge, a compune, a propune, a pune, a rămâne, a bate, a promite, a trimite
+P 86 71 XI t
+T Conjugarea a III-a: listă; Adverbele de loc; aproape (de) / departe (de)
+L a aprinde, a cere, a fierbe, a începe, a rupe, a sparge, a stinge, a șterge, a tunde, înăuntru, alături, deasupra, dincolo, nicăieri, catedrală, rectorat, gheață, supărat
+P 87 72 XI ex
+L text, invitat, a rezerva, singur, odihnă, frunză, săptămânal, timid, tot timpul, mesaj, pe jos, articol, colț, câmp, ciupercă
+P 88 73 XI ex
+L poveste, a depune, soluție, vers, lumină, țăran, circ, croitor, compozitor, regizor, bucătăreasă, incendiu, lucrare, muzical, aliment, viteză, autostradă, vânt, putere, la urmă, întrebare, direcție, același
+P 89 74 XI ex
+L țigară, stomatologie
+P 91 75 XII t
+T Conjugarea a IV-a fără sufix: a fugi; excepții
+L a contribui, a sui, a acoperi, a descoperi, a oferi, a suferi, târziu, prin
+P 92 76 XII t
+T Conjugarea a IV-a fără sufix: alternanțe; verbe în -î: a coborî
+L a împărți, a sări, a deveni, a preveni, a reveni, a veni, a adormi, a dormi, a mirosi, a muri, a ieși, a înghiți, a minți, a simți, a auzi, acoperiș, scară

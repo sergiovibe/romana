@@ -1,0 +1,577 @@
+@c1
+n|intervIu|n|interviuri|інтерв'ю|93
+n|ocAzie|f|ocazii|нагода|93
+n|viAță|f|vieți|життя|93
+n|mArgine|f|margini|край, околиця|93
+n|repOrter|m|reporteri|репортер|93
+n|cheltuiAlă|f|cheltuieli|витрата|93
+n|lIving|n|livinguri|вітальня|93
+n|bucătărIe|f|bucătării|кухня|93
+n|aparatUră|f|-|апаратура, техніка|93
+n|bAie|f|băi|ванна кімната|93
+n|dormitOr|n|dormitoare|спальня|93
+n|duș|n|dușuri|душ|93
+n|chiuvEtă|f|chiuvete|раковина, умивальник|93
+n|vas|n|vase|посудина; посуд|93
+n|toalEtă|f|toalete|туалет|93
+n|mObilă|f|mobile|меблі|93
+n|cApăt|n|capete|кінець, край|93
+n|televizOr|n|televizoare|телевізор|93
+n|emisiUne|f|emisiuni|передача (теле-, радіо-)|93
+n|măsUță|f|măsuțe|столик|93
+n|grIjă|f|griji|турбота|93
+n|grădinAr|m|grădinari|садівник|93
+n|cUrte|f|curți|двір|93
+n|gazOn|n|-|газон|93
+n|prilEj|n|prilejuri|нагода|94
+n|lAmpă|f|lămpi|лампа|94
+n|balcOn|n|balcoane|балкон|94
+n|cort|n|corturi|намет|94
+n|lUstră|f|lustre|люстра|94
+n|locuInță|f|locuințe|житло|94
+n|veiOză|f|veioze|нічна лампа|94
+n|aplIcă|f|aplice|бра, настінний світильник|94
+n|etajEră|f|etajere|етажерка, полиця|94
+n|calorifEr|n|calorifere|батарея (опалення)|94
+n|vIlă|f|vile|вілла|94
+n|bec|n|becuri|лампочка|94
+n|grădInă|f|grădini|сад, город|94
+n|garsoniEră|f|garsoniere|однокімнатна квартира|94
+n|treAptă|f|trepte|сходинка|94
+n|noptiEră|f|noptiere|приліжкова тумба|94
+n|cămAră|f|cămări|комора|94
+n|mochEtă|f|mochete|ковролін|94
+n|mansArdă|f|mansarde|мансарда|94
+n|șifoniEr|n|șifoniere|шафа для одягу|94
+n|cAdă|f|căzi|ванна|94
+n|neOn|n|neoane|неонова лампа|94
+n|draperIe|f|draperii|портьєра|94
+n|tavAn|n|tavane|стеля|94
+n|podeA|f|podele|підлога|94
+n|sufragerIe|f|sufragerii|вітальня, їдальня|94
+n|încăpEre|f|încăperi|приміщення|94
+n|frigidEr|n|frigidere|холодильник|94
+n|congelatOr|n|congelatoare|морозильник|94
+n|cuptOr|n|cuptoare|духовка, піч|94
+n|uscătOr|n|uscătoare|сушарка|94
+n|aspiratOr|n|aspiratoare|пилосос|94
+n|hOtă|f|hote|витяжка|94
+n|aragAz|n|aragazuri|газова плита|94
+n|espresOr|n|espresoare|кавомашина|94
+n|rAdio|n|radiouri|радіо|94
+n|rÂșniță|f|râșnițe|кавомолка|94
+n|mIxer|n|mixere|міксер|94
+n|cafetiEră|f|cafetiere|кавоварка|94
+n|epilatOr|n|epilatoare|епілятор|94
+n|locuitOr|m|locuitori|житель|95
+n|cabinEt|n|cabinete|кабінет|97
+n|rAmă|f|rame|рама|97
+n|gust|n|gusturi|смак|97
+n|șah|n|-|шахи|98
+n|grIpă|f|gripe|грип|98
+n|fractUră|f|fracturi|перелом|98
+n|asistEntă|f|asistente|медсестра; асистентка|98
+n|manechIn|n|manechine|манекен|101
+n|vitrInă|f|vitrine|вітрина|101
+n|regIzor|m|regizori|режисер|101
+n|bomboAnă|f|bomboane|цукерка|101
+n|înălțIme|f|înălțimi|висота|101
+n|pantalOni|m|pantaloni|штани (мн.)|101|-
+n|jucărIe|f|jucării|іграшка|102
+n|preț|n|prețuri|ціна|102
+n|cauciUc|n|cauciucuri|шина; гума|102
+n|vârf|n|vârfuri|кінчик, вершина|102
+n|receptOr|n|receptoare|слухавка|102
+n|pălărIe|f|pălării|капелюх|102
+n|copErtă|f|coperte|обкладинка|103
+n|frUnză|f|frunze|листок (дерева)|103
+n|halAt|n|halate|халат|103
+n|piscInă|f|piscine|басейн|103
+n|balansoAr|n|balansoare|крісло-гойдалка|103
+n|roAtă|f|roți|колесо|103
+n|motociclEtă|f|motociclete|мотоцикл|103
+n|vAză|f|vaze|ваза|103
+n|șeminEu|n|șeminee|камін|103
+n|expozIție|f|expoziții|виставка|104
+n|vizitatOr|m|vizitatori|відвідувач|104
+n|artIst|m|artiști|артист, митець|104
+n|sculptUră|f|sculpturi|скульптура|104
+n|tricOu|n|tricouri|футболка|104
+n|afacEre|f|afaceri|справа, бізнес|104
+n|exAmen|n|examene|іспит|104
+a|studențEsc|studențească|studențești|studențești|студентський|93
+a|potrivIt|potrivită|potriviți|potrivite|відповідний|93
+a|spațiOs|spațioasă|spațioși|spațioase|просторий|93
+a|electrocAsnic|electrocasnică|electrocasnici|electrocasnice|побутовий (електро-)|93
+a|prOpriu|proprie|proprii|proprii|власний|93
+a|perfEct|perfectă|perfecți|perfecte|досконалий|93
+a|ciudAt|ciudată|ciudați|ciudate|дивний|97
+a|brunEt|brunetă|bruneți|brunete|темноволосий|98
+a|dificIl|dificilă|dificili|dificile|важкий, складний|98
+a|complEt|completă|compleți|complete|повний, завершений|100
+a|grav|gravă|gravi|grave|серйозний, важкий|104
+a|scund|scundă|scunzi|scunde|низький на зріст|104
+a|importAnt|importantă|importanți|importante|важливий|104
+a|deosebIt|deosebită|deosebiți|deosebite|особливий|104
+a|spart|spartă|sparți|sparte|розбитий|102
+a|bolnAv|bolnavă|bolnavi|bolnave|хворий|104
+a|sportIv|sportivă|sportivi|sportive|спортивний|99
+p|Unul|один (із)|98
+p|Una|одна (із)|98
+p|Unii|деякі, одні (чол.)|98
+p|Unele|деякі, одні (жін. / сер.)|98
+p|Altul|інший (без іменника)|98
+p|Alta|інша (без іменника)|98
+p|Alții|інші (без іменника, чол.)|98
+p|Altele|інші (без іменника, жін. / сер.)|98
+p|alt|інший (перед іменником)|98
+p|Altă|інша (перед іменником)|98
+p|Alți|інші (перед іменником, чол.)|98
+p|Alte|інші (перед іменником, жін. / сер.)|98
+p|Unor|деяких (родовий-давальний, мн.)|96
+d|desIgur|звичайно|93
+d|bineînțelEs|звісно|93
+d|săptămânAl|щотижня|93
+d|lunAr|щомісяця|94
+d|trimestriAl|щокварталу|94
+d|semestriAl|щопівроку|94
+d|anuAl|щороку|94
+d|mai|ще; більш (ступінь порівняння)|95
+d|des|часто|98
+d|rar|рідко|98
+d|greu|важко|101
+c|Însă|однак, проте|93
+c|fIindcă|тому що, оскільки|93
+r|dIntre|з-поміж, між|93
+r|în fAța|перед (+ родовий)|97
+r|în spAtele|позаду, за (+ родовий)|97
+r|în dreApta|праворуч від (+ родовий)|97
+r|în stÂnga|ліворуч від (+ родовий)|97
+r|în jUrul|навколо (+ родовий)|97
+r|în mIjlocul|посеред (+ родовий)|97
+r|în cEntrul|у центрі (+ родовий)|97
+r|la mArginea|на краю, на околиці (+ родовий)|93
+r|deAsupra|над (+ родовий)|97
+f|om de afaceri|бізнесмен|104
+f|mașină de spălat|пральна машина|94
+f|cuptor cu microunde|мікрохвильова піч|94
+f|fier de călcat|праска|94
+f|robot de bucătărie|кухонний комбайн|94
+f|uscător de păr|фен|94
+f|de fapt|насправді|93
+f|a avea grijă de|піклуватися про|93
+f|a da un interviu|давати інтерв'ю|94
+f|Mai vreți ceva?|Бажаєте ще чогось?|95
+f|Nu mai vreau nimic.|Більше нічого не хочу.|95
+v|a închiriA|I-ez|închiriat|орендувати; здавати в оренду|93
+v|a schimbA|I|schimb,schimbi,schimbă,schimbăm,schimbați,schimbă|schimbe|schimbat|змінювати, міняти|93
+v|a declarA|I|declAr,declari,declară,declarăm,declarați,declară|declare|declarat|заявляти|93
+v|a crEde|III|cred,crezi,crede,credem,credeți,cred|creadă|crezut|вірити; вважати, думати|93
+v|a suportA|I|supOrt,suporți,suportă,suportăm,suportați,suportă|suporte|suportat|терпіти; нести (витрати)|93
+v|a împărțI|IV|împArt,împarți,împarte,împărțim,împărțiți,împart|împartă|împărțit|ділити, розділяти|93
+v|a considerA|I|consIder,consideri,consideră,considerăm,considerați,consideră|considere|considerat|вважати|93
+v|a arătA|I|arĂt,arĂți,arAtă,arătĂm,arătAți,arAtă|arAte|arătat|показувати; виглядати|93
+v|a tăiA|I|tai,tai,taie,tăiem,tăiați,taie|taie|tăiat|різати|93
+v|a udA|I|ud,uzi,udă,udăm,udați,udă|ude|udat|поливати|93
+v|a relatA|I-ez|relatat|розповідати, повідомляти|94
+v|a vopsI|IV-esc|vopsit|фарбувати|101
+v|a desenA|I-ez|desenat|малювати|101
+v|a imaginA|I-ez|imaginat|уявляти|101
+v|a mutA|I|mut,muți,mută,mutăm,mutați,mută|mute|mutat|переміщати; a se muta — переїжджати|99
+v|a se bucurA|I|bUcur,bucuri,bucură,bucurăm,bucurați,bucură|bucure|bucurat|радіти|100
+v|a îngrijI|IV-esc|îngrijit|доглядати|99
+v|a rulA|I-ez|rulat|іти (про фільм); котитися|104
+v|a admirA|I|admIr,admiri,admiră,admirăm,admirați,admiră|admire|admirat|милуватися, захоплюватися|104
+v|a observA|I|obsErv,observi,observă,observăm,observați,observă|observe|observat|помічати, спостерігати|104
+v|a donA|I-ez|donat|дарувати, жертвувати|104
+v|a pictA|I-ez|pictat|малювати (фарбами)|104
+n|menIu|n|meniuri|меню|105
+n|chElner|m|chelneri|офіціант|105
+n|chElneriță|f|chelnerițe|офіціантка|106
+n|ospătAr|m|ospătari|офіціант|106
+n|comAndă|f|comenzi|замовлення|105
+n|aperitIv|n|aperitive|закуска; аперитив|105
+n|platOu|n|platouri|таріль, блюдо|105
+n|zacUscă|f|zacuști|закуска (овочева ікра)|105
+n|tăițEi|m|tăiței|локшина (мн.)|105|-
+n|ciOrbă|f|ciorbe|чорба (кислий суп)|105
+n|bUrtă|f|burți|живіт|105
+n|fel|n|feluri|вид; страва (felul doi — друга страва)|106
+n|sarmA|f|sarmale|голубець|106
+n|mămălIgă|f|mămăligi|мамалига|106
+n|friptUră|f|fripturi|смажене м'ясо, печеня|106
+n|garnitUră|f|garnituri|гарнір|106
+n|desErt|n|deserturi|десерт|106
+n|papanAș|m|papanași|папанаш (сирний пончик)|106
+n|calorIe|f|calorii|калорія|106
+n|plăcIntă|f|plăcinte|пиріг|106
+n|tacÂm|n|tacâmuri|столовий прибор|106
+n|oliviEră|f|oliviere|набір для олії та оцту|106
+n|farfurIe|f|farfurii|тарілка|106
+n|șervețEl|n|șervețele|серветка|106
+n|mâncAre|f|mâncăruri|їжа, страва|106
+n|pOftă|f|pofte|апетит; бажання|106
+n|cofetărIe|f|cofetării|кондитерська|106
+n|patiserIe|f|patiserii|пекарня (випічка)|106
+n|specialitAte|f|specialități|спеціальність; фірмова страва|106
+n|bon|n|bonuri|чек|106
+n|chitAnță|f|chitanțe|квитанція|106
+n|factUră|f|facturi|рахунок, фактура|106
+n|rest|n|resturi|решта, залишок|106
+n|bArman|m|barmani|бармен|106
+n|bucătAr|m|bucătari|кухар|106
+n|bucătăreAsă|f|bucătărese|кухарка|106
+n|lIstă|f|liste|список|106
+n|propUnere|f|propuneri|пропозиція|106
+n|lIngură|f|linguri|ложка|107
+n|lingurIță|f|lingurițe|чайна ложка|107
+n|furculIță|f|furculițe|виделка|107
+n|cuțIt|n|cuțite|ніж|107
+n|cAnă|f|căni|кухоль, чашка|107
+n|ceAșcă|f|cești|чашка (кавова)|107
+n|sOlniță|f|solnițe|сільничка|107
+n|oAlă|f|oale|каструля, горщик|107
+n|polonIc|n|polonice|черпак|107
+n|crAtiță|f|cratițe|каструля, сотейник|107
+n|tigAie|f|tigăi|сковорода|107
+n|tAvă|f|tăvi|деко; таця|107
+n|spumiEră|f|spumiere|шумівка|107
+n|scobitoAre|f|scobitori|зубочистка|107
+n|strecurătoAre|f|strecurători|друшляк, ситечко|107
+n|ibrIc|n|ibrice|джезва, чайник|107
+n|grătAr|n|grătare|гриль, мангал|107
+n|bol|n|boluri|миска, піала|107
+n|ceAinic|n|ceainice|чайник|107
+n|sosiEră|f|sosiere|соусниця|107
+n|frapiEră|f|frapiere|відерце для льоду|107
+n|Icre|f|icre|ікра (мн.)|108|-
+n|miEl|m|miei|ягня; баранина|108
+n|porc|m|porci|свиня; свинина|108
+n|ciupErcă|f|ciuperci|гриб|108
+n|borș|n|borșuri|борщ (кисла юшка)|108
+n|crEmă|f|creme|крем|108
+n|tochitUră|f|tochituri|токітура (тушковане м'ясо)|108
+n|clătItă|f|clătite|млинець|108
+n|gogoAșă|f|gogoși|пончик|108
+n|stafIdă|f|stafide|родзинка|108
+n|trandafIr|m|trandafiri|троянда|109
+n|cInă|f|cine|вечеря|109
+n|concUrs|n|concursuri|конкурс|111
+n|mezEl|n|mezeluri|ковбасні вироби (зазвичай мн.)|112
+n|lactAte|n|lactate|молочні продукти (мн.)|112|-
+n|recepționEr|m|recepționeri|адміністратор (готелю)|113
+n|drum|n|drumuri|дорога, шлях|113
+n|coniAc|n|coniacuri|коньяк|113
+n|rachIu|n|rachiuri|горілка (міцний напій)|113
+n|vOtcă|f|-|горілка|113
+n|limonAdă|f|limonade|лимонад|113
+n|lichiOr|n|lichioruri|лікер|113
+n|cacAo|f|-|какао|113|cacaua
+n|sos|n|sosuri|соус|113
+n|pilAf|n|pilafuri|плов|113
+n|musacA|f|musacale|мусака|113
+n|chifteA|f|chiftele|котлета, тефтеля|113
+n|piEpt|n|piepturi|груди; грудинка|113
+n|ingrediEnt|n|ingrediente|інгредієнт|113
+n|foc|n|focuri|вогонь|114
+n|strat|n|straturi|шар|114
+n|compozIție|f|compoziții|склад, суміш; композиція|114
+n|conținUt|n|conținuturi|вміст, зміст|114
+n|spectAcol|n|spectacole|вистава|114
+n|actOr|m|actori|актор|114
+n|decIzie|f|decizii|рішення|114
+n|cliEnt|m|clienți|клієнт|114
+n|petrEcere|f|petreceri|вечірка|115
+n|întâlnIre|f|întâlniri|зустріч|116
+n|vIzită|f|vizite|візит|116
+n|cutIe|f|cutii|коробка|118
+n|mișcAre|f|mișcări|рух|118
+n|vegetariAn|m|vegetarieni|вегетаріанець|118
+a|specIfic|specifică|specifici|specifice|характерний|105
+a|tradiționAl|tradițională|tradiționali|tradiționale|традиційний|105
+a|țărănEsc|țărănească|țărănești|țărănești|селянський|105
+a|deliciOs|delicioasă|delicioși|delicioase|смачнющий|105
+a|prăjIt|prăjită|prăjiți|prăjite|смажений|106
+a|fiscAl|fiscală|fiscali|fiscale|фіскальний|106
+a|adÂnc|adâncă|adânci|adânci|глибокий|107
+a|umplUt|umplută|umpluți|umplute|фарширований|108
+a|principAl|principală|principali|principale|головний|108
+a|amAbil|amabilă|amabili|amabile|люб'язний|112
+a|alcoOlic|alcoolică|alcoolici|alcoolice|алкогольний|113
+a|răcoritOr|răcoritoare|răcoritori|răcoritoare|прохолодний (напій)|113
+a|prezEnt|prezentă|prezenți|prezente|присутній|114
+a|gustOs|gustoasă|gustoși|gustoase|смачний|118
+a|educatIv|educativă|educativi|educative|навчальний, виховний|118
+p|mIne|мене, мною (після прийменника)|111
+p|tIne|тебе, тобою (після прийменника)|111
+p|cevA|щось|105
+d|înaInte|раніше|105
+d|mărUnt|дрібно|113
+d|prea|занадто|106
+d|atÂt|стільки; і це все?|106
+d|diseAră|сьогодні ввечері|115
+d|cam|приблизно; трохи|118
+c|așA că|тож, тому|106
+f|De acord!|Згода!|105
+f|Bine ați venit!|Ласкаво просимо!|107
+f|Bine v-am găsit!|Раді бути тут! (відповідь на «ласкаво просимо»)|107
+f|Poftim!|Прошу! Ось, будь ласка!|107
+f|Poftiți!|Прошу! Заходьте! (ввічливо)|105
+f|Poftă bună!|Смачного!|106
+f|Să vă fie de bine!|На здоров'я! (після їжі)|107
+f|Sărut mâna pentru masă!|Дякую за їжу! (господині)|107
+f|Nota de plată, vă rog!|Рахунок, будь ласка!|106
+f|Un meniu, vă rugăm!|Меню, будь ласка!|105
+f|abia aștept să|не можу дочекатися, щоб|106
+f|de curând|нещодавно|105
+f|în curând|незабаром|106
+f|felul întâi|перша страва|108
+f|felul doi|друга страва|106
+f|față de masă|скатертина|107
+f|a sta de vorbă|розмовляти|109
+f|a sta jos|сидіти, сісти|109
+f|a sta în picioare|стояти|109
+f|a lua masa|їсти (обідати, вечеряти)|109
+f|a da examen|складати іспит|109
+f|a da telefon|телефонувати|109
+f|a da mâna|потиснути руку|109
+f|a da înapoi|повертати (річ)|109
+f|a lua o decizie|прийняти рішення|114
+f|a lua parte la|брати участь у|114
+f|a lua notă mică|отримати низьку оцінку|109
+f|a pune masa|накривати на стіл|106
+f|a face o comandă|робити замовлення|106
+v|a propUne|III|propUn,propui,propune,propunem,propuneți,propun|propună|propus|пропонувати|105
+v|a comandA|I|comAnd,comanzi,comandă,comandăm,comandați,comandă|comande|comandat|замовляти|105
+v|a revenI|IV|revIn,revii,revine,revenim,reveniți,revin|revină|revenit|повертатися|105
+v|a mâncA|I|mănÂnc,mănânci,mănâncă,mâncăm,mâncați,mănâncă|mănânce|mâncat|їсти|105
+v|a trebuI|IV|-,-,trEbuie,-,-,trebuie|trebuiască|trebuit|бути потрібним; треба|105
+v|a servI|IV-esc|servit|обслуговувати, подавати|106
+v|a sperA|I|sper,speri,speră,sperăm,sperați,speră|spere|sperat|сподіватися|106
+v|a aranjA|I-ez|aranjat|упорядковувати|106
+v|a circulA|I|cIrcul,circuli,circulă,circulăm,circulați,circulă|circule|circulat|їздити, курсувати|109
+v|a câștigA|I|câștIg,câștigi,câștigă,câștigăm,câștigați,câștigă|câștige|câștigat|вигравати; заробляти|111
+v|a rezervA|I|rezErv,rezervi,rezervă,rezervăm,rezervați,rezervă|rezerve|rezervat|бронювати|111
+v|a tocA|I|toc,toci,toAcă,tocăm,tocați,toacă|toace|tocat|дрібно нарізати, січкати|113
+v|a călI|IV-esc|călit|пасерувати|113
+v|a țIne|III|țin,ții,ține,ținem,țineți,țin|țină|ținut|тримати|114
+v|a amestecA|I|amEstec,amesteci,amestecă,amestecăm,amestecați,amestecă|amestece|amestecat|змішувати|114
+v|a condimentA|I-ez|condimentat|приправляти|114
+v|a împachetA|I-ez|împachetat|загортати, пакувати|114
+v|a continuA|I|contInui,continui,continuă,continuăm,continuați,continuă|continue|continuat|продовжувати|114
+v|a acoperI|IV|acOpăr,acoperi,acoperă,acoperim,acoperiți,acoperă|acopere|acoperit|накривати|114
+v|a salutA|I|salUt,saluți,salută,salutăm,salutați,salută|salute|salutat|вітати(ся)|114
+v|a consumA|I|consUm,consumi,consumă,consumăm,consumați,consumă|consume|consumat|споживати|113
+v|a purtA|I|port,porți,poArtă,purtăm,purtați,poartă|poarte|purtat|носити (одяг)|115
+v|a preferA|I|prefEr,preferi,preferă,preferăm,preferați,preferă|prefere|preferat|надавати перевагу|117
+v|a gătI|IV-esc|gătit|готувати їжу|117
+n|convorbIre|f|convorbiri|розмова|119
+n|interfOn|n|interfoane|домофон|119
+n|vOce|f|voci|голос|119
+n|glas|n|glasuri|голос|119
+n|idEe|f|idei|ідея|119
+n|neînțelEgere|f|neînțelegeri|непорозуміння|119
+n|copAc|m|copaci|дерево|125
+n|dar|n|daruri|дар, подарунок|125
+n|prEmiu|n|premii|премія, приз|125
+n|întârziEre|f|întârzieri|запізнення|126
+n|mOdă|f|mode|мода|126
+a|supărAt|supărată|supărați|supărate|засмучений, сердитий|119
+a|enervAt|enervată|enervați|enervate|роздратований|119
+a|norocOs|norocoasă|norocoși|norocoase|щасливий, везучий|119
+a|nervOs|nervoasă|nervoși|nervoase|нервовий|121
+a|inteligEnt|inteligentă|inteligenți|inteligente|розумний|125
+a|proAspăt|proaspătă|proaspeți|proaspete|свіжий|123
+r|prIntre|серед, поміж|124
+c|chiAr dAcă|навіть якщо|119
+f|Moș Crăciun|Різдвяний дід (Санта-Клаус)|125
+f|la timp|вчасно|121
+f|trecere de pietoni|пішохідний перехід|125
+v|a insistA|I|insIst,insiști,insistă,insistăm,insistați,insistă|insiste|insistat|наполягати|119
+v|a renunțA|I|renUnț,renunți,renunță,renunțăm,renunțați,renunță|renunțe|renunțat|відмовлятися (від)|119
+v|a pornI|IV-esc|pornit|вирушати; вмикати|119
+v|a stabilI|IV-esc|stabilit|домовлятися, встановлювати|119
+v|a achiziționA|I-ez|achiziționat|придбати|119
+v|a reușI|IV-esc|reușit|встигати, вдаватися (зробити)|124
+v|a parcA|I-ez|parcat|паркувати|124
+v|a călătorI|IV-esc|călătorit|подорожувати|126
+n|neatEnție|f|-|неуважність|127
+n|clInică|f|clinici|клініка|127
+n|urgEnță|f|urgențe|невідкладна допомога; терміновість|127
+n|paciEnt|m|pacienți|пацієнт|127
+n|consultAție|f|consultații|консультація, прийом|127
+n|contUzie|f|contuzii|забій|127
+n|spAte|n|spate|спина|127
+n|investigAție|f|investigații|обстеження|127
+n|radiografIe|f|radiografii|рентген (знімок)|127
+n|servIciu|n|servicii|служба; робота|127
+n|fEbră|f|-|гарячка, температура|128
+n|urEche|f|urechi|вухо|128
+n|situAție|f|situații|ситуація|128
+n|luxAție|f|luxații|вивих|128
+n|stetoscOp|n|stetoscoape|стетоскоп|128
+n|virOză|f|viroze|вірусна інфекція|128
+n|rețEtă|f|rețete|рецепт|128
+n|medicamEnt|n|medicamente|ліки|128
+n|ghips|n|-|гіпс|128
+n|ambulAnță|f|ambulanțe|швидка допомога|128
+n|policlInică|f|policlinici|поліклініка|128
+n|diagnOstic|n|diagnostice|діагноз|128
+n|tratamEnt|n|tratamente|лікування|128
+n|operAție|f|operații|операція|128
+n|tablEtă|f|tablete|таблетка; планшет|128
+n|pastIlă|f|pastile|пігулка|128
+n|fiOlă|f|fiole|ампула|128
+n|sirOp|n|siropuri|сироп|128
+n|unguEnt|n|unguente|мазь|128
+n|solUție|f|soluții|розчин; рішення|128
+n|antibiOtic|n|antibiotice|антибіотик|128
+n|boAlă|f|boli|хвороба|128
+n|accidEnt|n|accidente|аварія, нещасний випадок|128
+n|entOrsă|f|entorse|розтягнення|128
+n|pneumonIe|f|pneumonii|запалення легень|128
+n|indigEstie|f|indigestii|нетравлення|128
+n|rAnă|f|răni|рана|128
+n|alergIe|f|alergii|алергія|128
+n|corp|n|corpuri|тіло|129
+n|cap|n|capete|голова|129
+n|gât|n|gâturi|шия; горло|129
+n|ceAfă|f|cefe|потилиця|129
+n|măseA|f|măsele|кутній зуб|129
+n|crEier|m|creieri|мозок|129
+n|stomAc|n|stomacuri|шлунок|129
+n|intestIn|n|intestine|кишка|129
+n|rinIchi|m|rinichi|нирка|129
+n|plămÂn|m|plămâni|легеня|129
+n|braț|n|brațe|рука (від плеча)|129
+n|Umăr|m|umeri|плече|129
+n|cot|n|coate|лікоть|129
+n|pAlmă|f|palme|долоня|129
+n|pumn|m|pumni|кулак|129
+n|Unghie|f|unghii|ніготь|129
+n|șold|n|șolduri|стегно (бік)|129
+n|coApsă|f|coapse|стегно|129
+n|glEznă|f|glezne|щиколотка|129
+n|tAlpă|f|tălpi|підошва, ступня|129
+n|călcÂi|n|călcâie|п'ята|129
+n|gAmbă|f|gambe|гомілка|129
+n|sprânceAnă|f|sprâncene|брова|129
+n|geAnă|f|gene|вія|129
+n|nAră|f|nări|ніздря|129
+n|fAță|f|fețe|обличчя|129
+n|frUnte|f|frunți|чоло|129
+n|obrAz|m|obraji|щока|129
+n|bărbIe|f|bărbii|підборіддя|129
+n|gUră|f|guri|рот|129
+n|bUză|f|buze|губа|129
+n|bArbă|f|bărbi|борода|129
+n|mustAță|f|mustăți|вуса|129
+n|piEle|f|piei|шкіра|129
+n|os|n|oase|кістка|129
+n|schelEt|n|schelete|скелет|129
+n|coAstă|f|coaste|ребро; узбережжя|129
+n|mUșchi|m|mușchi|м'яз|129
+n|nerv|m|nervi|нерв|129
+n|vEnă|f|vene|вена|129
+n|artEră|f|artere|артерія|129
+n|sÂnge|n|-|кров|129
+n|glAndă|f|glande|залоза|129
+n|serIngă|f|seringi|шприц|129
+n|bisturIu|n|bisturie|скальпель|129
+n|foArfece|n|foarfece|ножиці|129
+n|pEnsă|f|pense|пінцет, затискач|129
+n|pensEtă|f|pensete|пінцет|133
+n|termomEtru|n|termometre|термометр|129
+n|tensiomEtru|n|tensiometre|тонометр|129
+n|mănUșă|f|mănuși|рукавиця|129
+n|pansamEnt|n|pansamente|перев'язка|129
+n|bandAj|n|bandaje|бинт|129
+n|spirt|n|-|медичний спирт|129
+n|plAsture|m|plasturi|пластир|129
+n|chirUrg|m|chirurgi|хірург|129
+n|oftalmolOg|m|oftalmologi|офтальмолог|129
+n|cardiolOg|m|cardiologi|кардіолог|129
+n|stomatolOg|m|stomatologi|стоматолог|129
+n|pediAtru|m|pediatri|педіатр|129
+n|neurolOg|m|neurologi|невролог|129
+n|ginecolOg|m|ginecologi|гінеколог|129
+n|nutriționIst|m|nutriționiști|дієтолог|129
+n|ortopEd|m|ortopezi|ортопед|129
+n|dermatolOg|m|dermatologi|дерматолог|129
+n|internIst|m|interniști|терапевт|129
+n|psihiAtru|m|psihiatri|психіатр|129
+n|injEcție|f|injecții|укол|133
+n|aspirInă|f|aspirine|аспірин|133
+n|durEre|f|dureri|біль|132
+n|părInte|m|părinți|батько або мати; părinți — батьки|133
+n|valIză|f|valize|валіза|135
+n|serbAre|f|serbări|свято, ранок|135
+n|poezIe|f|poezii|вірш, поезія|135
+n|scrisoAre|f|scrisori|лист (поштовий)|135
+n|papUc|m|papuci|капець|135
+n|piEsă|f|piese|п'єса; деталь|136
+n|melodIe|f|melodii|мелодія|136
+n|bagAj|n|bagaje|багаж|130
+n|domicIliu|n|domicilii|місце проживання|138
+a|stâng|stângă|stângi|stângi|лівий|127
+a|drept|dreaptă|drepți|drepte|правий; прямий|127
+a|medicAl|medicală|medicali|medicale|медичний|127
+a|privAt|privată|privați|private|приватний|127
+a|seriOs|serioasă|serioși|serioase|серйозний|127
+a|agitAt|agitată|agitați|agitate|неспокійний|128
+a|sănătOs|sănătoasă|sănătoși|sănătoase|здоровий|138
+p|mă|мене (ненаголошена форма, знахідний)|130
+p|te|тебе (ненаголошена, знахідний)|130
+p|îl|його (ненаголошена, знахідний)|130
+p|o|її (ненаголошена, знахідний)|130
+p|ne|нас (ненаголошена, знахідний)|130
+p|vă|вас (ненаголошена, знахідний)|130
+p|îi|їх (чол., ненаголошена, знахідний)|130
+p|le|їх (жін. / сер., ненаголошена, знахідний)|130
+p|tOtul|усе|128
+q|pe cIne|кого?|132
+d|înăUntru|всередину, всередині|127
+d|neapărAt|обов'язково|137
+d|pArcă|ніби, начебто|128
+d|oricUm|у будь-якому разі|128
+r|împreUnă cu|разом із|128
+f|Mă doare capul.|У мене болить голова.|129
+f|Mă dor picioarele.|У мене болять ноги.|129
+f|Ce ai pățit?|Що з тобою сталося?|127
+f|Vă doare ceva?|У вас щось болить?|127
+f|Multă sănătate!|Міцного здоров'я!|128
+f|Cum te cheamă?|Як тебе звати?|132
+f|Mă cheamă…|Мене звати…|132
+f|medic de familie|сімейний лікар|129
+f|coloană vertebrală|хребет|127
+f|pe de rost|напам'ять|135
+v|a dureA|II|-,-,doAre,-,-,dor|doară|durut|боліти|127
+v|a ajutA|I|ajUt,ajuți,ajută,ajutăm,ajutați,ajută|ajute|ajutat|допомагати|127
+v|a chemA|I|chem,chemi,cheAmă,chemăm,chemați,cheamă|cheme|chemat|кликати; звати|127
+v|a dUce|III|duc,duci,duce,ducem,duceți,duc|ducă|dus|везти, нести, вести|127
+v|a anunțA|I|anUnț,anunți,anunță,anunțăm,anunțați,anunță|anunțe|anunțat|повідомляти|127
+v|a examinA|I-ez|examinat|оглядати, екзаменувати|127
+v|a însoțI|IV-esc|însoțit|супроводжувати|127
+v|a consultA|I|consUlt,consulți,consultă,consultăm,consultați,consultă|consulte|consultat|оглядати (пацієнта); консультувати|127
+v|a mișcA|I|mișc,miști,mișcă,mișcăm,mișcați,mișcă|miște|mișcat|рухати|127
+v|a trimIte|III|trimIt,trimiți,trimite,trimitem,trimiteți,trimit|trimită|trimis|надсилати, відправляти|127
+v|a pățI|IV-esc|pățit|зазнати (чогось поганого)|127
+v|a răcI|IV-esc|răcit|застудитися; охолонути|128
+v|a urmA|I-ez|urmat|іти наступним; відвідувати (курс)|128
+v|a strigA|I|strig,strigi,strigă,strigăm,strigați,strigă|strige|strigat|кричати, гукати|128
+v|a tușI|IV-esc|tușit|кашляти|128
+v|a înghițI|IV|înghIt,înghiți,înghite,înghițim,înghițiți,înghit|înghită|înghițit|ковтати|128
+v|a respirA|I|respIr,respiri,respiră,respirăm,respirați,respiră|respire|respirat|дихати|128
+v|a transpirA|I|transpIr,transpiri,transpiră,transpirăm,transpirați,transpiră|transpire|transpirat|пітніти|128
+v|a strănutA|I|strănUt,strănuți,strănută,strănutăm,strănutați,strănută|strănute|strănutat|чхати|128
+v|a înțepA|I|înțEp,înțepi,înțeApă,înțepăm,înțepați,înțeapă|înțepe|înțepat|колоти|133
+v|a operA|I-ez|operat|оперувати|133
+v|a tratA|I-ez|tratat|лікувати|133
+v|a prescrIe|III|prescrIu,prescrii,prescrie,prescriem,prescrieți,prescriu|prescrie|prescris|виписувати (рецепт)|133
+v|a invitA|I|invIt,inviți,invită,invităm,invitați,invită|invite|invitat|запрошувати|133
+v|a gândI|IV-esc|gândit|думати|135
+v|a repetA|I|repEt,repeți,repetă,repetăm,repetați,repetă|repete|repetat|повторювати|135
+v|a reparA|I|repAr,repari,repară,reparăm,reparați,repară|repare|reparat|ремонтувати|136
+v|a ștErge|III|șterg,ștergi,șterge,ștergem,ștergeți,șterg|șteargă|șters|витирати|136
+v|a condUce|III|condUc,conduci,conduce,conducem,conduceți,conduc|conducă|condus|керувати, водити; проводити|136
+v|a permIte|III|permIt,permiți,permite,permitem,permiteți,permit|permită|permis|дозволяти|130

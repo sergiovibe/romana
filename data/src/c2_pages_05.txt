@@ -1,0 +1,32 @@
+P 67 53 IX t
+T bătrân/vechi, gras/gros, greu/ușor; Demonstrativele de depărtare: acel/acela
+L plantă, complicat, simplu, acel, acea, acei, acele, acela, aceea, aceia, acelea
+P 68 54 IX t
+T Formele ăla, aia, ăia, alea; Nehotărâtele câțiva/câteva, toți/toate
+L ăla, aia, ăia, alea, câțiva, câteva, tot
+P 69 55 IX ex
+L colecție, trecut, deja, peste, regim, persoană
+P 70 56 IX ex
+L vitamină, palat, cultură, narcisă, deschis, dans, privighetoare, prună, smochină, salată, doar, cabană
+P 71 57 IX ex
+L jucărie, bagaj, portofel
+P 73 58 X t
+T Cele patru conjugări; Conjugarea I fără sufix: a termina; excepții -u, -i
+L a termina, a vizita, a studia, a cădea, a putea, a tăcea, a vedea, a ajunge, a deschide, a face, a spune, a fugi, a citi, a coborî, a hotărî, a umbla, a afla, a sufla, a contempla, a intra, a continua, a întârzia, a încuia, a tăia, repede, masă, prânz, curățenie
+P 74 59 X t
+T Conjugarea I: alternanțe vocalice și consonantice
+L a căuta, a arăta, a cumpăra, a curăța, a număra, a alerga, a aștepta, a chema, a încerca, a întreba, a pleca, a așeza, a ierta, a înota, a juca, a purta, a ruga, a turna, a zbura, a învăța, a spăla, a urca, a comanda, a lăsa, a ajuta, a asculta, a cânta, a repeta, a uita
+P 75 60 X t
+T Conjugarea I cu sufixul -ez: a corecta; excepții
+L a aplauda, a apropia, a arunca, a câștiga, a descuia, a discuta, a explica, a mângâia, a observa, a peria, a prefera, a repara, a saluta, a schimba, a scula, a striga, a suna, a supăra, a umfla, a corecta, temă, dictare, propoziție, greșit, traducere, a copia, a expedia, a fotografia, a parca, a dialoga, a crea
+P 76 61 X t
+T Conjugarea I: tabel recapitulativ; Verbele neregulate a da, a lua
+L a aranja, a ateriza, a calcula, a completa, a controla, a dansa, a desena, a dicta, a dirija, a dura, a forma, a fuma, a îmbrățișa, a înapoia, a închiria, a lucra, a nota, a organiza, a păstra, a semna, a sublinia, a telefona, a traversa, a ura, a visa, a da, a lua, a da bună ziua, a da examen, a da un exemplu, explicație, a da înapoi, a da mâna, răspuns, a da telefon, a lua loc, a lua masa, mic dejun, cină, a lua parte (la), corect
+P 77 62 X t
+T Verbele neregulate a sta, a mânca; Adjectivul posesiv
+L a sta, a mânca, a sta de vorbă, a sta la masă, a sta în picioare, a sta jos, ciocolată, măslină, prăjit, fruct, meu, mea, mei, mele, tău, ta, tăi, tale, său, sa, săi, sale, nostru, noastră, noștri, noastre, vostru, voastră, voștri, voastre, lui, lor
+P 78 63 X t
+T Adjectivul posesiv: tabel recapitulativ
+L mașină de spălat, important, balon
+P 79 64 X ex
+L vas, buzunar, deseară, devreme, pian, despre, atenție, formular

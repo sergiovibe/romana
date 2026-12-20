@@ -1,0 +1,21 @@
+{"topics":[
+{"id":"prezentare","title":"Prezentați-vă","ua":"Розкажіть про себе","parts":[
+ {"h":"Вступ","s":[
+  {"ro":"Bună ziua!","ua":"Добрий день!","k":"bună ziua"},
+  {"ro":"Mă numesc {nume} și am {varsta}.","ua":"Мене звати {nume}, мені {varsta_ua}.","k":"numesc … am … ani"},
+  {"ro":"Sunt {ucrainean|ucraineancă} și sunt din orașul {oras}.","ua":"Я {українець|українка}, я з міста {oras}.","k":"ucrainean … oraș"}]},
+ {"h":"Основна частина","s":[
+  {"ro":"Acum locuiesc în România, la Suceava.","ua":"Зараз я живу в Румунії, у Сучаві.","k":"acum … Suceava"},
+  {"ro":"Sunt {student|studentă} și învăț limba română.","ua":"Я {студент|студентка} і вчу румунську мову.","k":"student … învăț"},
+  {"ro":"Vorbesc ucraineana și engleza, dar limba română este nouă pentru mine.","ua":"Я розмовляю українською та англійською, але румунська для мене нова.","k":"vorbesc … dar … nouă"},
+  {"ro":"Familia mea este în Ucraina.","ua":"Моя родина в Україні.","k":"familia"},
+  {"ro":"Vorbesc cu mama și cu tata în fiecare zi.","ua":"Я щодня розмовляю з мамою і татом.","k":"mama … tata … zi"},
+  {"ro":"Dimineața merg la universitate, iar seara învăț cuvinte noi.","ua":"Зранку я йду до університету, а ввечері вчу нові слова.","k":"dimineața … seara"},
+  {"ro":"În timpul liber ascult muzică și mă plimb prin oraș.","ua":"У вільний час я слухаю музику й гуляю містом.","k":"timpul liber … muzică"},
+  {"ro":"Îmi place Suceava, pentru că este un oraș frumos și liniștit.","ua":"Мені подобається Сучава, бо це гарне й спокійне місто.","k":"îmi place … pentru că"}]},
+ {"h":"Висновок","s":[
+  {"ro":"Vreau să vorbesc bine românește și să am mulți prieteni aici.","ua":"Я хочу добре говорити румунською і мати тут багато друзів.","k":"vreau … prieteni"},
+  {"ro":"Vă mulțumesc!","ua":"Дякую Вам!","k":"mulțumesc"}]}
+]}
+],
+"soon":["Familia mea","Orașul meu","O zi obișnuită","Studiile mele","Weekendul meu","Casa mea","Mâncarea preferată","Anotimpul preferat","O călătorie","Prietenul meu","Planurile mele"]}

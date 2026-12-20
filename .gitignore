@@ -1,0 +1,9 @@
+# авторські матеріали книг: не публікувати
+data/raw/
+*.heic
+*.HEIC
+*.pdf
+__pycache__/
+.claude/
+node_modules/
+_site/

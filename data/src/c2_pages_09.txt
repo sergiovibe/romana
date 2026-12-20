@@ -1,0 +1,31 @@
+P 117 101 XIV ex
+L ceașcă
+P 118 102 XIV ex
+L ocean, lume, proaspăt, atunci, întuneric, care, chiar acum
+P 119 103 XIV ex
+L anotimp, plăcut, echipă, liniștit, nord, amabil, fluviu, fricos, a obține
+P 120 104 XIV ex
+L pianist, grăbit, răbdare, concurs
+P 121 105 XV t
+T Conjunctivul prezent: conjugarea I
+L să, a se bucura, a scuza, domnule, doamnă
+P 122 106 XV t
+T Conjunctivul prezent: conjugările a II-a și a III-a; alternanțe fonetice
+L
+P 123 107 XV t
+T Conjunctivul prezent: conjugarea a IV-a; a trebui
+L a trebui
+P 126 108 XV t
+T Conjunctivul verbelor neregulate (a mânca, a bea, a vrea, a ști); Folosirea conjunctivului; Expresii impersonale
+L a interzice, a permite, a recomanda, a refuza, a sugera, imposibil, necesar, permis, posibil, voie, apă minerală
+P 127 109 XV t
+T Subiectul conjunctivului; a putea + infinitiv/conjunctiv; Conjunctivul cu valoare de imperativ
+L descuiat
+P 128 110 XV t
+T Viitorul „popular": o să merg / am să merg; Cazul vocativ: nume proprii
+L dentist, schi, rezumat, felicitare, imediat
+P 129 111 XV t
+T Cazul vocativ: substantive comune
+L director, mătușă, stimat, duș, roman
+P 130 112 XV ex
+L roată, linie

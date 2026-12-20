@@ -1,0 +1,105 @@
+# Наголоси слів, що трапляються лише у фразах (ВЕЛИКА голосна = наголос),
+# і ручна вимова запозичень: слово = вимова
+acOrd
+amInte
+animAte
+aUto
+bisEct
+botAnică
+certificAt
+coloAnă
+concluzIe
+condiționAt
+condUcere
+continuAre
+dejUn
+dOmnule
+dOua
+dulciUri
+fiEr
+generAl
+haidEți
+identitAte
+internaționAle
+marcAt
+microUnde
+mIcul
+miEzul
+nOpții
+notIțe
+pAstă
+plAtă
+poftIm
+poftIți
+prObă
+păcAte
+relAții
+revedEre
+robOt
+seAma
+sărUt
+tiroliAna
+Urmă
+valutAr
+vertebrAlă
+încrEdere
+weekend~ = уі́кенд
+laptop~ = ле́птоп
+computer = компйу́тəр
+computere = компйу́тере
+computer~ = компйу́тəр
+mall~ = мол
+mixer = мі́ксəр
+mixer~ = мі́ксəр
+pulover = пуло́вəр
+pizza = пі́ца
+pizze = пі́це
+pizzele = пі́целе
+pizzei = пі́цей
+bleu = бльо
+bleumarin = бльомарі́н
+mail = мейл
+mailul = ме́йлул
+mailuri = ме́йлурь
+mailurile = ме́йлуріле
+pian = піа́н
+abia = абʼя́
+vOi
+câțiva = кицьва́
+cincisprezece = чі́нчьспрезече
+cincizeci = чінчьзе́чь
+e-mail~ = іме́йл
+nOta
+sms = есеме́с
+aftershave~ = афтəрше́йв
+orange = ора́нж
+whisky~ = уі́скі
+bowling~ = бо́улінґ
+fresh~ = фреш
+boeuf = бьоф
+boxeur~ = боксьо́р
+spray~ = спрей
+catering~ = ке́йтерінґ
+cappuccino = капучі́но
+ozn = озене́
+cAle
+cardinAle
+ferAtă
+giratOriu
+neidentificAt
+slăbIre
+zburătOr
+remi = ре́мі
+colocvial~ = колоквіа́л
+# імена, міста й форми, яких нема у словнику окремо
+Ana = а́на
+Ion = іо́н
+Maria = марі́я
+Suceava = суча́ва
+Iași = яшь
+romÂnă
+romÂna
+englEza
+ucraineAna
+prezentAți
+tAta

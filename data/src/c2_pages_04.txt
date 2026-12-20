@@ -1,0 +1,32 @@
+P 53 41 VII ex
+L cuier, valiză, teren, curte, suc, vă rog, Poftiți!, Mulțumesc!, Cu plăcere!, bere, universitate, bulevard, național, mult
+P 55 42 VIII t
+T Adjectivele cu patru forme
+L bun, alb, albastru, greu, rău, acru, amar, bătrân, blond, bogat, bolnav, brunet, cald, curat, frumos, gras, mâncare
+P 56 43 VIII t
+T Adjectivele cu patru forme: alternanțe fonetice; Culori
+L gustos, harnic, ieftin, înalt, întunecos, leneș, luminos, murdar, obosit, politicos, sănătos, sărac, scump, scund, scurt, slab, strâmt, tânăr, trist, urât, ușor, vesel, galben, negru, fustă
+P 57 44 VIII t
+T Adjectivele cu trei forme; Adjective în -esc
+L mic, nou, portocaliu, bluză, sufragerie, românesc, grecesc, adânc, auriu, cafeniu, drag, englezesc, franțuzesc, costum, parfum
+P 58 45 VIII t
+T Adjectivele cu trei forme: alternanțe; Topica adjectivului; Acordul adjectivului
+L întreg, larg, lung, roșu, viu, drum, cântec, rusesc, clădire, într-adevăr
+P 59 46 VIII t
+T Demonstrativele de apropiere: acest/acesta; formele ăsta, asta, ăștia, astea
+L acest, această, acești, aceste, acesta, aceasta, aceștia, acestea, ăsta, asta, ăștia, astea
+P 60 47 VIII t
+T Nehotărâtele fiecare, mulți, puțini
+L fiecare, puțin, compartiment, dificil
+P 61 48 VIII ex
+L pantaloni, palton, pulover, tricou, canapea, brățară, fetiță
+P 62 49 VIII ex
+L modern, șofer, elegant, viitor, loc, fumat, interzis, informație, talentat, ciorap
+P 63 50 VIII ex
+L lift, interesant
+P 65 51 IX t
+T Adjectivele cu două forme; vechi
+L mare, cuminte, dulce, fierbinte, iute, moale, rece, subțire, tare, verde, vechi
+P 66 52 IX t
+T Adjectivele invariabile; Adjective antonime
+L roz, bleu, bleumarin, cravată, gri, maro, mov, eficace, medicament, perspicace, bej, kaki, gust, problemă

@@ -1,0 +1,30 @@
+P 168 149 XVIII t
+T Genitivul substantivelor în -ie; genitivul plural (-lor); Tabel recapitulativ
+L volei, curat, baie, cheie, femeie
+P 169 150 XVIII t
+T Genitivul substantivelor proprii (lui Dan, Mariei, Monicăi, Clujului); Substantiv în genitiv + adjectiv calificativ / posesiv
+L farmacistă, agenție de turism, pictor
+P 170 151 XVIII t
+T Pronumele personal în genitiv (lui, ei, lor); Prepoziții și locuțiuni cu genitivul
+L dictare, îngrijit, tabără, influență, asupra, contra, împotriva, gripă, cu excepția, din cauza, din partea, înaintea, în dreapta, în stânga, în dreptul, în fața, în spatele, biciclist, barcă, în josul, în susul, împrejurul, în locul, asistent, în mijlocul, statuie, în numele, în privința, cu scopul, participare, congres, în timpul
+P 171 152 XVIII t
+T Vorbirea directă și vorbirea indirectă
+L în vârful, la începutul, la sfârșitul, la marginea, a verifica, înapoi, a zice, a afirma, a declara, a povesti, a doua zi, peste
+P 172 153 XVIII t
+T Vorbirea indirectă: modificări (persoană, mod, demonstrative, adverbe, da / nu / ba da)
+L pădure, a traversa, alaltăieri, următor, ba da
+P 173 154 XVIII ex
+L copilărie, conservator, etaj, corect, a coase, nasture, musafir, a turna, zgomot, comentariu, titlu, preț, acoperiș, a copia, cabinet, a se rupe
+P 174 155 XVIII ex
+L plecare, viață, început, rezultat, ziua, gust, sfârșit, jucărie, frunză, copac, pagină, răsărit, a sparge
+P 175 156 XVIII ex
+L locuitor, drapel, situat, vest, președinte, capitală, celebru, gramatică, parfum, a crește, străin, a nota, adresă
+P 176 157 XVIII ex
+L sfat, a sărbători, program, cabană, propunere, studențesc, cămin, lucrare, desen
+P 177 158 XVIII ex
+L a sfătui, dreptate, veioză, a telefona, conferință, certificat medical, absență, cană, drag, minunat, plajă, a înota, probabil, abia, bucuros
+P 178 159 XVIII ex
+L galerie, joacă
+P 179 160 XIX t
+T Substantivul în dativ (cui?): unui, unei, unor; -lui, -i
+L mâncare, grație, datorită, mulțumită, conform, a proceda, rețetă, cui, vizită, destinatar, ajutor

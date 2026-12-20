@@ -1,0 +1,31 @@
+P 105 89 XIII t
+T Gradul comparativ (superioritate, egalitate, inferioritate); Prepoziția cu
+L la fel de, tot atât de, tot așa de, mai puțin, ca, cu, nemaiauzit, nemaivăzut
+P 106 90 XIII t
+T Prepozițiile fără, despre, după, peste, prin, (în)spre, dinspre
+L frișcă, detergent, fost, liceu, buchet
+P 107 91 XIII ex
+L autograf, vagon
+P 108 92 XIII ex
+L praf, mobilă, vie, altceva, accident, temperatură, grad, toată ziua
+P 109 93 XIII ex
+L a aduna, a desface, mineral, puternic
+P 110 94 XIII ex
+L televizor, burete, sesiune, spre, dinspre
+P 111 95 XIV t
+T Viitorul „literar": voi pleca; Adverbe de timp cu viitorul
+L răspoimâine, mâine-dimineață, mâine-seară, la anul, rezultat, foarte, plecare, cum
+P 112 96 XIV t
+T Imperativul, persoana a II-a singular, forma afirmativă
+L a spera, în curând
+P 113 97 XIV t
+T Imperativul: forme speciale (adu, condu, du, fă, vino, zi); Forma negativă a imperativului; Imperativul plural
+L destul, apoi, te rog
+P 114 98 XIV t
+T Imperativul plural; Gradul superlativ relativ: cel mai
+L cel, cea, cei, cele, dintre
+P 115 99 XIV t
+T Gradul superlativ absolut; Adjective fără grade de comparație; Adverbele interogativ-relative când, unde, cum, cât
+L deosebit, extraordinar, extrem, grozav, nemaipomenit, anterior, posterior, ulterior, inferior, superior, minim, optim, suprem, complet, imens, mort, unic, veșnic, până când, până unde, când, cât
+P 116 100 XIV ex
+L apă plată, expoziție, iarbă

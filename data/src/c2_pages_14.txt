@@ -1,0 +1,36 @@
+P 180 161 XIX t
+T Dativul plural (-lor); Dativul substantivelor proprii; Tabel recapitulativ
+L album, pictură, a dărui, a dedica
+P 181 162 XIX t
+T Verbe care cer dativul (cuiva + ceva); Substantiv în dativ + adjectiv
+L a aminti, a arăta, a ceda, a cere, a cânta, a comanda, a comunica, a dicta, a expedia, a explica, a indica, a împărți, a înapoia, a lăsa, a plăti, a prescrie, a promite, a propune, a restitui, a transmite, a ura, a vinde, a zâmbi, vânzătoare, client, rest, sărbătoare, cuiva
+P 182 163 XIX t
+T Prepoziții, adjective și adverbe cu dativul; Pronumele cine în dativ (cui)
+L folositor, util, asemenea, întocmai, contrar, obicei, doctoriță, consultație, vedere, ramă, bibliotecară, cititor, bomboană, a se comporta
+P 185 164 XX t
+T Pronumele personal în dativ: forme neaccentuate (îmi, îți, îi…) la prezent și perfect compus
+L îmi, îți, drum
+P 186 165 XX t
+T Pronumele în dativ la viitor, conjunctiv și imperativ
+L
+P 187 166 XX t
+T Pronumele personal în dativ: forme accentuate (mie, ție, lui, ei, nouă, vouă, lor); folosire
+L mie, ție, nouă, vouă, lor, chiar, doar, nici, numai, întâmplare
+P 188 167 XX t
+T Tabel recapitulativ al pronumelui în dativ; Dubla exprimare a complementului indirect
+L
+P 189 168 XX t
+T Construcții cu dativul: a-i fi foame / sete / somn / cald / frig / bine / rău
+L foame, sete, somn, frig, cald
+P 190 169 XX t
+T a-i fi greu / ușor / lene; a-i fi dor / frică / poftă / rușine; a-i ajunge
+L lene, dor, frică, teamă, poftă, rușine, urât, a ajunge
+P 191 170 XX t
+T a-i plăcea; a-i trebui
+L înghețată, a plăcea, a dansa, a avea nevoie de
+P 192 171 XX t
+T a trebui + să; a-i părea bine / rău
+L a regreta, a părea, cunoștință
+P 193 172 XX t
+T a-i veni bine; a-i veni să; a-i sta bine (cu)
+L haină, pantaloni, a râde

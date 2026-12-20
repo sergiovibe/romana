@@ -1,0 +1,239 @@
+@c2
+p|dumneaEi|вона (ввічливо)|15
+p|dumnealUi|він (ввічливо)|15
+p|dumneatA|ти (ввічливо, між знайомими)|15
+p|dumnealOr|вони (ввічливо)|16
+n|cantInă|f|cantine|їдальня (студентська)|16
+f|sală de curs|навчальна аудиторія|16
+n|farmacIstă|f|farmaciste|фармацевтка|17
+n|ziarIst|m|ziariști|журналіст|18
+n|ziarIstă|f|ziariste|журналістка|19
+n|avocAtă|f|avocate|адвокатка|19
+n|inginEră|f|inginere|інженерка|19
+c|nici|ні; також не; навіть не|19
+t|^algEria|Алжир|algeriAn,algerieni|algeriAncă,algerience|arabă|алжирець / алжирка|20
+t|^bElgia|Бельгія|belgiAn,belgieni|belgiAncă,belgience|franceză, neerlandeză|бельгієць / бельгійка|20
+t|^corEea|Корея|coreeAn,coreeni|coreeAncă,coreence|coreeană|кореєць / кореянка|20
+t|^geOrgia|Грузія|georgiAn,georgieni|georgiAncă,georgience|georgiană|грузин / грузинка|20
+t|^irAn|Іран|iraniAn,iranieni|iraniAncă,iranience|persană|іранець / іранка|20
+t|^irAk|Ірак|irakiAn,irakieni|irakiAncă,irakience|arabă|іракець / іракка|27
+t|^iordAnia|Йорданія|iordaniAn,iordanieni|iordaniAncă,iordanience|arabă|йорданець / йорданка|42
+t|^japOnia|Японія|japonEz,japonezi|japonEză,japoneze|japoneză|японець / японка|20
+t|^mExic|Мексика|mexicAn,mexicani|mexicAncă,mexicance|spaniolă|мексиканець / мексиканка|20
+t|^olAnda|Нідерланди (Голландія)|olandEz,olandezi|olandEză,olandeze|olandeză|голландець / голландка|20
+t|^portugAlia|Португалія|portughEz,portughezi|portughEză,portugheze|portugheză|португалець / португалка|20
+t|^finlAnda|Фінляндія|finlandEz,finlandezi|finlandEză,finlandeze|finlandeză|фін / фінка|23
+n|dansatOr|m|dansatori|танцівник|20
+n|dansatoAre|f|dansatoare|танцівниця|20
+n|doctorIță|f|doctorițe|лікарка|20
+n|frizEr|m|frizeri|перукар|20
+n|frizerIță|f|frizerițe|перукарка|20
+n|pIctor|m|pictori|художник|20
+n|pictorIță|f|pictorițe|художниця|20
+n|scriitOr|m|scriitori|письменник|20
+n|scriitoAre|f|scriitoare|письменниця|20
+c|nici … nici|ні … ні|21
+c|și … și|і … і|21
+n|fotogrAf|m|fotografi|фотограф|22
+d|ba da|та ні, так (відповідь «так» на заперечне питання)|26
+d|da|так|26
+d|nu|ні; не|26
+f|sală de lectură|читальний зал|26
+n|pompiEr|m|pompieri|пожежник|27
+n|animAl|n|animale|тварина|29
+n|cocOș|m|cocoși|півень|29
+n|crin|m|crini|лілія|29
+n|dobitOc|n|dobitoace|тварина, скотина (заст.)|29
+n|garoAfă|f|garoafe|гвоздика|29
+n|găInă|f|găini|курка|29
+n|laleA|f|lalele|тюльпан|29
+n|mamifEr|n|mamifere|ссавець|29
+n|nAsture|m|nasturi|ґудзик|29
+n|nuc|m|nuci|горіх (дерево)|29
+n|flUture|m|fluturi|метелик|30
+n|pom|m|pomi|(плодове) дерево|30
+n|anatomIe|f|-|анатомія|32
+n|informAtică|f|-|інформатика|32
+n|lÂnă|f|-|вовна, шерсть|32
+n|mătAse|f|-|шовк|32
+n|pronUme|n|pronume|займенник|32
+n|garAj|n|garaje|гараж|33
+n|albUm|n|albume|альбом|34
+f|a avea dreptate|мати рацію|37
+f|a avea grijă de|піклуватися (про), берегти|37
+f|a avea loc|відбуватися|37
+f|a avea nevoie de|потребувати, мати потребу (в)|37
+f|a avea treabă|мати справи, бути зайнятим|37
+f|a avea încredere (în)|довіряти (комусь)|37
+f|a avea întâlnire (cu)|мати зустріч (з)|37
+d|dimineAța|вранці, зранку|40
+f|Anul Nou|Новий рік|41
+n|Aer|n|-|повітря|41
+n|concErt|n|concerte|концерт|41
+n|weekEnd|n|weekenduri|вихідні|41
+f|în aer liber|на свіжому повітрі, просто неба|41
+m|întÂi|перший; спочатку|44
+n|borcAn|n|borcane|банка (скляна)|45
+p|nIcio|жодна (+ іменник ж. р.)|45
+p|niciUn|жоден, жодне (+ іменник ч. / сер. р.)|45
+n|dUngă|f|dungi|смужка|49
+n|prosOp|n|prosoape|рушник|51
+n|filarmOnică|f|filarmonici|філармонія|52
+n|solIst|m|soliști|соліст|52
+n|terEn|n|terenuri|майданчик; ділянка|53
+a|bogAt|bogată|bogați|bogate|багатий|55
+a|sărAc|săracă|săraci|sărace|бідний|56
+a|întunecOs|întunecoasă|întunecoși|întunecoase|темний, похмурий|56
+a|aurIu|aurie|aurii|aurii|золотистий|57
+a|cafenIu|cafenie|cafenii|cafenii|кавовий (колір), коричневий|57
+a|englezEsc|englezească|englezești|englezești|англійський|57
+a|franțuzEsc|franțuzească|franțuzești|franțuzești|французький|57
+a|grecEsc|grecească|grecești|grecești|грецький|57
+a|rusEsc|rusească|rusești|rusești|російський|58
+a|viu|vie|vii|vii|живий; яскравий|58
+d|într-adevĂr|справді, дійсно|58
+n|compartimEnt|n|compartimente|купе|60
+a|interzIs|interzisă|interziși|interzise|заборонений|62
+a|talentAt|talentată|talentați|talentate|талановитий|62
+a|moAle|moale|moi|moi|м'який|65
+a|eficAce|eficace|eficace|eficace|ефективний, дієвий|66
+a|perspicAce|perspicace|perspicace|perspicace|проникливий, кмітливий|66
+a|complicAt|complicată|complicați|complicate|складний|67
+p|Aia|та (розм.)|68
+p|Alea|ті (жін. / сер., розм.)|68
+p|Ăia|ті (чол., розм.)|68
+p|Ăla|той (розм.)|68
+n|regIm|n|regimuri|режим; дієта|69
+n|cultUră|f|culturi|культура|70
+n|dans|n|dansuri|танець|70
+n|narcIsă|f|narcise|нарцис|70
+n|palAt|n|palate|палац|70
+n|privighetoAre|f|privighetori|соловей|70
+n|smochInă|f|smochine|інжир (плід)|70
+n|curățEnie|f|-|чистота; прибирання|73
+n|dictAre|f|dictări|диктант|75
+a|greșIt|greșită|greșiți|greșite|неправильний, помилковий|75
+f|mic dejun|сніданок|76
+n|balOn|n|baloane|повітряна кулька; м'яч|78
+d|deseAră|сьогодні ввечері|79
+n|piAn|n|piane|піаніно, фортепіано|79
+n|cErere|f|cereri|заява; прохання|80
+n|mănăstIre|f|mănăstiri|монастир|80
+a|necunoscUt|necunoscută|necunoscuți|necunoscute|невідомий; незнайомий|80
+f|piesă de teatru|п'єса, вистава|80
+n|scEnă|f|scene|сцена|80
+f|a lua notițe|конспектувати, занотовувати|81
+f|dulciuri|солодощі|81
+f|la țară|у селі, в село|81
+f|ziua de naștere|день народження|82
+f|a face curat|прибирати|84
+d|alĂturi|поруч|86
+n|catedrAlă|f|catedrale|собор|86
+d|dIncolo|по той бік, там|86
+d|nicăiEri|ніде, нікуди|86
+n|rectorAt|n|rectorate|ректорат|86
+n|câmp|n|câmpuri|поле|87
+n|invitAt|m|invitați|гість, запрошений|87
+n|mesAj|n|mesaje|повідомлення|87
+a|timId|timidă|timizi|timide|сором'язливий|87
+f|tot timpul|весь час, постійно|87
+p|acElași|той самий (aceeași — та сама)|88
+n|autostrAdă|f|autostrăzi|автострада|88
+n|circ|n|circuri|цирк|88
+n|compozitOr|m|compozitori|композитор|88
+n|croitOr|m|croitori|кравець|88
+n|dirEcție|f|direcții|напрямок; управління|88
+n|incEndiu|n|incendii|пожежа|88
+f|la urmă|наприкінці, в кінці|88
+a|muzicAl|muzicală|muzicali|muzicale|музичний|88
+n|vers|n|versuri|вірш (рядок)|88
+n|țărAn|m|țărani|селянин|88
+n|stomatologIe|f|-|стоматологія|89
+n|chirIe|f|chirii|плата за оренду|96
+d|curÂnd|скоро, незабаром|96
+f|Cât de des?|Як часто?|96
+d|după-mAsă|пополудні, після обіду|96
+f|miezul nopții|північ (час)|96
+d|seAra|ввечері, вечорами|96
+d|Astfel|отже, так, таким чином|97
+d|așA|так|97
+n|capAc|n|capace|кришка|97
+n|culcAre|f|-|сон, вкладання спати|97
+n|desEn|n|desene|малюнок|97
+d|franțuzEște|по-французьки, французькою|97
+d|grecEște|по-грецьки, грецькою|97
+n|hUsă|f|huse|чохол|97
+n|insomnIe|f|insomnii|безсоння|97
+d|neîncetAt|безперестанку|97
+n|sărbătoAre|f|sărbători|свято|97
+d|întrUna|безперервно, весь час|97
+n|lup|m|lupi|вовк|98
+f|în jur|навколо; приблизно|98
+n|accEnt|n|accente|акцент; наголос|99
+a|prudEnt|prudentă|prudenți|prudente|обережний|99
+a|răcIt|răcită|răciți|răcite|застуджений; охолоджений|99
+a|uscAt|uscată|uscați|uscate|сухий|99
+a|rezistEnt|rezistentă|rezistenți|rezistente|міцний, витривалий|100
+a|Ultim|ultimă|ultimi|ultime|останній|100
+d|cÂndva|колись|101
+r|dInspre|з боку, від|101
+n|pod|n|poduri|міст|101
+n|simfonIe|f|simfonii|симфонія|101
+n|ștIre|f|știri|новина|101
+n|conferInță|f|conferințe|конференція; лекція|102
+r|din cAuza|через, з вини (+ родовий)|102
+n|afIș|n|afișe|афіша, плакат|103
+f|din greșeală|помилково, ненароком|103
+d|Astă-iArnă|цієї (минулої) зими|104
+d|Astă-noApte|цієї (минулої) ночі|104
+d|Astă-primăvAră|цієї (минулої) весни|104
+d|Astă-toAmnă|цієї (минулої) осені|104
+d|Astă-vAră|цього (минулого) літа|104
+a|nefăcUt|nefăcută|nefăcuți|nefăcute|незроблений|104
+a|nespălAt|nespălată|nespălați|nespălate|немитий|104
+f|înainte cu|за (якийсь час) до|104
+f|la fel de|такий самий …, так само|105
+f|mai puțin|менше, менш|105
+a|nemaiauzIt|nemaiauzită|nemaiauziți|nemaiauzite|нечуваний|105
+a|nemaivăzUt|nemaivăzută|nemaivăzuți|nemaivăzute|небачений|105
+f|tot atât de|так само, такою ж мірою|105
+f|tot așa de|так само|105
+a|fost|fostă|foști|foste|колишній|106
+n|frIșcă|f|-|збиті вершки|106
+n|licEu|n|licee|ліцей, старша школа|106
+n|autogrAf|n|autografe|автограф|107
+p|altcevA|щось інше|108
+n|grad|n|grade|градус; ступінь|108
+f|toată ziua|весь день|108
+n|vIe|f|vii|виноградник|108
+f|la anul|наступного року|111
+f|mâine-dimineață|завтра вранці|111
+f|mâine-seară|завтра ввечері|111
+n|rezultAt|n|rezultate|результат|111
+d|răspoimÂine|через два дні (післяпіслязавтра)|111
+d|destUl|досить, достатньо|113
+f|te rog|будь ласка (прошу тебе)|113
+p|cel|той; cel mai — най- (чол.)|114
+p|ceA|та; cea mai — най- (жін.)|114
+p|cei|ті; cei mai — най- (чол. мн.)|114
+p|cEle|ті; cele mai — най- (жін. / сер. мн.)|114
+a|anteriOr|anterioară|anteriori|anterioare|попередній|115
+a|extrEm|extremă|extremi|extreme|крайній, екстремальний|115
+a|imEns|imensă|imenși|imense|величезний|115
+a|inferiOr|inferioară|inferiori|inferioare|нижчий, нижній|115
+a|mInim|minimă|minimi|minime|мінімальний|115
+a|mort|moartă|morți|moarte|мертвий|115
+a|nemaipomenIt|nemaipomenită|nemaipomeniți|nemaipomenite|неймовірний, чудовий|115
+a|Optim|optimă|optimi|optime|оптимальний|115
+a|posteriOr|posterioară|posteriori|posterioare|пізніший; задній|115
+a|superiOr|superioară|superiori|superioare|вищий, верхній|115
+a|suprEm|supremă|supremi|supreme|верховний, найвищий|115
+a|ulteriOr|ulterioară|ulteriori|ulterioare|подальший, пізніший|115
+a|Unic|unică|unici|unice|єдиний, унікальний|115
+a|vEșnic|veșnică|veșnici|veșnice|вічний|115
+q|pÂnă Unde|докуди? до якого місця?|115
+n|iArbă|f|ierburi|трава|116
+f|chiar acum|просто зараз|118
+n|oceAn|n|oceane|океан|118
+n|flUviu|n|fluvii|велика річка|119
+a|fricOs|fricoasă|fricoși|fricoase|боязкий|119

@@ -1,0 +1,627 @@
+@c1
+n|aviOn|n|avioane|літак|11
+n|cămIlă|f|cămile|верблюд|11
+n|mÂnă|f|mâini|рука (кисть)|11
+n|ban|m|bani|гріш; bani — гроші|11
+n|cal|m|cai|кінь|11
+n|dInte|m|dinți|зуб|11
+n|elefAnt|m|elefanți|слон|11
+n|floAre|f|flori|квітка|11
+n|gard|n|garduri|паркан|12
+n|hArtă|f|hărți|карта (географічна)|12
+n|iEpure|m|iepuri|заєць, кролик|12
+n|înotătOr|m|înotători|плавець|12
+n|joc|n|jocuri|гра|12
+n|kIwi|n|kiwi|ківі|12|kiwiul|-
+n|leu|m|lei|лев; лей (валюта)|12
+n|maimUță|f|maimuțe|мавпа|12
+n|nUcă|f|nuci|горіх|12
+n|oglIndă|f|oglinzi|дзеркало|12
+n|pAsăre|f|păsări|птах|13
+n|rac|m|raci|рак|13
+n|salAtă|f|salate|салат|13
+n|șArpe|m|șerpi|змія|13
+n|tIgru|m|tigri|тигр|13
+n|țânțAr|m|țânțari|комар|13
+n|urs|m|urși|ведмідь|13
+n|vioAră|f|viori|скрипка|13
+n|xilofOn|n|xilofoane|ксилофон|14
+n|zar|n|zaruri|гральна кістка|14
+n|ceApă|f|cepe|цибуля|14
+n|cireAșă|f|cireșe|черешня|14
+n|chEie|f|chei|ключ|14
+n|chitAră|f|chitare|гітара|14
+n|geAntă|f|genți|сумка|15
+n|girAfă|f|girafe|жирафа|15
+n|înghețAtă|f|înghețate|морозиво|15
+n|ghiozdAn|n|ghiozdane|ранець, рюкзак|15
+n|dimineAță|f|dimineți|ранок|15
+n|piAță|f|piețe|площа; ринок|15
+n|soAre|m|-|сонце|15
+n|caiEt|n|caiete|зошит|15
+n|creiOn|n|creioane|олівець|15
+n|hAină|f|haine|одяг (річ)|15
+n|pÂine|f|pâini|хліб|16
+n|ulEi|n|uleiuri|олія|16
+n|pui|m|pui|курча; курятина|16
+n|ou|n|ouă|яйце|16
+n|birOu|n|birouri|письмовий стіл; офіс|16
+n|grâu|n|-|пшениця|16
+n|pleoApă|f|pleoape|повіка|16
+n|leoAică|f|leoaice|левиця|16
+n|Inimă|f|inimi|серце|16
+n|brad|m|brazi|ялинка|17
+n|pas|m|pași|крок|17
+n|turIst|m|turiști|турист|17
+n|dEget|n|degete|палець|18
+n|piciOr|n|picioare|нога|18
+n|regInă|f|regine|королева|18
+n|cÂine|m|câini|собака|18
+n|unchi|m|unchi|дядько|18
+n|mEdic|m|medici|лікар|18
+n|muzEu|n|muzee|музей|18
+n|cadOu|n|cadouri|подарунок|18
+n|doAmnă|f|doamne|пані|18
+n|banAnă|f|banane|банан|18
+n|aeropOrt|n|aeroporturi|аеропорт|18
+n|kilogrAm|n|kilograme|кілограм|18
+n|cÂntec|n|cântece|пісня|18
+n|gheAță|f|-|лід|18
+n|jurnAl|n|jurnale|щоденник; газета|18
+n|specialIst|m|specialiști|спеціаліст|18
+n|universitAte|f|universități|університет|18
+n|orEz|n|-|рис|18
+n|vAră|f|veri|літо|18
+n|exercIțiu|n|exerciții|вправа|18
+n|nas|n|nasuri|ніс|18
+n|sAre|f|-|сіль|18
+n|râu|n|râuri|річка|18
+n|gând|n|gânduri|думка|18
+n|tAtă|m|tați|тато|18|tatăl
+n|dAtă|f|date|дата; раз|18
+n|fAtă|f|fete|дівчина; донька|18
+n|vAtă|f|-|вата|18
+n|țAră|f|țări|країна|18
+n|vEste|f|vești|новина, звістка|18
+n|secretariAt|n|secretariate|секретаріат, деканат|18
+n|bAncă|f|bănci|лавка, парта; банк|18
+n|lIteră|f|litere|літера|11
+n|alfabEt|n|alfabete|алфавіт|11
+n|cuvÂnt|n|cuvinte|слово|18
+n|imAgine|f|imagini|зображення, картинка|18
+a|bun|bună|buni|bune|добрий, хороший|18
+a|rău|rea|răi|rele|поганий, злий|18
+a|lung|lungă|lungi|lungi|довгий|18
+a|ocupAt|ocupată|ocupați|ocupate|зайнятий|18
+d|bIne|добре|18
+r|lÂngă|біля, поруч із|18
+r|pEste|через, над; за (час)|18
+v|a citI|IV-esc|citit|читати|18
+v|a scrIe|III|scrIu,scrii,scrie,scriem,scrieți,scriu|scrie|scris|писати|18
+v|a completA|I-ez|completat|заповнювати, доповнювати|18
+v|a lipsI|IV-esc|lipsit|бути відсутнім, бракувати|18
+v|a se numI|IV-esc|numit|називатися|18
+t|^albAnia|Албанія|albanEz,albanezi|albanEză,albaneze|albaneză|албанець / албанка|21
+t|^amErica|Америка (США)|americAn,americani|americAncă,americance|engleză|американець / американка|21
+t|^Austria|Австрія|austriAc,austrieci|austriAcă,austriece|germană|австрієць / австрійка|21
+t|^brazIlia|Бразилія|braziliAn,brazilieni|braziliAncă,brazilience|portugheză|бразилець / бразилійка|21
+t|^bulgAria|Болгарія|bUlgar,bulgari|bulgăroAică,bulgăroaice|bulgară|болгарин / болгарка|21
+t|^canAda|Канада|canadiAn,canadieni|canadiAncă,canadience|engleză, franceză|канадець / канадка|21
+t|^cEhia|Чехія|ceh,cehi|cehoAică,cehoaice|cehă|чех / чешка|21
+t|^chIna|Китай|chinEz,chinezi|chinezoAică,chinezoaice|chineză|китаєць / китаянка|21
+t|^cIpru|Кіпр|cipriOt,ciprioți|cipriOtă,cipriote|greacă, turcă|кіпріот / кіпріотка|21
+t|^croAția|Хорватія|croAt,croați|croAtă,croate|croată|хорват / хорватка|21
+t|^egIpt|Єгипет|egipteAn,egipteni|egipteAncă,egiptence|arabă|єгиптянин / єгиптянка|21
+t|^frAnța|Франція|francEz,francezi|franțuzoAică,franțuzoaice|franceză|француз / французка|21
+t|^germAnia|Німеччина|neamț,nemți|nemțoAică,nemțoaice|germană|німець / німкеня|21
+t|^grEcia|Греція|grec,greci|grecoAică,grecoaice|greacă|грек / грекиня|21
+t|^itAlia|Італія|italiAn,italieni|italiAncă,italience|italiană|італієць / італійка|21
+t|^macedOnia|Македонія|macedoneAn,macedoneni|macedoneAncă,macedonence|macedoneană|македонець / македонка|21
+t|^norvEgia|Норвегія|norvegiAn,norvegieni|norvegiAnă,norvegiene|norvegiană|норвежець / норвежка|21
+t|^polOnia|Польща|polonEz,polonezi|polonEză,poloneze|polonă|поляк / полька|21
+t|^românIa|Румунія|romÂn,români|romÂncă,românce|română|румун / румунка|21
+t|^rUsia|Росія|rus,ruși|rusoAică,rusoaice|rusă|росіянин / росіянка|21
+t|^sErbia|Сербія|sârb,sârbi|sârboAică,sârboaice|sârbă|серб / сербка|21
+t|^sIria|Сирія|siriAn,sirieni|siriAnă,siriene|arabă|сирієць / сирійка|21
+t|^suEdia|Швеція|suedEz,suedezi|suedEză,suedeze|suedeză|швед / шведка|21
+t|^tunIsia|Туніс|tunisiAn,tunisieni|tunisiAnă,tunisiene|arabă|тунісець / туніска|21
+t|^tUrcia|Туреччина|turc,turci|turcoAică,turcoaice|turcă|турок / туркеня|21
+t|^ucraIna|Україна|ucraineAn,ucraineni|ucraineAncă,ucrainence|ucraineană|українець / українка|21
+t|^ungAria|Угорщина|Ungur,unguri|unguroAică,unguroaice|maghiară|угорець / угорка|21
+t|^marOc|Марокко|marocAn,marocani|marocAncă,marocance|arabă|марокканець / марокканка|19
+t|^Anglia|Англія|englEz,englezi|englezoAică,englezoaice|engleză|англієць / англійка|24
+t|^spAnia|Іспанія|spaniOl,spanioli|spanioloAică,spanioloaice|spaniolă|іспанець / іспанка|26
+f|Bună dimineața!|Доброго ранку!|20
+f|Bună ziua!|Добрий день!|20
+f|Bună seara!|Добрий вечір!|20
+f|Bună!|Привіт!|20
+f|Salut!|Привіт!|20
+f|Sărut mâna!|Цілую руку! (шанобливе вітання до жінки)|20
+f|La revedere!|До побачення!|20
+f|Pa!|Бувай!|20
+f|Pe mâine!|До завтра!|20
+f|Pe diseară!|До вечора!|20
+f|Te pup!|Цілую! (дружнє прощання)|20
+f|Noapte bună!|На добраніч!|20
+f|O zi bună!|Гарного дня!|20
+f|O seară bună!|Гарного вечора!|20
+f|Somn ușor!|Солодкого сну!|20
+f|Vise plăcute!|Приємних снів!|20
+f|Îmi pare bine.|Приємно познайомитися.|25
+f|ca și noi|так само, як ми|20
+f|Ba da.|Та ні, так (заперечення заперечного питання)|21
+f|anul pregătitor|підготовчий рік|19
+f|Facultatea de Litere|філологічний факультет|19
+f|relații internaționale|міжнародні відносини|22
+n|profesoAră|f|profesoare|викладачка, вчителька|19
+n|profesOr|m|profesori|викладач, вчитель|22
+n|studEnt|m|studenți|студент|19
+n|studEntă|f|studente|студентка|22
+n|colEg|m|colegi|колега, одногрупник|22
+n|colEgă|f|colege|колега, одногрупниця|22
+n|facultAte|f|facultăți|факультет|19
+n|săptămÂnă|f|săptămâni|тиждень|19
+n|zi|f|zile|день|19|ziua
+n|an|m|ani|рік|19
+n|fereAstră|f|ferestre|вікно|19
+n|orAș|n|orașe|місто|19
+n|curs|n|cursuri|курс; пара, лекція|19
+n|lImbă|f|limbi|мова; язик|19
+n|seAră|f|seri|вечір|20
+n|noApte|f|nopți|ніч|20
+n|somn|n|-|сон (стан)|20
+n|vis|n|vise|сон, мрія|20
+n|naționalitAte|f|naționalități|національність|21
+n|matemAtică|f|-|математика|22
+n|chimIe|f|-|хімія|22
+n|biologIe|f|-|біологія|22
+n|fIzică|f|-|фізика|22
+n|istOrie|f|istorii|історія|22
+n|medicInă|f|-|медицина|22
+n|drept|n|drepturi|право|22
+n|farmacIe|f|farmacii|аптека; фармація|22
+n|inginerIe|f|-|інженерія|22
+n|minIstru|m|miniștri|міністр|22
+n|ministEr|n|ministere|міністерство|22
+n|comErț|n|-|торгівля|22
+n|cAmeră|f|camere|кімната|22
+n|hotEl|n|hoteluri|готель|22
+n|cămIn|n|cămine|гуртожиток|22
+n|polIție|f|-|поліція|22
+n|frontiEră|f|frontiere|кордон|22
+n|masterAnd|m|masteranzi|магістрант|23
+n|masterAndă|f|masterande|магістрантка|23
+n|domn|m|domni|пан|24
+n|domnișoAră|f|domnișoare|панна|24
+n|dOctor|m|doctori|лікар; доктор|24
+n|avocAt|m|avocați|адвокат|24
+n|inginEr|m|ingineri|інженер|25
+n|farmacIst|m|farmaciști|фармацевт|25
+n|întrebAre|f|întrebări|запитання|24
+n|răspUns|n|răspunsuri|відповідь|24
+n|gramAtică|f|gramatici|граматика|21
+n|vocabulAr|n|vocabulare|словник, лексика|20
+n|atEnție|f|-|увага|21
+a|străIn|străină|străini|străine|іноземний, чужий|19
+a|pregătitOr|pregătitoare|pregătitori|pregătitoare|підготовчий|19
+a|ușOr|ușoară|ușori|ușoare|легкий|20
+a|plăcUt|plăcută|plăcuți|plăcute|приємний|20
+v|a fi|неправильне|sunt,ești,este,suntem,sunteți,sunt|fie|fost|бути|22
+d|aIci|тут|20
+d|acOlo|там|20
+d|acUm|зараз|20
+d|atUnci|тоді|20
+d|nUmai|тільки, лише|19
+d|mÂine|завтра|20
+r|în|в, у|20
+r|din|з, із (зсередини, походження)|20
+r|la|на, в, до (місце, напрямок)|22
+r|de|від, з; прийменник означення|22
+r|pEntru|для; за|20
+c|iar|а (протиставлення двох підметів)|20
+c|dar|але, а|20
+c|și|і, й, та|19
+c|sau|або, чи|20
+c|ori|або, чи|20
+c|deci|отже|19
+q|cIne|хто?|23
+q|ce|що? який?|23
+q|câți|скільки? (чол. рід)|23
+q|cÂte|скільки? (жін. / сер. рід)|23
+q|Unde|де? куди?|22
+q|de Unde|звідки?|22
+q|când|коли?|22
+q|de când|відколи? з якого часу?|22
+p|eu|я|21
+p|tu|ти|21
+p|el|він|21
+p|ea|вона|21
+p|noi|ми|21
+p|voi|ви (множина)|21
+p|ei|вони (чол. рід)|21
+p|Ele|вони (жін. рід)|21
+p|dumneavoAstră|Ви (ввічливо)|25
+m|zEro|0, нуль|23
+m|Unu|1, один|23
+m|doi|2, два (чол.)|23
+m|dOuă|2, дві (жін. / сер.)|23
+m|trei|3, три|23
+m|pAtru|4, чотири|23
+m|cinci|5, п'ять|23
+m|șAse|6, шість|23
+m|șApte|7, сім|23
+m|opt|8, вісім|23
+m|nOuă|9, дев'ять|23
+m|zEce|10, десять|23
+m|Unsprezece|11, одинадцять|23
+m|dOisprezece|12, дванадцять (чол.)|23
+m|dOuăsprezece|12, дванадцять (жін. / сер.)|23
+m|trEisprezece|13, тринадцять|23
+m|pAisprezece|14, чотирнадцять|23
+m|cIncisprezece|15, п'ятнадцять|23
+m|șAisprezece|16, шістнадцять|23
+m|șAptesprezece|17, сімнадцять|23
+m|Optsprezece|18, вісімнадцять|23
+m|nOuăsprezece|19, дев'ятнадцять|23
+v|a răspUnde|III|răspUnd,răspunzi,răspunde,răspundem,răspundeți,răspund|răspundă|răspuns|відповідати|24
+v|a notA|I-ez|notat|позначати, записувати|24
+v|a învățA|I|învĂț,înveți,învață,învățăm,învățați,învață|învețe|învățat|вчити, навчатися|19
+n|sAlă|f|săli|зал, аудиторія|27
+n|partEr|n|partere|перший поверх|27
+n|clAsă|f|clase|клас, аудиторія|27
+n|grUpă|f|grupe|група|27
+n|catEdră|f|catedre|викладацький стіл; кафедра|27
+n|lUcru|n|lucruri|річ; справа|27
+n|scAun|n|scaune|стілець|27
+n|cuiEr|n|cuiere|вішалка|27
+n|dulAp|n|dulapuri|шафа|27
+n|cArte|f|cărți|книга|27
+n|perEte|m|pereți|стіна|27
+n|tablOu|n|tablouri|картина|27
+n|dicționAr|n|dicționare|словник|27
+n|pix|n|pixuri|кулькова ручка|27
+n|hÂrtie|f|hârtii|папір|27
+n|mAsă|f|mese|стіл; трапеза|27
+n|telefOn|n|telefoane|телефон|27
+n|lAptop|n|laptopuri|ноутбук|27
+n|obiEct|n|obiecte|предмет|27
+n|Ușă|f|uși|двері|27
+n|tAblă|f|table|дошка|27
+n|tEmă|f|teme|домашнє завдання; тема|27
+n|pAuză|f|pauze|перерва|27
+n|hol|n|holuri|хол, коридор|27
+n|țigAră|f|țigări|цигарка|27
+n|școAlă|f|școli|школа|28
+n|elEv|m|elevi|учень|28
+n|elEvă|f|eleve|учениця|46
+n|lEcție|f|lecții|урок|28
+n|seminAr|n|seminare|семінар|28
+n|laboratOr|n|laboratoare|лабораторія|28
+n|rIglă|f|rigle|лінійка|28
+n|lInie|f|linii|лінія; лінійка|28
+n|gUmă|f|gume|гумка; жуйка|28
+n|radiEră|f|radiere|гумка (стиральна)|28
+n|crEtă|f|crete|крейда|28
+n|burEte|m|bureți|губка|28
+n|calculatOr|n|calculatoare|комп'ютер|28
+n|computEr|n|computere|комп'ютер|28
+n|videoproiectOr|n|videoproiectoare|відеопроєктор|28
+n|internEt|n|-|інтернет|28
+n|ecrAn|n|ecrane|екран|28
+n|aparAt|n|aparate|апарат, прилад|28
+n|doctorAnd|m|doctoranzi|аспірант|28
+n|portrEt|n|portrete|портрет|28
+n|tramvAi|n|tramvaie|трамвай|28
+n|tren|n|trenuri|поїзд|28
+n|mEtru|m|metri|метр|28
+n|teAtru|n|teatre|театр|28
+n|fotografIe|f|fotografii|фотографія|28
+n|frAte|m|frați|брат|28
+n|stilOu|n|stilouri|чорнильна ручка|28
+n|femEie|f|femei|жінка|28
+n|genUnchi|m|genunchi|коліно|28
+n|ochi|m|ochi|око|28
+n|fotOliu|n|fotolii|крісло|28
+n|stUdiu|n|studii|навчання; дослідження|28
+n|șoseA|f|șosele|шосе|28
+n|cafeA|f|cafele|кава|28
+n|colEgiu|n|colegii|коледж|28
+n|pijamA|f|pijamale|піжама|28
+n|baclavA|f|baclavale|пахлава|28
+n|vânzătoAre|f|vânzătoare|продавчиня|28
+n|muncitoAre|f|muncitoare|робітниця|28
+n|copIl|m|copii|дитина|29
+n|foAie|f|foi|аркуш|29
+n|oAie|f|oi|вівця|29
+n|om|m|oameni|людина|29
+n|^eurOpa|f|-|Європа|29
+n|manuAl|n|manuale|підручник|29
+n|etAj|n|etaje|поверх|30
+n|mașInă|f|mașini|машина|30
+n|strAdă|f|străzi|вулиця|30
+n|culoAre|f|culori|колір|30
+n|persoAnă|f|persoane|особа, людина|29
+f|aparat de aer condiționat|кондиціонер|28
+f|Foarte bine!|Дуже добре!|27
+f|Foarte rău!|Дуже погано!|27
+f|De ce?|Чому?|27
+v|a aveA|II|am,ai,are,avem,aveți,au|aibă|avut|мати|28
+p|mulți|багато (чол. рід мн.)|29
+p|mUlte|багато (жін. / сер. мн.)|29
+p|puțIni|мало, небагато (чол. рід мн.)|29
+p|puțIne|мало, небагато (жін. / сер. мн.)|29
+p|câțivA|кілька (чол. рід)|29
+p|câtevA|кілька (жін. / сер.)|29
+p|fiecAre|кожен, кожна, кожне|29
+p|nImeni|ніхто|29
+p|nimIc|нічого, ніщо|29
+d|Încă|ще|27
+d|foArte|дуже|27
+d|rău|погано|27
+r|pe|на (поверхні)|27
+r|cu|з (разом із, за допомогою)|27
+r|dIntr-un / dIntr-o|з одного / з однієї (din + un/o)|29
+r|Într-un / Într-o|в одному / в одній (în + un/o)|29
+q|de ce|чому?|27
+v|a trEce|III|trec,treci,trece,trecem,treceți,trec|treacă|trecut|проходити, переходити|30
+n|vrEme|f|vremuri|погода; час|33
+n|temperatUră|f|temperaturi|температура|33
+n|iArnă|f|ierni|зима|33
+n|primăvAră|f|primăveri|весна|33
+n|toAmnă|f|toamne|осінь|33
+n|zăpAdă|f|zăpezi|сніг|33
+n|vânt|n|vânturi|вітер|33
+n|mUnte|m|munți|гора|33
+n|zOnă|f|zone|зона, місцевість|33
+n|deal|n|dealuri|пагорб|33
+n|câmpIe|f|câmpii|рівнина|33
+n|depresiUne|f|depresiuni|западина, улоговина|33
+n|ceAță|f|cețuri|туман|33
+n|șofEr|m|șoferi|водій|33
+n|frig|n|-|холод|33
+n|cer|n|ceruri|небо|33
+n|nor|m|nori|хмара|33
+n|condIție|f|condiții|умова|33
+n|ploAie|f|ploi|дощ|33
+n|plimbAre|f|plimbări|прогулянка|33
+n|parc|n|parcuri|парк|33
+n|umbrElă|f|umbrele|парасолька|33
+n|litorAl|n|-|узбережжя|33
+n|kilomEtru|m|kilometri|кілометр|33
+n|Oră|f|ore|година|33
+n|val|n|valuri|хвиля|33
+n|vizibilitAte|f|-|видимість|33
+n|mAre|f|mări|море|33
+n|port|n|porturi|порт|33
+n|clImă|f|-|клімат|33
+n|anotImp|n|anotimpuri|пора року|33
+n|prânz|n|prânzuri|обід, полудень|33
+n|vIscol|n|viscole|хуртовина|34
+n|furtUnă|f|furtuni|буря, гроза|34
+n|tUnet|n|tunete|грім|34
+n|fUlger|n|fulgere|блискавка|34
+n|polEi|n|-|ожеледиця|34
+n|curcubEu|n|curcubeie|веселка|34
+n|lUnă|f|luni|місяць (календарний; на небі)|34
+n|timp|n|timpuri|час; погода|34
+n|distrAcție|f|distracții|розвага|34
+n|bunIcă|f|bunici|бабуся|34
+n|nevOie|f|nevoi|потреба|34
+n|nord|n|-|північ|34
+n|sud|n|-|південь|34
+n|est|n|-|схід|34
+n|vest|n|-|захід|34
+n|răsărIt|n|răsărituri|схід (сонця)|34
+n|apUs|n|apusuri|захід (сонця)|34
+n|decEniu|n|decenii|десятиліття|34
+n|sEcol|n|secole|століття|34
+n|veac|n|veacuri|століття, вік|34
+n|milEniu|n|milenii|тисячоліття|34
+n|lUni|f|-|понеділок|35|lunea
+n|mArți|f|-|вівторок|35|marțea
+n|miErcuri|f|-|середа|35|miercurea
+n|joi|f|-|четвер|35|joia
+n|vIneri|f|-|п'ятниця|35|vinerea
+n|sÂmbătă|f|sâmbete|субота|35
+n|dumInică|f|duminici|неділя|35
+n|ianuArie|m|-|січень|35|-
+n|februArie|m|-|лютий|35|-
+n|mArtie|m|-|березень|35|-
+n|aprIlie|m|-|квітень|35|-
+n|mai|m|-|травень|35|-
+n|iUnie|m|-|червень|35|-
+n|iUlie|m|-|липень|35|-
+n|aUgust|m|-|серпень|35|-
+n|septEmbrie|m|-|вересень|35|-
+n|octOmbrie|m|-|жовтень|35|-
+n|noiEmbrie|m|-|листопад|35|-
+n|decEmbrie|m|-|грудень|35|-
+n|nUmăr|n|numere|число, номер|36
+n|băiAt|m|băieți|хлопець|37
+n|plAjă|f|plaje|пляж|40
+n|ger|n|geruri|мороз|40
+n|exprEsie|f|expresii|вираз|40
+a|gerOs|geroasă|geroși|geroase|морозний|33
+a|rEce|rece|reci|reci|холодний|33
+a|cald|caldă|calzi|calde|теплий, гарячий|33
+a|înnorAt|înnorată|înnorați|înnorate|хмарний|33
+a|înAlt|înaltă|înalți|înalte|високий|33
+a|senIn|senină|senini|senine|ясний, безхмарний|33
+a|închIs|închisă|închiși|închise|закритий; темний; похмурий|33
+a|putErnic|puternică|puternici|puternice|сильний|33
+a|redUs|redusă|reduși|reduse|знижений, зменшений|33
+a|ridicAt|ridicată|ridicați|ridicate|високий, піднятий|33
+a|variAbil|variabilă|variabili|variabile|мінливий|33
+a|obosIt|obosită|obosiți|obosite|втомлений|34
+a|bătrÂn|bătrână|bătrâni|bătrâne|старий (про людину)|34
+a|mic|mică|mici|mici|малий|34
+a|viitOr|viitoare|viitori|viitoare|майбутній, наступний|34
+a|trecUt|trecută|trecuți|trecute|минулий|34
+a|frumOs|frumoasă|frumoși|frumoase|красивий, гарний|34
+a|urÂt|urâtă|urâți|urâte|потворний, негарний|34
+a|plin|plină|plini|pline|повний|34
+a|nou|nouă|noi|noi|новий|34
+d|Astăzi|сьогодні|33
+d|azi|сьогодні|34
+d|iEri|вчора|34
+d|alAltăieri|позавчора|34
+d|poimÂine|післязавтра|34
+d|afAră|надворі, назовні|33
+d|după-amiAză|після обіду|33
+d|din nou|знову|33
+d|mai Ales|особливо, переважно|33
+d|acAsă|вдома, додому|39
+r|spre|до, у напрямку|33
+r|pÂnă la|до (межа)|36
+r|de la|від, з (місце, дата)|36
+q|pÂnă când|доки? до якого часу?|36
+q|cum|як? який?|33
+q|cAre|який? котрий?|38
+v|a plouA|I|-,-,plOuă,-,-,-|plouă|plouat|дощити (іти — про дощ)|33
+v|a nInge|III|-,-,nInge,-,-,-|ningă|nins|сніжити (іти — про сніг)|33
+v|a tunA|I|-,-,tUnă,-,-,-|tune|tunat|гриміти|34
+v|a fulgerA|I|-,-,fUlgeră,-,-,-|fulgere|fulgerat|блискати|34
+v|a viscolI|IV|-,-,viscolEște,-,-,-|viscoleAscă|viscolit|мести (про хуртовину)|34
+v|a bAte|III|bat,bați,bate,batem,bateți,bat|bată|bătut|бити; дути (про вітер)|33
+v|a ajUnge|III|ajUng,ajungi,ajunge,ajungem,ajungeți,ajung|ajungă|ajuns|прибувати, досягати|33
+v|a venI|IV|vin,vii,vine,venim,veniți,vin|vină|venit|приходити, приїжджати|33
+v|a rămÂne|III|rămÂn,rămâi,rămâne,rămânem,rămâneți,rămân|rămână|rămas|залишатися|33
+v|a așteptA|I|aștEpt,aștepți,așteaptă,așteptăm,așteptați,așteaptă|aștepte|așteptat|чекати|33
+v|a ieșI|IV|ies,ieși,iese,ieșim,ieșiți,ies|iasă|ieșit|виходити|34
+v|a alEge|III|alEg,alegi,alege,alegem,alegeți,aleg|aleagă|ales|вибирати|40
+v|a așezA|I|așEz,așezi,așază,așezăm,așezați,așază|așeze|așezat|ставити, класти, саджати|39
+f|a avea nevoie de|потребувати (чогось)|34
+f|a avea timp|мати час|34
+f|a avea chef de|мати бажання, настрій до|34
+f|a avea răbdare|мати терпіння|34
+f|Cum e vremea?|Яка погода?|34
+f|Bate vântul.|Дме вітер.|34
+f|E soare.|Сонячно.|34
+f|E frig.|Холодно.|34
+f|E cald.|Тепло.|34
+f|E ceață.|Туман.|34
+f|E înnorat.|Хмарно.|34
+f|Ce dată este azi?|Яке сьогодні число?|36
+f|În ce dată suntem?|Яке сьогодні число?|36
+f|în general|загалом, зазвичай|40
+f|an bisect|високосний рік|38
+m|douăzEci|20, двадцять|36
+m|douăzEci și Unu|21, двадцять один|36
+m|treizEci|30, тридцять|36
+m|patruzEci|40, сорок|36
+m|cincizEci|50, п'ятдесят|36
+m|șaizEci|60, шістдесят|36
+m|șaptezEci|70, сімдесят|36
+m|optzEci|80, вісімдесят|36
+m|nouăzEci|90, дев'яносто|36
+m|o sUtă|100, сто|36
+m|dOuă sUte|200, двісті|36
+m|o mIe|1000, тисяча|36
+m|dOuă mIi|2000, дві тисячі|36
+m|un miliOn|1 000 000, мільйон|36
+m|un miliArd|1 000 000 000, мільярд|36
+n|cInema|n|cinemauri|кіно, кінотеатр|41
+n|stAție|f|stații|зупинка, станція|41
+n|autobUz|n|autobuze|автобус|41
+n|cinematogrAf|n|cinematografe|кінотеатр|41
+n|cEntru|n|centre|центр|41
+n|loc|n|locuri|місце|41
+n|minUt|n|minute|хвилина|41
+n|clădIre|f|clădiri|будівля|41
+n|magazIn|n|magazine|магазин|41
+n|restaurAnt|n|restaurante|ресторан|41
+n|bar|n|baruri|бар|41
+n|biliArd|n|-|більярд|41
+n|film|n|filme|фільм|41
+n|comedIe|f|comedii|комедія|41
+n|bilEt|n|bilete|квиток|41
+n|falEză|f|faleze|набережна (над морем)|41
+n|cazinOu|n|cazinouri|казино|41
+n|acvAriu|n|acvarii|акваріум|41
+n|vapOr|n|vapoare|корабель|41
+n|troleibUz|n|troleibuze|тролейбус|42
+n|maxi-tAxi|n|maxi-taxiuri|маршрутка|42
+n|metrOu|n|metrouri|метро|42
+n|tAxi|n|taxiuri|таксі|42
+n|cartiEr|n|cartiere|район міста|42
+n|mall|n|malluri|торговий центр|42
+n|gAră|f|gări|вокзал|42
+n|spitAl|n|spitale|лікарня|42
+n|exEmplu|n|exemple|приклад|43
+n|tImbru|n|timbre|марка (поштова)|43
+n|priEten|m|prieteni|друг|44
+n|prietEnă|f|prietene|подруга|47
+n|cAsă|f|case|дім, будинок|46
+n|bibliotEcă|f|biblioteci|бібліотека|46
+n|perdeA|f|perdele|штора, фіранка|46
+n|pașapOrt|n|pașapoarte|паспорт|46
+n|ceai|n|ceaiuri|чай|45
+n|gimnAstică|f|-|гімнастика, зарядка|45
+n|pictUră|f|picturi|картина, живопис|47
+n|benzinărIe|f|benzinării|заправка|48
+n|biciclEtă|f|biciclete|велосипед|48
+n|bulevArd|n|bulevarde|бульвар|48
+n|tribunAl|n|tribunale|суд|49
+n|club|n|cluburi|клуб|49
+n|apartamEnt|n|apartamente|квартира|49
+n|covOr|n|covoare|килим|49
+n|greșeAlă|f|greșeli|помилка|49
+n|propozIție|f|propoziții|речення|47
+a|lIber|liberă|liberi|libere|вільний|41
+a|aglomerAt|aglomerată|aglomerați|aglomerate|переповнений, людний|41
+a|modErn|modernă|moderni|moderne|сучасний|41
+a|elegAnt|elegantă|eleganți|elegante|елегантний|41
+a|confortAbil|confortabilă|confortabili|confortabile|зручний|41
+a|incomOd|incomodă|incomozi|incomode|незручний|42
+a|scurt|scurtă|scurți|scurte|короткий|41
+a|iEftin|ieftină|ieftini|ieftine|дешевий|41
+a|scump|scumpă|scumpi|scumpe|дорогий|46
+a|liniștIt|liniștită|liniștiți|liniștite|спокійний, тихий|41
+a|îngUst|îngustă|înguști|înguste|вузький|41
+a|strâmt|strâmtă|strâmți|strâmte|вузький, тісний|42
+a|larg|largă|largi|largi|широкий|42
+a|curAt|curată|curați|curate|чистий|41
+a|murdAr|murdară|murdari|murdare|брудний|42
+a|naționAl|națională|naționali|naționale|національний|41
+a|interesAnt|interesantă|interesanți|interesante|цікавий|41
+a|alb|albă|albi|albe|білий|42
+a|albAstru|albastră|albaștri|albastre|синій, блакитний|44
+a|gAlben|galbenă|galbeni|galbene|жовтий|44
+a|nEgru|neagră|negri|negre|чорний|47
+a|turcEsc|turcească|turcești|turcești|турецький|42
+a|românEsc|românească|românești|românești|румунський|30
+a|luminOs|luminoasă|luminoși|luminoase|світлий|48
+a|atEnt|atentă|atenți|atente|уважний|50
+a|sImplu|simplă|simpli|simple|простий|50
+v|a mErge|III|merg,mergi,merge,mergem,mergeți,merg|meargă|mers|йти, їхати|45
+v|a fAce|III|fac,faci,face,facem,faceți,fac|facă|făcut|робити|45
+v|a costA|I|-,-,cOstă,-,-,cOstă|coste|costat|коштувати|48
+v|a descrIe|III|descrIu,descrii,descrie,descriem,descrieți,descriu|descrie|descris|описувати|50
+v|a spUne|III|spun,spui,spune,spunem,spuneți,spun|spună|spus|казати|49
+p|toți|всі (чол. рід)|44
+p|toAte|всі, усе (жін. / сер.)|44
+p|nIște|якісь, кілька (неозначений артикль мн.)|42
+d|aproApe|близько; майже|41
+d|depArte|далеко|41
+d|apOi|потім, далі|41
+d|sus|вгорі, нагору|42
+d|jos|внизу, вниз|42
+d|doar|лише, тільки|41
+d|merEu|завжди, постійно|46
+d|târzIu|пізно|45
+d|rEpede|швидко|45
+d|așA și așA|так собі|45
+r|dUpă|після; за|41
+r|sub|під|42
+r|cĂtre|до, у напрямку|42
+r|aproApe de|близько від|42
+r|depArte de|далеко від|42
+c|pEntru că|тому що, бо|50
+f|în dreapta|праворуч|41
+f|în stânga|ліворуч|41
+f|în față|попереду, навпроти|42
+f|în spate|позаду|42
+f|Ai dreptate.|Ти маєш рацію.|41
+f|Ce faci?|Як справи? Що робиш?|45
+f|Câți ani are?|Скільки йому / їй років?|50
+f|a face o plimbare|робити прогулянку|41

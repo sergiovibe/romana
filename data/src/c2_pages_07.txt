@@ -1,0 +1,33 @@
+P 93 77 XII t
+T Conjugarea a IV-a cu sufixul -esc: a vorbi
+L a omorî, a pipăi, a vorbi, a cheltui, a construi, a înlocui, a locui, a trăi
+P 94 78 XII t
+T Conjugarea a IV-a cu sufixul -ăsc: a hotărî; tabel recapitulativ
+L supermarket, rezervare, a alcătui, a aminti, a călători, a dărui, a dori, a folosi, a găsi, a glumi, a greși, a iubi, a însoți, a întâlni, a lipsi, a mulțumi, a munci, a obosi, a opri, a plăti, a porni, a povesti, a pregăti, a primi, a privi, a reuși, a servi, a sfătui, a sosi, a tuși, a zâmbi, a urî
+P 95 79 XII t
+T Prezentul: tabele recapitulative; Verbul neregulat a ști
+L a ști, a rescrie, test
+P 96 80 XII t
+T Adverbele de timp: când? cât de des?; Adverbele de mod din adjective
+L serviciu, curând, după-masă, după-amiază, poimâine, miezul nopții, adesea, deseori, des, anual, câteodată, uneori, mereu, lunar, chirie, niciodată, rareori, rar, seara, zilnic, cât de des?
+P 97 81 XII t
+T Adjectiv sau adverb: bun/bine; Alte adverbe de mod; Conjuncțiile conclusive așadar, deci
+L desen, a găti, soț, așa, astfel, împreună, întruna, neîncetat, încet, franțuzește, grecește, românește, așadar, deci, culcare, a ploua, zgomot, următor, husă, insomnie, adevăr, sărbătoare, capac
+P 98 82 XII ex
+L a interveni, discuție, înotător, în jur, frig, zăpadă, lup, Crăciun, bomboană
+P 99 83 XII ex
+L febră, întâmplare, amuzant, întârziere, a considera, îmbrăcăminte, prudent, atent, vizită, clar, accent, a circula, ceață, uscat, a arde, a strănuta, răcit, a trezi, dacă
+P 100 84 XII ex
+L rezistent, ultim
+P 101 85 XIII t
+T Perfectul compus: structură și formă negativă; Participiul trecut: conjugarea I
+L decât, pod, râu, spre, înspre, dinspre, cândva, știre, radio, simfonie, melodie
+P 102 86 XIII t
+T Participiul trecut: conjugările a II-a și a III-a (-ut, -s)
+L a decola, din cauza, pernă, conferință, a crește, a naște
+P 103 87 XIII t
+T Participiul trecut: -t, -pt, conjugarea a IV-a, verbe neregulate; Adverbele mai, prea, și, tot în perfectul compus
+L a frige, a coace, afiș, din greșeală, concediu, mai, prea
+P 104 88 XIII t
+T Adverbe de timp cu perfectul compus; Participiul cu valoare adjectivală; ne- + participiu
+L astă-noapte, astă-primăvară, astă-vară, astă-toamnă, astă-iarnă, deloc, înainte cu, comedie, poartă, nefăcut, nespălat

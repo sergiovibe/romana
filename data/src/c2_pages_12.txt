@@ -1,0 +1,30 @@
+P 156 137 XVII t
+T Pronumele și adjectivul interogativ care (N, Ac): pe care + îl, o, îi, le
+L parter, mecanic auto, a se usca, vază, frigider, a oferi, a proba, egiptean, sirian, pixuri
+P 157 138 XVII t
+T Acuzativ cu prepoziție + care; Pronumele și adjectivul relativ care
+L vitrină, rudă, volum, seminar, medicină
+P 158 139 XVII t
+T Pronumele relativ care (urmare); Pronumele și adjectivul interogativ ce
+L tocmai, a împlini, de curând, a lăuda, revistă, literar
+P 159 140 XVII t
+T Pronumele și adjectivul relativ ce; Echivalența ce = care
+L
+P 160 141 XVII t
+T Construcțiile determinative: de + prepoziție (de pe masă, din sală, dintre…), de + adverb
+L minge, sub, dintre, clădire, poștă, friguros, bătrân, a apărea
+P 161 142 XVII ex
+L gros, miezul nopții, florărie, buchet, des, de obicei
+P 162 143 XVII ex
+L a se căsători, astă-vară, toc, păpușă, fustă, stop, grădină botanică
+P 163 144 XVII ex
+L a se grăbi, a se simți, ceainărie, chiar dacă, a circula, desene animate, proverb, nevoie, ciorbă, a sufla, a se frige, învățat
+P 164 145 XVII ex
+L antrenament, brichetă, cutie, aglomerat, lână, călduros, an pregătitor
+P 165 146 XVII ex
+L a împrumuta, chioșc, pescuit, ghișeu, funcționară, pachet, a interpreta, a semăna, decan, a se strica, a deranja, gălăgie, mătase, nuntă, a aranja, raft, deasupra, în spate, a călca
+P 166 147 XVII ex
+L furculiță, perete, hol, pod, mobilă
+P 167 148 XVIII t
+T Substantivul în genitiv: cu articol nehotărât (unui, unei, unor) și hotărât (-lui, -i)
+L propunere, scriitoare, a zbura, garaj, parcare, posesor, în jurul, bicicletă

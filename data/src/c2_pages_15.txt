@@ -1,0 +1,34 @@
+P 194 173 XX ex
+L traducere, a rezerva, mănușă, antibiotic, împrumutat, ghid de conversație, pereche
+P 199 174 XXI t
+T Pronumele reflexiv în dativ: forme neaccentuate (îmi, îți, își, ne, vă, își) la prezent
+L își, a spăla, a repara, cărui, căruia
+P 200 175 XXI t
+T Pronumele reflexiv în dativ: perfect compus, viitor, conjunctiv, imperativ
+L
+P 201 176 XXI t
+T Verbe cu reflexiv în dativ: a-și aminti, a-și aduce aminte, a-și cumpăra, a-și dori…
+L a-și aminti, a-și aduce aminte, sănătate, locuință
+P 202 177 XXI t
+T Verbe numai cu reflexiv în dativ: a-și da seama, a-și imagina, a-și închipui, a-și lua rămas-bun; Dativul posesiv (subiect ≠ posesor)
+L a-și da seama, a-și imagina, a-și închipui, a-și lua rămas-bun, oaspete, urmare, accident, reîntâlnire
+P 203 178 XXI t
+T Dativul posesiv: persoană; subiect = posesor
+L
+P 204 179 XXI t
+T Dativul posesiv cu verb reflexiv: mi se întoarce, mi s-a stricat (mi, ți, i, ni, vi, li)
+L
+P 205 180 XXI t
+T Pronumele și adjectivul care în dativ: cărui(a), cărei(a), căror(a)
+L căreia, cărora
+P 206 181 XXI ex
+L situație, grav, omletă, a fuma, ceas, a-și propune
+P 211 182 XXII t
+T Verbul: indicativ imperfect — folosire și formare (verbe în -a, -î)
+L adevăr, condiție, politicos, a voi
+P 212 183 XXII t
+T Imperfectul: verbe în -ea, -e, -i; excepții (a scrie, -ui, -ăi); verbe neregulate
+L a descrie, a rescrie, a alcătui, a cheltui, a construi, a sui, a trăi, a coace
+P 213 184 XXII t
+T Imperfectul: forma negativă; conjugarea verbelor cu pronume (a-l durea, a-i fi foame)
+L

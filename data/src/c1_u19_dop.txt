@@ -1,0 +1,417 @@
+@c1
+# слова першої книги, додані після звірки тексту зі словником
+n|lAdă|f|lăzi|ящик, скриня|94
+n|covrigEl|m|covrigei|бубличок|79
+n|inimioAră|f|inimioare|сердечко|16
+n|cârnăciOr|m|cârnăciori|ковбаска|82
+n|mămăligUță|f|mămăliguțe|мамалижка (зменш.)|106
+n|chiftelUță|f|chifteluțe|тефтелька|113
+n|ficățEl|m|ficăței|печінка (пташина)|108
+n|văcUță|f|văcuțe|телятина (на кухні); корівка|113
+n|săniUță|f|săniuțe|санчата|152
+n|ciocănEl|n|ciocănele|молоточок|129
+n|animălUț|n|animăluțe|звірятко|193
+n|panificAție|f|-|хлібобулочне виробництво|79
+a|vanilAt|vanilată|vanilați|vanilate|ванільний|79
+n|păstAie|f|păstăi|стручок|81
+a|alimentAr|alimentară|alimentari|alimentare|харчовий, продуктовий|82
+n|stIcksuri|n|sticksuri|солоні палички|82|-
+n|parIzer|n|-|варена ковбаса|82
+n|mititEi|m|mititei|мітітеї (смажені ковбаски)|82|-
+n|franzElă|f|franzele|батон, булка|83
+a|balsAmic|balsamică|balsamici|balsamice|бальзамічний|83
+n|telemeA|f|telemele|бринза (сир телемя)|83
+a|demisEc|demisec|demiseci|demiseci|напівсухий|83
+a|demidUlce|demidulce|demidulci|demidulci|напівсолодкий|83
+n|cUră|f|cure|курс (лікування), дієта|86
+f|cură de slăbire|дієта для схуднення|86
+n|ospătărIță|f|ospătărițe|офіціантка|106
+n|barmanIță|f|barmanițe|барменка|106
+n|catalOg|n|cataloage|каталог; журнал класу|106
+n|politEțe|f|-|ввічливість|107
+n|servIre|f|serviri|обслуговування, подача|107
+a|întIns|întinsă|întinși|întinse|простягнутий, розстелений|107
+n|grill|n|grilluri|гриль|107
+a|orientAl|orientală|orientali|orientale|східний|108
+n|crap|m|crapi|короп|108
+a|natUr|natur|natur|natur|натуральний, без добавок (незмінне)|108
+a|dobrogeAn|dobrogeană|dobrogeni|dobrogene|добруджанський|108
+a|divErs|diversă|diverși|diverse|різний, різноманітний|109
+n|piurE|n|piureuri|пюре|112
+a|nepotrivIt|nepotrivită|nepotriviți|nepotrivite|невідповідний|113
+n|gin|n|ginuri|джин|113
+n|fresh|n|fresh-uri|свіжовичавлений сік|113
+n|whIsky|n|-|віскі|113|-
+n|cappuccIno|n|-|капучино|113
+n|palIncă|f|-|палінка (фруктова горілка)|113
+n|sifOn|n|sifoane|содова вода, сифон|113
+n|vișinAtă|f|vișinate|вишнівка|113
+n|gălUșcă|f|găluști|галушка|113
+n|perișoAră|f|perișoare|фрикаделька (у супі)|113
+a|sârbEsc|sârbească|sârbești|sârbești|сербський|113
+a|marinAt|marinată|marinați|marinate|маринований|113
+n|tomAtă|f|tomate|томат, помідор|113
+n|preparAre|f|preparări|приготування|113
+a|încIns|încinsă|încinși|încinse|розпечений|114
+n|orIgine|f|origini|походження|114
+a|lovIt|lovită|loviți|lovite|ударений, побитий|114
+a|veterinAr|veterinară|veterinari|veterinare|ветеринарний|114
+a|telefOnic|telefonică|telefonici|telefonice|телефонний|119
+n|punct|n|puncte|крапка; пункт; бал|7
+v|a abandonA|I-ez|abandonat|кидати, залишати|172
+n|variAntă|f|variante|варіант|123
+n|acUză|f|acuze|скарга (хворого)|132
+n|așteptAre|f|așteptări|очікування|127
+n|radiologIe|f|-|рентгенологія|128
+n|amabilitAte|f|amabilități|люб'язність|128
+n|analIză|f|analize|аналіз|128
+n|supozitOr|n|supozitoare|свічка (ліки)|128
+n|alifIe|f|alifii|мазь|128
+n|antialErgic|n|antialergice|протиалергійний засіб|128
+v|a inspirA|I|inspIr,inspiri,inspiră,inspirăm,inspirați,inspiră|inspire|inspirat|вдихати|128
+v|a expirA|I|expIr,expiri,expiră,expirăm,expirați,expiră|expire|expirat|видихати|128
+n|antitErmic|n|antitermice|жарознижувальне|128
+n|antihistamInic|n|antihistaminice|антигістамінний засіб|128
+n|antiinflamatOr|n|antiinflamatoare|протизапальний засіб|128
+n|antinevrAlgic|n|antinevralgice|знеболювальне (від головного болю)|128
+n|intervEnție|f|intervenții|втручання, операція|128
+a|chirurgicAl|chirurgicală|chirurgicali|chirurgicale|хірургічний|128
+a|omenEsc|omenească|omenești|omenești|людський|129
+n|orgAn|n|organe|орган|129
+n|instrumEnt|n|instrumente|інструмент|44
+n|frEză|f|freze|бормашина, фреза|129
+n|polizOr|n|polizoare|шліфувальний прилад|129
+n|reflEx|n|reflexe|рефлекс|9
+n|atElă|f|atele|шина (медична)|129
+n|tArgă|f|tărgi|ноші|129
+n|tub|n|tuburi|трубка, тюбик|129
+n|oxigEn|n|-|кисень|129
+n|neurochirUrg|m|neurochirurgi|нейрохірург|129
+n|spatUlă|f|spatule|шпатель|129
+n|materiAl|n|materiale|матеріал|129
+n|fAșă|f|feși|бинт|129
+n|leucoplAst|n|leucoplaste|лейкопластир|129
+n|finAl|n|finaluri|кінець, фінал|59
+a|psIhic|psihică|psihici|psihice|психічний|133
+n|diferEnță|f|diferențe|різниця|133
+n|cAncer|n|cancere|рак (хвороба)|136
+n|apendicItă|f|apendicite|апендицит|136
+a|îngrozitOr|îngrozitoare|îngrozitori|îngrozitoare|жахливий; жахливо|138
+n|autoservIre|f|autoserviri|самообслуговування|139
+n|rând|n|rânduri|ряд; черга; рядок|140
+r|referitOr la|стосовно, щодо|140
+n|margarEtă|f|margarete|маргаритка, ромашка|140
+n|croaziEră|f|croaziere|круїз|140
+n|agremEnt|n|-|дозвілля, розваги|140
+n|aeronAvă|f|aeronave|повітряне судно|141
+n|accelerAt|n|accelerate|прискорений поїзд|141
+n|mArfă|f|mărfuri|товар, вантаж|141
+n|mărfAr|n|mărfare|товарний поїзд|141
+n|bArjă|f|barje|баржа|141
+f|cale ferată|залізниця|141
+n|recipIsă|f|recipise|квитанція|141
+n|depOzit|n|depozite|депозит; склад|141
+n|ilustrAtă|f|ilustrate|листівка|141
+n|mandAt|n|mandate|грошовий переказ; мандат|141
+v|a asfințI|IV|-,-,asfințEște,-,-,-|asfințeAscă|asfințit|заходити (про сонце)|141
+a|comunitAr|comunitară|comunitari|comunitare|який стосується спільноти (ЄС)|141
+a|econOmic|economică|economici|economice|економічний|141
+n|ședEre|f|șederi|перебування|141
+a|vamAl|vamală|vamali|vamale|митний|141
+n|talOn|n|taloane|талон, свідоцтво про реєстрацію авто|141
+f|sens giratoriu|кільцевий рух|141
+n|zEbră|f|zebre|зебра|141
+n|imigrAre|f|imigrări|імміграція|141
+n|dirijAbil|n|dirijabile|дирижабль|141
+n|deltaplAn|n|deltaplane|дельтаплан|141
+f|OZN (obiect zburător neidentificat)|НЛО|141
+n|modEl|n|modele|модель, зразок|24
+a|auxiliAr|auxiliară|auxiliari|auxiliare|допоміжний|142
+n|tip|n|tipuri|тип, вид|143
+n|utilizAre|f|utilizări|використання|143
+n|dorInță|f|dorințe|бажання|143
+n|vorbitOr|m|vorbitori|мовець|143
+n|limbAj|n|limbaje|мовлення, мова (стиль)|143
+a|științIfic|științifică|științifici|științifice|науковий|143
+a|acadEmic|academică|academici|academice|академічний|143
+n|vorbIre|f|vorbiri|мовлення|143
+a|colocviAl|colocvială|colocviali|colocviale|розмовний|143
+a|învechIt|învechită|învechiți|învechite|застарілий|143
+v|a percEpe|III|percEp,percepi,percepe,percepem,percepeți,percep|perceapă|perceput|стягувати (плату); сприймати|145
+n|constrUcție|f|construcții|конструкція; будівництво|9
+n|personAj|n|personaje|персонаж|148
+v|a se îmbolnăvI|IV-esc|îmbolnăvit|захворіти|149
+n|animAție|f|animații|анімація; пожвавлення|151
+n|săniUș|n|săniușuri|катання на санчатах|151
+n|bOwling|n|-|боулінг|151
+a|binecunoscUt|binecunoscută|binecunoscuți|binecunoscute|добре відомий|151
+a|tentAnt|tentantă|tentanți|tentante|спокусливий|151
+n|telegondOlă|f|telegondole|канатна дорога з кабінками|152
+v|a posedA|I|posEd,posezi,posedă,posedăm,posedați,posedă|posede|posedat|володіти (чимось)|152
+n|pOlo|n|-|поло|152
+n|rEmi|n|-|ремі (настільна гра)|152
+n|patinatOr|m|patinatori|ковзаняр|152
+n|hocheIst|m|hocheiști|хокеїст|152
+n|baschetbalIst|m|baschetbaliști|баскетболіст|152
+n|gimnAst|m|gimnaști|гімнаст|45
+n|handbalIst|m|handbaliști|гандболіст|152
+n|tenismEn|m|tenismeni|тенісист|152
+n|boxEur|m|boxeuri|боксер|152
+v|a diferI|IV|difEr,diferi,diferă,diferim,diferiți,diferă|difere|diferit|відрізнятися|8
+a|idEntic|identică|identici|identice|однаковий|153
+n|minUne|f|minuni|диво|154
+n|împrejurImi|f|împrejurimi|околиці|155|-
+a|inactIv|inactivă|inactivi|inactive|неактивний|156
+n|popIce|n|popice|кеглі|157|-
+n|filEu|n|fileuri|сітка (спортивна); філе|157
+n|haltEră|f|haltere|штанга|157
+n|crOsă|f|crose|ключка|157
+n|pAnglică|f|panglici|стрічка|157
+n|trambulInă|f|trambuline|трамплін|157
+n|modificAre|f|modificări|зміна|159
+n|alEgere|f|alegeri|вибір|159
+v|a presupUne|III|presupUn,presupui,presupune,presupunem,presupuneți,presupun|presupună|presupus|припускати; передбачати|159
+v|a se bălăcI|IV-esc|bălăcit|хлюпатися|159
+d|Altfel|інакше|161
+a|șic|șic|șic|șic|стильний, шикарний (незмінне)|161
+n|căutAre|f|căutări|пошук|161
+c|precUm|як, а також|161
+n|celebrAre|f|celebrări|святкування|162
+n|parcUrs|n|parcursuri|шлях, перебіг|162
+n|măritIș|n|măritișuri|заміжжя|162
+n|însurătoAre|f|însurători|одруження (чоловіка)|162
+v|a separA|I|sepAr,separi,separă,separăm,separați,separă|separe|separat|розділяти|162
+n|despărțIre|f|despărțiri|розлука, розставання|162
+v|a oficiA|I-ez|oficiat|проводити (церемонію)|162
+v|a serbA|I-ez|serbat|святкувати|162
+n|oficiEre|f|oficieri|проведення церемонії|162
+n|asemănAre|f|asemănări|схожість|162
+n|celibatAr|m|celibatari|холостяк|162
+n|posEsie|f|posesii|володіння, належність|9
+v|a realizA|I-ez|realizat|здійснювати, виконувати; усвідомлювати|9
+n|superioritAte|f|-|перевага (вищість)|164
+n|egalitAte|f|-|рівність|164
+n|inferioritAte|f|-|нижчість|164
+a|relatIv|relativă|relativi|relative|відносний|164
+a|absolUt|absolută|absoluți|absolute|абсолютний|164
+n|comparAție|f|comparații|порівняння|9
+n|indivId|m|indivizi|особа, індивід|166
+a|dOrnic|dornică|dornici|dornice|охочий, спраглий (до чогось)|166
+n|afirmAre|f|afirmări|самоствердження, визнання|166
+n|fIrmă|f|firme|фірма|168
+a|îngăduitOr|îngăduitoare|îngăduitori|îngăduitoare|поблажливий|169
+a|cristalIn|cristalină|cristalini|cristaline|кришталево чистий|170
+n|sinceritAte|f|-|щирість|170
+n|arhitectUră|f|arhitecturi|архітектура|170
+n|mulțIme|f|mulțimi|безліч; натовп|171
+a|ortopEdic|ortopedică|ortopedici|ortopedice|ортопедичний|171
+n|excEpție|f|excepții|виняток|172
+a|excepționAl|excepțională|excepționali|excepționale|винятковий|172
+a|entuziasmAt|entuziasmată|entuziasmați|entuziasmate|захоплений|172
+n|basmA|f|basmale|хустка (на голову)|172
+n|manșEtă|f|manșete|манжета|172
+n|vestimentAție|f|vestimentații|одяг, стиль одягу|172
+n|șal|n|șaluri|шаль|172
+a|plat|plată|plați|plate|плаский; негазований (про воду)|172
+a|bufAnt|bufantă|bufanți|bufante|пишний, об'ємний (про одяг)|172
+a|solId|solidă|solizi|solide|твердий; міцний|172
+a|lichId|lichidă|lichizi|lichide|рідкий|172
+n|dermatogrAf|n|dermatografe|олівець для очей|172
+n|papiOtă|f|papiote|котушка ниток|172
+a|demachiAnt|demachiantă|demachianți|demachiante|для зняття макіяжу|172
+n|spray|n|sprayuri|спрей|177
+n|machiAj|n|machiaje|макіяж|177
+n|achizIție|f|achiziții|придбання|177
+a|igiEnic|igienică|igienici|igienice|гігієнічний|177
+n|expedIție|f|expediții|експедиція|179
+n|casetofOn|n|casetofoane|магнітофон|182
+n|crItică|f|critici|критика|182
+n|casEtă|f|casete|касета; рамка з текстом|185
+n|accEs|n|accesuri|доступ|184
+n|înscriEre|f|înscrieri|запис, реєстрація|184
+n|contAct|n|contacte|контакт|184
+n|tErmen|m|termeni|термін (слово)|116
+a|recEnt|recentă|recenți|recente|недавній|184
+v|a se abonA|I-ez|abonat|передплачувати|184
+n|adIdas|m|adidași|кросівок|184
+n|crampOn|n|crampoane|шип (на взутті)|184
+v|a reacționA|I-ez|reacționat|реагувати|185
+n|valoAre|f|valori|цінність, вартість|8
+v|a înregistrA|I-ez|înregistrat|записувати; реєструвати|186
+n|horoscOp|n|horoscoape|гороскоп|189
+n|ușurInță|f|-|легкість|189
+a|favorAbil|favorabilă|favorabili|favorabile|сприятливий|190
+n|semn|n|semne|знак|190
+n|natIv|m|nativi|людина, народжена під знаком; корінний житель|190
+v|a influențA|I-ez|influențat|впливати|190
+a|eventuAl|eventuală|eventuali|eventuale|можливий|190
+a|convIns|convinsă|convinși|convinse|переконаний|171
+v|a impUne|III|impUn,impui,impune,impunem,impuneți,impun|impună|impus|нав'язувати; вимагати|190
+v|a remarcA|I|remArc,remarci,remarcă,remarcăm,remarcați,remarcă|remarce|remarcat|помічати|190
+v|a se deplasA|I-ez|deplasat|пересуватися|190
+v|a garantA|I-ez|garantat|гарантувати|190
+a|singurAtic|singuratică|singuratici|singuratice|самотній|190
+v|a se retrAge|III|retrAg,retragi,retrage,retragem,retrageți,retrag|retragă|retras|відходити, усамітнюватися|190
+a|retrAs|retrasă|retrași|retrase|відлюдний, замкнутий|191
+v|a meditA|I-ez|meditat|роздумувати|190
+v|a cuprInde|III|cuprInd,cuprinzi,cuprinde,cuprindem,cuprindeți,cuprind|cuprindă|cuprins|охоплювати|7
+n|înțelEgere|f|înțelegeri|розуміння; домовленість|190
+n|piErdere|f|pierderi|втрата|190
+n|capItol|n|capitole|розділ|190
+v|a aparțIne|III|aparțIn,aparții,aparține,aparținem,aparțineți,aparțin|aparțină|aparținut|належати|191
+a|melancOlic|melancolică|melancolici|melancolice|меланхолійний|191
+n|melancolIe|f|melancolii|меланхолія|190
+a|priElnic|prielnică|prielnici|prielnice|сприятливий|191
+a|sentimentAl|sentimentală|sentimentali|sentimentale|сентиментальний|191
+v|a filmA|I-ez|filmat|знімати (відео)|41
+n|cântăreAță|f|cântărețe|співачка|193
+a|dinAmic|dinamică|dinamici|dinamice|динамічний|193
+n|fan|m|fani|фанат|193
+a|cAsnic|casnică|casnici|casnice|домашній, хатній|193
+d|mInimum|щонайменше|194
+a|normAl|normală|normali|normale|нормальний|194
+a|neobișnuIt|neobișnuită|neobișnuiți|neobișnuite|незвичайний|194
+n|nemulțumIre|f|nemulțumiri|невдоволення|195
+n|berbEc|m|berbeci|баран; Овен (знак зодіаку)|189
+n|tAur|m|tauri|бик; Телець (знак зодіаку)|189
+n|gEmeni|m|gemeni|близнюки; Близнюки (знак зодіаку)|190|-
+n|fecioAră|f|fecioare|діва; Діва (знак зодіаку)|190
+n|balAnță|f|balanțe|ваги; Терези (знак зодіаку)|190
+n|scorpiOn|m|scorpioni|скорпіон; Скорпіон (знак зодіаку)|190
+n|săgetătOr|m|săgetători|Стрілець (знак зодіаку)|190
+n|capricOrn|m|capricorni|Козеріг (знак зодіаку)|190
+n|vărsătOr|m|vărsători|Водолій (знак зодіаку)|190
+n|partenEr|m|parteneri|партнер|190
+n|halterofIl|m|halterofili|важкоатлет|183
+n|specializAre|f|specializări|спеціалізація|184
+v|a argumentA|I-ez|argumentat|аргументувати|186
+a|econOm|econoamă|economi|econoame|ощадливий|141
+a|exOtic|exotică|exotici|exotice|екзотичний|81
+a|autohtOn|autohtonă|autohtoni|autohtone|місцевий|80
+n|recapitulAre|f|recapitulări|повторення (матеріалу)|7
+n|clasificAre|f|clasificări|класифікація|8
+n|structUră|f|structuri|структура|9
+v|a grupA|I-ez|grupat|групувати|59
+v|a refAce|III|refAc,refaci,reface,refacem,refaceți,refac|refacă|refăcut|переробляти|48
+v|a articulA|I-ez|articulat|уживати з артиклем|44
+v|a formulA|I-ez|formulat|формулювати|77
+n|cAmpus|n|campusuri|кампус|48
+a|universitAr|universitară|universitari|universitare|університетський|44
+n|noțiUne|f|noțiuni|поняття|7
+n|miazănoApte|f|-|північ (сторона світу, книжн.)|34
+n|miazăzI|f|-|південь (сторона світу, книжн.)|34|miazăziua
+n|vampIr|m|vampiri|вампір|60
+n|numerAl|n|numerale|числівник|60
+n|substantIv|n|substantive|іменник|7
+n|adjectIv|n|adjective|прикметник|7
+n|advErb|n|adverbe|прислівник|8
+n|prepozIție|f|prepoziții|прийменник|8
+n|singulAr|n|-|однина|8
+n|plurAl|n|-|множина|8
+a|masculIn|masculină|masculini|masculine|чоловічий (рід)|22
+a|feminIn|feminină|feminini|feminine|жіночий (рід)|22
+a|nEutru|neutră|neutri|neutre|середній (рід); нейтральний|28
+n|infinitIv|n|infinitive|інфінітив|8
+n|indicatIv|n|-|дійсний спосіб|8
+n|conjunctIv|n|-|кон'юнктив (форма з să)|8
+n|imperatIv|n|imperative|наказовий спосіб|8
+n|nominatIv|n|-|називний відмінок|7
+n|acuzatIv|n|-|знахідний відмінок|8
+n|datIv|n|-|давальний відмінок|9
+n|genitIv|n|-|родовий відмінок|8
+n|fOrmă|f|forme|форма|84
+n|parantEză|f|paranteze|дужка|74
+n|spAțiu|n|spații|простір; пропуск (у вправі)|7
+n|enUnț|n|enunțuri|висловлювання, речення|24
+a|afirmatIv|afirmativă|afirmativi|afirmative|стверджувальний|7
+a|interogatIv|interogativă|interogativi|interogative|питальний|9
+a|nehotărÂt|nehotărâtă|nehotărâți|nehotărâte|неозначений; нерішучий|7
+a|hotărÂt|hotărâtă|hotărâți|hotărâte|означений; рішучий|7
+n|vocAlă|f|vocale|голосний звук|15
+n|consoAnă|f|consoane|приголосний звук|28
+n|diftOng|m|diftongi|дифтонг|15
+n|triftOng|m|triftongi|трифтонг|16
+a|adevărAt|adevărată|adevărați|adevărate|правильний, справжній|24
+a|fals|falsă|falși|false|неправильний, хибний|24
+n|sens|n|sensuri|значення; напрямок|74
+n|antonIm|n|antonime|антонім|49
+n|sinonIm|n|sinonime|синонім|74
+n|comparatIv|n|-|вищий ступінь порівняння|164
+n|superlatIv|n|-|найвищий ступінь порівняння|164
+a|reflexIv|reflexivă|reflexivi|reflexive|зворотний|9
+a|posesIv|posesivă|posesivi|posesive|присвійний|9
+n|tabEl|n|tabele|таблиця|39
+n|cerInță|f|cerințe|вимога, завдання|92
+n|sufIx|n|sufixe|суфікс|59
+n|acțiUne|f|acțiuni|дія|62
+a|regulAt|regulată|regulați|regulate|правильний (про дієслово)|62
+a|neregulAt|neregulată|neregulați|neregulate|неправильний (про дієслово)|8
+n|Ordine|f|-|порядок|51
+n|dialOg|n|dialoguri|діалог|25
+n|mod|n|moduri|спосіб|45
+n|cIfră|f|cifre|цифра|56
+n|unitAte|f|unități|одиниця; урок (розділ)|7
+n|reliEf|n|-|рельєф|34
+n|omĂt|n|-|сніг (розм., північ Румунії)|34
+a|temperAt|temperată|temperați|temperate|помірний|33
+a|continentAl|continentală|continentali|continentale|континентальний|33
+a|intErn|internă|interni|interne|внутрішній|22
+a|extErn|externă|externi|externe|зовнішній|22
+a|familiAr|familiară|familiari|familiare|розмовний; знайомий|23
+n|fItness|n|-|фітнес|79
+n|carEu|n|careuri|кросворд; квадрат|86
+n|bAză|f|baze|основа, база|92
+a|orAnge|orange|orange|orange|помаранчевий (незмінне)|84
+a|bilIngv|bilingvă|bilingvi|bilingve|двомовний|89
+n|comunicAre|f|comunicări|спілкування|8
+a|comUn|comună|comuni|comune|спільний, загальний|8
+n|amiAză|f|amieze|полудень|33
+a|expUs|expusă|expuși|expuse|виставлений|104
+a|nelocuIt|nelocuită|nelocuiți|nelocuite|нежилий|95
+a|birmanEz|birmaneză|birmanezi|birmaneze|бірманський|102
+n|sErie|f|serii|серія, ряд|161
+n|denumIre|f|denumiri|назва|133
+n|specificAție|f|specificații|уточнення|113
+n|operațiUne|f|operațiuni|операція (дія)|114
+a|succesIv|succesivă|succesivi|succesive|послідовний|114
+n|corespondEnță|f|corespondențe|відповідність; листування|138
+n|exprimAre|f|exprimări|вираження|8
+d|iAtă|ось|93
+d|oAre|хіба, чи (у питанні-сумніві)|80
+d|odAtă|одного разу; колись|33
+d|jumAte|половина, пів (розм.)|61
+p|acEeași|та сама|171
+p|oricE|будь-що, будь-який|190
+p|oricIne|будь-хто|200
+p|oricAre|будь-який (з багатьох)|200
+p|acEstui|цьому / цього (+ іменник ч. / сер. р.)|164
+p|acEstei|цій / цієї (+ іменник ж. р.)|161
+p|acEstor|цим / цих (+ іменник мн.)|164
+p|acElui|тому / того (+ іменник ч. / сер. р.)|164
+p|acElei|тій / тієї (+ іменник ж. р.)|164
+p|acElor|тим / тих (+ іменник мн.)|164
+p|fiecĂrui|кожному / кожного (+ іменник ч. / сер. р.)|166
+p|cĂrei|якій? котрій? (+ іменник ж. р.)|191
+p|Unei|одній / однієї (артикль, род.-дав. ж. р.)|93
+p|Unui|одному / одного (артикль, род.-дав. ч. / сер. р.)|85
+r|îndărĂtul|позаду (+ родовий)|204
+m|Unșpe|11 (розм.)|23
+m|dOișpe|12 (розм.)|23
+m|trEișpe|13 (розм.)|23
+m|pAișpe|14 (розм.)|23
+m|cInșpe|15 (розм.)|23
+m|șAișpe|16 (розм.)|23
+m|șAptișpe|17 (розм.)|23
+m|Optișpe|18 (розм.)|23
+m|nOuășpe|19 (розм.)|23
+n|mătUță|f|mătuțe|тітонька|167
+f|salată de boeuf|салат «боеф» (румунський олів'є)|108
+n|ping-pOng|n|-|пінг-понг|157
+n|schEmă|f|scheme|схема|166
+v|a zgâriA|I|zgÂrii,zgârii,zgârie,zgâriem,zgâriați,zgârie|zgârie|zgâriat|дряпати|167
+n|aftershAve|n|-|лосьйон після гоління|172
+n|post|n|posturi|посада; телеканал; піст|192
+n|Astru|n|astre|світило, зірка|190
+n|sex|n|sexe|стать|185
+n|asociEre|f|asocieri|поєднання, асоціація|44
+f|puncte cardinale|сторони світу|34

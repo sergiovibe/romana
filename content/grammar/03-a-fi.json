@@ -1,0 +1,92 @@
+{
+  "n": 3,
+  "title": "Дієслово a fi (бути): так і ні",
+  "lead": "Я — студент. Ти — вдома. Він не лікар. Усе це тримається на одному дієслові.",
+  "what": [
+    "*a fi* — це «бути». Ним кажеш, **хто** ти, **який** ти, **звідки** ти і **де** ти.",
+    "Це найчастіше дієслово в мові. Без нього не представитися, а саме з цього почнеться усний іспит.",
+    "Форми доведеться вивчити напам'ять: вони не схожі одна на одну. Добра новина: їх лише п'ять, бо *sunt* служить і для «я», і для «вони»."
+  ],
+  "compare": [
+    "Українською ми кажемо «Я студент» і дієслова не чуємо. Воно ніби заховане: «Я **є** студент». Румунською ховати його **не можна**.",
+    {"table": {"head": ["Українською", "Дослівно", "Румунською"], "rows": [
+      ["Я студент.", "Я є студент.", "*Eu _sunt_ student.*"],
+      ["Марія вдома.", "Марія є вдома.", "*Maria _este_ acasă.*"],
+      ["Ми з України.", "Ми є з України.", "*Noi _suntem_ din Ucraina.*"]
+    ]}},
+    "А от вік румунською не «є», а «маю»: *Am 20 de ani* — дослівно «Маю 20 років». Тут *a fi* не потрібне."
+  ],
+  "formula": [
+    {"f": ["хто", "a fi", "хто / який / де"]},
+    {"table": {"cap": "Теперішній час", "head": ["Хто", "a fi", "Вимова", "Переклад"], "rows": [
+      ["*eu*", "*_sunt_*", "[сунт]", "я є"],
+      ["*tu*", "*_ești_*", "[єшть]", "ти є"],
+      ["*el / ea*", "*_este_* або *_e_*", "[є́сте], [є]", "він / вона є"],
+      ["*noi*", "*_suntem_*", "[сунте́м]", "ми є"],
+      ["*voi*", "*_sunteți_*", "[сунте́ць]", "ви є"],
+      ["*ei / ele*", "*_sunt_*", "[сунт]", "вони є"]
+    ]}},
+    {"ul": [
+      "*este* і *e* означають те саме. *e* коротше і частіше звучить у розмові.",
+      "Ввічливе «Ви» — *dumneavoastră*. З ним завжди форма *sunteți*, навіть якщо людина одна: *Dumneavoastră sunteți profesor?*",
+      "Замість [сунт] можеш почути [синт]. Це те саме слово, стара вимова."
+    ]},
+    {"table": {"cap": "Так, ні, питання", "head": ["", "Як будуємо", "Приклад"], "rows": [
+      ["Так", "хто + *a fi* + …", "*Eu sunt obosit.*"],
+      ["Ні", "хто + **nu** + *a fi* + …", "*Eu _nu_ sunt obosit.*"],
+      ["Питання", "як «так», але з питальною інтонацією", "*Ești obosit?*"]
+    ]}}
+  ],
+  "steps": [
+    "Знайди, **про кого** мова: я, ти, він, ми, ви, вони.",
+    "Візьми форму *a fi* до цієї особи: «ми» → *suntem*.",
+    "Додай, **хто**, **який** або **де**: *student*, *obosit*, *acasă*.",
+    "Є «не»? Постав *nu* **одразу перед** дієсловом: *nu suntem*.",
+    "Питаєш? Слова не переставляй, лише підніми голос у кінці: *Suntem acasă?*",
+    "Займенник можна прибрати: форма й так показує особу. *Sunt student* = *Eu sunt student*."
+  ],
+  "examples": [
+    {"ro": "Eu sunt student.", "ua": "Я студент."},
+    {"ro": "Tu ești acasă.", "ua": "Ти вдома."},
+    {"ro": "Ana este profesoară.", "ua": "Ана — викладачка."},
+    {"ro": "Noi suntem din Ucraina.", "ua": "Ми з України."},
+    {"ro": "Ei sunt prieteni.", "ua": "Вони друзі."},
+    {"ro": "Nu sunt obosit.", "ua": "Я не втомлений."},
+    {"ro": "Ești gata?", "ua": "Ти готовий?"},
+    {"ro": "Cartea este pe masă.", "ua": "Книжка на столі."},
+    {"ro": "Dumneavoastră sunteți profesorul de română?", "ua": "Ви викладач румунської?"},
+    {"ro": "Nu suntem acasă, suntem la universitate.", "ua": "Ми не вдома, ми в університеті."}
+  ],
+  "mistakes": [
+    {"bad": "Eu student.", "good": "Eu sunt student.", "why": "Українською «є» не чути, тому його забувають. Румунською дієслово обов'язкове."},
+    {"bad": "Sunt un student.", "good": "Sunt student.", "why": "Перед професією чи національністю *un* / *o* не ставимо. Він з'являється, коли додаєш, який саме: *Sunt un student bun.*"},
+    {"bad": "Eu sunt nu acasă.", "good": "Eu nu sunt acasă.", "why": "*nu* стоїть перед дієсловом, а не після нього."},
+    {"bad": "Sunt 20 de ani.", "good": "Am 20 de ani.", "why": "Вік румунською «мають»: потрібне *a avea*, а не *a fi*."},
+    {"bad": "Ana este student.", "good": "Ana este studentă.", "why": "Про дівчину або жінку беремо жіночу форму: *student* → *studentă*."},
+    {"bad": "Dumneavoastră este profesor?", "good": "Dumneavoastră sunteți profesor?", "why": "Ввічливе «Ви» завжди йде з *sunteți*, навіть коли звертаєшся до однієї людини. *este* — це про «нього» або «неї»."}
+  ],
+  "remember": [
+    "*sunt, ești, este, suntem, sunteți, sunt* — шість осіб, п'ять форм.",
+    "Є хто й де, але нема дієслова? Бракує *a fi*.",
+    "*nu* завжди **перед** дієсловом.",
+    "Професія та національність — без *un* / *o*."
+  ],
+  "ex": [
+    {"t": "choice", "q": "*Eu ___ student.*", "ua": "Я студент.", "opts": ["sunt", "ești", "este"], "a": 0, "why": "*eu* → *sunt*. *ești* — це для *tu*, *este* — для *el / ea*.", "rule": "fi-form"},
+    {"t": "choice", "q": "*Tu ___ din Ucraina?*", "ua": "Ти з України?", "opts": ["ești", "este", "sunteți"], "a": 0, "why": "*tu* → *ești*. *sunteți* беремо для *voi* і ввічливого *dumneavoastră*.", "rule": "fi-form"},
+    {"t": "choice", "q": "*Maria ___ acasă.*", "ua": "Марія вдома.", "opts": ["este", "sunt", "ești"], "a": 0, "why": "Марія = вона = *ea* → *este* (або коротке *e*).", "rule": "fi-form"},
+    {"t": "choice", "q": "*Ion și Maria ___ prieteni.*", "ua": "Йон і Марія — друзі.", "opts": ["sunt", "este", "suntem"], "a": 0, "why": "Йон і Марія разом = вони = *ei* → *sunt*. *suntem* — це «ми».", "rule": "fi-form"},
+    {"t": "table", "q": "Постав *a fi* в потрібну форму.", "rows": [["eu", "sunt"], ["tu", "ești"], ["el / ea", "este"], ["noi", "suntem"], ["voi", "sunteți"], ["ei / ele", "sunt"]], "why": "Ці шість форм варто довести до автоматизму: вони будуть у кожному другому реченні.", "rule": "fi-form"},
+    {"t": "input", "q": "*Noi ___ la universitate.*", "ua": "Ми в університеті.", "a": ["suntem"], "why": "*noi* → *suntem*. Закінчення *-em* часто означає «ми».", "rule": "fi-form"},
+    {"t": "input", "q": "*Dumneavoastră ___ profesor?*", "ua": "Ви викладач?", "a": ["sunteți"], "why": "*dumneavoastră* завжди бере форму *sunteți*, навіть коли людина одна.", "rule": "politete"},
+    {"t": "input", "q": "*El ___ este acasă.*", "ua": "Він не вдома.", "a": ["nu"], "why": "«Не» — це *nu*, і стоїть воно перед дієсловом.", "rule": "nu"},
+    {"t": "choice", "q": "Як правильно сказати «Я не студент»?", "opts": ["Nu sunt student.", "Sunt nu student.", "Nu student."], "a": 0, "why": "*nu* + дієслово + решта. Дієслово не зникає навіть у запереченні.", "rule": "nu"},
+    {"t": "choice", "q": "Як правильно сказати «Я викладач»?", "opts": ["Sunt profesor.", "Sunt un profesor.", "Eu profesor."], "a": 0, "why": "Професія йде без *un*, а дієслово *sunt* обов'язкове.", "rule": "no-art-prof"},
+    {"t": "order", "ua": "Ми не з Румунії.", "ro": ["Noi nu suntem din România.", "Nu suntem din România."], "tiles": "Noi nu suntem din România", "extra": ["este"], "why": "Порядок: хто + *nu* + *a fi* + звідки.", "rule": "nu"},
+    {"t": "order", "ua": "Вони вдома?", "ro": ["Ei sunt acasă?", "Sunt acasă?", "Sunt ei acasă?"], "tiles": "Ei sunt acasă", "extra": ["suntem"], "why": "Питання має той самий порядок слів, що й звичайне речення. Змінюється лише голос.", "rule": "intrebare"},
+    {"t": "tr", "ua": "Я вдома.", "ro": ["Eu sunt acasă.", "Sunt acasă."], "why": "«Я є вдома» → *sunt acasă*. *acasă* йде без прийменника.", "rule": "fi-form"},
+    {"t": "tr", "ua": "Він не втомлений.", "ro": ["El nu este obosit.", "Nu este obosit."], "why": "*nu* перед *este*. Про жінку було б *obosită*.", "rule": "nu"},
+    {"t": "tr", "ua": "Ти з України?", "ro": ["Ești din Ucraina?", "Tu ești din Ucraina?"], "why": "«Звідки» відповідаємо з *din*: *din Ucraina*, *din Suceava*.", "rule": "prep"},
+    {"t": "tr", "ua": "Ви (ввічливо) з Румунії?", "ro": ["Sunteți din România?", "Dumneavoastră sunteți din România?"], "why": "Ввічливе «Ви» → *sunteți*. Сам займенник можна пропустити.", "rule": "politete"}
+  ]
+}

@@ -1,0 +1,32 @@
+# P page photo chapter kind(t/ex); T topics (;); L lemmas (,)
+P 28 17 III ex
+L străin, vacanță, munte, de când
+P 29 18 IV t
+T Substantivul: genul (masculin, feminin, neutru); Formarea pluralului: masculin -i
+L femeie, băiat, cocoș, găină, frate, ianuarie, februarie, martie, aprilie, mai, iunie, iulie, august, septembrie, octombrie, noiembrie, decembrie, brad, măr, nuc, păr, crin, trandafir, nasture, pantof, perete, soră, primăvară, vară, toamnă, iarnă, luni, marți, miercuri, joi, vineri, sâmbătă, duminică, căpșună, nucă, pară, piersică, portocală, garoafă, lalea, animal, dobitoc, mamifer, lapte, sare, piper, sânge, vin, baschet, box, fotbal, șah, câine, ardei, frigider
+P 30 19 IV t
+T Plural masculin: alternanțe fonetice (c/ci, g/gi, d/z, s/ș, t/ț, st/șt); Plural feminin: -e, -i, -le
+L pom, prieten, spaniol, cal, cercel, copac, pas, fluture, pepene, pește, fiu, leu, tigru, ministru, ochi, pui, unchi, om, pâine, cheie, farfurie, pahar, pijama, cafea, parcare, prietenă, prăjitură, sală, greșeală
+P 31 20 IV t
+T Plural feminin: alternanțe și excepții (zi, soră, mână); Plural neutru: -e, -uri, -i
+L seară, școală, pădure, petrecere, mare, pasăre, scrisoare, noapte, baie, ploaie, lămâie, familie, lecție, pălărie, sarma, curea, stea, zi, mână, tren, tablou, taxi, fotoliu
+P 32 21 IV t
+T Plural neutru: tabel și excepții (ou, cap); Prepozițiile de, între, pentru
+L bilet, cuvânt, covor, picior, exemplu, nume, pronume, curs, lucru, titlu, ceai, meci, premiu, ou, cap, limbă, anatomie, biologie, istorie, muzică, medicină, informatică, avion, sport, grupă, lână, mătase, săptămână, lună, an, de
+P 33 22 IV ex
+L între, bloc, pentru, examen, ceas, strugure, cartof, castravete, morcov, dovlecel, banană, ceapă, varză, roșie, garaj, aici
+P 34 23 IV ex
+L oglindă, raft, perdea, clasă, album, fotografie, cer, centru, urs, elefant, girafă, lingură, cuțit, furculiță, cutie, revistă
+P 35 24 IV ex
+L piele, etaj, poezie, fular, pictură, drept, cadou
+P 37 25 V t
+T a avea: prezent afirmativ și negativ; Construcții fixe cu a avea; Numeralul cardinal 1–19
+L a avea, pisică, a avea dreptate, a avea grijă (de), a avea încredere (în), a avea întâlnire (cu), a avea loc, a avea nevoie (de), a avea timp (de), a avea treabă, întotdeauna, număr, ajutor, ocupat, unu, doi, trei, patru, cinci, șase, șapte, opt, nouă, zece, unsprezece, doisprezece, treisprezece, paisprezece, cincisprezece, șaisprezece, șaptesprezece, optsprezece, nouăsprezece
+P 38 26 V t
+T Numeralul cardinal 20–1000 și peste
+L douăzeci, treizeci, patruzeci, cincizeci, șaizeci, șaptezeci, optzeci, nouăzeci, sută, mie
+P 39 27 V t
+T Numeralul: milion, miliard; regula cu de; Conjuncțiile adversative dar, iar, însă, ci
+L milion, miliard, dar, însă, iar, ci, numai, studiu
+P 40 28 V ex
+L astăzi, mâine, ochelari, soare, colorat, permis de conducere, apartament, film, rudă, dimineața, liber, umbrelă

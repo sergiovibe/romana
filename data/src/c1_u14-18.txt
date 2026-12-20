@@ -1,0 +1,581 @@
+@c1
+n|agEnție|f|agenții|агенція|139
+n|voiAj|n|voiaje|подорож|139
+n|concEdiu|n|concedii|відпустка|139
+n|soț|m|soți|чоловік (у шлюбі)|139
+n|soțIe|f|soții|дружина|139
+n|agEnt|m|agenți|агент|139
+n|steA|f|stele|зірка|139
+n|sistEm|n|sisteme|система|139
+n|rezervAre|f|rezervări|бронювання|139
+n|ofErtă|f|oferte|пропозиція|139
+n|demipensiUne|f|-|напівпансіон|139
+n|sEdiu|n|sedii|офіс, головний офіс|139
+n|turIsm|n|-|туризм|139
+n|progrAm|n|programe|розклад, графік; програма|139
+n|documEnt|n|documente|документ|140
+n|card|n|carduri|картка (банківська)|140
+n|rEgulă|f|reguli|правило|140
+n|circulAție|f|-|рух (дорожній)|140
+n|caz|n|cazuri|випадок; відмінок|140
+n|transpOrt|n|transporturi|перевезення, транспорт|140
+n|autocAr|n|autocare|туристичний автобус|140
+n|grAniță|f|granițe|кордон|140
+n|vIză|f|vize|віза|140
+n|permIs|n|permise|дозвіл, посвідчення|140
+n|act|n|acte|документ; акт|140
+n|asigurAre|f|asigurări|страхування|140
+n|pliAnt|n|pliante|буклет|140
+n|amănUnt|n|amănunte|подробиця|140
+n|opțiUne|f|opțiuni|варіант, вибір|140
+n|perioAdă|f|perioade|період|140
+n|sfat|n|sfaturi|порада|140
+n|călătOr|m|călători|мандрівник, пасажир|140
+n|călătorIe|f|călătorii|подорож|140
+n|vAmă|f|vămi|митниця|140
+n|pensiUne|f|pensiuni|пансіонат; пенсія|140
+n|terminAl|n|terminale|термінал|141
+n|pIstă|f|piste|злітна смуга; доріжка|141
+n|poArtă|f|porți|ворота; вихід на посадку|141
+n|zbor|n|zboruri|політ, рейс|141
+n|escAlă|f|escale|пересадка|141
+n|cabInă|f|cabine|кабіна|141
+n|perOn|n|peroane|платформа, перон|141
+n|locomotIvă|f|locomotive|локомотив|141
+n|vagOn|n|vagoane|вагон|141
+n|șalUpă|f|șalupe|катер|141
+n|corAbie|f|corăbii|корабель (вітрильний)|141
+n|cAmping|n|campinguri|кемпінг|141
+n|cont|n|conturi|рахунок (банківський)|141
+n|plic|n|plicuri|конверт|141
+n|colEt|n|colete|посилка|141
+n|vedEre|f|vederi|листівка; вид; зір|141
+n|bancomAt|n|bancomate|банкомат|141
+n|valUtă|f|valute|валюта|141
+n|dolAr|m|dolari|долар|141
+n|Euro|m|euro|євро|141|euro|-
+n|comisiOn|n|comisioane|комісія (плата)|141
+n|intersEcție|f|intersecții|перехрестя|141
+n|semafOr|n|semafoare|світлофор|141
+n|buletIn|n|buletine|посвідчення особи; бюлетень|141
+n|mijlOc|n|mijloace|засіб; середина|141
+n|rachEtă|f|rachete|ракета; ракетка|141
+n|elicOpter|n|elicoptere|вертоліт|141
+n|submarIn|n|submarine|підводний човен|142
+n|grădinIță|f|grădinițe|дитячий садок|143
+n|cetățeAn|m|cetățeni|громадянин|145
+n|biscuIt|m|biscuiți|печиво|146
+n|stadiOn|n|stadioane|стадіон|146
+n|imprimAntă|f|imprimante|принтер|146
+n|romAn|n|romane|роман (книга)|147
+n|președInte|m|președinți|президент|147
+n|emOție|f|emoții|емоція, хвилювання|148
+n|tutUn|n|-|тютюн|148
+n|centUră|f|centuri|пояс|149
+n|sigurAnță|f|-|безпека; впевненість|149
+n|tradUcere|f|traduceri|переклад|149
+a|pasionAt|pasionată|pasionați|pasionate|захоплений|139
+a|minunAt|minunată|minunați|minunate|чудовий|139
+a|trIplu|triplă|tripli|triple|тримісний; потрійний|139
+a|dUblu|dublă|dubli|duble|двомісний; подвійний|140
+a|grozAv|grozavă|grozavi|grozave|чудовий, класний|140
+a|personAl|personală|personali|personale|особистий|140
+a|valAbil|valabilă|valabili|valabile|дійсний|140
+a|disponIbil|disponibilă|disponibili|disponibile|доступний|140
+a|turIstic|turistică|turistici|turistice|туристичний|140
+a|fascinAnt|fascinantă|fascinanți|fascinante|захопливий|140
+a|dirEct|directă|direcți|directe|прямий|141
+a|fad|fadă|fazi|fade|прісний, без смаку|146
+a|periculOs|periculoasă|periculoși|periculoase|небезпечний|147
+a|negatIv|negativă|negativi|negative|негативний|148
+p|acEl|той (перед іменником)|143
+p|aceA|та (перед іменником)|143
+p|acEi|ті (перед іменником, чол.)|143
+p|acEle|ті (перед іменником, жін. / сер.)|143
+p|acEla|той (після іменника або сам)|143
+p|aceEa|та (після іменника або сама)|143
+p|acEia|ті (після іменника або самі, чол.)|143
+p|acElea|ті (після іменника або самі, жін. / сер.)|143
+p|celelAlte|інші, решта (жін. / сер.)|140
+d|tOcmai|саме; щойно|140
+d|deodAtă|раптом; одразу|140
+d|poAte|можливо, може|140
+d|chiAr|саме; навіть|139
+d|exAct|точно|145
+c|deoArece|оскільки, бо|140
+c|de aceEa|тому, через те|139
+f|de asemenea|також|140
+f|cu siguranță|напевно|139
+f|din păcate|на жаль|145
+f|din fericire|на щастя|152
+f|În regulă!|Гаразд!|145
+f|Cu ce vă pot ajuta?|Чим я можу Вам допомогти?|145
+f|dacă se poate|якщо можна|145
+f|Regret.|Шкодую. Мені шкода.|145
+f|Ce doriți?|Що бажаєте?|139
+f|Nicio problemă!|Без проблем!|140
+f|agenție de voiaj|туристична агенція|139
+f|permis de conducere|водійське посвідчення|141
+f|carte de identitate|посвідчення особи|141
+f|casă de schimb valutar|обмін валют|141
+f|casă de bilete|квиткова каса|141
+f|vagon de dormit|спальний вагон|141
+f|mijloace de transport|транспортні засоби|141
+f|centură de siguranță|ремінь безпеки|149
+f|cel puțin|принаймні|148
+v|a oferI|IV|ofEr,oferi,oferă,oferim,oferiți,oferă|ofere|oferit|пропонувати, дарувати|140
+v|a participA|I|particIp,participi,participă,participăm,participați,participă|participe|participat|брати участь|140
+v|a interesA|I-ez|interesat|цікавити|140
+v|a răsărI|IV|răsAr,răsari,răsare,răsărim,răsăriți,răsar|răsară|răsărit|сходити (про сонце)|141
+v|a apUne|III|-,-,apUne,-,-,apun|apună|apus|заходити (про сонце)|141
+v|a regretA|I|regrEt,regreți,regretă,regretăm,regretați,regretă|regrete|regretat|шкодувати|145
+v|a însemnA|I|-,-,înseAmnă,-,-,înseamnă|însemne|însemnat|означати|145
+v|a cântA|I|cânt,cânți,cântă,cântăm,cântați,cântă|cânte|cântat|співати; грати (на інструменті)|147
+v|a murI|IV|mor,mori,moAre,murim,muriți,mor|moară|murit|помирати|142
+v|a traversA|I-ez|traversat|переходити (вулицю)|149
+v|a plÂnge|III|plâng,plângi,plânge,plângem,plângeți,plâng|plângă|plâns|плакати|148
+v|a petrEce|III|petrEc,petreci,petrece,petrecem,petreceți,petrec|petreacă|petrecut|проводити (час); святкувати|144
+v|a se căsătorI|IV-esc|căsătorit|одружуватися|149
+v|a ciocnI|IV-esc|ciocnit|цокатися; стикатися|149
+v|a legănA|I|lEgăn,legeni,leagănă,legănăm,legănați,leagănă|legene|legănat|гойдати|148
+v|a deranjA|I-ez|deranjat|турбувати, заважати|148
+v|a dăunA|I-ez|dăunat|шкодити|148
+v|a eliberA|I-ez|eliberat|звільняти|148
+n|sesiUne|f|sesiuni|сесія|151
+n|localitAte|f|localități|населений пункт|151
+n|E-mail|n|e-mailuri|електронний лист|151
+n|subiEct|n|subiecte|тема; підмет|151
+n|grup|n|grupuri|група (людей)|151
+n|pÂrtie|f|pârtii|лижна траса|151
+n|schi|n|schiuri|лижа; лижний спорт|151|schiul
+n|sAună|f|saune|сауна|151
+n|arc|n|arcuri|лук; арка|151
+n|pistOl|n|pistoale|пістолет|151
+n|vopseA|f|vopsele|фарба|151
+n|alpinIsm|n|-|альпінізм|151
+n|patinoAr|n|patinoare|ковзанка|151
+n|stațiUne|f|stațiuni|курорт|151
+n|tEnis|n|-|теніс|151
+n|tAble|f|table|нарди (мн.)|151|-
+n|peisAj|n|peisaje|краєвид|151
+n|izvOr|n|izvoare|джерело|151
+n|castEl|n|castele|замок|151
+n|cetAte|f|cetăți|фортеця|151
+n|pEșteră|f|peșteri|печера|151
+n|telecabInă|f|telecabine|канатна дорога (кабіна)|151
+n|potEcă|f|poteci|стежка|151
+n|stÂncă|f|stânci|скеля|151
+n|gheAtă|f|ghete|черевик (високий)|151
+n|fulAr|n|fulare|шарф|151
+n|frumusEțe|f|frumuseți|краса|151
+n|urAre|f|urări|побажання|151
+n|creAstă|f|creste|гребінь (гори)|152
+n|prăpAstie|f|prăpăstii|прірва|152
+n|cărAre|f|cărări|стежка|152
+n|telescAun|n|telescaune|крісельний підйомник|152
+n|bazIn|n|bazine|басейн|152
+n|masAj|n|masaje|масаж|152
+n|nisIp|n|nisipuri|пісок|152
+n|scOică|f|scoici|мушля|152
+n|șezlOng|n|șezlonguri|шезлонг|152
+n|hamAc|n|hamacuri|гамак|152
+n|vOlei|n|-|волейбол|152
+n|hAndbal|n|-|гандбол|152
+n|box|n|-|бокс|152
+n|atletIsm|n|-|легка атлетика|152
+n|hOchei|n|-|хокей|152
+n|înOt|n|-|плавання|152
+n|bAschet|n|-|баскетбол|152
+n|patinAj|n|-|фігурне катання|152
+n|căciUlă|f|căciuli|зимова шапка|152
+n|costUm|n|costume|костюм|152
+n|patInă|f|patine|ковзан|152
+n|sAnie|f|sănii|сани|152
+n|schiOr|m|schiori|лижник|152
+n|fotbalIst|m|fotbaliști|футболіст|152
+n|sportIv|m|sportivi|спортсмен|152
+n|atlEt|m|atleți|легкоатлет|152
+n|meci|n|meciuri|матч|159
+n|colț|n|colțuri|кут, ріг|153
+n|paltOn|n|paltoane|пальто|153
+n|lumInă|f|lumini|світло|154
+n|odIhnă|f|-|відпочинок|159
+n|anUnț|n|anunțuri|оголошення|156
+a|drag|dragă|dragi|dragi|дорогий, любий|151
+a|atrăgătOr|atrăgătoare|atrăgători|atrăgătoare|привабливий|151
+a|montAn|montană|montani|montane|гірський|151
+a|lImpede|limpede|limpezi|limpezi|прозорий, чистий|151
+a|actIv|activă|activi|active|активний|151
+a|comOd|comodă|comozi|comode|зручний; лінькуватий|151
+a|bucurOs|bucuroasă|bucuroși|bucuroase|радісний|152
+a|însorIt|însorită|însoriți|însorite|сонячний|159
+a|ploiOs|ploioasă|ploioși|ploioase|дощовий|159
+a|sIgur|sigură|siguri|sigure|впевнений; безпечний|159
+a|artIstic|artistică|artistici|artistice|художній|152
+a|următOr|următoare|următori|următoare|наступний|151
+p|se|себе, -ся (зворотний займенник, 3 ос.)|153
+d|aseAră|учора ввечері|154
+r|pe lÂngă|окрім; біля|151
+f|a avea de gând să|мати намір|151
+f|a face schi|кататися на лижах|152
+f|a face plajă|засмагати|159
+f|a face baie|купатися|159
+f|costum de baie|купальник, плавки|157
+f|a se da cu tiroliana|кататися на зіплайні|151
+f|tenis de masă|настільний теніс|151
+f|tenis de câmp|великий теніс|152
+f|umbrelă de soare|парасолька від сонця|152
+v|a se plictisI|IV-esc|plictisit|нудьгувати|151
+v|a organizA|I-ez|organizat|організовувати|151
+v|a convInge|III|convIng,convingi,convinge,convingem,convingeți,conving|convingă|convins|переконувати|151
+v|a se distrA|I-ez|distrat|розважатися|151
+v|a se ocupA|I|ocUp,ocupi,ocupă,ocupăm,ocupați,ocupă|ocupe|ocupat|займатися (чимось)|151
+v|a antrenA|I-ez|antrenat|тренувати; залучати|151
+v|a existA|I|exIst,exiști,există,existăm,existați,există|existe|existat|існувати|151
+v|a înotA|I|înOt,înoți,înoAtă,înotăm,înotați,înoată|înoate|înotat|плавати|151
+v|a călărI|IV-esc|călărit|їздити верхи|151
+v|a se cățărA|I|cAțăr,cațeri,cațără,cățărăm,cățărați,cațără|cațere|cățărat|дертися, лазити|151
+v|a dețIne|III|dețIn,deții,deține,deținem,dețineți,dețin|dețină|deținut|володіти, мати|151
+v|a întoArce|III|întOrc,întorci,întoArce,întoarcem,întoarceți,întorc|întoarcă|întors|повертати; a se întoarce — повертатися|151
+v|a îmbrăcA|I|îmbrAc,îmbraci,îmbracă,îmbrăcăm,îmbrăcați,îmbracă|îmbrace|îmbrăcat|одягати|153
+v|a dezbrăcA|I|dezbrAc,dezbraci,dezbracă,dezbrăcăm,dezbrăcați,dezbracă|dezbrace|dezbrăcat|роздягати|153
+v|a încălțA|I|încAlț,încalți,încalță,încălțăm,încălțați,încalță|încalțe|încălțat|взувати|153
+v|a descălțA|I|descAlț,descalți,descalță,descălțăm,descălțați,descalță|descalțe|descălțat|роззувати|153
+v|a schiA|I-ez|schiat|кататися на лижах|152
+v|a sculA|I|scol,scoli,scoAlă,sculăm,sculați,scoală|scoale|sculat|будити; a se scula — вставати|152
+v|a turnA|I|torn,torni,toArnă,turnăm,turnați,toarnă|toarne|turnat|наливати|152
+v|a trezI|IV-esc|trezit|будити; a se trezi — прокидатися|153
+v|a culcA|I|culc,culci,culcă,culcăm,culcați,culcă|culce|culcat|вкладати спати; a se culca — лягати|153
+v|a se odihnI|IV-esc|odihnit|відпочивати|154
+v|a simțI|IV|simt,simți,simte,simțim,simțiți,simt|simtă|simțit|відчувати; a se simți — почуватися|154
+v|a se grăbI|IV-esc|grăbit|поспішати|159
+v|a se cazA|I-ez|cazat|поселятися|159
+v|a durA|I-ez|durat|тривати|155
+v|a supărA|I|sUpăr,superi,supără,supărăm,supărați,supără|supere|supărat|засмучувати; a se supăra — ображатися|158
+v|a se întristA|I-ez|întristat|засмучуватися|152
+n|pregătIre|f|pregătiri|підготовка|161
+n|mătUșă|f|mătuși|тітка|161
+n|nepOt|m|nepoți|онук; племінник|161
+n|nepoAtă|f|nepoate|онука; племінниця|161
+n|văr|m|veri|двоюрідний брат|161
+n|verișOr|m|verișori|двоюрідний брат|162
+n|verișoAră|f|verișoare|двоюрідна сестра|161
+n|fiu|m|fii|син|161
+n|fiIcă|f|fiice|донька|162
+n|rUdă|f|rude|родич, родичка|161
+n|neAm|n|neamuri|рід, родичі|162
+n|pArte|f|părți|частина; сторона|161
+n|nUntă|f|nunți|весілля|161
+n|bunIc|m|bunici|дідусь|161
+n|privIre|f|priviri|погляд|161
+n|zÂmbet|n|zâmbete|усмішка|161
+n|mers|n|-|хода|161
+n|mireAsă|f|mirese|наречена|161
+n|mIre|m|miri|наречений|161
+n|perEche|f|perechi|пара|161
+n|cumnAt|m|cumnați|шурин, дівер, зять (брат чоловіка / дружини)|161
+n|cumnAtă|f|cumnate|зовиця, невістка (сестра чоловіка / дружини)|162
+n|papiOn|n|papioane|краватка-метелик|161
+n|sOcru|m|socri|свекор, тесть|162
+n|soAcră|f|soacre|свекруха, теща|162
+n|căsătorIe|f|căsătorii|шлюб|162
+n|gen|n|genuri|рід; жанр|162
+n|piAtră|f|pietre|камінь|162
+n|norOc|n|-|щастя, удача|162
+n|fericIre|f|fericiri|щастя|162
+n|mAmă|f|mame|мама|161
+n|generAție|f|generații|покоління|162
+n|nOră|f|nurori|невістка|162
+n|gInere|m|gineri|зять|162
+n|naș|m|nași|хрещений, посаджений батько|162
+n|nAșă|f|nașe|хрещена, посаджена мати|162
+n|fin|m|fini|хрещеник|162
+n|fInă|f|fine|хрещениця|162
+n|logOdnic|m|logodnici|наречений (заручений)|162
+n|logOdnică|f|logodnice|наречена (заручена)|162
+n|cUscru|m|cuscri|сват|162
+n|cUscră|f|cuscre|сваха|162
+n|nevAstă|f|neveste|дружина|162
+n|divOrț|n|divorțuri|розлучення|162
+n|vĂduv|m|văduvi|удівець|161
+n|vĂduvă|f|văduve|вдова|162
+n|meserIe|f|meserii|ремесло, професія|165
+n|pAgină|f|pagini|сторінка|164
+n|ochelAri|m|ochelari|окуляри (мн.)|169|-
+n|toc|n|tocuri|підбор|169
+n|obicEi|n|obiceiuri|звичай, звичка|170
+n|economIe|f|economii|економіка; заощадження|170
+n|benzInă|f|-|бензин|170
+n|companIe|f|companii|компанія|163
+n|fetIță|f|fetițe|дівчинка|167
+a|numerOs|numeroasă|numeroși|numeroase|численний, багатолюдний|161
+a|ambițiOs|ambițioasă|ambițioși|ambițioase|амбітний|161
+a|preferAt|preferată|preferați|preferate|улюблений|161
+a|căsătorIt|căsătorită|căsătoriți|căsătorite|одружений|162
+a|necăsătorIt|necăsătorită|necăsătoriți|necăsătorite|неодружений|162
+a|divorțAt|divorțată|divorțați|divorțate|розлучений|162
+a|religiOs|religioasă|religioși|religioase|релігійний|162
+a|civIl|civilă|civili|civile|цивільний|162
+a|cunoscUt|cunoscută|cunoscuți|cunoscute|відомий; знайомий|162
+a|vItreg|vitregă|vitregi|vitrege|нерідний (зведений)|162
+a|slab|slabă|slabi|slabe|слабкий; худий|170
+a|originAl|originală|originali|originale|оригінальний|169
+a|demodAt|demodată|demodați|demodate|немодний|168
+a|dezvoltAt|dezvoltată|dezvoltați|dezvoltate|розвинений|170
+a|stricAt|stricată|stricați|stricate|зламаний, зіпсований|167
+a|ordonAt|ordonată|ordonați|ordonate|охайний|164
+a|întrEg|întreagă|întregi|întregi|цілий|166
+p|meu|мій (при чол. / сер. одн.)|163
+p|meA|моя|163
+p|mei|мої (чол.)|163
+p|mEle|мої (жін. / сер. мн.)|163
+p|tău|твій|163
+p|ta|твоя|163
+p|tăi|твої (чол.)|163
+p|tAle|твої (жін. / сер.)|163
+p|său|його / її (при чол. / сер. одн.)|163
+p|sa|його / її (при жін. одн.)|163
+p|săi|його / її (при чол. мн.)|163
+p|sAle|його / її (при жін. / сер. мн.)|163
+p|nOstru|наш|163
+p|noAstră|наша|163
+p|nOștri|наші (чол.)|163
+p|noAstre|наші (жін. / сер.)|163
+p|vOstru|ваш|163
+p|voAstră|ваша|163
+p|vOștri|ваші (чол.)|163
+p|voAstre|ваші (жін. / сер.)|163
+p|lui|його; йому|163
+p|ei|її; їй|163
+p|lor|їхній; їм|163
+c|deșI|хоча|161
+c|căci|бо, адже|162
+c|adIcă|тобто|161
+f|cu ocazia|з нагоди|161
+f|Casă de piatră!|Міцного шлюбу! (весільне побажання)|162
+f|Noroc și fericire!|Щастя і радості!|162
+f|la fel de … ca|такий самий … як|164
+f|mai puțin … decât|менш … ніж|164
+f|cel mai|най- (найвищий ступінь)|164
+v|a se însurA|I|însOr,însori,însoAră,însurăm,însurați,însoară|însoare|însurat|одружуватися (про чоловіка)|161
+v|a se măritA|I|mărIt,măriți,mărită,mărităm,măritați,mărită|mărite|măritat|виходити заміж|162
+v|a divorțA|I-ez|divorțat|розлучатися|162
+v|a despărțI|IV|despArt,desparți,desparte,despărțim,despărțiți,despart|despartă|despărțit|розділяти; a se despărți — розставатися|161
+v|a crEște|III|cresc,crești,crește,creștem,creșteți,cresc|crească|crescut|рости; вирощувати|161
+v|a semănA|I|sEmăn,semeni,seamănă,semănăm,semănați,seamănă|semene|semănat|бути схожим; сіяти|161
+v|a zâmbI|IV-esc|zâmbit|усміхатися|162
+v|a celebrA|I-ez|celebrat|святкувати|162
+v|a stricA|I|stric,strici,strică,stricăm,stricați,strică|strice|stricat|ламати, псувати|162
+v|a mușcA|I|mușc,muști,mușcă,mușcăm,mușcați,mușcă|muște|mușcat|кусати|169
+v|a tremurA|I|trEmur,tremuri,tremură,tremurăm,tremurați,tremură|tremure|tremurat|тремтіти|170
+v|a dansA|I-ez|dansat|танцювати|162
+n|parfUm|n|parfumuri|парфум|171
+n|stil|n|stiluri|стиль|171
+n|promOție|f|promoții|акція|171
+n|gel|n|geluri|гель|171
+n|gAmă|f|game|лінійка (товарів), гама|171
+n|ruj|n|rujuri|помада|171
+n|Ojă|f|oje|лак для нігтів|171
+n|trUsă|f|truse|набір; косметичка|171
+n|fard|n|farduri|тіні, рум'яна|171
+n|îmbrăcămInte|f|-|одяг|171
+n|încălțămInte|f|-|взуття|171
+n|blUgi|m|blugi|джинси (мн.)|171|-
+n|jachEtă|f|jachete|куртка, жакет|171
+n|momEnt|n|momente|момент|171
+n|redUcere|f|reduceri|знижка|171
+n|mÂnecă|f|mâneci|рукав|171
+n|combinAție|f|combinații|поєднання|171
+n|accesOriu|n|accesorii|аксесуар|171
+n|curAj|n|-|сміливість|171
+n|sandAlă|f|sandale|сандаля|171
+n|săpUn|n|săpunuri|мило|171
+n|balsAm|n|balsamuri|бальзам|171
+n|rUfă|f|rufe|білизна (для прання; зазвичай мн.)|171
+n|cIzmă|f|cizme|чобіт|172
+n|bocAnc|m|bocanci|черевик (міцний)|172
+n|pulOver|n|pulovere|светр|172
+n|vEstă|f|veste|жилет|172
+n|pardesIu|n|pardesie|плащ, легке пальто|172
+n|cravAtă|f|cravate|краватка|172
+n|șApcă|f|șepci|кепка|172
+n|eșArfă|f|eșarfe|легкий шарф|172
+n|gUler|n|gulere|комір|172
+n|maiOu|n|maiouri|майка|172
+n|sutiEn|n|sutiene|бюстгальтер|172
+n|chilOt|m|chiloți|труси (зазвичай мн.)|172
+n|ciorAp|m|ciorapi|панчоха, шкарпетка|172
+n|șosEtă|f|șosete|шкарпетка|172
+n|slip|n|slipuri|плавки|172
+n|lenjerIe|f|lenjerii|білизна (спідня, постільна)|172
+n|cureA|f|curele|ремінь|172
+n|cordOn|n|cordoane|пояс, шнур|172
+n|șirEt|n|șireturi|шнурок|172
+n|brățAră|f|brățări|браслет|172
+n|inEl|n|inele|каблучка|172
+n|cercEl|m|cercei|сережка|172
+n|lănțișOr|n|lănțișoare|ланцюжок|172
+n|mărgeA|f|mărgele|намистина; mărgele — намисто|172
+n|coliEr|n|coliere|кольє|172
+n|sacOu|n|sacouri|піджак|172
+n|taiOr|n|taioare|жіночий костюм|172
+n|batIc|n|baticuri|хустка|172
+n|șampOn|n|șampoane|шампунь|172
+n|detergEnt|m|detergenți|мийний засіб, пральний порошок|172
+n|periUță|f|periuțe|щіточка (зубна)|172
+n|pErie|f|perii|щітка|172
+n|piEptene|m|piepteni|гребінець|172
+n|deodorAnt|n|deodorante|дезодорант|172
+n|ac|n|ace|голка|172
+n|Ață|f|ațe|нитка|172
+n|lAmă|f|lame|лезо|172
+n|rimEl|n|rimeluri|туш для вій|172
+n|colEcție|f|colecții|колекція|172
+n|calitAte|f|calități|якість|172
+n|buchEt|n|buchete|букет|175
+n|adrEsă|f|adrese|адреса|174
+n|carnEt|n|carnete|блокнот, посвідчення; carnet de note — залікова|174
+n|Aur|n|-|золото|174
+n|întunEric|n|-|темрява|176
+n|glUmă|f|glume|жарт|180
+n|frIcă|f|-|страх|175
+n|teAmă|f|-|страх, острах|175
+n|foAme|f|-|голод|175
+n|sEte|f|-|спрага|175
+n|dor|n|-|туга, сум (за кимось)|175
+n|lEne|f|-|лінощі|175
+n|rușIne|f|-|сором|175
+a|extraordinAr|extraordinară|extraordinari|extraordinare|надзвичайний|171
+a|asemănătOr|asemănătoare|asemănători|asemănătoare|схожий|171
+a|încântAt|încântată|încântați|încântate|у захваті|171
+a|suficiEnt|suficientă|suficienți|suficiente|достатній|171
+a|diferIt|diferită|diferiți|diferite|різний|171
+a|încăpătOr|încăpătoare|încăpători|încăpătoare|місткий|171
+a|drăgUț|drăguță|drăguți|drăguțe|милий, симпатичний|172
+a|clar|clară|clari|clare|ясний, чіткий|180
+a|speciAl|specială|speciali|speciale|особливий|182
+a|prost|proastă|proști|proaste|поганий; дурний|194
+p|îmi|мені (ненаголошена, давальний)|173
+p|îți|тобі (ненаголошена, давальний)|173
+p|mIe|мені (наголошена)|173
+p|țIe|тобі (наголошена)|173
+p|nOuă|нам (наголошена)|173
+p|vOuă|вам (наголошена)|173
+p|amândOi|обидва|176
+p|amândOuă|обидві|176
+p|Ambii|обидва (+ іменник без артикля)|176
+p|Ambele|обидві (+ іменник без артикля)|176
+q|cui|кому?|173
+c|ci|а, але (після заперечення)|173
+f|Mi-e foame.|Я голодний / голодна.|175
+f|Mi-e sete.|Я хочу пити.|175
+f|Mi-e somn.|Я хочу спати.|175
+f|Mi-e frig.|Мені холодно.|175
+f|Mi-e cald.|Мені жарко.|175
+f|Mi-e rău.|Мені погано.|175
+f|Mi-e dor de…|Я сумую за…|175
+f|Mi-e frică de…|Я боюся…|175
+f|Mi-e lene să…|Мені ліньки…|175
+f|Mi-e rușine.|Мені соромно.|175
+f|Mi-e poftă de…|Мені хочеться… (про їжу)|175
+f|Îmi place…|Мені подобається…|175
+f|Îmi pare rău.|Мені шкода.|175
+f|Îți stă bine.|Тобі личить.|171
+f|a fi la modă|бути модним|171
+f|cabină de probă|примірочна|172
+f|pastă de dinți|зубна паста|171
+f|balsam de rufe|кондиціонер для білизни|171
+v|a testA|I-ez|testat|перевіряти, випробовувати|171
+v|a probA|I-ez|probat|приміряти|171
+v|a se potrivI|IV-esc|potrivit|підходити, пасувати|172
+v|a se asortA|I-ez|asortat|поєднуватися, пасувати|172
+v|a depInde|III|depInd,depinzi,depinde,depindem,depindeți,depind|depindă|depins|залежати|171
+v|a se îndreptA|I|îndrEpt,îndrepți,îndreAptă,îndreptăm,îndreptați,îndreaptă|îndrepte|îndreptat|прямувати|172
+v|a împrumutA|I|împrumUt,împrumuți,împrumută,împrumutăm,împrumutați,împrumută|împrumute|împrumutat|позичати|180
+v|a adormI|IV|adOrm,adormi,adoArme,adormim,adormiți,adorm|adoarmă|adormit|засинати|174
+v|a păreA|II|par,pari,pare,părem,păreți,par|pară|părut|здаватися|175
+v|a se întâmplA|I|-,-,întÂmplă,-,-,întâmplă|întâmple|întâmplat|траплятися|174
+n|căpitAn|m|căpitani|капітан|183
+n|soldAt|m|soldați|солдат|183
+n|mecAnic|m|mecanici|механік|183
+n|prEot|m|preoți|священник|183
+n|pilOt|m|piloți|пілот|183
+n|zidAr|m|zidari|муляр|183
+n|judecătOr|m|judecători|суддя|183
+n|polițIst|m|polițiști|поліціянт|183
+n|secretAră|f|secretare|секретарка|183
+n|brutAr|m|brutari|пекар|183
+n|poștAș|m|poștași|листоноша|183
+n|prenUme|n|prenume|ім'я (без прізвища)|184
+n|nAștere|f|nașteri|народження|184
+n|abonamEnt|n|abonamente|абонемент|184
+n|ședInță|f|ședințe|засідання, сеанс|184
+n|crăciUn|n|-|Різдво|185
+n|capitAlă|f|capitale|столиця|185
+n|vitEză|f|viteze|швидкість|186
+n|judEț|n|județe|повіт (область)|186
+n|centimEtru|m|centimetri|сантиметр|186
+n|schimbAre|f|schimbări|зміна|185
+n|zOdie|f|zodii|знак зодіаку|189
+n|drAgoste|f|-|кохання|189
+n|succEs|n|succese|успіх|189
+n|plan|n|planuri|план|189
+n|sUmă|f|sume|сума|190
+n|șef|m|șefi|начальник|190
+n|bucurIe|f|bucurii|радість|189
+n|avantAj|n|avantaje|перевага|191
+n|dezavantAj|n|dezavantaje|недолік|191
+n|pErnă|f|perne|подушка|192
+n|comOdă|f|comode|комод|192
+n|lemn|n|lemne|дерево (матеріал), дрова|192
+n|taburEt|n|taburete|табуретка|192
+n|telespectatOr|m|telespectatori|телеглядач|192
+n|admiratOr|m|admiratori|шанувальник|192
+n|praf|n|prafuri|пил|193
+n|gunOi|n|gunoaie|сміття|193
+n|mĂtură|f|mături|віник|193
+n|artIstă|f|artiste|артистка|193
+n|actrIță|f|actrițe|акторка|194
+n|reclamAție|f|reclamații|скарга|195
+n|dușmAn|m|dușmani|ворог|194
+a|obișnuIt|obișnuită|obișnuiți|obișnuite|звичайний|192
+a|scăzUt|scăzută|scăzuți|scăzute|низький (про рівень)|185
+a|financiAr|financiară|financiari|financiare|фінансовий|189
+a|mEdiu|medie|medii|medii|середній|186
+d|lejEr|легко, невимушено|194
+f|a da cu mătura|підмітати|193
+f|a șterge praful|витирати пил|193
+f|a face patul|застеляти ліжко|193
+f|a duce gunoiul|виносити сміття|193
+f|a spăla vasele|мити посуд|193
+f|loc de muncă|робоче місце, робота|179
+f|din ce în ce mai|дедалі більше|186
+v|a promIte|III|promIt,promiți,promite,promitem,promiteți,promit|promită|promis|обіцяти|185
+v|a se nAște|III|nasc,naști,naște,naștem,nașteți,nasc|nască|născut|народжуватися|184
+v|a se descurcA|I|descUrc,descurci,descurcă,descurcăm,descurcați,descurcă|descurce|descurcat|давати собі раду|184
+v|a se relaxA|I-ez|relaxat|розслаблятися|184
+v|a inclUde|III|inclUd,incluzi,include,includem,includeți,includ|includă|inclus|включати|184
+v|a se certA|I|cert,cerți,ceArtă,certăm,certați,ceartă|certe|certat|сваритися|185
+v|a împodobI|IV-esc|împodobit|прикрашати|185
+v|a scădeA|II|scad,scazi,scade,scădem,scădeți,scad|scadă|scăzut|знижуватися|185
+v|a cheltuI|IV-esc|cheltuit|витрачати|191
+v|a umblA|I|Umblu,umbli,umblă,umblăm,umblați,umblă|umble|umblat|ходити, бродити|191
+v|a se pieptănA|I|piEptăn,piepteni,piaptănă,pieptănăm,pieptănați,piaptănă|pieptene|pieptănat|розчісуватися|192
+v|a suflA|I|sUflu,sufli,suflă,suflăm,suflați,suflă|sufle|suflat|дути|186
+v|a se enervA|I-ez|enervat|дратуватися|185
+r|dedesUbtul|під, знизу (+ родовий)|204
+r|înaIntea|перед, раніше (+ родовий)|204
+r|împotrIva|проти (+ родовий)|204
+r|împrejUrul|навколо (+ родовий)|204
+r|asUpra|над, на (+ родовий)|204
+r|cOntra|проти (+ родовий)|204
+r|Între|між|204
+r|datorItă|завдяки (+ давальний)|204
+r|mulțumItă|завдяки (+ давальний)|204
+r|grAție|завдяки (+ давальний)|204
+r|confOrm|згідно з (+ давальний)|204
+r|contrAr|усупереч (+ давальний)|204
+r|ca|як; ніж; у ролі|204
+r|pe la|приблизно о; повз|204
+r|privitOr la|стосовно, щодо|140
+f|La mulți ani!|З днем народження! Многая літа!|175

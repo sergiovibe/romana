@@ -1,0 +1,31 @@
+P 143 125 XVI t
+T Verbe cu pronume în acuzativ: a-l durea, a-l interesa
+L a durea, a interesa, ureche, spate, dinte, literatură
+P 144 126 XVI t
+T Verbe cu pronume în acuzativ: a-l pasiona, a-l ustura
+L a pasiona, a ustura, joc, video
+P 145 127 XVI ex
+L SMS, a felicita, a trata
+P 146 128 XVI ex
+L înainte de, biscuit
+P 147 129 XVI ex
+L sărat, biserică
+P 148 130 XVI ex
+L a rezolva, recepție, grădiniță, de mult timp
+P 149 131 XVI ex
+L inimă, cardiolog, stomac, gastroenterolog, neurolog, stomatolog, orelist, oftalmolog, gât, măsea, mușchi, artă, drept
+P 151 132 XVII t
+T Pronumele reflexiv în acuzativ: forme neaccentuate, prezent
+L se, geam, a se numi
+P 152 133 XVII t
+T Pronumele reflexiv în acuzativ: perfect compus, viitor, conjunctiv, imperativ
+L
+P 153 134 XVII t
+T Verbe pronominale: a (se) așeza, a (se) îmbrăca… ; a se îmbrăca cu / a se dezbrăca de
+L a distra, patinoar, a gândi, a îmbrăca, a dezbrăca, a încălța, a descălța, a culca, succes
+P 154 135 XVII t
+T Verbe pronominale; Verbe cu sens schimbat cu / fără reflexiv (a afla / a se afla…)
+L a muta, trecere de pietoni, a plictisi, a plimba, a bărbieri, a ridica, vorbă, față, noutate, veste, a practica, a se amuza, neatent, a transporta
+P 155 136 XVII t
+T Verbe reflexive, reciproce, impersonale, reflexiv-pasive; Pronumele interogativ-relativ cine (N, Ac)
+L a se abține, a comenta, a se baza (pe), a se ivi, nor, a se mândri (cu), a se odihni, a se răzgândi, a se teme (de), a se certa, a se înnora, a se însera, a se înnopta, a se cuveni, a respecta, vârstă, semestru, orar

@@ -1,0 +1,24 @@
+P 214 185 XXII t
+T Imperfectul verbelor reflexive; Relația imperfectului cu alte timpuri
+L de câte ori, în timp ce, cor, liceu
+P 215 186 XXII t
+T Pronumele în dativ + acuzativ: masculin / neutru singular (mi-l, ți-l, i-l…)
+L
+P 216 187 XXII t
+T Pronumele în dativ + acuzativ: feminin singular (mi-o, ți-o…; mi-a dat-o)
+L
+P 217 188 XXII t
+T Pronumele în dativ + acuzativ: masculin plural (mi-i, ți-i…)
+L
+P 218 189 XXII t
+T Pronumele în dativ + acuzativ: feminin / neutru plural (mi le, ți le…)
+L
+P 219 190 XXII t
+T Pronumele reflexiv în dativ + pronume personal în acuzativ (mi-l amintesc, și-o spală)
+L a curăța, cântec
+P 220 191 XXII t
+T Poziția formelor pronominale neaccentuate față de verb. Sinteză
+L
+P 221 192 XXII t
+T Verbe cu două pronume: a i se face cald / foame, a i se întâmpla, a i se părea
+L căldură, ciudat, a minți, lucru, hai
