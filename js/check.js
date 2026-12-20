@@ -23,8 +23,8 @@ export function normalize(s) {
 }
 
 // скорочення, які означають те саме: nu-l = nu îl, e = este
-const SHORT = [[/(^| )nu-l(?= |$)/g, '$1nu îl'], [/(^| )nu-mi(?= |$)/g, '$1nu îmi'], [/(^| )nu-ți(?= |$)/g, '$1nu îți'], [/(^| )nu-i(?= |$)/g, '$1nu îi'],
-  [/(^| )n-(?=a)/g, '$1nu '], [/(^| )e(?= |$)/g, '$1este']];
+const SHORT = [[/(^| )(nu|să|că|o)-(l|i|mi|ți|și)(?= |$)/g, '$1$2 î$3'], [/(^| )(mi|ți|i)-e(?= |$)/g, '$1î$2 este'],
+  [/(^| )n-(?=[ao])/g, '$1nu '], [/(^| )e(?= |$)/g, '$1este']];
 export function tokens(s) {
   let t = normalize(s);
   for (const [a, b] of SHORT) t = t.replace(a, b);

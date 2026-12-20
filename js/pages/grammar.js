@@ -1,4 +1,4 @@
-import { h, fillEl, md, block, line, head, icon, btn, ro, sayBtn } from '../ui.js';
+import { h, fillEl, md, block, line, head, icon, btn, link, ro, sayBtn } from '../ui.js';
 import { load, D } from '../data.js';
 import { S, save } from '../store.js';
 import { runner } from '../exercise.js';
@@ -17,7 +17,7 @@ export async function topic(box, [n]) {
   const t = D.topics.get(+n);
   if (!t?.file) return fillEl(box, head(t ? t.title : 'Теми нема', t ? 'Ця тема ще готується.' : '', ['#/grammar', 'Усі теми']));
   const x = await load(`content/grammar/${t.file}.json`);
-  const ex = h('div.runbox');
+  const ex = h('div.runbox'), sents = (await load('content/sentences.json')).filter(s => s.n === t.n).length;
   const st = () => (S.topics[t.n] ||= {});
   const start = () => runner(ex, x.ex, { again: start, back: ['#/grammar', 'Усі теми'], onEnd: r => { const s = st(); s.last = r; s.best = Math.max(s.best || 0, r); s.ts = Date.now(); save(); } });
   fillEl(ex, h('p', null, `${x.ex.length} вправ. Після кожної відповіді видно, чому так.`, S.topics[t.n]?.best != null && ` Твій найкращий результат: ${Math.round(S.topics[t.n].best * 100)}%.`), btn('Почати вправи', start, 'pri wide', 'next'));
@@ -33,5 +33,6 @@ export async function topic(box, [n]) {
     sec('examples', 'Приклади', h('p.ua', null, 'Торкнися слова, щоб побачити переклад.'), h('div.lines', null, x.examples.map(e => line(e.ro, e.ua)))),
     sec('mistakes', 'Типові помилки українців', h('ul.mist', null, x.mistakes.map(m => h('li', null, h('p.bad', null, icon('no'), h('span.ro', { lang: 'ro' }, m.bad)), h('p.good', null, icon('ok'), ro(m.good), sayBtn(m.good)), h('p', null, md(m.why)))))),
     h('section.remember', null, h('h2', null, 'Запам\'ятай'), h('ul', null, x.remember.map(r => h('li', null, md(r))))),
-    sec('ex', 'Вправи', ex));
+    sec('ex', 'Вправи', ex),
+    sents > 0 && h('section', null, h('h2', null, 'Склади речення'), h('p', null, `Речень із цією темою: ${sents}. Від складання зі слів до перекладу.`), link('До речень', '#/sentences/practice/0/' + t.n, 'wide', 'next')));
 }

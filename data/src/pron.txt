@@ -228,3 +228,8 @@ li
 ni
 vi
 viitOrul
+bucurEștiul
+defectAt
+hAide
+priEtenului
+andrEi

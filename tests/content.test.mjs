@@ -28,3 +28,12 @@ for (const f of list('../content/grammar/')) test('вправи: ' + f, () => {
     if (x.t === 'choice') assert.equal(new Set(x.opts).size, x.opts.length, w);
   });
 });
+
+test('конструктор речень: усі записані зразки прийнято, плитки складаються', () => {
+  for (const s of json('../content/sentences.json')) {
+    for (const part of [s, s.neg, s.q, ...(s.ext || [])].filter(Boolean)) part.ro.forEach(a => ok(a, part.ro, s.id));
+    ok(s.tiles || plain(s.ro[0]), s.ro, s.id + ' плитки');
+    const all = plain(s.ro[0]).toLowerCase().split(' ');
+    (s.extra || []).forEach(x => assert.ok(!all.includes(x.toLowerCase()), `${s.id}: зайва плитка ${x} є в реченні`));
+  }
+});

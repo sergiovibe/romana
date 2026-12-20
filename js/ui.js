@@ -148,6 +148,6 @@ export function block(b) {
   if (b.note) return h('p.note', null, md(b.note));
   if (b.f) return h('div.formula', null, b.f.map((x, i) => [i > 0 && h('i', null, '+'), h('span', null, /^(nu|a fi|îl)/.test(x) ? ro(x, { tap: false }) : x)]));
   if (b.ex) return h('div.lines', null, b.ex.map(x => line(x.ro, x.ua)));
-  if (b.table) return h('div.tbl', { tabindex: 0 }, h('table', null, b.table.cap && h('caption', null, b.table.cap), h('thead', null, h('tr', null, b.table.head.map(x => h('th', { scope: 'col' }, x)))), h('tbody', null, b.table.rows.map(r => h('tr', null, r.map(x => h('td', null, md(x))))))));
+  if (b.table) return h('div.tbl', { tabindex: 0 }, h('table', null, b.table.cap && h('caption', null, md(b.table.cap)), h('thead', null, h('tr', null, b.table.head.map(x => h('th', { scope: 'col' }, md(x))))), h('tbody', null, b.table.rows.map(r => h('tr', null, r.map(x => h('td', null, md(x))))))));
   return null;
 }

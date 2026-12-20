@@ -1,6 +1,6 @@
 import { h, fillEl, head, tabs, md, ro, block, sayBtn, pronEl, btn, link, bar, shuffle } from '../ui.js';
-import { load, vocab, fill } from '../data.js';
-import { S, save, log } from '../store.js';
+import { load, vocab, fill, D } from '../data.js';
+import { S, save, log, iso } from '../store.js';
 import { runner, exercise } from '../exercise.js';
 import { speak } from '../speech.js';
 
@@ -13,10 +13,10 @@ const LV = [
   [5, 'Продовжити речення', 'Де? Коли? Чому?', s => s.ext]];
 
 const top = (cur, lead) => [head('Конструктор речень', lead), tabs(TABS, cur)];
-export function sentences(box, [tab, a]) {
+export function sentences(box, [tab, a, b]) {
   if (tab === 'order') return order(box);
   if (tab === 'templates') return templates(box);
-  return practice(box, a);
+  return practice(box, a, +b);
 }
 
 async function order(box) {
@@ -33,7 +33,7 @@ async function templates(box) {
   const card = t => {
     const pick = { x: Math.floor(Math.random() * t.x.length), y: t.y ? Math.floor(Math.random() * t.y.length) : 0 };
     const el = h('article.tpl');
-    const join = (p, i) => cap(p.replace(/\{([xy])\}/g, (_, k) => fill(t[k][pick[k]][i], i === 1)));
+    const join = (p, i) => cap(fill(p.replace(/\{([xy])\}/g, (_, k) => t[k][pick[k]][i]), i === 1));
     const render = say => {
       const text = join(t.t, 0);
       fillEl(el, h('h3', null, pattern(t)), h('p', null, md(t.how)),
@@ -57,25 +57,37 @@ async function templates(box) {
   };
   const draw = () => {
     fillEl(gender, h('div.seg', { role: 'radiogroup', 'aria-label': 'Я кажу про себе' }, [['m', 'я — чоловік'], ['f', 'я — жінка']].map(([g, t]) => h('button', { type: 'button', role: 'radio', 'aria-checked': String(S.set.g === g), onclick: () => { S.set.g = g; save(); draw(); } }, t))));
-    fillEl(list, T.map(card));
+    fillEl(list, [...new Set(T.map(t => t.g))].map(g => [h('h2', null, g), T.filter(t => t.g === g).map(card)]));
   };
   fillEl(box, top('templates', 'Вивчи готовий початок, а далі підставляй слова. Торкнися слова внизу, і речення зміниться.'), gender, list);
   draw();
 }
 
 // ---------- вправи ----------
-async function practice(box, lv) {
-  const list = await load('content/sentences.json');
+// теми, які за планом уже пройдено (або людина вже робила їхні вправи)
+async function passed() {
+  const plan = await load('content/plan.json'), now = iso();
+  const days = plan.days.filter((d, i) => d.d <= now || !i);
+  return new Set([...days.flatMap(d => d.topics), ...Object.keys(S.topics).map(Number)]);
+}
+
+async function practice(box, lv, topic) {
+  const every = await load('content/sentences.json'), seen = await passed();
+  const mine = every.filter(s => seen.has(s.n));
+  const list = topic ? every.filter(s => s.n === topic) : S.set.sentAll ? every : mine;
+  const home = topic ? '#/sentences/practice/0/' + topic : '#/sentences/practice', tail = topic ? '/' + topic : '';
   const L = LV.find(x => x[0] === +lv);
   const score = (l, s) => S.sent[`${l}:${s.id}`];
   if (!L) {
-    fillEl(box, top('practice', 'П\'ять рівнів. Почни з першого і піднімайся, коли речення стає легким.'),
-      h('ol.levels', null, LV.map(([n, t, d, f]) => {
+    const pickSet = all => { S.set.sentAll = all; save(); practice(box); };
+    fillEl(box, topic ? head('Речення до теми', D.topics.get(topic)?.title, ['#/grammar/' + topic, 'До теми']) : top('practice', 'П\'ять рівнів. Почни з першого і піднімайся, коли речення стає легким.'),
+      !topic && h('div.seg', { role: 'radiogroup', 'aria-label': 'Які речення' }, [[false, `Пройдене за планом · ${mine.length}`], [true, `Усі теми · ${every.length}`]].map(([v, t]) => h('button', { type: 'button', role: 'radio', 'aria-checked': String(!!S.set.sentAll === v), onclick: () => pickSet(v) }, t))),
+      h('ol.levels', null, LV.filter(x => list.some(x[3])).map(([n, t, d, f]) => {
         const a = list.filter(f), ok = a.filter(s => score(n, s)?.[0] > 0).length;
-        return h('li', null, h('a', { href: '#/sentences/practice/' + n }, h('span.num', null, String(n)),
+        return h('li', null, h('a', { href: '#/sentences/practice/' + n + tail }, h('span.num', null, String(n)),
           h('span', null, h('b', null, t), h('small', null, d), bar(ok / a.length, 'Складено речень')), h('small', null, `${ok} з ${a.length}`)));
       })),
-      h('p.mut', null, `Речень поки що ${list.length}. Нові з'являться разом із темами граматики.`));
+      !topic && !S.set.sentAll && h('p.mut', null, 'Нові речення додаються разом із темами плану. Хочеш наперед, вибери «Усі теми».'));
     return;
   }
   const [n, title, , fits] = L;
@@ -85,9 +97,9 @@ async function practice(box, lv) {
     const rank = s => { const r = score(n, s); return !r ? 1 : r[1] > r[0] ? 0 : 2 + r[0]; };
     const set = shuffle(list.filter(fits)).sort((a, b) => rank(a) - rank(b)).slice(0, n === 5 ? 4 : n === 4 ? 5 : 10);
     const run = h('div.runbox');
-    fillEl(box, head(title, '', ['#/sentences/practice', 'Усі рівні']), run);
+    fillEl(box, head(title, '', [home, 'Усі рівні']), run);
     runner(run, set.flatMap(s => make(n, s)), {
-      again: start, back: ['#/sentences/practice', 'Усі рівні'],
+      again: start, back: [home, 'Усі рівні'],
       onItem: (x, ok) => { const r = (S.sent[`${n}:${x.sid}`] ||= [0, 0]); r[ok ? 0 : 1]++; save(); log('sent'); }
     });
   };
