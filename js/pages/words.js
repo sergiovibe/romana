@@ -1,5 +1,5 @@
-import { h, fillEl, head, icon, ro, sayBtn, btn, plural, link } from '../ui.js';
-import { load, vocab, POS } from '../data.js';
+import { h, fillEl, head, icon, ro, line, sayBtn, btn, plural, link } from '../ui.js';
+import { load, vocab, fill, POS } from '../data.js';
 import { strip } from '../check.js';
 import { PERS_UA } from '../forms.js';
 import { S, save } from '../store.js';
@@ -18,6 +18,17 @@ function diff(base, form) {
 }
 const cell = (label, form, pr, base) => h('div.cellf', null, h('small', null, label), form ? [ro(base ? diff(base, form) : form, { tap: false }), pr && h('span.pron', null, `[${pr}]`)] : h('span.mut', null, 'нема'));
 
+// приклади речень: файл завантажується, коли відкрито перше слово
+export function examples(r) {
+  const el = h('div.lines.w-ex', { hidden: true });
+  load('content/examples.json').then(x => {
+    if (!x[r.id]) return;
+    fillEl(el, x[r.id].map(([a, b]) => line(fill(a), fill(b, true))));
+    el.hidden = false;
+  }).catch(() => {});
+  return el;
+}
+
 function card(r) {
   const k = 'ru:' + r.id;
   const p = r.pos;
@@ -35,7 +46,7 @@ function card(r) {
   }
   if (p === 'tari') body.push(h('div.forms', null, cell('він', r.m), cell('вона', r.f), cell('мова', r.limba)));
   const c = S.srs[k];
-  return h('div.w-body', null, body, h('p.src', null, r.extra ? 'Додатково, у книгах нема' : src),
+  return h('div.w-body', null, examples(r), body, h('p.src', null, r.extra ? 'Додатково, у книгах нема' : src),
     c ? h('p.mut', null, isLearned(c) ? 'Слово вивчено.' : 'Слово у твоїх картках.') : h('button.mini', { type: 'button', onclick: e => { S.srs[k] = [0, today(), 0, 0]; save(); e.target.replaceWith(h('p.mut', null, 'Додано в картки.')); } }, 'Додати в картки'));
 }
 

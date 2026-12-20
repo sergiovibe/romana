@@ -6,6 +6,7 @@ import { check, normalize } from '../check.js';
 import { roInput, feedback, showResult } from '../exercise.js';
 import { speak } from '../speech.js';
 import { PERS_UA } from '../forms.js';
+import { examples } from './words.js';
 
 export const MODES = [
   ['ru', 'Румунська → українська', 'Бачиш слово, згадуєш переклад'],
@@ -112,7 +113,7 @@ export async function train(box, [m]) {
         fillEl(stage, !c && it.first ? h('span.tag', null, 'нове слово') : '', h('p.big.ro', { lang: 'ro', class: G }, r.pos === 'substantive' && !r.proper ? `${artikel(r.g)} ${r.ro}` : r.ro), h('p.pron', null, `[${r.pr}]`), sayBtn(r.ro, 'big'));
         speak(r.ro, { quiet: true });
         const show = () => {
-          stage.append(h('p.ans', null, r.ua), extra(r));
+          stage.append(h('p.ans', null, r.ua), extra(r), examples(r));
           const a = (g, t, d, cls) => h('button.btn', { type: 'button', class: cls, onclick: () => { rate(g); pos++; step(); } }, h('b', null, t), h('small', null, d));
           const days = it.first ? grade(c, 2, 0)[1] : 0;
           fillEl(foot, h('div.rate', null, a(0, 'Не знаю', 'ще раз', 'r0'), a(1, 'Важко', it.first ? 'завтра' : 'далі', 'r1'), a(2, 'Знаю', !days ? 'далі' : days > 1 ? `через ${days} ${plural(days, 'день', 'дні', 'днів')}` : 'завтра', 'r2')));

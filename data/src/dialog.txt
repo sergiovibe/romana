@@ -532,7 +532,7 @@
 # casa | Дім і квартира
 ? cas1 | Locuiți la casă, la bloc sau la cămin? | Ви живете в будинку, у квартирі чи в гуртожитку?
 - Locuiesc la cămin. | Я живу в гуртожитку.
-- Locuiesc la cămin, la etajul doi, cu {doi colegi|două colege}. | Я живу в гуртожитку, на другому поверсі, з {двома колегами|двома колежанками}.
+- Locuiesc la cămin, la etajul doi, cu {doi colegi|două colege}. | Я живу в гуртожитку, на третьому поверсі (у Румунії це etajul doi, бо перший — parter), з {двома колегами|двома колежанками}.
 = Locuiesc la ___, la etajul ___, cu ___.
 
 ? cas2 | Câte camere are casa dumneavoastră? | Скільки кімнат у Вашому домі?

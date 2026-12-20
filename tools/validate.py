@@ -131,6 +131,11 @@ for t in (load('content/oral/monolog.json') or {'topics': []})['topics']:
     need(12 <= n <= 15, 'monolog:', t['id'], 'речень', n, '(треба 12–15)')
     need(all(s.get('ro') and s.get('ua') and s.get('k') for p in t['parts'] for s in p['s']), 'monolog:', t['id'], 'неповне речення')
 
+vid = {r['id'] for f in os.listdir(os.path.join(ROOT, 'data', 'vocab')) for r in load('data/vocab/' + f)}
+for k, v in (load('content/examples.json') or {}).items():
+    need(k in vid, 'examples: нема слова', k)
+    need(1 <= len(v) <= 2 and all(len(p) == 2 and all(p) for p in v), 'examples: неповне', k)
+
 plan = load('content/plan.json')
 days = [dt.date.fromisoformat(d['d']) for d in plan['days']]
 need(days == [dt.date(2026, 12, 20) + dt.timedelta(i) for i in range(29)], 'plan: дні не підряд 20.12–17.01')
