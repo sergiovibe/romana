@@ -1,0 +1,74 @@
+title: Цей і той: acest, acesta, acel, acela
+lead: Два місця у реченні — дві форми. Перед словом коротка, після слова довга.
+== what
+«Цей, ця, це, ці» і «той, та, те, ті» допомагають показати на річ. У магазині, в аудиторії, на фото.
+Румунською кожне слово має **дві форми**: для місця перед іменником і для місця після нього (або самостійно).
+== compare
+| Українською | Перед іменником | Після іменника
+| цей студент | *_acest_ student* | *student_ul acesta_*
+| ця книжка | *_această_ carte* | *carte_a aceasta_*
+| той дім | *_acea_ casă* | *cas_a aceea_*
+Обидва варіанти правильні й означають одне. Перший звучить офіційніше, другий — природніше в розмові.
+Зверни увагу на хвостик: **перед** словом — без нього, **після** — з ним.
+У розмові почуєш ще коротші форми: *ăsta, asta, ăștia, astea* («цей, ця, ці») та *ăla, aia, ăia, alea* («той, та, ті»). На письмі їх не вживай.
+== formula
+= acest + іменник без хвостика
+= іменник з хвостиком + acesta
+^ Цей (близько)
+| | Перед | Після / окремо | Розмовне
+| {m|цей}, {n|це} | *acest* | *acesta* | *ăsta*
+| {f|ця} | *această* | *aceasta* | *asta*
+| {m|ці} | *acești* | *aceștia* | *ăștia*
+| {f|ці}, {n|ці} | *aceste* | *acestea* | *astea*
+^ Той (далеко)
+| | Перед | Після / окремо | Розмовне
+| {m|той}, {n|те} | *acel* | *acela* | *ăla*
+| {f|та} | *acea* | *aceea* | *aia*
+| {m|ті} | *acei* | *aceia* | *ăia*
+| {f|ті}, {n|ті} | *acele* | *acelea* | *alea*
+Довга форма = коротка + *-a*: *acest → acest_a_, acel → acel_a_*.
+«Це» як вказівка («Це мій брат») — *Acesta este fratele meu* або просто *El este fratele meu*. «Що це?» — *Ce este aceasta?* / *Ce e asta?*
+== steps
+Близько чи далеко? Близько → *acest-*, далеко → *acel-*.
+Визнач рід і число іменника.
+Ставиш **перед**? Коротка форма + іменник без хвостика: *această carte*.
+Ставиш **після**? Іменник із хвостиком + довга форма: *cartea aceasta*.
+Іменника нема? Довга форма: *Aceasta este bună.*
+== examples
+Acest student este din Ucraina. | Цей студент з України.
+Studentul acesta este din Ucraina. | Цей студент з України.
+Această carte este interesantă. | Ця книжка цікава.
+Aceste flori sunt pentru tine. | Ці квіти для тебе.
+Vezi casa aceea? Acolo locuiesc eu. | Бачиш той дім? Там живу я.
+Acesta este fratele meu. | Це мій брат.
+Cât costă pantofii aceștia? | Скільки коштують ці туфлі?
+Ce este aceasta? | Що це?
+Nu vreau mărul acesta, vreau mărul acela. | Я не хочу це яблуко, я хочу те.
+== mistakes
+acest studentul | acest student | Після *acest* іменник без хвостика.
+student acesta | studentul acesta | Перед *acesta* іменник із хвостиком.
+acest carte | această carte | Жіночий рід → *această*.
+acești cărți | aceste cărți | Жіноча множина → *aceste*. *acești* — для чоловічої.
+Acest este fratele meu. | Acesta este fratele meu. | Без іменника — довга форма.
+această casa este mare | această casă este mare | Перед іменником — без хвостика.
+== remember
+Перед: *acest, această, acești, aceste* + без хвостика.
+Після: хвостик + *acesta, aceasta, aceștia, acestea*.
+«Той»: *acel, acea, acei, acele* → *acela, aceea, aceia, acelea*.
+== ex
+c | demonstrativ | *___ student este din Ucraina.* | Цей студент з України. | Acest / Acesta / Această | Перед іменником → коротка форма.
+c | demonstrativ | *Studentul ___ este din Ucraina.* | Цей студент з України. | acesta / acest / aceasta | Після іменника → довга форма.
+c | demonstrativ | *___ carte este nouă.* | Ця книжка нова. | Această / Aceasta / Acest | Перед іменником, жіночий рід.
+c | demonstrativ | *Această ___ este mare.* | Цей дім великий. | casă / casa / case | Після *această* — без хвостика.
+c | demonstrativ | *___ este fratele meu.* | Це мій брат. | Acesta / Acest / Aceasta | Іменника нема → довга форма, чоловічий рід.
+c | demonstrativ | *Vezi casa ___?* | Бачиш той дім? | aceea / acea / acela | Далеко, після іменника, жіночий рід.
+c | demonstrativ | *___ flori sunt frumoase.* | Ці квіти гарні. | Aceste / Acești / Acestea | Жіноча множина, перед іменником.
+t | demonstrativ | Додай «цей» перед словом. | student = acest student ; carte = această carte ; prieteni = acești prieteni ; flori = aceste flori ; telefon = acest telefon | *acest, această, acești, aceste*.
+t | demonstrativ | Перестав «цей» після слова. | acest oraș = orașul acesta ; această casă = casa aceasta ; acești copii = copiii aceștia ; aceste mere = merele acestea | Іменник отримує хвостик, «цей» — довгу форму.
+t | demonstrativ | Зміни «цей» на «той». | acest an = acel an ; această zi = acea zi ; acești oameni = acei oameni ; aceste case = acele case | *acel, acea, acei, acele*.
+i | demonstrativ | Cât costă ___ telefon? (цей) | Скільки коштує цей телефон? | acest | Перед іменником, середній рід → *acest*.
+i | demonstrativ | Pantofii ___ sunt scumpi. (ці) | Ці туфлі дорогі. | aceștia | Після іменника, чоловіча множина.
+o | demonstrativ | Ця книжка цікава. | Această carte este interesantă. | aceasta, cartea | Перед іменником — без хвостика.
+o | demonstrativ | Це мій брат. | Acesta este fratele meu. | acest, frate | Окремо → *acesta*.
+r | demonstrativ | Скільки коштує цей телефон? | Cât costă acest telefon? / Cât costă telefonul acesta? / Cât costă telefonul ăsta? | Обидва порядки правильні.
+r | demonstrativ | Ці квіти для мами. | Aceste flori sunt pentru mama. / Florile acestea sunt pentru mama. | Жіноча множина → *aceste / acestea*.

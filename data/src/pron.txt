@@ -133,3 +133,10 @@ tr=тр
 eau=еау
 sc=ск
 prIma
+celălAlt
+cernăUți
+moldOva
+str=стр
+ștr=штр
+prImul
+Ultimul

@@ -1,0 +1,448 @@
+{
+ "n": 21,
+ "title": "Цей і той: acest, acesta, acel, acela",
+ "lead": "Два місця у реченні — дві форми. Перед словом коротка, після слова довга.",
+ "what": [
+  "«Цей, ця, це, ці» і «той, та, те, ті» допомагають показати на річ. У магазині, в аудиторії, на фото.",
+  "Румунською кожне слово має **дві форми**: для місця перед іменником і для місця після нього (або самостійно)."
+ ],
+ "compare": [
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Перед іменником",
+     "Після іменника"
+    ],
+    "rows": [
+     [
+      "цей студент",
+      "*_acest_ student*",
+      "*student_ul acesta_*"
+     ],
+     [
+      "ця книжка",
+      "*_această_ carte*",
+      "*carte_a aceasta_*"
+     ],
+     [
+      "той дім",
+      "*_acea_ casă*",
+      "*cas_a aceea_*"
+     ]
+    ]
+   }
+  },
+  "Обидва варіанти правильні й означають одне. Перший звучить офіційніше, другий — природніше в розмові.",
+  "Зверни увагу на хвостик: **перед** словом — без нього, **після** — з ним.",
+  "У розмові почуєш ще коротші форми: *ăsta, asta, ăștia, astea* («цей, ця, ці») та *ăla, aia, ăia, alea* («той, та, ті»). На письмі їх не вживай."
+ ],
+ "formula": [
+  {
+   "f": [
+    "acest",
+    "іменник без хвостика"
+   ]
+  },
+  {
+   "f": [
+    "іменник з хвостиком",
+    "acesta"
+   ]
+  },
+  {
+   "table": {
+    "cap": "Цей (близько)",
+    "head": [
+     "",
+     "Перед",
+     "Після / окремо",
+     "Розмовне"
+    ],
+    "rows": [
+     [
+      "{m|цей}, {n|це}",
+      "*acest*",
+      "*acesta*",
+      "*ăsta*"
+     ],
+     [
+      "{f|ця}",
+      "*această*",
+      "*aceasta*",
+      "*asta*"
+     ],
+     [
+      "{m|ці}",
+      "*acești*",
+      "*aceștia*",
+      "*ăștia*"
+     ],
+     [
+      "{f|ці}, {n|ці}",
+      "*aceste*",
+      "*acestea*",
+      "*astea*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Той (далеко)",
+    "head": [
+     "",
+     "Перед",
+     "Після / окремо",
+     "Розмовне"
+    ],
+    "rows": [
+     [
+      "{m|той}, {n|те}",
+      "*acel*",
+      "*acela*",
+      "*ăla*"
+     ],
+     [
+      "{f|та}",
+      "*acea*",
+      "*aceea*",
+      "*aia*"
+     ],
+     [
+      "{m|ті}",
+      "*acei*",
+      "*aceia*",
+      "*ăia*"
+     ],
+     [
+      "{f|ті}, {n|ті}",
+      "*acele*",
+      "*acelea*",
+      "*alea*"
+     ]
+    ]
+   }
+  },
+  "Довга форма = коротка + *-a*: *acest → acest_a_, acel → acel_a_*.",
+  "«Це» як вказівка («Це мій брат») — *Acesta este fratele meu* або просто *El este fratele meu*. «Що це?» — *Ce este aceasta?* / *Ce e asta?*"
+ ],
+ "steps": [
+  "Близько чи далеко? Близько → *acest-*, далеко → *acel-*.",
+  "Визнач рід і число іменника.",
+  "Ставиш **перед**? Коротка форма + іменник без хвостика: *această carte*.",
+  "Ставиш **після**? Іменник із хвостиком + довга форма: *cartea aceasta*.",
+  "Іменника нема? Довга форма: *Aceasta este bună.*"
+ ],
+ "examples": [
+  {
+   "ro": "Acest student este din Ucraina.",
+   "ua": "Цей студент з України."
+  },
+  {
+   "ro": "Studentul acesta este din Ucraina.",
+   "ua": "Цей студент з України."
+  },
+  {
+   "ro": "Această carte este interesantă.",
+   "ua": "Ця книжка цікава."
+  },
+  {
+   "ro": "Aceste flori sunt pentru tine.",
+   "ua": "Ці квіти для тебе."
+  },
+  {
+   "ro": "Vezi casa aceea? Acolo locuiesc eu.",
+   "ua": "Бачиш той дім? Там живу я."
+  },
+  {
+   "ro": "Acesta este fratele meu.",
+   "ua": "Це мій брат."
+  },
+  {
+   "ro": "Cât costă pantofii aceștia?",
+   "ua": "Скільки коштують ці туфлі?"
+  },
+  {
+   "ro": "Ce este aceasta?",
+   "ua": "Що це?"
+  },
+  {
+   "ro": "Nu vreau mărul acesta, vreau mărul acela.",
+   "ua": "Я не хочу це яблуко, я хочу те."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "acest studentul",
+   "good": "acest student",
+   "why": "Після *acest* іменник без хвостика."
+  },
+  {
+   "bad": "student acesta",
+   "good": "studentul acesta",
+   "why": "Перед *acesta* іменник із хвостиком."
+  },
+  {
+   "bad": "acest carte",
+   "good": "această carte",
+   "why": "Жіночий рід → *această*."
+  },
+  {
+   "bad": "acești cărți",
+   "good": "aceste cărți",
+   "why": "Жіноча множина → *aceste*. *acești* — для чоловічої."
+  },
+  {
+   "bad": "Acest este fratele meu.",
+   "good": "Acesta este fratele meu.",
+   "why": "Без іменника — довга форма."
+  },
+  {
+   "bad": "această casa este mare",
+   "good": "această casă este mare",
+   "why": "Перед іменником — без хвостика."
+  }
+ ],
+ "remember": [
+  "Перед: *acest, această, acești, aceste* + без хвостика.",
+  "Після: хвостик + *acesta, aceasta, aceștia, acestea*.",
+  "«Той»: *acel, acea, acei, acele* → *acela, aceea, aceia, acelea*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*___ student este din Ucraina.*",
+   "ua": "Цей студент з України.",
+   "opts": [
+    "Acest",
+    "Acesta",
+    "Această"
+   ],
+   "a": 0,
+   "why": "Перед іменником → коротка форма.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "choice",
+   "q": "*Studentul ___ este din Ucraina.*",
+   "ua": "Цей студент з України.",
+   "opts": [
+    "acesta",
+    "acest",
+    "aceasta"
+   ],
+   "a": 0,
+   "why": "Після іменника → довга форма.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "choice",
+   "q": "*___ carte este nouă.*",
+   "ua": "Ця книжка нова.",
+   "opts": [
+    "Această",
+    "Aceasta",
+    "Acest"
+   ],
+   "a": 0,
+   "why": "Перед іменником, жіночий рід.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "choice",
+   "q": "*Această ___ este mare.*",
+   "ua": "Цей дім великий.",
+   "opts": [
+    "casă",
+    "casa",
+    "case"
+   ],
+   "a": 0,
+   "why": "Після *această* — без хвостика.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "choice",
+   "q": "*___ este fratele meu.*",
+   "ua": "Це мій брат.",
+   "opts": [
+    "Acesta",
+    "Acest",
+    "Aceasta"
+   ],
+   "a": 0,
+   "why": "Іменника нема → довга форма, чоловічий рід.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "choice",
+   "q": "*Vezi casa ___?*",
+   "ua": "Бачиш той дім?",
+   "opts": [
+    "aceea",
+    "acea",
+    "acela"
+   ],
+   "a": 0,
+   "why": "Далеко, після іменника, жіночий рід.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "choice",
+   "q": "*___ flori sunt frumoase.*",
+   "ua": "Ці квіти гарні.",
+   "opts": [
+    "Aceste",
+    "Acești",
+    "Acestea"
+   ],
+   "a": 0,
+   "why": "Жіноча множина, перед іменником.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "table",
+   "q": "Додай «цей» перед словом.",
+   "rows": [
+    [
+     "student",
+     "acest student"
+    ],
+    [
+     "carte",
+     "această carte"
+    ],
+    [
+     "prieteni",
+     "acești prieteni"
+    ],
+    [
+     "flori",
+     "aceste flori"
+    ],
+    [
+     "telefon",
+     "acest telefon"
+    ]
+   ],
+   "why": "*acest, această, acești, aceste*.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "table",
+   "q": "Перестав «цей» після слова.",
+   "rows": [
+    [
+     "acest oraș",
+     "orașul acesta"
+    ],
+    [
+     "această casă",
+     "casa aceasta"
+    ],
+    [
+     "acești copii",
+     "copiii aceștia"
+    ],
+    [
+     "aceste mere",
+     "merele acestea"
+    ]
+   ],
+   "why": "Іменник отримує хвостик, «цей» — довгу форму.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "table",
+   "q": "Зміни «цей» на «той».",
+   "rows": [
+    [
+     "acest an",
+     "acel an"
+    ],
+    [
+     "această zi",
+     "acea zi"
+    ],
+    [
+     "acești oameni",
+     "acei oameni"
+    ],
+    [
+     "aceste case",
+     "acele case"
+    ]
+   ],
+   "why": "*acel, acea, acei, acele*.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "input",
+   "q": "Cât costă ___ telefon? (цей)",
+   "ua": "Скільки коштує цей телефон?",
+   "a": [
+    "acest"
+   ],
+   "why": "Перед іменником, середній рід → *acest*.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "input",
+   "q": "Pantofii ___ sunt scumpi. (ці)",
+   "ua": "Ці туфлі дорогі.",
+   "a": [
+    "aceștia"
+   ],
+   "why": "Після іменника, чоловіча множина.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "order",
+   "ua": "Ця книжка цікава.",
+   "ro": [
+    "Această carte este interesantă."
+   ],
+   "extra": [
+    "aceasta",
+    "cartea"
+   ],
+   "why": "Перед іменником — без хвостика.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "order",
+   "ua": "Це мій брат.",
+   "ro": [
+    "Acesta este fratele meu."
+   ],
+   "extra": [
+    "acest",
+    "frate"
+   ],
+   "why": "Окремо → *acesta*.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "tr",
+   "ua": "Скільки коштує цей телефон?",
+   "ro": [
+    "Cât costă acest telefon?",
+    "Cât costă telefonul acesta?",
+    "Cât costă telefonul ăsta?"
+   ],
+   "why": "Обидва порядки правильні.",
+   "rule": "demonstrativ"
+  },
+  {
+   "t": "tr",
+   "ua": "Ці квіти для мами.",
+   "ro": [
+    "Aceste flori sunt pentru mama.",
+    "Florile acestea sunt pentru mama."
+   ],
+   "why": "Жіноча множина → *aceste / acestea*.",
+   "rule": "demonstrativ"
+  }
+ ]
+}

@@ -233,3 +233,4 @@ n|cor|n|coruri|хор|214
 f|de câte ori|щоразу, коли; скільки разів|214
 n|căldUră|f|călduri|тепло, спека|221
 f|hai!|давай! ходімо!|221
+a|grEu|grea|grei|grele|важкий; складний|67

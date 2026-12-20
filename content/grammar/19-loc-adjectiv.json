@@ -1,0 +1,462 @@
+{
+ "n": 19,
+ "title": "Місце прикметника. bătrân чи vechi, gras чи gros",
+ "lead": "Спочатку предмет, потім який він. І чотири пари слів, які українці постійно плутають.",
+ "what": [
+  "Два різні питання, обидва про прикметник:",
+  {
+   "ul": [
+    "**де він стоїть** — майже завжди **після** іменника;",
+    "**який обрати** — бо одному українському слову відповідають два румунські."
+   ]
+  }
+ ],
+ "compare": [
+  "Українською: «**нова** машина». Румунською: *f:mașină _nouă_* — «машина нова». Порядок дзеркальний, і це найчастіша помилка в усному мовленні.",
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською",
+     "Про що"
+    ],
+    "rows": [
+     [
+      "старий (дід)",
+      "*bătrân*",
+      "про людей і тварин"
+     ],
+     [
+      "стара (книжка)",
+      "*vechi*",
+      "про речі"
+     ],
+     [
+      "товстий (кіт)",
+      "*gras*",
+      "про людей, тварин, жирну їжу"
+     ],
+     [
+      "товста (книжка)",
+      "*gros*",
+      "про речі"
+     ],
+     [
+      "важкий / легкий",
+      "*greu / ușor*",
+      "і вага, і складність"
+     ],
+     [
+      "високий (хлопець, дім)",
+      "*înalt*",
+      "про зріст і висоту"
+     ]
+    ]
+   }
+  }
+ ],
+ "formula": [
+  {
+   "f": [
+    "un / o",
+    "іменник",
+    "прикметник"
+   ]
+  },
+  {
+   "f": [
+    "іменник із хвостиком",
+    "прикметник"
+   ]
+  },
+  {
+   "table": {
+    "cap": "Хвостик лишається на іменнику",
+    "head": [
+     "Якийсь",
+     "Той самий"
+    ],
+    "rows": [
+     [
+      "*o casă mare*",
+      "*cas_a_ mare*"
+     ],
+     [
+      "*un telefon nou*",
+      "*telefon_ul_ nou*"
+     ],
+     [
+      "*niște prieteni buni*",
+      "*prieteni_i_ buni*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Коли прикметник спереду",
+    "head": [
+     "Випадок",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*primul, ultimul* (перший, останній)",
+      "*prima zi, ultimul tren*"
+     ],
+     [
+      "усталені вирази",
+      "*Bună ziua! Bună dimineața!*"
+     ],
+     [
+      "емоційна оцінка",
+      "*o frumoasă zi* (піднесено)"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "vechi і bătrân: форми",
+    "head": [
+     "Він",
+     "Вона",
+     "Вони {m|чол.}",
+     "Вони {f|жін.}"
+    ],
+    "rows": [
+     [
+      "*vechi*",
+      "*veche*",
+      "*vechi*",
+      "*vechi*"
+     ],
+     [
+      "*bătrân*",
+      "*bătrână*",
+      "*bătrâni*",
+      "*bătrâne*"
+     ],
+     [
+      "*greu*",
+      "*grea*",
+      "*grei*",
+      "*grele*"
+     ],
+     [
+      "*ușor*",
+      "*ușoară*",
+      "*ușori*",
+      "*ușoare*"
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "Назви предмет: *o carte*.",
+  "Додай прикметник **після**: *o carte interesantă*.",
+  "Прикметників два? З'єднай їх *și*: *o casă mare și frumoasă*.",
+  "Перевір форму: рід і число беремо від іменника.",
+  "Обираєш між *bătrân* і *vechi*? Спитай: жива істота чи річ?"
+ ],
+ "examples": [
+  {
+   "ro": "Am un telefon nou.",
+   "ua": "У мене новий телефон."
+  },
+  {
+   "ro": "Casa veche este lângă parc.",
+   "ua": "Старий дім біля парку."
+  },
+  {
+   "ro": "Bunicul meu este bătrân.",
+   "ua": "Мій дідусь старий."
+  },
+  {
+   "ro": "Dicționarul este gros și greu.",
+   "ua": "Словник товстий і важкий."
+  },
+  {
+   "ro": "Pisica este grasă.",
+   "ua": "Кішка товста."
+  },
+  {
+   "ro": "Examenul nu este ușor.",
+   "ua": "Іспит нелегкий."
+  },
+  {
+   "ro": "Locuiesc într-un oraș mic și liniștit.",
+   "ua": "Я живу в маленькому спокійному місті."
+  },
+  {
+   "ro": "Este prima mea zi la universitate.",
+   "ua": "Це мій перший день в університеті."
+  },
+  {
+   "ro": "Suceava este un oraș vechi.",
+   "ua": "Сучава — старе місто."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Am un nou telefon.",
+   "good": "Am un telefon nou.",
+   "why": "Прикметник стоїть після. (*un nou telefon* — «ще один телефон».)"
+  },
+  {
+   "bad": "Casa este bătrână.",
+   "good": "Casa este veche.",
+   "why": "Про речі — *vechi*."
+  },
+  {
+   "bad": "Bunica mea este veche.",
+   "good": "Bunica mea este bătrână.",
+   "why": "Про людей — *bătrân*."
+  },
+  {
+   "bad": "o carte grasă",
+   "good": "o carte groasă",
+   "why": "Книжка товста → *gros, groasă*."
+  },
+  {
+   "bad": "casă mea mare frumoasă",
+   "good": "casa mea mare și frumoasă",
+   "why": "Хвостик на іменнику, а між двома прикметниками — *și*."
+  },
+  {
+   "bad": "Examenul este grea.",
+   "good": "Examenul este greu.",
+   "why": "*n:examen* — середній рід → *greu*."
+  }
+ ],
+ "remember": [
+  "Іменник → прикметник: *o casă mare*.",
+  "Люди старі — *bătrâni*, речі старі — *vechi*.",
+  "Люди товсті — *grași*, речі товсті — *groase*.",
+  "*greu* — і важкий, і складний. *ușor* — і легкий, і простий."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "Яке речення правильне?",
+   "ua": "У мене нова машина.",
+   "opts": [
+    "Am o mașină nouă.",
+    "Am o nouă mașină.",
+    "Am nouă o mașină."
+   ],
+   "a": 0,
+   "why": "Прикметник після іменника.",
+   "rule": "adj-after"
+  },
+  {
+   "t": "choice",
+   "q": "*Bunicul este ___.*",
+   "ua": "Дідусь старий.",
+   "opts": [
+    "bătrân",
+    "vechi",
+    "veche"
+   ],
+   "a": 0,
+   "why": "Про людей — *bătrân*.",
+   "rule": "adj-pair"
+  },
+  {
+   "t": "choice",
+   "q": "*Casa este ___.*",
+   "ua": "Дім старий.",
+   "opts": [
+    "veche",
+    "bătrână",
+    "vechi"
+   ],
+   "a": 0,
+   "why": "Про речі — *vechi*, жіноча форма *veche*.",
+   "rule": "adj-pair"
+  },
+  {
+   "t": "choice",
+   "q": "*Cartea este ___.*",
+   "ua": "Книжка товста.",
+   "opts": [
+    "groasă",
+    "grasă",
+    "gros"
+   ],
+   "a": 0,
+   "why": "Про речі — *gros*, жіноча форма *groasă*.",
+   "rule": "adj-pair"
+  },
+  {
+   "t": "choice",
+   "q": "*Pisica este ___.*",
+   "ua": "Кішка товста.",
+   "opts": [
+    "grasă",
+    "groasă",
+    "gras"
+   ],
+   "a": 0,
+   "why": "Про тварин — *gras*.",
+   "rule": "adj-pair"
+  },
+  {
+   "t": "choice",
+   "q": "*Exercițiul este ___.*",
+   "ua": "Вправа важка.",
+   "opts": [
+    "greu",
+    "grea",
+    "grei"
+   ],
+   "a": 0,
+   "why": "*n:exercițiu* — середній рід → *greu*.",
+   "rule": "adj-pair"
+  },
+  {
+   "t": "choice",
+   "q": "*Casa ___ este acolo.*",
+   "ua": "Той великий дім там.",
+   "opts": [
+    "mare",
+    "marea",
+    "mari"
+   ],
+   "a": 0,
+   "why": "Хвостик уже є на *casa*, прикметник без нього.",
+   "rule": "adj-after"
+  },
+  {
+   "t": "table",
+   "q": "Напиши жіночу форму.",
+   "rows": [
+    [
+     "vechi",
+     "veche"
+    ],
+    [
+     "greu",
+     "grea"
+    ],
+    [
+     "ușor",
+     "ușoară"
+    ],
+    [
+     "bătrân",
+     "bătrână"
+    ],
+    [
+     "gros",
+     "groasă"
+    ]
+   ],
+   "why": "*greu → grea* — вивчи окремо.",
+   "rule": "adj-pair"
+  },
+  {
+   "t": "table",
+   "q": "Постав прикметник на місце.",
+   "rows": [
+    [
+     "o carte + bun",
+     "o carte bună"
+    ],
+    [
+     "un prieten + vechi",
+     "un prieten vechi"
+    ],
+    [
+     "o casă + nou",
+     "o casă nouă"
+    ],
+    [
+     "un oraș + mic",
+     "un oraș mic"
+    ]
+   ],
+   "why": "Після іменника й у потрібній формі. *un prieten vechi* — «давній друг», тому *vechi*.",
+   "rule": "adj-after"
+  },
+  {
+   "t": "input",
+   "q": "Suceava este un oraș ___.",
+   "ua": "Сучава — старе місто.",
+   "a": [
+    "vechi"
+   ],
+   "why": "Місто — не жива істота → *vechi*.",
+   "rule": "adj-pair"
+  },
+  {
+   "t": "input",
+   "q": "Examenul nu este ___. (важкий)",
+   "ua": "Іспит неважкий.",
+   "a": [
+    "greu"
+   ],
+   "why": "*greu* — і про вагу, і про складність.",
+   "rule": "adj-pair"
+  },
+  {
+   "t": "order",
+   "ua": "У мене новий телефон.",
+   "ro": [
+    "Am un telefon nou."
+   ],
+   "extra": [
+    "o",
+    "nouă"
+   ],
+   "why": "*un telefon* + *nou*.",
+   "rule": "adj-after"
+  },
+  {
+   "t": "order",
+   "ua": "Я живу в маленькому місті.",
+   "ro": [
+    "Locuiesc într-un oraș mic."
+   ],
+   "extra": [
+    "mică",
+    "în"
+   ],
+   "why": "*într-un oraș* + *mic*.",
+   "rule": "adj-after"
+  },
+  {
+   "t": "order",
+   "ua": "Великий дім біля парку.",
+   "ro": [
+    "Casa mare este lângă parc."
+   ],
+   "extra": [
+    "casă",
+    "marea"
+   ],
+   "why": "Хвостик на іменнику.",
+   "rule": "adj-after"
+  },
+  {
+   "t": "tr",
+   "ua": "Це цікава книжка.",
+   "ro": [
+    "Este o carte interesantă.",
+    "E o carte interesantă."
+   ],
+   "why": "*f:carte* → *interesantă*, після іменника.",
+   "rule": "adj-after"
+  },
+  {
+   "t": "tr",
+   "ua": "Мій дідусь старий.",
+   "ro": [
+    "Bunicul meu este bătrân."
+   ],
+   "why": "Про людину → *bătrân*.",
+   "rule": "adj-pair"
+  }
+ ]
+}

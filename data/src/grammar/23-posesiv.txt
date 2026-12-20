@@ -1,0 +1,79 @@
+title: Мій, твій, його: meu, tău, lui
+lead: Румунською кажуть «брат мій», «сестра моя». І обов'язково з хвостиком.
+== what
+Ці слова потрібні в кожній розповіді про себе: моя родина, моє місто, мій друг, твоє ім'я.
+Стоять вони **після** іменника, а іменник отримує **означений артикль**: *frate_le_ meu*.
+== compare
+| Українською | Румунською | Дослівно
+| мій брат | *m:fratele meu* | брат-той мій
+| моя сестра | *f:sora mea* | сестра-та моя
+| мої друзі | *m:prietenii mei* | друзі-ті мої
+| його дім | *f:casa lui* | дім-той його
+| її дім | *f:casa ei* | дім-той її
+Як і в нас, «мій, твій, наш, ваш» **узгоджуються** з річчю, а «його, її, їхній» (*lui, ei, lor*) **ніколи не змінюються**.
+«Свій» окремо нема: «Я люблю **свою** родину» — *Îmi iubesc familia* або *Iubesc familia _mea_*.
+== formula
+= іменник з артиклем + meu / mea / mei / mele
+^ Узгодження з річчю
+| Чиє | {m|він}, {n|воно} | {f|вона} | {m|вони чол.} | {f|вони жін.}, {n|сер.}
+| мій | *meu* | *mea* | *mei* | *mele*
+| твій | *tău* | *ta* | *tăi* | *tale*
+| наш | *nostru* | *noastră* | *noștri* | *noastre*
+| ваш | *vostru* | *voastră* | *voștri* | *voastre*
+| його / її (книжне) | *său* | *sa* | *săi* | *sale*
+^ Незмінні
+| Чиє | Слово | Приклад
+| його | *lui* | *mașina lui, caietul lui*
+| її | *ei* | *mașina ei, caietul ei*
+| їхній | *lor* | *mașina lor, caietul lor*
+| Ваш (ввічливо) | *dumneavoastră* | *numele dumneavoastră*
+Хто власник, неважливо. Жінка теж скаже *fratele _meu_*, бо брат — чоловічого роду.
+== steps
+Візьми річ: *frate*.
+Приклей хвостик: *frate_le_*.
+Визнач рід і число **речі** (не власника!).
+Додай «мій»: {m|meu}, {f|mea}, {m|mei}, {f|mele}.
+Це «його, її, їхній»? Постав *lui, ei, lor* і не змінюй.
+Є ще прикметник? Він після: *prietenul meu bun*.
+== examples
+Fratele meu este inginer. | Мій брат інженер.
+Sora mea locuiește în Ucraina. | Моя сестра живе в Україні.
+Părinții mei sunt acasă. | Мої батьки вдома.
+Cărțile mele sunt pe birou. | Мої книжки на письмовому столі.
+Cum se numește prietenul tău? | Як звати твого друга?
+Casa noastră este mică. | Наш дім маленький.
+Mașina lui este nouă, iar mașina ei este veche. | Його машина нова, а її машина стара.
+Copiii lor sunt la școală. | Їхні діти в школі.
+Care este numele dumneavoastră? | Як Ваше ім'я?
+Orașul meu se numește Cernăuți. | Моє місто називається Чернівці.
+== mistakes
+Meu frate este inginer. | Fratele meu este inginer. | «Мій» стоїть після іменника.
+Frate meu este inginer. | Fratele meu este inginer. | Іменник має бути з хвостиком.
+Sora meu | sora mea | Узгоджуй із річчю: *f:sora* → *mea*.
+Cărțile mei | cărțile mele | *f:cărți* — жіноча множина → *mele*.
+Casa lui (про жінку) | casa ei | Власниця — вона → *ei*.
+Mașina loră | mașina lor | *lor* не змінюється.
+Ana: fratele mea | fratele meu | Рід власниці не важить. Брат — чоловічий рід.
+== remember
+Хвостик + «мій» після: *fratele meu, sora mea, părinții mei, cărțile mele*.
+*lui, ei, lor* не змінюються.
+Узгоджуй із річчю, а не з власником.
+== ex
+c | posesiv | *fratele ___* | мій брат | meu / mea / mei | Чоловічий рід → *meu*.
+c | posesiv | *sora ___* | моя сестра | mea / meu / mele | Жіночий рід → *mea*.
+c | posesiv | *prietenii ___* | мої друзі | mei / mele / meu | Чоловіча множина → *mei*.
+c | posesiv | *cărțile ___* | мої книжки | mele / mei / mea | Жіноча множина → *mele*.
+c | posesiv | *Ana are o mașină. Mașina ___ este nouă.* | В Ани є машина. Її машина нова. | ei / lui / lor | Власниця — вона → *ei*.
+c | posesiv | *Ion are un câine. Câinele ___ este mare.* | В Йона є собака. Його собака великий. | lui / ei / sa | Власник — він → *lui*.
+c | posesiv | *___ meu este medic.* | Мій тато лікар. | Tatăl / Tată / Tatele | Іменник із хвостиком: *tată → tatăl*.
+t | posesiv | Додай «мій». | casa = casa mea ; telefonul = telefonul meu ; frații = frații mei ; florile = florile mele ; caietele = caietele mele | *caietele* — середній рід, множина → *mele*.
+t | posesiv | Додай «твій». | numele = numele tău ; sora = sora ta ; prietenii = prietenii tăi ; cărțile = cărțile tale | *tău, ta, tăi, tale*.
+t | posesiv | Додай «наш». | orașul = orașul nostru ; casa = casa noastră ; copiii = copiii noștri ; camerele = camerele noastre | *nostru, noastră, noștri, noastre*.
+i | posesiv | Aceasta este familia ___. | Це моя родина. | mea | *f:familia* → *mea*.
+i | posesiv | Părinții ___ sunt în Ucraina. | Мої батьки в Україні. | mei | Чоловіча множина → *mei*.
+i | posesiv | Copiii ___ sunt la școală. (їхні) | Їхні діти в школі. | lor | *lor* — незмінне.
+o | posesiv | Мій брат інженер. | Fratele meu este inginer. | frate, mea | *fratele* + *meu*.
+o | posesiv | Наш дім маленький. | Casa noastră este mică. | casă, nostru | *casa* + *noastră*.
+r | posesiv | Моя сестра живе в Україні. | Sora mea locuiește în Ucraina. / Sora mea stă în Ucraina. | *sora mea*.
+r | posesiv | Моя родина в Україні. | Familia mea este în Ucraina. / Familia mea e în Ucraina. | *familie → familia*, далі *mea*.
+r | posesiv | Мої друзі тут. | Prietenii mei sunt aici. | *prietenii* + *mei*.

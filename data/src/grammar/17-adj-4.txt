@@ -1,0 +1,77 @@
+title: Прикметники з чотирма формами
+lead: bun, bună, buni, bune. Прикметник «одягається» в рід і число іменника.
+== what
+Прикметник відповідає на питання «який?». Майже половина з них має чотири форми: одна для {m|чоловічого}, одна для {f|жіночого} роду в однині й дві у множині.
+Без них опис (родини, міста, друга) перетворюється на набір слів.
+== compare
+Ми робимо те саме: «гарн**ий**, гарн**а**, гарн**е**, гарн**і**». Чотири форми там, чотири тут.
+Різниця — в середньому роді. Окремої форми для нього нема:
+- однина — як {m|чоловічий}: *n:un oraș frumos*;
+- множина — як {f|жіночий}: *n:orașe frumoas_e_*.
+== formula
+^ Закінчення
+| | {m|чоловічий} | {f|жіночий} | {n|середній}
+| один | — *bun* | *-ă* *bun_ă_* | — *bun*
+| багато | *-i* *bun_i_* | *-e* *bun_e_* | *-e* *bun_e_*
+^ Найпотрібніші
+| Він | Вона | Вони {m|чол.} | Вони {f|жін.} / {n|сер.} | 
+| *bun* | *bună* | *buni* | *bune* | добрий
+| *frumos* | *frumoasă* | *frumoși* | *frumoase* | гарний
+| *înalt* | *înaltă* | *înalți* | *înalte* | високий
+| *obosit* | *obosită* | *obosiți* | *obosite* | втомлений
+| *tânăr* | *tânără* | *tineri* | *tinere* | молодий
+| *albastru* | *albastră* | *albaștri* | *albastre* | синій
+| *negru* | *neagră* | *negri* | *negre* | чорний
+^ Що змінюється в основі
+| Зміна | Приклад
+| *-os → -oasă* | *frum_o_s → frum_oa_să → frum_oa_se*
+| t → ț, s → ș, d → z перед *-i* | *înal_t_ → înal_ț_i*, *frumo_s_ → frumo_ș_i*
+| str → ștr | *alba_str_u → alba_ștr_i*
+| e → ea у жіночому роді | *n_e_gru → n_ea_gră*, *într_e_g → într_ea_gă*
+== steps
+Знайди іменник, якого стосується прикметник.
+Визнач його рід і число: *casă* — {f|жіночий}, одна.
+Візьми закінчення: {m|—}, {f|-ă}, багато {m|-i}, багато {f|-e}.
+{n|Середній}? В однині — як чоловічий, у множині — як жіночий.
+Перевір основу: *-os → -oas-*, приголосний перед *-i*.
+Прикметник стоїть після *este* далеко від іменника? Узгоджуй усе одно: *Casa este frumoas_ă_.*
+== examples
+Orașul este frumos. | Місто гарне.
+Casa este frumoasă. | Дім гарний.
+Am doi prieteni buni. | У мене двоє добрих друзів.
+Florile sunt frumoase. | Квіти гарні.
+Mama este obosită. | Мама втомлена.
+Copiii sunt obosiți. | Діти втомлені.
+Am un pix albastru și un caiet negru. | У мене синя ручка і чорний зошит.
+Bunicii mei nu sunt tineri. | Мої бабуся й дідусь немолоді.
+Sora mea este înaltă. | Моя сестра висока.
+Telefoanele noi sunt scumpe. | Нові телефони дорогі.
+== mistakes
+Casa este frumos. | Casa este frumoasă. | *f:casă* — жіночий рід, і після *este* узгодження лишається.
+Orașe frumoși | orașe frumoase | Середній рід у множині бере форму жіночого: *-e*.
+Copiii sunt obosite. | Copiii sunt obosiți. | *m:copii* — чоловічий рід → *-i*, *t → ț*.
+o fată frumosă | o fată frumoasă | *-os → -oasă*.
+Mama și tata sunt obosite. | Mama și tata sunt obosiți. | Змішана група → чоловіча форма.
+Am bun prieten. | Am un prieten bun. | Прикметник стоїть після іменника (тема 19).
+== remember
+{m|—}, {f|-ă}, {m|-i}, {f|-e}.
+{n|Середній}: один — як чоловічий, багато — як жіночий.
+*frumos, frumoasă, frumoși, frumoase*.
+Змішана група → *-i*.
+== ex
+c | adj-form | *Casa este ___.* | Дім гарний. | frumoasă / frumos / frumoși | Жіночий рід → *-ă*, *-os → -oasă*.
+c | adj-form | *Orașul este ___.* | Місто гарне. | frumos / frumoasă / frumoase | Середній рід в однині — як чоловічий.
+c | adj-form | *Orașele sunt ___.* | Міста гарні. | frumoase / frumoși / frumos | Середній рід у множині — як жіночий.
+c | adj-form | *Copiii sunt ___.* | Діти втомлені. | obosiți / obosite / obosit | Чоловіча множина → *-i*, *t → ț*.
+c | adj-form | *Ana este ___.* | Ана втомлена. | obosită / obosit / obosite | Жінка → *-ă*.
+c | adj-form | *Am niște pixuri ___.* | У мене сині ручки. | albastre / albaștri / albastru | *n:pixuri* — середній рід, множина → *-e*.
+c | adj-form | *Ion și Ana sunt ___.* | Йон і Ана високі. | înalți / înalte / înalt | Змішана група → чоловіча форма.
+t | adj-form | Постав *bun* у потрібну форму. | un prieten = bun ; o carte = bună ; doi prieteni = buni ; două cărți = bune ; două telefoane = bune | *telefoane* — середній рід → *bune*.
+t | adj-form | Напиши жіночу форму. | frumos = frumoasă ; înalt = înaltă ; negru = neagră ; albastru = albastră ; tânăr = tânără | *-os → -oasă*, *e → ea*.
+t | adj-form | Напиши чоловічу множину. | bun = buni ; frumos = frumoși ; înalt = înalți ; tânăr = tineri ; obosit = obosiți | Перед *-i*: *t → ț, s → ș*. *tânăr → tineri* — вивчи окремо.
+i | adj-form | Florile sunt ___. (*frumos*) | Квіти гарні. | frumoase | Жіноча множина → *-e*.
+i | adj-form | Mama este ___. (*bun*) | Мама добра. | bună | Жіночий рід → *-ă*.
+i | adj-form | Frații mei sunt ___. (*înalt*) | Мої брати високі. | înalți | Чоловіча множина, *t → ț*.
+o | adj-form | У мене чорний кіт. | Am o pisică neagră. | negru, un | *f:pisică* — жіночий рід → *neagră*.
+r | adj-form | Місто гарне. | Orașul este frumos. / Orașul e frumos. | *n:orașul* → *frumos*.
+r | adj-form | Діти втомлені. | Copiii sunt obosiți. | Чоловіча множина → *obosiți*.

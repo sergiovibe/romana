@@ -1,0 +1,73 @@
+title: foarte, mai, cel mai: ступені порівняння
+lead: Жодних нових закінчень. Три слова перед прикметником, і порівняння готове.
+== what
+Щоб порівняти два міста, двох друзів чи два іспити, українською змінюємо саме слово: «гарний — гарн**іший** — **най**гарніший». Румунською слово лишається, а перед ним стає *mai* або *cel mai*.
+== compare
+| Українською | Румунською
+| гарний | *frumos*
+| дуже гарний | *_foarte_ frumos*
+| гарніший | *_mai_ frumos*
+| найгарніший | *_cel mai_ frumos*
+| занадто гарний | *_prea_ frumos*
+Тобто завжди як наше «**більш** гарний» і «**найбільш** гарний». Навіть «кращий» — це просто *mai bun*: жодних «хороший — кращий».
+== formula
+^ Порівняння
+| Що кажемо | Як | Приклад
+| більше, ніж | *mai … decât* | *Ana este _mai_ înaltă _decât_ Ion.*
+| менше, ніж | *mai puțin … decât* | *Cartea e _mai puțin_ scumpă _decât_ telefonul.*
+| так само, як | *la fel de … ca* | *Ana e _la fel de_ înaltă _ca_ Ion.*
+| най- | *cel mai … din* | *Ion e _cel mai_ înalt _din_ clasă.*
+| дуже | *foarte* | *Ana este _foarte_ înaltă.*
+^ «Най-» узгоджується
+| {m|він}, {n|воно} | {f|вона} | {m|вони чол.} | {f|вони жін.}
+| *_cel_ mai bun* | *_cea_ mai bună* | *_cei_ mai buni* | *_cele_ mai bune*
+Прислівники («швидше, найкраще») — завжди *cel*: *Ea vorbește _cel_ mai bine.*
+Слово *mai* має ще два значення:
+- «ще»: *Mai vreau o cafea.* — «Хочу **ще** одну каву»;
+- «більше не» з *nu*: *_Nu mai_ fumez.* — «Я **більше не** курю».
+== steps
+Візьми прикметник у потрібному роді: *Ana … înaltă*.
+Просто підсилюєш? → *foarte înaltă*.
+Порівнюєш двох? → *mai înaltă decât* + з ким.
+Однакові? → *la fel de înaltă ca*.
+Найкращий з усіх? → *cel / cea / cei / cele mai* за родом + *din* + група.
+== examples
+Iarna este mai frig decât toamna. | Взимку холодніше, ніж восени.
+București este mai mare decât Suceava. | Бухарест більший за Сучаву.
+Ana este la fel de înaltă ca mama. | Ана така сама висока, як мама.
+Este cel mai frumos oraș din România. | Це найгарніше місто в Румунії.
+Maria este cea mai bună prietenă a mea. | Марія — моя найкраща подруга.
+Engleza este mai ușoară decât româna. | Англійська легша за румунську.
+Examenul a fost foarte greu. | Іспит був дуже важкий.
+Vorbiți mai rar, vă rog! | Говоріть повільніше, будь ласка!
+Mai vreau un ceai. | Я хочу ще чаю.
+Nu mai am timp. | У мене більше нема часу.
+== mistakes
+Ana este mai înaltă că Ion. | Ana este mai înaltă decât Ion. | «Ніж» → *decât*.
+Este mai bună decât bun. | Este mai bună. | Прикметник називаємо один раз.
+Maria este cel mai bună. | Maria este cea mai bună. | Про жінку → *cea*.
+Este cel mai bun în clasă. | Este cel mai bun din clasă. | «З-поміж групи» → *din*.
+Ea vorbește cea mai bine. | Ea vorbește cel mai bine. | *bine* — прислівник, при ньому завжди *cel*.
+mult frumos | foarte frumos | «Дуже» перед прикметником → *foarte*. *mult* — про кількість.
+== remember
+*mai … decât* — більш, ніж. *la fel de … ca* — так само, як.
+*cel / cea / cei / cele mai* + прикметник + *din*.
+*foarte* — дуже, *prea* — занадто.
+*nu mai* — більше не.
+== ex
+c | comparatie | *Ana este mai înaltă ___ Ion.* | Ана вища за Йона. | decât / că / ca și | «Ніж» після *mai* → *decât*.
+c | comparatie | *Ana este la fel de înaltă ___ Ion.* | Ана така сама висока, як Йон. | ca / decât / că | Однаково → *la fel de … ca*.
+c | comparatie | *Maria este ___ mai bună studentă.* | Марія — найкраща студентка. | cea / cel / cele | Жінка → *cea*.
+c | comparatie | *Ei sunt ___ mai buni prieteni.* | Вони — найкращі друзі. | cei / cel / cele | Чоловіча множина → *cei*.
+c | comparatie | *Ion este cel mai înalt ___ clasă.* | Йон найвищий у класі. | din / în / decât | Група → *din*.
+c | comparatie | *Orașul este ___ frumos.* | Місто дуже гарне. | foarte / mult / mai | «Дуже» → *foarte*.
+c | comparatie | *Nu ___ am timp.* | У мене більше нема часу. | mai / foarte / cel | «Більше не» → *nu mai*.
+t | comparatie | Додай «най-» за родом. | bun = cel mai bun ; bună = cea mai bună ; buni = cei mai buni ; bune = cele mai bune | *cel, cea, cei, cele*.
+t | comparatie | Переклади. | більший = mai mare ; найбільший = cel mai mare ; дуже великий = foarte mare ; занадто великий = prea mare | *mare* не змінюється, змінюється слово перед ним.
+i | comparatie | Iarna este ___ frig decât toamna. | Взимку холодніше, ніж восени. | mai | Порівнюємо → *mai*.
+i | comparatie | Vorbiți mai ___, vă rog! (повільніше) | Говоріть повільніше, будь ласка! | rar / încet | *mai rar* — повільніше, *mai încet* — повільніше або тихіше.
+i | comparatie | Mai vreau ___ cafea. | Я хочу ще одну каву. | o | *mai* тут — «ще», а *cafea* — жіночий рід.
+o | comparatie | Бухарест більший за Сучаву. | București este mai mare decât Suceava. | ca, foarte | *mai … decât*.
+o | comparatie | Це найгарніше місто в Румунії. | Este cel mai frumos oraș din România. | cea, în | *oraș* → *cel*, група → *din*.
+r | comparatie | Іспит дуже важкий. | Examenul este foarte greu. / Examenul e foarte greu. | «Дуже» → *foarte*.
+r | comparatie | Ана вища за Марію. | Ana este mai înaltă decât Maria. / Ana e mai înaltă decât Maria. | Жінка → *înaltă*.

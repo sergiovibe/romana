@@ -1,0 +1,462 @@
+{
+ "n": 22,
+ "title": "Скільки: mult, puțin, tot, fiecare, câțiva",
+ "lead": "Багато, мало, весь, кожен, кілька. Без точних чисел, але з узгодженням.",
+ "what": [
+  "Ми рідко рахуємо точно. Частіше кажемо «багато друзів», «мало часу», «усі студенти», «кожен день».",
+  "Ці слова узгоджуються з іменником, як прикметники, але **стоять перед ним**."
+ ],
+ "compare": [
+  "Після «багато» ми ставимо родовий: «багато студент**ів**». Румунською — звичайна множина: *mulți studenți*.",
+  "«Весь» і «всі» вимагають хвостика, бо мова про все відоме: *_tot_ oraș_ul_, _toți_ studenți_i_*. Українською так само чути «**всі ті** студенти».",
+  "*foarte* і *mult* — різні «дуже»:",
+  {
+   "ul": [
+    "*foarte bun* — дуже добрий (перед прикметником);",
+    "*lucrez mult* — багато працюю (після дієслова)."
+   ]
+  }
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Багато й мало",
+    "head": [
+     "",
+     "Незлічене {m|чол.}/{n|сер.}",
+     "Незлічене {f|жін.}",
+     "Злічене {m|чол.}",
+     "Злічене {f|жін.}/{n|сер.}"
+    ],
+    "rows": [
+     [
+      "багато",
+      "*mult timp*",
+      "*multă apă*",
+      "*mulți oameni*",
+      "*multe cărți*"
+     ],
+     [
+      "мало",
+      "*puțin timp*",
+      "*puțină apă*",
+      "*puțini oameni*",
+      "*puține cărți*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Весь і всі: + хвостик",
+    "head": [
+     "Слово",
+     "Приклад",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "*tot*",
+      "*tot orașul*",
+      "усе місто"
+     ],
+     [
+      "*toată*",
+      "*toată ziua*",
+      "увесь день"
+     ],
+     [
+      "*toți*",
+      "*toți studenții*",
+      "усі студенти"
+     ],
+     [
+      "*toate*",
+      "*toate cărțile*",
+      "усі книжки"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Без хвостика",
+    "head": [
+     "Слово",
+     "Приклад",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "*fiecare* + однина",
+      "*fiecare student, fiecare zi*",
+      "кожен студент, кожен день"
+     ],
+     [
+      "*câțiva* / *câteva*",
+      "*câțiva prieteni, câteva zile*",
+      "кілька друзів, кілька днів"
+     ],
+     [
+      "*alt* / *altă* / *alți* / *alte*",
+      "*alt oraș, altă zi*",
+      "інше місто, інший день"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Без іменника",
+    "head": [
+     "Слово",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*unul … altul*",
+      "*Am doi frați. _Unul_ e medic, _altul_ e inginer.*"
+     ],
+     [
+      "*una … alta*",
+      "*Am două surori. _Una_ e aici, _alta_ e acasă.*"
+     ],
+     [
+      "*unii … alții*",
+      "*_Unii_ citesc, _alții_ scriu.*"
+     ],
+     [
+      "*amândoi* / *amândouă*",
+      "*Am doi frați. _Amândoi_ sunt medici.*"
+     ],
+     [
+      "*toți / toate*",
+      "*_Toți_ sunt aici.*"
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "Предмет можна порахувати? Час, воду, каву — ні: *mult timp, multă apă*.",
+  "Можна → множина: {m|mulți}, {f|multe}.",
+  "«Весь, усі»? → *tot, toată, toți, toate* + іменник **із хвостиком**.",
+  "«Кожен»? → *fiecare* + **однина** без хвостика.",
+  "«Кілька»? → {m|câțiva}, {f|câteva} + множина без хвостика."
+ ],
+ "examples": [
+  {
+   "ro": "Am mulți prieteni în România.",
+   "ua": "У мене багато друзів у Румунії."
+  },
+  {
+   "ro": "Nu am mult timp.",
+   "ua": "У мене небагато часу."
+  },
+  {
+   "ro": "Beau multă apă.",
+   "ua": "Я п'ю багато води."
+  },
+  {
+   "ro": "Toți studenții sunt la curs.",
+   "ua": "Усі студенти на занятті."
+  },
+  {
+   "ro": "Învăț toată ziua.",
+   "ua": "Я вчуся цілий день."
+  },
+  {
+   "ro": "În fiecare dimineață beau cafea.",
+   "ua": "Щоранку я п'ю каву."
+  },
+  {
+   "ro": "Stau aici câteva zile.",
+   "ua": "Я тут на кілька днів."
+  },
+  {
+   "ro": "Am doi frați. Amândoi lucrează.",
+   "ua": "У мене два брати. Обидва працюють."
+  },
+  {
+   "ro": "Unii studenți sunt din Ucraina, alții sunt din Moldova.",
+   "ua": "Одні студенти з України, інші з Молдови."
+  },
+  {
+   "ro": "Lucrez mult și dorm puțin.",
+   "ua": "Я багато працюю і мало сплю."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "mult prieteni",
+   "good": "mulți prieteni",
+   "why": "Злічене, чоловічий рід → *mulți*."
+  },
+  {
+   "bad": "toți studenți",
+   "good": "toți studenții",
+   "why": "Після *toți* іменник із хвостиком."
+  },
+  {
+   "bad": "fiecare studenți",
+   "good": "fiecare student",
+   "why": "Після *fiecare* — однина."
+  },
+  {
+   "bad": "foarte timp",
+   "good": "mult timp",
+   "why": "*foarte* лише перед прикметником чи прислівником."
+  },
+  {
+   "bad": "câțiva zile",
+   "good": "câteva zile",
+   "why": "*f:zi* — жіночий рід → *câteva*."
+  },
+  {
+   "bad": "tot zi",
+   "good": "toată ziua",
+   "why": "Жіночий рід → *toată*, а іменник із хвостиком."
+  }
+ ],
+ "remember": [
+  "*mult, multă, mulți, multe* / *puțin, puțină, puțini, puține*.",
+  "*toți, toate* + **з** хвостиком. *fiecare* + однина **без** хвостика.",
+  "*câțiva* — чоловічий рід, *câteva* — жіночий і середній.",
+  "*amândoi* / *amândouă* — обидва, обидві."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Am ___ prieteni.*",
+   "ua": "У мене багато друзів.",
+   "opts": [
+    "mulți",
+    "multe",
+    "mult"
+   ],
+   "a": 0,
+   "why": "Чоловіча множина → *mulți*.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "choice",
+   "q": "*Am ___ cărți.*",
+   "ua": "У мене багато книжок.",
+   "opts": [
+    "multe",
+    "mulți",
+    "multă"
+   ],
+   "a": 0,
+   "why": "Жіноча множина → *multe*.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "choice",
+   "q": "*Nu am ___ timp.*",
+   "ua": "У мене небагато часу.",
+   "opts": [
+    "mult",
+    "mulți",
+    "foarte"
+   ],
+   "a": 0,
+   "why": "Незлічене, середній рід → *mult*.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "choice",
+   "q": "*Beau ___ apă.*",
+   "ua": "Я п'ю багато води.",
+   "opts": [
+    "multă",
+    "mult",
+    "multe"
+   ],
+   "a": 0,
+   "why": "Незлічене, жіночий рід → *multă*.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "choice",
+   "q": "*Toți ___ sunt aici.*",
+   "ua": "Усі студенти тут.",
+   "opts": [
+    "studenții",
+    "studenți",
+    "studentul"
+   ],
+   "a": 0,
+   "why": "Після *toți* — з хвостиком.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "choice",
+   "q": "*Fiecare ___ are un caiet.*",
+   "ua": "Кожен студент має зошит.",
+   "opts": [
+    "student",
+    "studenți",
+    "studentul"
+   ],
+   "a": 0,
+   "why": "Після *fiecare* — однина без хвостика.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "choice",
+   "q": "*Stau aici ___ zile.*",
+   "ua": "Я тут на кілька днів.",
+   "opts": [
+    "câteva",
+    "câțiva",
+    "fiecare"
+   ],
+   "a": 0,
+   "why": "*f:zile* → *câteva*.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "choice",
+   "q": "*Am două surori. ___ sunt studente.*",
+   "ua": "У мене дві сестри. Обидві студентки.",
+   "opts": [
+    "Amândouă",
+    "Amândoi",
+    "Amândoua"
+   ],
+   "a": 0,
+   "why": "Жіночий рід → *amândouă*.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "table",
+   "q": "Постав *tot* у потрібну форму.",
+   "rows": [
+    [
+     "orașul",
+     "tot orașul"
+    ],
+    [
+     "ziua",
+     "toată ziua"
+    ],
+    [
+     "prietenii",
+     "toți prietenii"
+    ],
+    [
+     "casele",
+     "toate casele"
+    ]
+   ],
+   "why": "*tot, toată, toți, toate*.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "table",
+   "q": "Додай «багато».",
+   "rows": [
+    [
+     "studenți",
+     "mulți studenți"
+    ],
+    [
+     "fete",
+     "multe fete"
+    ],
+    [
+     "caiete",
+     "multe caiete"
+    ],
+    [
+     "cafea",
+     "multă cafea"
+    ],
+    [
+     "zahăr",
+     "mult zahăr"
+    ]
+   ],
+   "why": "Злічене чи ні, який рід.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "input",
+   "q": "Învăț ___ ziua.",
+   "ua": "Я вчуся цілий день.",
+   "a": [
+    "toată"
+   ],
+   "why": "*f:ziua* → *toată*.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "input",
+   "q": "În ___ dimineață beau cafea.",
+   "ua": "Щоранку я п'ю каву.",
+   "a": [
+    "fiecare"
+   ],
+   "why": "«Щоранку» = «у кожен ранок».",
+   "rule": "cantitate"
+  },
+  {
+   "t": "input",
+   "q": "Am doi frați. Unul e medic, ___ e inginer.",
+   "ua": "У мене два брати. Один лікар, другий інженер.",
+   "a": [
+    "altul",
+    "celălalt"
+   ],
+   "why": "«Один … інший» → *unul … altul*.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "order",
+   "ua": "Усі студенти на занятті.",
+   "ro": [
+    "Toți studenții sunt la curs."
+   ],
+   "extra": [
+    "toate",
+    "studenți"
+   ],
+   "why": "*toți* + *studenții*.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "order",
+   "ua": "Я багато працюю і мало сплю.",
+   "ro": [
+    "Lucrez mult și dorm puțin."
+   ],
+   "extra": [
+    "foarte",
+    "mulți"
+   ],
+   "why": "Після дієслова *mult* і *puțin* не змінюються.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "tr",
+   "ua": "У мене багато друзів у Румунії.",
+   "ro": [
+    "Am mulți prieteni în România.",
+    "Eu am mulți prieteni în România."
+   ],
+   "why": "*mulți* + множина.",
+   "rule": "cantitate"
+  },
+  {
+   "t": "tr",
+   "ua": "У мене мало часу.",
+   "ro": [
+    "Am puțin timp.",
+    "Eu am puțin timp."
+   ],
+   "why": "Незлічене → *puțin*.",
+   "rule": "cantitate"
+  }
+ ]
+}

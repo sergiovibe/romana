@@ -1,0 +1,485 @@
+{
+ "n": 23,
+ "title": "Мій, твій, його: meu, tău, lui",
+ "lead": "Румунською кажуть «брат мій», «сестра моя». І обов'язково з хвостиком.",
+ "what": [
+  "Ці слова потрібні в кожній розповіді про себе: моя родина, моє місто, мій друг, твоє ім'я.",
+  "Стоять вони **після** іменника, а іменник отримує **означений артикль**: *frate_le_ meu*."
+ ],
+ "compare": [
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською",
+     "Дослівно"
+    ],
+    "rows": [
+     [
+      "мій брат",
+      "*m:fratele meu*",
+      "брат-той мій"
+     ],
+     [
+      "моя сестра",
+      "*f:sora mea*",
+      "сестра-та моя"
+     ],
+     [
+      "мої друзі",
+      "*m:prietenii mei*",
+      "друзі-ті мої"
+     ],
+     [
+      "його дім",
+      "*f:casa lui*",
+      "дім-той його"
+     ],
+     [
+      "її дім",
+      "*f:casa ei*",
+      "дім-той її"
+     ]
+    ]
+   }
+  },
+  "Як і в нас, «мій, твій, наш, ваш» **узгоджуються** з річчю, а «його, її, їхній» (*lui, ei, lor*) **ніколи не змінюються**.",
+  "«Свій» окремо нема: «Я люблю **свою** родину» — *Îmi iubesc familia* або *Iubesc familia _mea_*."
+ ],
+ "formula": [
+  {
+   "f": [
+    "іменник з артиклем",
+    "meu / mea / mei / mele"
+   ]
+  },
+  {
+   "table": {
+    "cap": "Узгодження з річчю",
+    "head": [
+     "Чиє",
+     "{m|він}, {n|воно}",
+     "{f|вона}",
+     "{m|вони чол.}",
+     "{f|вони жін.}, {n|сер.}"
+    ],
+    "rows": [
+     [
+      "мій",
+      "*meu*",
+      "*mea*",
+      "*mei*",
+      "*mele*"
+     ],
+     [
+      "твій",
+      "*tău*",
+      "*ta*",
+      "*tăi*",
+      "*tale*"
+     ],
+     [
+      "наш",
+      "*nostru*",
+      "*noastră*",
+      "*noștri*",
+      "*noastre*"
+     ],
+     [
+      "ваш",
+      "*vostru*",
+      "*voastră*",
+      "*voștri*",
+      "*voastre*"
+     ],
+     [
+      "його / її (книжне)",
+      "*său*",
+      "*sa*",
+      "*săi*",
+      "*sale*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Незмінні",
+    "head": [
+     "Чиє",
+     "Слово",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "його",
+      "*lui*",
+      "*mașina lui, caietul lui*"
+     ],
+     [
+      "її",
+      "*ei*",
+      "*mașina ei, caietul ei*"
+     ],
+     [
+      "їхній",
+      "*lor*",
+      "*mașina lor, caietul lor*"
+     ],
+     [
+      "Ваш (ввічливо)",
+      "*dumneavoastră*",
+      "*numele dumneavoastră*"
+     ]
+    ]
+   }
+  },
+  "Хто власник, неважливо. Жінка теж скаже *fratele _meu_*, бо брат — чоловічого роду."
+ ],
+ "steps": [
+  "Візьми річ: *frate*.",
+  "Приклей хвостик: *frate_le_*.",
+  "Визнач рід і число **речі** (не власника!).",
+  "Додай «мій»: {m|meu}, {f|mea}, {m|mei}, {f|mele}.",
+  "Це «його, її, їхній»? Постав *lui, ei, lor* і не змінюй.",
+  "Є ще прикметник? Він після: *prietenul meu bun*."
+ ],
+ "examples": [
+  {
+   "ro": "Fratele meu este inginer.",
+   "ua": "Мій брат інженер."
+  },
+  {
+   "ro": "Sora mea locuiește în Ucraina.",
+   "ua": "Моя сестра живе в Україні."
+  },
+  {
+   "ro": "Părinții mei sunt acasă.",
+   "ua": "Мої батьки вдома."
+  },
+  {
+   "ro": "Cărțile mele sunt pe birou.",
+   "ua": "Мої книжки на письмовому столі."
+  },
+  {
+   "ro": "Cum se numește prietenul tău?",
+   "ua": "Як звати твого друга?"
+  },
+  {
+   "ro": "Casa noastră este mică.",
+   "ua": "Наш дім маленький."
+  },
+  {
+   "ro": "Mașina lui este nouă, iar mașina ei este veche.",
+   "ua": "Його машина нова, а її машина стара."
+  },
+  {
+   "ro": "Copiii lor sunt la școală.",
+   "ua": "Їхні діти в школі."
+  },
+  {
+   "ro": "Care este numele dumneavoastră?",
+   "ua": "Як Ваше ім'я?"
+  },
+  {
+   "ro": "Orașul meu se numește Cernăuți.",
+   "ua": "Моє місто називається Чернівці."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Meu frate este inginer.",
+   "good": "Fratele meu este inginer.",
+   "why": "«Мій» стоїть після іменника."
+  },
+  {
+   "bad": "Frate meu este inginer.",
+   "good": "Fratele meu este inginer.",
+   "why": "Іменник має бути з хвостиком."
+  },
+  {
+   "bad": "Sora meu",
+   "good": "sora mea",
+   "why": "Узгоджуй із річчю: *f:sora* → *mea*."
+  },
+  {
+   "bad": "Cărțile mei",
+   "good": "cărțile mele",
+   "why": "*f:cărți* — жіноча множина → *mele*."
+  },
+  {
+   "bad": "Casa lui (про жінку)",
+   "good": "casa ei",
+   "why": "Власниця — вона → *ei*."
+  },
+  {
+   "bad": "Mașina loră",
+   "good": "mașina lor",
+   "why": "*lor* не змінюється."
+  },
+  {
+   "bad": "Ana: fratele mea",
+   "good": "fratele meu",
+   "why": "Рід власниці не важить. Брат — чоловічий рід."
+  }
+ ],
+ "remember": [
+  "Хвостик + «мій» після: *fratele meu, sora mea, părinții mei, cărțile mele*.",
+  "*lui, ei, lor* не змінюються.",
+  "Узгоджуй із річчю, а не з власником."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*fratele ___*",
+   "ua": "мій брат",
+   "opts": [
+    "meu",
+    "mea",
+    "mei"
+   ],
+   "a": 0,
+   "why": "Чоловічий рід → *meu*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "choice",
+   "q": "*sora ___*",
+   "ua": "моя сестра",
+   "opts": [
+    "mea",
+    "meu",
+    "mele"
+   ],
+   "a": 0,
+   "why": "Жіночий рід → *mea*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "choice",
+   "q": "*prietenii ___*",
+   "ua": "мої друзі",
+   "opts": [
+    "mei",
+    "mele",
+    "meu"
+   ],
+   "a": 0,
+   "why": "Чоловіча множина → *mei*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "choice",
+   "q": "*cărțile ___*",
+   "ua": "мої книжки",
+   "opts": [
+    "mele",
+    "mei",
+    "mea"
+   ],
+   "a": 0,
+   "why": "Жіноча множина → *mele*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana are o mașină. Mașina ___ este nouă.*",
+   "ua": "В Ани є машина. Її машина нова.",
+   "opts": [
+    "ei",
+    "lui",
+    "lor"
+   ],
+   "a": 0,
+   "why": "Власниця — вона → *ei*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "choice",
+   "q": "*Ion are un câine. Câinele ___ este mare.*",
+   "ua": "В Йона є собака. Його собака великий.",
+   "opts": [
+    "lui",
+    "ei",
+    "sa"
+   ],
+   "a": 0,
+   "why": "Власник — він → *lui*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "choice",
+   "q": "*___ meu este medic.*",
+   "ua": "Мій тато лікар.",
+   "opts": [
+    "Tatăl",
+    "Tată",
+    "Tatele"
+   ],
+   "a": 0,
+   "why": "Іменник із хвостиком: *tată → tatăl*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "table",
+   "q": "Додай «мій».",
+   "rows": [
+    [
+     "casa",
+     "casa mea"
+    ],
+    [
+     "telefonul",
+     "telefonul meu"
+    ],
+    [
+     "frații",
+     "frații mei"
+    ],
+    [
+     "florile",
+     "florile mele"
+    ],
+    [
+     "caietele",
+     "caietele mele"
+    ]
+   ],
+   "why": "*caietele* — середній рід, множина → *mele*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "table",
+   "q": "Додай «твій».",
+   "rows": [
+    [
+     "numele",
+     "numele tău"
+    ],
+    [
+     "sora",
+     "sora ta"
+    ],
+    [
+     "prietenii",
+     "prietenii tăi"
+    ],
+    [
+     "cărțile",
+     "cărțile tale"
+    ]
+   ],
+   "why": "*tău, ta, tăi, tale*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "table",
+   "q": "Додай «наш».",
+   "rows": [
+    [
+     "orașul",
+     "orașul nostru"
+    ],
+    [
+     "casa",
+     "casa noastră"
+    ],
+    [
+     "copiii",
+     "copiii noștri"
+    ],
+    [
+     "camerele",
+     "camerele noastre"
+    ]
+   ],
+   "why": "*nostru, noastră, noștri, noastre*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "input",
+   "q": "Aceasta este familia ___.",
+   "ua": "Це моя родина.",
+   "a": [
+    "mea"
+   ],
+   "why": "*f:familia* → *mea*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "input",
+   "q": "Părinții ___ sunt în Ucraina.",
+   "ua": "Мої батьки в Україні.",
+   "a": [
+    "mei"
+   ],
+   "why": "Чоловіча множина → *mei*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "input",
+   "q": "Copiii ___ sunt la școală. (їхні)",
+   "ua": "Їхні діти в школі.",
+   "a": [
+    "lor"
+   ],
+   "why": "*lor* — незмінне.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "order",
+   "ua": "Мій брат інженер.",
+   "ro": [
+    "Fratele meu este inginer."
+   ],
+   "extra": [
+    "frate",
+    "mea"
+   ],
+   "why": "*fratele* + *meu*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "order",
+   "ua": "Наш дім маленький.",
+   "ro": [
+    "Casa noastră este mică."
+   ],
+   "extra": [
+    "casă",
+    "nostru"
+   ],
+   "why": "*casa* + *noastră*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "tr",
+   "ua": "Моя сестра живе в Україні.",
+   "ro": [
+    "Sora mea locuiește în Ucraina.",
+    "Sora mea stă în Ucraina."
+   ],
+   "why": "*sora mea*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "tr",
+   "ua": "Моя родина в Україні.",
+   "ro": [
+    "Familia mea este în Ucraina.",
+    "Familia mea e în Ucraina."
+   ],
+   "why": "*familie → familia*, далі *mea*.",
+   "rule": "posesiv"
+  },
+  {
+   "t": "tr",
+   "ua": "Мої друзі тут.",
+   "ro": [
+    "Prietenii mei sunt aici."
+   ],
+   "why": "*prietenii* + *mei*.",
+   "rule": "posesiv"
+  }
+ ]
+}

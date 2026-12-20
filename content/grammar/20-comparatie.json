@@ -1,0 +1,412 @@
+{
+ "n": 20,
+ "title": "foarte, mai, cel mai: ступені порівняння",
+ "lead": "Жодних нових закінчень. Три слова перед прикметником, і порівняння готове.",
+ "what": [
+  "Щоб порівняти два міста, двох друзів чи два іспити, українською змінюємо саме слово: «гарний — гарн**іший** — **най**гарніший». Румунською слово лишається, а перед ним стає *mai* або *cel mai*."
+ ],
+ "compare": [
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "гарний",
+      "*frumos*"
+     ],
+     [
+      "дуже гарний",
+      "*_foarte_ frumos*"
+     ],
+     [
+      "гарніший",
+      "*_mai_ frumos*"
+     ],
+     [
+      "найгарніший",
+      "*_cel mai_ frumos*"
+     ],
+     [
+      "занадто гарний",
+      "*_prea_ frumos*"
+     ]
+    ]
+   }
+  },
+  "Тобто завжди як наше «**більш** гарний» і «**найбільш** гарний». Навіть «кращий» — це просто *mai bun*: жодних «хороший — кращий»."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Порівняння",
+    "head": [
+     "Що кажемо",
+     "Як",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "більше, ніж",
+      "*mai … decât*",
+      "*Ana este _mai_ înaltă _decât_ Ion.*"
+     ],
+     [
+      "менше, ніж",
+      "*mai puțin … decât*",
+      "*Cartea e _mai puțin_ scumpă _decât_ telefonul.*"
+     ],
+     [
+      "так само, як",
+      "*la fel de … ca*",
+      "*Ana e _la fel de_ înaltă _ca_ Ion.*"
+     ],
+     [
+      "най-",
+      "*cel mai … din*",
+      "*Ion e _cel mai_ înalt _din_ clasă.*"
+     ],
+     [
+      "дуже",
+      "*foarte*",
+      "*Ana este _foarte_ înaltă.*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "«Най-» узгоджується",
+    "head": [
+     "{m|він}, {n|воно}",
+     "{f|вона}",
+     "{m|вони чол.}",
+     "{f|вони жін.}"
+    ],
+    "rows": [
+     [
+      "*_cel_ mai bun*",
+      "*_cea_ mai bună*",
+      "*_cei_ mai buni*",
+      "*_cele_ mai bune*"
+     ]
+    ]
+   }
+  },
+  "Прислівники («швидше, найкраще») — завжди *cel*: *Ea vorbește _cel_ mai bine.*",
+  "Слово *mai* має ще два значення:",
+  {
+   "ul": [
+    "«ще»: *Mai vreau o cafea.* — «Хочу **ще** одну каву»;",
+    "«більше не» з *nu*: *_Nu mai_ fumez.* — «Я **більше не** курю»."
+   ]
+  }
+ ],
+ "steps": [
+  "Візьми прикметник у потрібному роді: *Ana … înaltă*.",
+  "Просто підсилюєш? → *foarte înaltă*.",
+  "Порівнюєш двох? → *mai înaltă decât* + з ким.",
+  "Однакові? → *la fel de înaltă ca*.",
+  "Найкращий з усіх? → *cel / cea / cei / cele mai* за родом + *din* + група."
+ ],
+ "examples": [
+  {
+   "ro": "Iarna este mai frig decât toamna.",
+   "ua": "Взимку холодніше, ніж восени."
+  },
+  {
+   "ro": "București este mai mare decât Suceava.",
+   "ua": "Бухарест більший за Сучаву."
+  },
+  {
+   "ro": "Ana este la fel de înaltă ca mama.",
+   "ua": "Ана така сама висока, як мама."
+  },
+  {
+   "ro": "Este cel mai frumos oraș din România.",
+   "ua": "Це найгарніше місто в Румунії."
+  },
+  {
+   "ro": "Maria este cea mai bună prietenă a mea.",
+   "ua": "Марія — моя найкраща подруга."
+  },
+  {
+   "ro": "Engleza este mai ușoară decât româna.",
+   "ua": "Англійська легша за румунську."
+  },
+  {
+   "ro": "Examenul a fost foarte greu.",
+   "ua": "Іспит був дуже важкий."
+  },
+  {
+   "ro": "Vorbiți mai rar, vă rog!",
+   "ua": "Говоріть повільніше, будь ласка!"
+  },
+  {
+   "ro": "Mai vreau un ceai.",
+   "ua": "Я хочу ще чаю."
+  },
+  {
+   "ro": "Nu mai am timp.",
+   "ua": "У мене більше нема часу."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Ana este mai înaltă că Ion.",
+   "good": "Ana este mai înaltă decât Ion.",
+   "why": "«Ніж» → *decât*."
+  },
+  {
+   "bad": "Este mai bună decât bun.",
+   "good": "Este mai bună.",
+   "why": "Прикметник називаємо один раз."
+  },
+  {
+   "bad": "Maria este cel mai bună.",
+   "good": "Maria este cea mai bună.",
+   "why": "Про жінку → *cea*."
+  },
+  {
+   "bad": "Este cel mai bun în clasă.",
+   "good": "Este cel mai bun din clasă.",
+   "why": "«З-поміж групи» → *din*."
+  },
+  {
+   "bad": "Ea vorbește cea mai bine.",
+   "good": "Ea vorbește cel mai bine.",
+   "why": "*bine* — прислівник, при ньому завжди *cel*."
+  },
+  {
+   "bad": "mult frumos",
+   "good": "foarte frumos",
+   "why": "«Дуже» перед прикметником → *foarte*. *mult* — про кількість."
+  }
+ ],
+ "remember": [
+  "*mai … decât* — більш, ніж. *la fel de … ca* — так само, як.",
+  "*cel / cea / cei / cele mai* + прикметник + *din*.",
+  "*foarte* — дуже, *prea* — занадто.",
+  "*nu mai* — більше не."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Ana este mai înaltă ___ Ion.*",
+   "ua": "Ана вища за Йона.",
+   "opts": [
+    "decât",
+    "că",
+    "ca și"
+   ],
+   "a": 0,
+   "why": "«Ніж» після *mai* → *decât*.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana este la fel de înaltă ___ Ion.*",
+   "ua": "Ана така сама висока, як Йон.",
+   "opts": [
+    "ca",
+    "decât",
+    "că"
+   ],
+   "a": 0,
+   "why": "Однаково → *la fel de … ca*.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "choice",
+   "q": "*Maria este ___ mai bună studentă.*",
+   "ua": "Марія — найкраща студентка.",
+   "opts": [
+    "cea",
+    "cel",
+    "cele"
+   ],
+   "a": 0,
+   "why": "Жінка → *cea*.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "choice",
+   "q": "*Ei sunt ___ mai buni prieteni.*",
+   "ua": "Вони — найкращі друзі.",
+   "opts": [
+    "cei",
+    "cel",
+    "cele"
+   ],
+   "a": 0,
+   "why": "Чоловіча множина → *cei*.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "choice",
+   "q": "*Ion este cel mai înalt ___ clasă.*",
+   "ua": "Йон найвищий у класі.",
+   "opts": [
+    "din",
+    "în",
+    "decât"
+   ],
+   "a": 0,
+   "why": "Група → *din*.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "choice",
+   "q": "*Orașul este ___ frumos.*",
+   "ua": "Місто дуже гарне.",
+   "opts": [
+    "foarte",
+    "mult",
+    "mai"
+   ],
+   "a": 0,
+   "why": "«Дуже» → *foarte*.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "choice",
+   "q": "*Nu ___ am timp.*",
+   "ua": "У мене більше нема часу.",
+   "opts": [
+    "mai",
+    "foarte",
+    "cel"
+   ],
+   "a": 0,
+   "why": "«Більше не» → *nu mai*.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "table",
+   "q": "Додай «най-» за родом.",
+   "rows": [
+    [
+     "bun",
+     "cel mai bun"
+    ],
+    [
+     "bună",
+     "cea mai bună"
+    ],
+    [
+     "buni",
+     "cei mai buni"
+    ],
+    [
+     "bune",
+     "cele mai bune"
+    ]
+   ],
+   "why": "*cel, cea, cei, cele*.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "table",
+   "q": "Переклади.",
+   "rows": [
+    [
+     "більший",
+     "mai mare"
+    ],
+    [
+     "найбільший",
+     "cel mai mare"
+    ],
+    [
+     "дуже великий",
+     "foarte mare"
+    ],
+    [
+     "занадто великий",
+     "prea mare"
+    ]
+   ],
+   "why": "*mare* не змінюється, змінюється слово перед ним.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "input",
+   "q": "Iarna este ___ frig decât toamna.",
+   "ua": "Взимку холодніше, ніж восени.",
+   "a": [
+    "mai"
+   ],
+   "why": "Порівнюємо → *mai*.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "input",
+   "q": "Vorbiți mai ___, vă rog! (повільніше)",
+   "ua": "Говоріть повільніше, будь ласка!",
+   "a": [
+    "rar",
+    "încet"
+   ],
+   "why": "*mai rar* — повільніше, *mai încet* — повільніше або тихіше.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "input",
+   "q": "Mai vreau ___ cafea.",
+   "ua": "Я хочу ще одну каву.",
+   "a": [
+    "o"
+   ],
+   "why": "*mai* тут — «ще», а *cafea* — жіночий рід.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "order",
+   "ua": "Бухарест більший за Сучаву.",
+   "ro": [
+    "București este mai mare decât Suceava."
+   ],
+   "extra": [
+    "ca",
+    "foarte"
+   ],
+   "why": "*mai … decât*.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "order",
+   "ua": "Це найгарніше місто в Румунії.",
+   "ro": [
+    "Este cel mai frumos oraș din România."
+   ],
+   "extra": [
+    "cea",
+    "în"
+   ],
+   "why": "*oraș* → *cel*, група → *din*.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "tr",
+   "ua": "Іспит дуже важкий.",
+   "ro": [
+    "Examenul este foarte greu.",
+    "Examenul e foarte greu."
+   ],
+   "why": "«Дуже» → *foarte*.",
+   "rule": "comparatie"
+  },
+  {
+   "t": "tr",
+   "ua": "Ана вища за Марію.",
+   "ro": [
+    "Ana este mai înaltă decât Maria.",
+    "Ana e mai înaltă decât Maria."
+   ],
+   "why": "Жінка → *înaltă*.",
+   "rule": "comparatie"
+  }
+ ]
+}

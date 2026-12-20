@@ -1,0 +1,87 @@
+title: Прикметники з трьома, двома й однією формою. Кольори
+lead: mare — однаковий для нього й для неї. roz не змінюється взагалі.
+== what
+Не всі прикметники мають чотири форми. Деякі мають три, дві або лише одну. Це **полегшення**: менше вчити.
+Сюди потрапляють дуже часті слова: *mare* (великий), *mic* (малий), *nou* (новий), *vechi* (старий), *verde* (зелений).
+== compare
+Українською не змінюються запозичені кольори: «сукня **беж**, пальто **беж**». Румунською такі самі: *roz, bej, mov, maro, gri* — одна форма на всі випадки.
+== formula
+^ Дві форми: один / багато
+| Один (усі роди) | Багато (усі роди) | 
+| *mare* | *mari* | великий
+| *dulce* | *dulci* | солодкий
+| *verde* | *verzi* | зелений
+| *rece* | *reci* | холодний
+| *subțire* | *subțiri* | тонкий
+| *fierbinte* | *fierbinți* | гарячий
+^ Три форми: він / вона / багато
+| Він | Вона | Багато (усі роди) | 
+| *mic* | *mică* | *mici* | малий
+| *lung* | *lungă* | *lungi* | довгий
+| *larg* | *largă* | *largi* | широкий
+| *nou* | *nouă* | *noi* | новий
+| *roșu* | *roșie* | *roșii* | червоний
+| *românesc* | *românească* | *românești* | румунський
+^ Одна форма: ніколи не змінюються
+| Слово | Переклад
+| *roz* | рожевий
+| *mov* | фіолетовий
+| *gri* | сірий
+| *maro* | коричневий
+| *bej* | бежевий
+*portocaliu* (помаранчевий) сюди не належить, у нього три форми: *portocaliu, portocalie, portocalii*.
+^ Кольори повністю
+| Він | Вона | Багато
+| *alb* (білий) | *albă* | *m:albi* / *f:albe*
+| *negru* (чорний) | *neagră* | *m:negri* / *f:negre*
+| *galben* (жовтий) | *galbenă* | *m:galbeni* / *f:galbene*
+| *albastru* (синій) | *albastră* | *m:albaștri* / *f:albastre*
+| *roșu* (червоний) | *roșie* | *roșii*
+| *verde* (зелений) | *verde* | *verzi*
+== steps
+Подивися, чим закінчується словникова форма.
+*-e* → дві форми: *mare — mari*.
+*-c, -g* або *-ou* → три форми: у множині однаково для всіх: *mici, lungi, noi*.
+*-esc* → три форми: *-esc, -ească, -ești*.
+Колір-запозичення (*roz, gri, mov, maro, bej*) → не змінюй нічого.
+Усе інше → чотири форми (тема 17).
+== examples
+Casa este mare. | Дім великий.
+Orașele sunt mari. | Міста великі.
+Am o cameră mică. | У мене маленька кімната.
+Ana are o rochie roz. | В Ани рожева сукня.
+Pantofii sunt roșii. | Туфлі червоні.
+Cerul este albastru, iar iarba este verde. | Небо синє, а трава зелена.
+Îmi place mâncarea românească. | Мені подобається румунська їжа.
+Am o mașină nouă. | У мене нова машина.
+Cafeaua este rece. | Кава холодна.
+Străzile sunt lungi și largi. | Вулиці довгі й широкі.
+== mistakes
+o casă mară | o casă mare | *mare* в однині однаковий для всіх родів.
+orașe mare | orașe mari | А у множині — *mari*.
+o rochie roză | o rochie roz | *roz* не змінюється.
+case mice | case mici | *mic* у множині має одну форму: *mici*.
+o mașină noua | o mașină nouă | Жіноча форма: *nouă*. Так само пишеться «дев'ять».
+mere verde | mere verzi | Множина *verde → verzi*, *d → z*.
+== remember
+*-e*: *mare — mari*, *verde — verzi*.
+*mic, mică, mici*; *nou, nouă, noi*; *roșu, roșie, roșii*.
+*roz, mov, gri, maro, bej* — завжди однакові.
+== ex
+c | adj-inv | *o casă ___* | великий дім | mare / mară / mari | Однина → *mare* для всіх родів.
+c | adj-inv | *două case ___* | два великі доми | mari / mare / marele | Множина → *mari*.
+c | adj-inv | *o cameră ___* | маленька кімната | mică / mic / mici | *mic* має жіночу форму *mică*.
+c | adj-inv | *camere ___* | маленькі кімнати | mici / mice / mică | У множині одна форма → *mici*.
+c | adj-inv | *o rochie ___* | рожева сукня | roz / roză / roze | *roz* не змінюється.
+c | adj-inv | *o mașină ___* | червона машина | roșie / roșu / roșă | *roșu → roșie*.
+c | adj-inv | *mâncare ___* | румунська їжа | românească / românesc / românești | *-esc → -ească* у жіночому роді.
+t | adj-inv | Напиши множину. | mare = mari ; verde = verzi ; mic = mici ; nou = noi ; roșu = roșii ; lung = lungi | Одна форма для всіх родів.
+t | adj-inv | Напиши жіночу форму. | nou = nouă ; mic = mică ; roșu = roșie ; alb = albă ; verde = verde ; gri = gri | *verde* і *gri* не змінюються.
+t | adj-inv | Напиши колір (чоловіча форма). | білий = alb ; чорний = negru ; червоний = roșu ; зелений = verde ; синій = albastru ; жовтий = galben | Шість основних кольорів.
+i | adj-inv | Merele sunt ___. (*verde*) | Яблука зелені. | verzi | Множина, *d → z*.
+i | adj-inv | Am o mașină ___. (*nou*) | У мене нова машина. | nouă | Жіночий рід → *nouă*.
+i | adj-inv | Cafeaua este ___. (*rece*) | Кава холодна. | rece | В однині *rece* не змінюється.
+o | adj-inv | У мене маленька кімната. | Am o cameră mică. | mic, un | *o cameră* + *mică*.
+o | adj-inv | Туфлі червоні. | Pantofii sunt roșii. | roșu, este | Множина → *roșii*.
+r | adj-inv | Міста великі. | Orașele sunt mari. | Множина → *mari*.
+r | adj-inv | В Ани рожева сукня. | Ana are o rochie roz. | *roz* — без змін.

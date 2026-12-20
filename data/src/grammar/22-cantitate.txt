@@ -1,0 +1,81 @@
+title: Скільки: mult, puțin, tot, fiecare, câțiva
+lead: Багато, мало, весь, кожен, кілька. Без точних чисел, але з узгодженням.
+== what
+Ми рідко рахуємо точно. Частіше кажемо «багато друзів», «мало часу», «усі студенти», «кожен день».
+Ці слова узгоджуються з іменником, як прикметники, але **стоять перед ним**.
+== compare
+Після «багато» ми ставимо родовий: «багато студент**ів**». Румунською — звичайна множина: *mulți studenți*.
+«Весь» і «всі» вимагають хвостика, бо мова про все відоме: *_tot_ oraș_ul_, _toți_ studenți_i_*. Українською так само чути «**всі ті** студенти».
+*foarte* і *mult* — різні «дуже»:
+- *foarte bun* — дуже добрий (перед прикметником);
+- *lucrez mult* — багато працюю (після дієслова).
+== formula
+^ Багато й мало
+| | Незлічене {m|чол.}/{n|сер.} | Незлічене {f|жін.} | Злічене {m|чол.} | Злічене {f|жін.}/{n|сер.}
+| багато | *mult timp* | *multă apă* | *mulți oameni* | *multe cărți*
+| мало | *puțin timp* | *puțină apă* | *puțini oameni* | *puține cărți*
+^ Весь і всі: + хвостик
+| Слово | Приклад | Переклад
+| *tot* | *tot orașul* | усе місто
+| *toată* | *toată ziua* | увесь день
+| *toți* | *toți studenții* | усі студенти
+| *toate* | *toate cărțile* | усі книжки
+^ Без хвостика
+| Слово | Приклад | Переклад
+| *fiecare* + однина | *fiecare student, fiecare zi* | кожен студент, кожен день
+| *câțiva* / *câteva* | *câțiva prieteni, câteva zile* | кілька друзів, кілька днів
+| *alt* / *altă* / *alți* / *alte* | *alt oraș, altă zi* | інше місто, інший день
+^ Без іменника
+| Слово | Приклад
+| *unul … altul* | *Am doi frați. _Unul_ e medic, _altul_ e inginer.*
+| *una … alta* | *Am două surori. _Una_ e aici, _alta_ e acasă.*
+| *unii … alții* | *_Unii_ citesc, _alții_ scriu.*
+| *amândoi* / *amândouă* | *Am doi frați. _Amândoi_ sunt medici.*
+| *toți / toate* | *_Toți_ sunt aici.*
+== steps
+Предмет можна порахувати? Час, воду, каву — ні: *mult timp, multă apă*.
+Можна → множина: {m|mulți}, {f|multe}.
+«Весь, усі»? → *tot, toată, toți, toate* + іменник **із хвостиком**.
+«Кожен»? → *fiecare* + **однина** без хвостика.
+«Кілька»? → {m|câțiva}, {f|câteva} + множина без хвостика.
+== examples
+Am mulți prieteni în România. | У мене багато друзів у Румунії.
+Nu am mult timp. | У мене небагато часу.
+Beau multă apă. | Я п'ю багато води.
+Toți studenții sunt la curs. | Усі студенти на занятті.
+Învăț toată ziua. | Я вчуся цілий день.
+În fiecare dimineață beau cafea. | Щоранку я п'ю каву.
+Stau aici câteva zile. | Я тут на кілька днів.
+Am doi frați. Amândoi lucrează. | У мене два брати. Обидва працюють.
+Unii studenți sunt din Ucraina, alții sunt din Moldova. | Одні студенти з України, інші з Молдови.
+Lucrez mult și dorm puțin. | Я багато працюю і мало сплю.
+== mistakes
+mult prieteni | mulți prieteni | Злічене, чоловічий рід → *mulți*.
+toți studenți | toți studenții | Після *toți* іменник із хвостиком.
+fiecare studenți | fiecare student | Після *fiecare* — однина.
+foarte timp | mult timp | *foarte* лише перед прикметником чи прислівником.
+câțiva zile | câteva zile | *f:zi* — жіночий рід → *câteva*.
+tot zi | toată ziua | Жіночий рід → *toată*, а іменник із хвостиком.
+== remember
+*mult, multă, mulți, multe* / *puțin, puțină, puțini, puține*.
+*toți, toate* + **з** хвостиком. *fiecare* + однина **без** хвостика.
+*câțiva* — чоловічий рід, *câteva* — жіночий і середній.
+*amândoi* / *amândouă* — обидва, обидві.
+== ex
+c | cantitate | *Am ___ prieteni.* | У мене багато друзів. | mulți / multe / mult | Чоловіча множина → *mulți*.
+c | cantitate | *Am ___ cărți.* | У мене багато книжок. | multe / mulți / multă | Жіноча множина → *multe*.
+c | cantitate | *Nu am ___ timp.* | У мене небагато часу. | mult / mulți / foarte | Незлічене, середній рід → *mult*.
+c | cantitate | *Beau ___ apă.* | Я п'ю багато води. | multă / mult / multe | Незлічене, жіночий рід → *multă*.
+c | cantitate | *Toți ___ sunt aici.* | Усі студенти тут. | studenții / studenți / studentul | Після *toți* — з хвостиком.
+c | cantitate | *Fiecare ___ are un caiet.* | Кожен студент має зошит. | student / studenți / studentul | Після *fiecare* — однина без хвостика.
+c | cantitate | *Stau aici ___ zile.* | Я тут на кілька днів. | câteva / câțiva / fiecare | *f:zile* → *câteva*.
+c | cantitate | *Am două surori. ___ sunt studente.* | У мене дві сестри. Обидві студентки. | Amândouă / Amândoi / Amândoua | Жіночий рід → *amândouă*.
+t | cantitate | Постав *tot* у потрібну форму. | orașul = tot orașul ; ziua = toată ziua ; prietenii = toți prietenii ; casele = toate casele | *tot, toată, toți, toate*.
+t | cantitate | Додай «багато». | studenți = mulți studenți ; fete = multe fete ; caiete = multe caiete ; cafea = multă cafea ; zahăr = mult zahăr | Злічене чи ні, який рід.
+i | cantitate | Învăț ___ ziua. | Я вчуся цілий день. | toată | *f:ziua* → *toată*.
+i | cantitate | În ___ dimineață beau cafea. | Щоранку я п'ю каву. | fiecare | «Щоранку» = «у кожен ранок».
+i | cantitate | Am doi frați. Unul e medic, ___ e inginer. | У мене два брати. Один лікар, другий інженер. | altul / celălalt | «Один … інший» → *unul … altul*.
+o | cantitate | Усі студенти на занятті. | Toți studenții sunt la curs. | toate, studenți | *toți* + *studenții*.
+o | cantitate | Я багато працюю і мало сплю. | Lucrez mult și dorm puțin. | foarte, mulți | Після дієслова *mult* і *puțin* не змінюються.
+r | cantitate | У мене багато друзів у Румунії. | Am mulți prieteni în România. / Eu am mulți prieteni în România. | *mulți* + множина.
+r | cantitate | У мене мало часу. | Am puțin timp. / Eu am puțin timp. | Незлічене → *puțin*.

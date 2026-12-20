@@ -1,0 +1,79 @@
+title: Місце прикметника. bătrân чи vechi, gras чи gros
+lead: Спочатку предмет, потім який він. І чотири пари слів, які українці постійно плутають.
+== what
+Два різні питання, обидва про прикметник:
+- **де він стоїть** — майже завжди **після** іменника;
+- **який обрати** — бо одному українському слову відповідають два румунські.
+== compare
+Українською: «**нова** машина». Румунською: *f:mașină _nouă_* — «машина нова». Порядок дзеркальний, і це найчастіша помилка в усному мовленні.
+| Українською | Румунською | Про що
+| старий (дід) | *bătrân* | про людей і тварин
+| стара (книжка) | *vechi* | про речі
+| товстий (кіт) | *gras* | про людей, тварин, жирну їжу
+| товста (книжка) | *gros* | про речі
+| важкий / легкий | *greu / ușor* | і вага, і складність
+| високий (хлопець, дім) | *înalt* | про зріст і висоту
+== formula
+= un / o + іменник + прикметник
+= іменник із хвостиком + прикметник
+^ Хвостик лишається на іменнику
+| Якийсь | Той самий
+| *o casă mare* | *cas_a_ mare*
+| *un telefon nou* | *telefon_ul_ nou*
+| *niște prieteni buni* | *prieteni_i_ buni*
+^ Коли прикметник спереду
+| Випадок | Приклад
+| *primul, ultimul* (перший, останній) | *prima zi, ultimul tren*
+| усталені вирази | *Bună ziua! Bună dimineața!*
+| емоційна оцінка | *o frumoasă zi* (піднесено)
+^ vechi і bătrân: форми
+| Він | Вона | Вони {m|чол.} | Вони {f|жін.}
+| *vechi* | *veche* | *vechi* | *vechi*
+| *bătrân* | *bătrână* | *bătrâni* | *bătrâne*
+| *greu* | *grea* | *grei* | *grele*
+| *ușor* | *ușoară* | *ușori* | *ușoare*
+== steps
+Назви предмет: *o carte*.
+Додай прикметник **після**: *o carte interesantă*.
+Прикметників два? З'єднай їх *și*: *o casă mare și frumoasă*.
+Перевір форму: рід і число беремо від іменника.
+Обираєш між *bătrân* і *vechi*? Спитай: жива істота чи річ?
+== examples
+Am un telefon nou. | У мене новий телефон.
+Casa veche este lângă parc. | Старий дім біля парку.
+Bunicul meu este bătrân. | Мій дідусь старий.
+Dicționarul este gros și greu. | Словник товстий і важкий.
+Pisica este grasă. | Кішка товста.
+Examenul nu este ușor. | Іспит нелегкий.
+Locuiesc într-un oraș mic și liniștit. | Я живу в маленькому спокійному місті.
+Este prima mea zi la universitate. | Це мій перший день в університеті.
+Suceava este un oraș vechi. | Сучава — старе місто.
+== mistakes
+Am un nou telefon. | Am un telefon nou. | Прикметник стоїть після. (*un nou telefon* — «ще один телефон».)
+Casa este bătrână. | Casa este veche. | Про речі — *vechi*.
+Bunica mea este veche. | Bunica mea este bătrână. | Про людей — *bătrân*.
+o carte grasă | o carte groasă | Книжка товста → *gros, groasă*.
+casă mea mare frumoasă | casa mea mare și frumoasă | Хвостик на іменнику, а між двома прикметниками — *și*.
+Examenul este grea. | Examenul este greu. | *n:examen* — середній рід → *greu*.
+== remember
+Іменник → прикметник: *o casă mare*.
+Люди старі — *bătrâni*, речі старі — *vechi*.
+Люди товсті — *grași*, речі товсті — *groase*.
+*greu* — і важкий, і складний. *ușor* — і легкий, і простий.
+== ex
+c | adj-after | Яке речення правильне? | У мене нова машина. | Am o mașină nouă. / Am o nouă mașină. / Am nouă o mașină. | Прикметник після іменника.
+c | adj-pair | *Bunicul este ___.* | Дідусь старий. | bătrân / vechi / veche | Про людей — *bătrân*.
+c | adj-pair | *Casa este ___.* | Дім старий. | veche / bătrână / vechi | Про речі — *vechi*, жіноча форма *veche*.
+c | adj-pair | *Cartea este ___.* | Книжка товста. | groasă / grasă / gros | Про речі — *gros*, жіноча форма *groasă*.
+c | adj-pair | *Pisica este ___.* | Кішка товста. | grasă / groasă / gras | Про тварин — *gras*.
+c | adj-pair | *Exercițiul este ___.* | Вправа важка. | greu / grea / grei | *n:exercițiu* — середній рід → *greu*.
+c | adj-after | *Casa ___ este acolo.* | Той великий дім там. | mare / marea / mari | Хвостик уже є на *casa*, прикметник без нього.
+t | adj-pair | Напиши жіночу форму. | vechi = veche ; greu = grea ; ușor = ușoară ; bătrân = bătrână ; gros = groasă | *greu → grea* — вивчи окремо.
+t | adj-after | Постав прикметник на місце. | o carte + bun = o carte bună ; un prieten + vechi = un prieten vechi ; o casă + nou = o casă nouă ; un oraș + mic = un oraș mic | Після іменника й у потрібній формі. *un prieten vechi* — «давній друг», тому *vechi*.
+i | adj-pair | Suceava este un oraș ___. | Сучава — старе місто. | vechi | Місто — не жива істота → *vechi*.
+i | adj-pair | Examenul nu este ___. (важкий) | Іспит неважкий. | greu | *greu* — і про вагу, і про складність.
+o | adj-after | У мене новий телефон. | Am un telefon nou. | o, nouă | *un telefon* + *nou*.
+o | adj-after | Я живу в маленькому місті. | Locuiesc într-un oraș mic. | mică, în | *într-un oraș* + *mic*.
+o | adj-after | Великий дім біля парку. | Casa mare este lângă parc. | casă, marea | Хвостик на іменнику.
+r | adj-after | Це цікава книжка. | Este o carte interesantă. / E o carte interesantă. | *f:carte* → *interesantă*, після іменника.
+r | adj-pair | Мій дідусь старий. | Bunicul meu este bătrân. | Про людину → *bătrân*.

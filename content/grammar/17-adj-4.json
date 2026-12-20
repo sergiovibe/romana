@@ -1,0 +1,463 @@
+{
+ "n": 17,
+ "title": "Прикметники з чотирма формами",
+ "lead": "bun, bună, buni, bune. Прикметник «одягається» в рід і число іменника.",
+ "what": [
+  "Прикметник відповідає на питання «який?». Майже половина з них має чотири форми: одна для {m|чоловічого}, одна для {f|жіночого} роду в однині й дві у множині.",
+  "Без них опис (родини, міста, друга) перетворюється на набір слів."
+ ],
+ "compare": [
+  "Ми робимо те саме: «гарн**ий**, гарн**а**, гарн**е**, гарн**і**». Чотири форми там, чотири тут.",
+  "Різниця — в середньому роді. Окремої форми для нього нема:",
+  {
+   "ul": [
+    "однина — як {m|чоловічий}: *n:un oraș frumos*;",
+    "множина — як {f|жіночий}: *n:orașe frumoas_e_*."
+   ]
+  }
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Закінчення",
+    "head": [
+     "",
+     "{m|чоловічий}",
+     "{f|жіночий}",
+     "{n|середній}"
+    ],
+    "rows": [
+     [
+      "один",
+      "— *bun*",
+      "*-ă* *bun_ă_*",
+      "— *bun*"
+     ],
+     [
+      "багато",
+      "*-i* *bun_i_*",
+      "*-e* *bun_e_*",
+      "*-e* *bun_e_*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Найпотрібніші",
+    "head": [
+     "Він",
+     "Вона",
+     "Вони {m|чол.}",
+     "Вони {f|жін.} / {n|сер.}",
+     ""
+    ],
+    "rows": [
+     [
+      "*bun*",
+      "*bună*",
+      "*buni*",
+      "*bune*",
+      "добрий"
+     ],
+     [
+      "*frumos*",
+      "*frumoasă*",
+      "*frumoși*",
+      "*frumoase*",
+      "гарний"
+     ],
+     [
+      "*înalt*",
+      "*înaltă*",
+      "*înalți*",
+      "*înalte*",
+      "високий"
+     ],
+     [
+      "*obosit*",
+      "*obosită*",
+      "*obosiți*",
+      "*obosite*",
+      "втомлений"
+     ],
+     [
+      "*tânăr*",
+      "*tânără*",
+      "*tineri*",
+      "*tinere*",
+      "молодий"
+     ],
+     [
+      "*albastru*",
+      "*albastră*",
+      "*albaștri*",
+      "*albastre*",
+      "синій"
+     ],
+     [
+      "*negru*",
+      "*neagră*",
+      "*negri*",
+      "*negre*",
+      "чорний"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Що змінюється в основі",
+    "head": [
+     "Зміна",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*-os → -oasă*",
+      "*frum_o_s → frum_oa_să → frum_oa_se*"
+     ],
+     [
+      "t → ț, s → ș, d → z перед *-i*",
+      "*înal_t_ → înal_ț_i*, *frumo_s_ → frumo_ș_i*"
+     ],
+     [
+      "str → ștr",
+      "*alba_str_u → alba_ștr_i*"
+     ],
+     [
+      "e → ea у жіночому роді",
+      "*n_e_gru → n_ea_gră*, *într_e_g → într_ea_gă*"
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "Знайди іменник, якого стосується прикметник.",
+  "Визнач його рід і число: *casă* — {f|жіночий}, одна.",
+  "Візьми закінчення: {m|—}, {f|-ă}, багато {m|-i}, багато {f|-e}.",
+  "{n|Середній}? В однині — як чоловічий, у множині — як жіночий.",
+  "Перевір основу: *-os → -oas-*, приголосний перед *-i*.",
+  "Прикметник стоїть після *este* далеко від іменника? Узгоджуй усе одно: *Casa este frumoas_ă_.*"
+ ],
+ "examples": [
+  {
+   "ro": "Orașul este frumos.",
+   "ua": "Місто гарне."
+  },
+  {
+   "ro": "Casa este frumoasă.",
+   "ua": "Дім гарний."
+  },
+  {
+   "ro": "Am doi prieteni buni.",
+   "ua": "У мене двоє добрих друзів."
+  },
+  {
+   "ro": "Florile sunt frumoase.",
+   "ua": "Квіти гарні."
+  },
+  {
+   "ro": "Mama este obosită.",
+   "ua": "Мама втомлена."
+  },
+  {
+   "ro": "Copiii sunt obosiți.",
+   "ua": "Діти втомлені."
+  },
+  {
+   "ro": "Am un pix albastru și un caiet negru.",
+   "ua": "У мене синя ручка і чорний зошит."
+  },
+  {
+   "ro": "Bunicii mei nu sunt tineri.",
+   "ua": "Мої бабуся й дідусь немолоді."
+  },
+  {
+   "ro": "Sora mea este înaltă.",
+   "ua": "Моя сестра висока."
+  },
+  {
+   "ro": "Telefoanele noi sunt scumpe.",
+   "ua": "Нові телефони дорогі."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Casa este frumos.",
+   "good": "Casa este frumoasă.",
+   "why": "*f:casă* — жіночий рід, і після *este* узгодження лишається."
+  },
+  {
+   "bad": "Orașe frumoși",
+   "good": "orașe frumoase",
+   "why": "Середній рід у множині бере форму жіночого: *-e*."
+  },
+  {
+   "bad": "Copiii sunt obosite.",
+   "good": "Copiii sunt obosiți.",
+   "why": "*m:copii* — чоловічий рід → *-i*, *t → ț*."
+  },
+  {
+   "bad": "o fată frumosă",
+   "good": "o fată frumoasă",
+   "why": "*-os → -oasă*."
+  },
+  {
+   "bad": "Mama și tata sunt obosite.",
+   "good": "Mama și tata sunt obosiți.",
+   "why": "Змішана група → чоловіча форма."
+  },
+  {
+   "bad": "Am bun prieten.",
+   "good": "Am un prieten bun.",
+   "why": "Прикметник стоїть після іменника (тема 19)."
+  }
+ ],
+ "remember": [
+  "{m|—}, {f|-ă}, {m|-i}, {f|-e}.",
+  "{n|Середній}: один — як чоловічий, багато — як жіночий.",
+  "*frumos, frumoasă, frumoși, frumoase*.",
+  "Змішана група → *-i*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Casa este ___.*",
+   "ua": "Дім гарний.",
+   "opts": [
+    "frumoasă",
+    "frumos",
+    "frumoși"
+   ],
+   "a": 0,
+   "why": "Жіночий рід → *-ă*, *-os → -oasă*.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "choice",
+   "q": "*Orașul este ___.*",
+   "ua": "Місто гарне.",
+   "opts": [
+    "frumos",
+    "frumoasă",
+    "frumoase"
+   ],
+   "a": 0,
+   "why": "Середній рід в однині — як чоловічий.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "choice",
+   "q": "*Orașele sunt ___.*",
+   "ua": "Міста гарні.",
+   "opts": [
+    "frumoase",
+    "frumoși",
+    "frumos"
+   ],
+   "a": 0,
+   "why": "Середній рід у множині — як жіночий.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "choice",
+   "q": "*Copiii sunt ___.*",
+   "ua": "Діти втомлені.",
+   "opts": [
+    "obosiți",
+    "obosite",
+    "obosit"
+   ],
+   "a": 0,
+   "why": "Чоловіча множина → *-i*, *t → ț*.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana este ___.*",
+   "ua": "Ана втомлена.",
+   "opts": [
+    "obosită",
+    "obosit",
+    "obosite"
+   ],
+   "a": 0,
+   "why": "Жінка → *-ă*.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "choice",
+   "q": "*Am niște pixuri ___.*",
+   "ua": "У мене сині ручки.",
+   "opts": [
+    "albastre",
+    "albaștri",
+    "albastru"
+   ],
+   "a": 0,
+   "why": "*n:pixuri* — середній рід, множина → *-e*.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "choice",
+   "q": "*Ion și Ana sunt ___.*",
+   "ua": "Йон і Ана високі.",
+   "opts": [
+    "înalți",
+    "înalte",
+    "înalt"
+   ],
+   "a": 0,
+   "why": "Змішана група → чоловіча форма.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "table",
+   "q": "Постав *bun* у потрібну форму.",
+   "rows": [
+    [
+     "un prieten",
+     "bun"
+    ],
+    [
+     "o carte",
+     "bună"
+    ],
+    [
+     "doi prieteni",
+     "buni"
+    ],
+    [
+     "două cărți",
+     "bune"
+    ],
+    [
+     "două telefoane",
+     "bune"
+    ]
+   ],
+   "why": "*telefoane* — середній рід → *bune*.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "table",
+   "q": "Напиши жіночу форму.",
+   "rows": [
+    [
+     "frumos",
+     "frumoasă"
+    ],
+    [
+     "înalt",
+     "înaltă"
+    ],
+    [
+     "negru",
+     "neagră"
+    ],
+    [
+     "albastru",
+     "albastră"
+    ],
+    [
+     "tânăr",
+     "tânără"
+    ]
+   ],
+   "why": "*-os → -oasă*, *e → ea*.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "table",
+   "q": "Напиши чоловічу множину.",
+   "rows": [
+    [
+     "bun",
+     "buni"
+    ],
+    [
+     "frumos",
+     "frumoși"
+    ],
+    [
+     "înalt",
+     "înalți"
+    ],
+    [
+     "tânăr",
+     "tineri"
+    ],
+    [
+     "obosit",
+     "obosiți"
+    ]
+   ],
+   "why": "Перед *-i*: *t → ț, s → ș*. *tânăr → tineri* — вивчи окремо.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "input",
+   "q": "Florile sunt ___. (*frumos*)",
+   "ua": "Квіти гарні.",
+   "a": [
+    "frumoase"
+   ],
+   "why": "Жіноча множина → *-e*.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "input",
+   "q": "Mama este ___. (*bun*)",
+   "ua": "Мама добра.",
+   "a": [
+    "bună"
+   ],
+   "why": "Жіночий рід → *-ă*.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "input",
+   "q": "Frații mei sunt ___. (*înalt*)",
+   "ua": "Мої брати високі.",
+   "a": [
+    "înalți"
+   ],
+   "why": "Чоловіча множина, *t → ț*.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "order",
+   "ua": "У мене чорний кіт.",
+   "ro": [
+    "Am o pisică neagră."
+   ],
+   "extra": [
+    "negru",
+    "un"
+   ],
+   "why": "*f:pisică* — жіночий рід → *neagră*.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "tr",
+   "ua": "Місто гарне.",
+   "ro": [
+    "Orașul este frumos.",
+    "Orașul e frumos."
+   ],
+   "why": "*n:orașul* → *frumos*.",
+   "rule": "adj-form"
+  },
+  {
+   "t": "tr",
+   "ua": "Діти втомлені.",
+   "ro": [
+    "Copiii sunt obosiți."
+   ],
+   "why": "Чоловіча множина → *obosiți*.",
+   "rule": "adj-form"
+  }
+ ]
+}

@@ -1,0 +1,529 @@
+{
+ "n": 18,
+ "title": "Прикметники з трьома, двома й однією формою. Кольори",
+ "lead": "mare — однаковий для нього й для неї. roz не змінюється взагалі.",
+ "what": [
+  "Не всі прикметники мають чотири форми. Деякі мають три, дві або лише одну. Це **полегшення**: менше вчити.",
+  "Сюди потрапляють дуже часті слова: *mare* (великий), *mic* (малий), *nou* (новий), *vechi* (старий), *verde* (зелений)."
+ ],
+ "compare": [
+  "Українською не змінюються запозичені кольори: «сукня **беж**, пальто **беж**». Румунською такі самі: *roz, bej, mov, maro, gri* — одна форма на всі випадки."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Дві форми: один / багато",
+    "head": [
+     "Один (усі роди)",
+     "Багато (усі роди)",
+     ""
+    ],
+    "rows": [
+     [
+      "*mare*",
+      "*mari*",
+      "великий"
+     ],
+     [
+      "*dulce*",
+      "*dulci*",
+      "солодкий"
+     ],
+     [
+      "*verde*",
+      "*verzi*",
+      "зелений"
+     ],
+     [
+      "*rece*",
+      "*reci*",
+      "холодний"
+     ],
+     [
+      "*subțire*",
+      "*subțiri*",
+      "тонкий"
+     ],
+     [
+      "*fierbinte*",
+      "*fierbinți*",
+      "гарячий"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Три форми: він / вона / багато",
+    "head": [
+     "Він",
+     "Вона",
+     "Багато (усі роди)",
+     ""
+    ],
+    "rows": [
+     [
+      "*mic*",
+      "*mică*",
+      "*mici*",
+      "малий"
+     ],
+     [
+      "*lung*",
+      "*lungă*",
+      "*lungi*",
+      "довгий"
+     ],
+     [
+      "*larg*",
+      "*largă*",
+      "*largi*",
+      "широкий"
+     ],
+     [
+      "*nou*",
+      "*nouă*",
+      "*noi*",
+      "новий"
+     ],
+     [
+      "*roșu*",
+      "*roșie*",
+      "*roșii*",
+      "червоний"
+     ],
+     [
+      "*românesc*",
+      "*românească*",
+      "*românești*",
+      "румунський"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Одна форма: ніколи не змінюються",
+    "head": [
+     "Слово",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "*roz*",
+      "рожевий"
+     ],
+     [
+      "*mov*",
+      "фіолетовий"
+     ],
+     [
+      "*gri*",
+      "сірий"
+     ],
+     [
+      "*maro*",
+      "коричневий"
+     ],
+     [
+      "*bej*",
+      "бежевий"
+     ]
+    ]
+   }
+  },
+  "*portocaliu* (помаранчевий) сюди не належить, у нього три форми: *portocaliu, portocalie, portocalii*.",
+  {
+   "table": {
+    "cap": "Кольори повністю",
+    "head": [
+     "Він",
+     "Вона",
+     "Багато"
+    ],
+    "rows": [
+     [
+      "*alb* (білий)",
+      "*albă*",
+      "*m:albi* / *f:albe*"
+     ],
+     [
+      "*negru* (чорний)",
+      "*neagră*",
+      "*m:negri* / *f:negre*"
+     ],
+     [
+      "*galben* (жовтий)",
+      "*galbenă*",
+      "*m:galbeni* / *f:galbene*"
+     ],
+     [
+      "*albastru* (синій)",
+      "*albastră*",
+      "*m:albaștri* / *f:albastre*"
+     ],
+     [
+      "*roșu* (червоний)",
+      "*roșie*",
+      "*roșii*"
+     ],
+     [
+      "*verde* (зелений)",
+      "*verde*",
+      "*verzi*"
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "Подивися, чим закінчується словникова форма.",
+  "*-e* → дві форми: *mare — mari*.",
+  "*-c, -g* або *-ou* → три форми: у множині однаково для всіх: *mici, lungi, noi*.",
+  "*-esc* → три форми: *-esc, -ească, -ești*.",
+  "Колір-запозичення (*roz, gri, mov, maro, bej*) → не змінюй нічого.",
+  "Усе інше → чотири форми (тема 17)."
+ ],
+ "examples": [
+  {
+   "ro": "Casa este mare.",
+   "ua": "Дім великий."
+  },
+  {
+   "ro": "Orașele sunt mari.",
+   "ua": "Міста великі."
+  },
+  {
+   "ro": "Am o cameră mică.",
+   "ua": "У мене маленька кімната."
+  },
+  {
+   "ro": "Ana are o rochie roz.",
+   "ua": "В Ани рожева сукня."
+  },
+  {
+   "ro": "Pantofii sunt roșii.",
+   "ua": "Туфлі червоні."
+  },
+  {
+   "ro": "Cerul este albastru, iar iarba este verde.",
+   "ua": "Небо синє, а трава зелена."
+  },
+  {
+   "ro": "Îmi place mâncarea românească.",
+   "ua": "Мені подобається румунська їжа."
+  },
+  {
+   "ro": "Am o mașină nouă.",
+   "ua": "У мене нова машина."
+  },
+  {
+   "ro": "Cafeaua este rece.",
+   "ua": "Кава холодна."
+  },
+  {
+   "ro": "Străzile sunt lungi și largi.",
+   "ua": "Вулиці довгі й широкі."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "o casă mară",
+   "good": "o casă mare",
+   "why": "*mare* в однині однаковий для всіх родів."
+  },
+  {
+   "bad": "orașe mare",
+   "good": "orașe mari",
+   "why": "А у множині — *mari*."
+  },
+  {
+   "bad": "o rochie roză",
+   "good": "o rochie roz",
+   "why": "*roz* не змінюється."
+  },
+  {
+   "bad": "case mice",
+   "good": "case mici",
+   "why": "*mic* у множині має одну форму: *mici*."
+  },
+  {
+   "bad": "o mașină noua",
+   "good": "o mașină nouă",
+   "why": "Жіноча форма: *nouă*. Так само пишеться «дев'ять»."
+  },
+  {
+   "bad": "mere verde",
+   "good": "mere verzi",
+   "why": "Множина *verde → verzi*, *d → z*."
+  }
+ ],
+ "remember": [
+  "*-e*: *mare — mari*, *verde — verzi*.",
+  "*mic, mică, mici*; *nou, nouă, noi*; *roșu, roșie, roșii*.",
+  "*roz, mov, gri, maro, bej* — завжди однакові."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*o casă ___*",
+   "ua": "великий дім",
+   "opts": [
+    "mare",
+    "mară",
+    "mari"
+   ],
+   "a": 0,
+   "why": "Однина → *mare* для всіх родів.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "choice",
+   "q": "*două case ___*",
+   "ua": "два великі доми",
+   "opts": [
+    "mari",
+    "mare",
+    "marele"
+   ],
+   "a": 0,
+   "why": "Множина → *mari*.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "choice",
+   "q": "*o cameră ___*",
+   "ua": "маленька кімната",
+   "opts": [
+    "mică",
+    "mic",
+    "mici"
+   ],
+   "a": 0,
+   "why": "*mic* має жіночу форму *mică*.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "choice",
+   "q": "*camere ___*",
+   "ua": "маленькі кімнати",
+   "opts": [
+    "mici",
+    "mice",
+    "mică"
+   ],
+   "a": 0,
+   "why": "У множині одна форма → *mici*.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "choice",
+   "q": "*o rochie ___*",
+   "ua": "рожева сукня",
+   "opts": [
+    "roz",
+    "roză",
+    "roze"
+   ],
+   "a": 0,
+   "why": "*roz* не змінюється.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "choice",
+   "q": "*o mașină ___*",
+   "ua": "червона машина",
+   "opts": [
+    "roșie",
+    "roșu",
+    "roșă"
+   ],
+   "a": 0,
+   "why": "*roșu → roșie*.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "choice",
+   "q": "*mâncare ___*",
+   "ua": "румунська їжа",
+   "opts": [
+    "românească",
+    "românesc",
+    "românești"
+   ],
+   "a": 0,
+   "why": "*-esc → -ească* у жіночому роді.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "table",
+   "q": "Напиши множину.",
+   "rows": [
+    [
+     "mare",
+     "mari"
+    ],
+    [
+     "verde",
+     "verzi"
+    ],
+    [
+     "mic",
+     "mici"
+    ],
+    [
+     "nou",
+     "noi"
+    ],
+    [
+     "roșu",
+     "roșii"
+    ],
+    [
+     "lung",
+     "lungi"
+    ]
+   ],
+   "why": "Одна форма для всіх родів.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "table",
+   "q": "Напиши жіночу форму.",
+   "rows": [
+    [
+     "nou",
+     "nouă"
+    ],
+    [
+     "mic",
+     "mică"
+    ],
+    [
+     "roșu",
+     "roșie"
+    ],
+    [
+     "alb",
+     "albă"
+    ],
+    [
+     "verde",
+     "verde"
+    ],
+    [
+     "gri",
+     "gri"
+    ]
+   ],
+   "why": "*verde* і *gri* не змінюються.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "table",
+   "q": "Напиши колір (чоловіча форма).",
+   "rows": [
+    [
+     "білий",
+     "alb"
+    ],
+    [
+     "чорний",
+     "negru"
+    ],
+    [
+     "червоний",
+     "roșu"
+    ],
+    [
+     "зелений",
+     "verde"
+    ],
+    [
+     "синій",
+     "albastru"
+    ],
+    [
+     "жовтий",
+     "galben"
+    ]
+   ],
+   "why": "Шість основних кольорів.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "input",
+   "q": "Merele sunt ___. (*verde*)",
+   "ua": "Яблука зелені.",
+   "a": [
+    "verzi"
+   ],
+   "why": "Множина, *d → z*.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "input",
+   "q": "Am o mașină ___. (*nou*)",
+   "ua": "У мене нова машина.",
+   "a": [
+    "nouă"
+   ],
+   "why": "Жіночий рід → *nouă*.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "input",
+   "q": "Cafeaua este ___. (*rece*)",
+   "ua": "Кава холодна.",
+   "a": [
+    "rece"
+   ],
+   "why": "В однині *rece* не змінюється.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "order",
+   "ua": "У мене маленька кімната.",
+   "ro": [
+    "Am o cameră mică."
+   ],
+   "extra": [
+    "mic",
+    "un"
+   ],
+   "why": "*o cameră* + *mică*.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "order",
+   "ua": "Туфлі червоні.",
+   "ro": [
+    "Pantofii sunt roșii."
+   ],
+   "extra": [
+    "roșu",
+    "este"
+   ],
+   "why": "Множина → *roșii*.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "tr",
+   "ua": "Міста великі.",
+   "ro": [
+    "Orașele sunt mari."
+   ],
+   "why": "Множина → *mari*.",
+   "rule": "adj-inv"
+  },
+  {
+   "t": "tr",
+   "ua": "В Ани рожева сукня.",
+   "ro": [
+    "Ana are o rochie roz."
+   ],
+   "why": "*roz* — без змін.",
+   "rule": "adj-inv"
+  }
+ ]
+}
