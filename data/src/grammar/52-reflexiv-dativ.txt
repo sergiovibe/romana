@@ -1,0 +1,66 @@
+title: Зворотний давальний: îmi amintesc, îmi dau seama
+lead: Дієслова, де «собі» обов'язкове: згадувати, уявляти, бажати.
+== what
+Деякі дієслова завжди ходять із «мені, тобі, собі». Без нього вони або нічого не значать, або значать інше.
+Тема з другого підручника. Найкорисніші три: *îmi amintesc* (пам'ятаю, згадую), *îmi doresc* (бажаю), *îmi dau seama* (усвідомлюю).
+== compare
+Українською теж буває «собі»: «уявляю **собі**», «купую **собі**». Румунською таких дієслів більше, а слово змінюється за особою:
+| Українською | Румунською
+| я уявляю собі | *_îmi_ imaginez*
+| ти уявляєш собі | *_îți_ imaginezi*
+| він уявляє собі | *_își_ imaginează*
+== formula
+= îmi / îți / își / ne / vă / își + дієслово
+^ a-și aminti (згадувати, пам'ятати)
+| Хто | Теперішній | Минулий
+| *eu* | *_îmi_ amintesc* | *_mi-_am amintit*
+| *tu* | *_îți_ amintești* | *_ți-_ai amintit*
+| *el / ea* | *_își_ amintește* | *_și-_a amintit*
+| *noi* | *_ne_ amintim* | *_ne-_am amintit*
+| *voi* | *_vă_ amintiți* | *_v-_ați amintit*
+| *ei / ele* | *_își_ amintesc* | *_și-_au amintit*
+Від звичайного давального (тема 50) відрізняється лише «він» і «вони»: *_își_* замість *îi, le*.
+^ Найпотрібніші
+| Дієслово | Форма «я» | Переклад
+| *a-și aminti* | *îmi amintesc* | пам'ятати, згадувати
+| *a-și dori* | *îmi doresc* | бажати
+| *a-și da seama* | *îmi dau seama* | усвідомлювати
+| *a-și imagina* | *îmi imaginez* | уявляти
+| *a-și cumpăra* | *îmi cumpăr* | купувати собі
+| *a-și face griji* | *îmi fac griji* | хвилюватися
+| *a-și cere scuze* | *îmi cer scuze* | перепрошувати
+== steps
+Згадай дієслово разом із *își*: *a-_și_ aminti*.
+«Я» → *îmi*, «ти» → *îți*, «він, вони» → *își*, «ми» → *ne*, «ви» → *vă*.
+Постав перед дієсловом.
+Минулий час → злий: *mi-am amintit, și-a amintit*.
+== examples
+Îmi amintesc de vacanța de vară. | Я пам'ятаю літні канікули.
+Îți dai seama că este târziu? | Ти розумієш, що вже пізно?
+Ana își dorește o mașină. | Ана мріє про машину.
+Nu-mi amintesc cuvântul. | Я не пам'ятаю слова.
+Îmi cer scuze! | Перепрошую!
+Nu-ți face griji! | Не хвилюйся!
+Mi-am cumpărat un dicționar. | Я купив собі словник.
+Ei își imaginează viitorul. | Вони уявляють собі майбутнє.
+== mistakes
+Eu amintesc. | Eu îmi amintesc. | Без *îmi* це «я нагадую, згадую вголос».
+Ana îi dorește o mașină. (собі) | Ana își dorește o mașină. | Собі → *își*. *îi* — комусь іншому.
+Mă amintesc. | Îmi amintesc. | Тут «собі», а не «себе» → *îmi*.
+Își am amintit. | Mi-am amintit. | «Я» → *mi-am*.
+== remember
+*îmi, îți, își, ne, vă, își*.
+*Nu-mi amintesc cuvântul.* — рятівна фраза для усного іспиту.
+*Îmi cer scuze! Nu-ți face griji!*
+== ex
+c | refl-dat | *Nu ___ amintesc cuvântul.* | Я не пам'ятаю слова. | îmi / mă / mie | «Собі», «я» → *îmi*.
+c | refl-dat | *Ana ___ dorește o mașină.* | Ана мріє про машину. | își / îi / se | «Вона» собі → *își*.
+c | refl-dat | *Noi ___ amintim de vacanță.* | Ми згадуємо канікули. | ne / își / nouă | «Ми» → *ne*.
+c | refl-dat | *___ cer scuze!* | Перепрошую! | Îmi / Mă / Își | «Я» → *îmi*.
+c | refl-dat | *Ieri ___ cumpărat un dicționar.* | Вчора я купив собі словник. | mi-am / m-am / îmi am | *îmi + am* = *mi-am*.
+t | refl-dat | Постав *a-și aminti*. | eu = îmi amintesc ; tu = îți amintești ; el = își amintește ; noi = ne amintim ; voi = vă amintiți ; ei = își amintesc | «Він» і «вони» → *își*.
+i | refl-dat | Nu-ți face ___! | Не хвилюйся! | griji | *a-și face griji*.
+i | refl-dat | Îți dai ___ că este târziu? | Ти розумієш, що пізно? | seama | *a-și da seama*.
+o | refl-dat | Я не пам'ятаю слова. | Nu-mi amintesc cuvântul. | mă, cuvânt | *nu îmi* = *nu-mi*.
+r | refl-dat | Я купив собі словник. | Mi-am cumpărat un dicționar. / Eu mi-am cumpărat un dicționar. | *mi-am cumpărat*.
+r | refl-dat | Перепрошую! | Îmi cer scuze! / Scuze! / Scuzați-mă! | *îmi cer scuze*.

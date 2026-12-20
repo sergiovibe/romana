@@ -1,0 +1,361 @@
+{
+ "n": 48,
+ "title": "Прийменники з родовим: în fața, în spatele",
+ "lead": "Перед школою, за домом, навколо парку. Після цих слів — «чого?», як і в нас.",
+ "what": [
+  "Деякі прийменники складаються з кількох слів і вимагають родового: «**перед** (чим?) школою» — *în fața școl_ii_*.",
+  "Треба для опису міста й дороги. Тема невелика: закінчення ти знаєш з теми 47."
+ ],
+ "compare": [
+  "Дослівно все прозоро: *în fața* — «в обличчі», *în spatele* — «у спині», *în mijlocul* — «у середині».",
+  "Українською теж є такі: «**посеред** парк**у**», «**навколо** дом**у**», «**протягом** рок**у**» — усюди родовий."
+ ],
+ "formula": [
+  {
+   "f": [
+    "прийменник",
+    "іменник у родовому"
+   ]
+  },
+  {
+   "table": {
+    "cap": "Де",
+    "head": [
+     "Прийменник",
+     "Значення",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*în fața*",
+      "перед",
+      "*_în fața_ școlii*"
+     ],
+     [
+      "*în spatele*",
+      "за, позаду",
+      "*_în spatele_ casei*"
+     ],
+     [
+      "*în mijlocul*",
+      "посеред",
+      "*_în mijlocul_ parcului*"
+     ],
+     [
+      "*în jurul*",
+      "навколо",
+      "*_în jurul_ lacului*"
+     ],
+     [
+      "*în dreapta / în stânga*",
+      "праворуч / ліворуч від",
+      "*_în dreapta_ băncii*"
+     ],
+     [
+      "*deasupra*",
+      "над",
+      "*_deasupra_ mesei*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Коли й чому",
+    "head": [
+     "Прийменник",
+     "Значення",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*în timpul*",
+      "під час",
+      "*_în timpul_ cursului*"
+     ],
+     [
+      "*din cauza*",
+      "через (погану причину)",
+      "*_din cauza_ ploii*"
+     ],
+     [
+      "*împotriva*",
+      "проти",
+      "*_împotriva_ războiului*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Із займенниками: «переді мною»",
+    "head": [
+     "Українською",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "переді мною",
+      "*în fața _mea_*"
+     ],
+     [
+      "за тобою",
+      "*în spatele _tău_*"
+     ],
+     [
+      "над ним",
+      "*deasupra _lui_*"
+     ]
+    ]
+   }
+  },
+  "Прості прийменники (*lângă, pe, sub, în, la, după*) родового **не** вимагають: *lângă școală*, *după curs*."
+ ],
+ "steps": [
+  "Прийменник закінчується на *-a* чи *-le, -ul* (*în faț_a_, în spate_le_*)? Отже, далі родовий.",
+  "Постав іменник у форму «чого?»: *școala → școl_ii_*, *parcul → parc_ului_*.",
+  "Прийменник простий (*lângă, după*)? Далі звичайна форма без хвостика."
+ ],
+ "examples": [
+  {
+   "ro": "Ne întâlnim în fața universității.",
+   "ua": "Зустрічаємося перед університетом."
+  },
+  {
+   "ro": "În spatele casei este o grădină.",
+   "ua": "За домом є сад."
+  },
+  {
+   "ro": "În mijlocul parcului este un lac.",
+   "ua": "Посеред парку є озеро."
+  },
+  {
+   "ro": "Nu vorbiți în timpul examenului!",
+   "ua": "Не розмовляйте під час іспиту!"
+  },
+  {
+   "ro": "Am întârziat din cauza ploii.",
+   "ua": "Я запізнився через дощ."
+  },
+  {
+   "ro": "Farmacia este în dreapta băncii.",
+   "ua": "Аптека праворуч від банку."
+  },
+  {
+   "ro": "Deasupra mesei este o lampă.",
+   "ua": "Над столом лампа."
+  },
+  {
+   "ro": "Ion stă în fața mea.",
+   "ua": "Йон сидить переді мною."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "în fața școala",
+   "good": "în fața școlii",
+   "why": "Після *în fața* → «чого?»."
+  },
+  {
+   "bad": "în fața de școală",
+   "good": "în fața școlii",
+   "why": "Без *de*."
+  },
+  {
+   "bad": "în spatele casa",
+   "good": "în spatele casei",
+   "why": "Родовий: *casei*."
+  },
+  {
+   "bad": "lângă școlii",
+   "good": "lângă școală",
+   "why": "*lângă* — простий прийменник, без родового."
+  },
+  {
+   "bad": "în fața eu",
+   "good": "în fața mea",
+   "why": "«Переді мною» → *în fața mea*."
+  }
+ ],
+ "remember": [
+  "*în fața, în spatele, în mijlocul, în jurul, deasupra, în timpul, din cauza* + «чого?».",
+  "*lângă, pe, sub, după* — без родового.",
+  "*în fața mea, în spatele tău*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Ne întâlnim în fața ___.*",
+   "ua": "Зустрічаємося перед університетом.",
+   "opts": [
+    "universității",
+    "universitatea",
+    "universitate"
+   ],
+   "a": 0,
+   "why": "«Чого?» → *universității*.",
+   "rule": "prep-gen"
+  },
+  {
+   "t": "choice",
+   "q": "*În spatele ___ este o grădină.*",
+   "ua": "За домом є сад.",
+   "opts": [
+    "casei",
+    "casa",
+    "casă"
+   ],
+   "a": 0,
+   "why": "«Чого?» → *casei*.",
+   "rule": "prep-gen"
+  },
+  {
+   "t": "choice",
+   "q": "*Nu vorbiți în timpul ___!*",
+   "ua": "Не розмовляйте під час іспиту!",
+   "opts": [
+    "examenului",
+    "examenul",
+    "examen"
+   ],
+   "a": 0,
+   "why": "*n:examen* → *-ului*.",
+   "rule": "prep-gen"
+  },
+  {
+   "t": "choice",
+   "q": "*Magazinul este lângă ___.*",
+   "ua": "Магазин біля школи.",
+   "opts": [
+    "școală",
+    "școlii",
+    "școala"
+   ],
+   "a": 0,
+   "why": "*lângă* без родового.",
+   "rule": "prep-gen"
+  },
+  {
+   "t": "choice",
+   "q": "*Ion stă în fața ___.*",
+   "ua": "Йон сидить переді мною.",
+   "opts": [
+    "mea",
+    "eu",
+    "mine"
+   ],
+   "a": 0,
+   "why": "*în fața mea*.",
+   "rule": "prep-gen"
+  },
+  {
+   "t": "table",
+   "q": "Переклади.",
+   "rows": [
+    [
+     "перед",
+     "în fața"
+    ],
+    [
+     "за",
+     "în spatele"
+    ],
+    [
+     "посеред",
+     "în mijlocul"
+    ],
+    [
+     "навколо",
+     "în jurul"
+    ],
+    [
+     "під час",
+     "în timpul"
+    ]
+   ],
+   "why": "Усі з родовим.",
+   "rule": "prep-gen"
+  },
+  {
+   "t": "table",
+   "q": "Постав у «чого?» після *în fața*.",
+   "rows": [
+    [
+     "școala",
+     "școlii"
+    ],
+    [
+     "casa",
+     "casei"
+    ],
+    [
+     "parcul",
+     "parcului"
+    ],
+    [
+     "magazinul",
+     "magazinului"
+    ],
+    [
+     "banca",
+     "băncii"
+    ]
+   ],
+   "why": "*-ului* або множина + *-i*.",
+   "rule": "prep-gen"
+  },
+  {
+   "t": "input",
+   "q": "Am întârziat din cauza ___. (*ploaia*)",
+   "ua": "Я запізнився через дощ.",
+   "a": [
+    "ploii"
+   ],
+   "why": "*ploaie — ploi* + *-i*.",
+   "rule": "prep-gen"
+  },
+  {
+   "t": "input",
+   "q": "În mijlocul ___ este un lac. (*parcul*)",
+   "ua": "Посеред парку озеро.",
+   "a": [
+    "parcului"
+   ],
+   "why": "*-ul* → *-ului*.",
+   "rule": "prep-gen"
+  },
+  {
+   "t": "order",
+   "ua": "За домом є сад.",
+   "ro": [
+    "În spatele casei este o grădină."
+   ],
+   "extra": [
+    "casa",
+    "de"
+   ],
+   "why": "*în spatele* + *casei*.",
+   "rule": "prep-gen"
+  },
+  {
+   "t": "tr",
+   "ua": "Зустрічаємося перед університетом.",
+   "ro": [
+    "Ne întâlnim în fața universității."
+   ],
+   "why": "*universitatea → universității*.",
+   "rule": "prep-gen"
+  },
+  {
+   "t": "tr",
+   "ua": "Аптека праворуч від банку.",
+   "ro": [
+    "Farmacia este în dreapta băncii.",
+    "Farmacia e în dreapta băncii.",
+    "Farmacia este la dreapta băncii."
+   ],
+   "why": "*banca → băncii*.",
+   "rule": "prep-gen"
+  }
+ ]
+}

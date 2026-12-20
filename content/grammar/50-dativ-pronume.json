@@ -1,0 +1,459 @@
+{
+ "n": 50,
+ "title": "Мені, тобі, йому: îmi, îți, îi",
+ "lead": "Îmi dai, îți spun, îi scriu. Знову маленьке слово перед дієсловом.",
+ "what": [
+  "«Дай **мені**», «я **тобі** кажу», «він **нам** пояснює». Це найпотрібніша частина давального: з неї виростає *îmi place* (тема 51)."
+ ],
+ "compare": [
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Коротка (перед дієсловом)",
+     "Довга (з наголосом)"
+    ],
+    "rows": [
+     [
+      "мені",
+      "*_îmi_*",
+      "*mie*"
+     ],
+     [
+      "тобі",
+      "*_îți_*",
+      "*ție*"
+     ],
+     [
+      "йому / їй",
+      "*_îi_*",
+      "*lui / ei*"
+     ],
+     [
+      "нам",
+      "*_ne_*",
+      "*nouă*"
+     ],
+     [
+      "вам, Вам",
+      "*_vă_*",
+      "*vouă*"
+     ],
+     [
+      "їм",
+      "*_le_*",
+      "*lor*"
+     ]
+    ]
+   }
+  },
+  "Коротка потрібна **завжди**. Довга — лише для підсилення чи коротких відповідей: *— Cui? — _Mie_!* («— Кому? — Мені!»).",
+  "«Йому» і «їй» — одне слово *îi*. Зрозуміло з контексту, або додай: *Îi dau _ei_*."
+ ],
+ "formula": [
+  {
+   "f": [
+    "îmi / îți / îi / ne / vă / le",
+    "дієслово"
+   ]
+  },
+  {
+   "table": {
+    "cap": "У минулому часі: злиття",
+    "head": [
+     "Кому",
+     "Теперішній",
+     "Минулий"
+    ],
+    "rows": [
+     [
+      "мені",
+      "*îmi dă*",
+      "*_mi-_a dat*"
+     ],
+     [
+      "тобі",
+      "*îți dă*",
+      "*_ți-_a dat*"
+     ],
+     [
+      "йому, їй",
+      "*îi dă*",
+      "*_i-_a dat*"
+     ],
+     [
+      "нам",
+      "*ne dă*",
+      "*_ne-_a dat*"
+     ],
+     [
+      "вам",
+      "*vă dă*",
+      "*_v-_a dat*"
+     ],
+     [
+      "їм",
+      "*le dă*",
+      "*_le-_a dat*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Інші місця",
+    "head": [
+     "Випадок",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*nu* + …",
+      "*Nu îmi spune.* = *Nu-mi spune.*"
+     ],
+     [
+      "*să* + …",
+      "*Vreau să îți spun.* = *Vreau să-ți spun.*"
+     ],
+     [
+      "наказ «так»",
+      "*Spune-_mi_! Dă-_mi_!*"
+     ],
+     [
+      "наказ «ні»",
+      "*Nu-_mi_ spune!*"
+     ]
+    ]
+   }
+  },
+  "Не плутай: *_îl_ văd* — **його** бачу (кого?), *_îi_ scriu* — **йому** пишу (кому?)."
+ ],
+ "steps": [
+  "Спитай «кому?».",
+  "Обери: *îmi, îți, îi, ne, vă, le*.",
+  "Постав перед дієсловом: *îmi spune*.",
+  "Минулий час → відкинь *î* і злий: *mi-a spus*.",
+  "Прохання → у кінець через дефіс: *Spune-mi!*"
+ ],
+ "examples": [
+  {
+   "ro": "Îmi dai un pix, te rog?",
+   "ua": "Даси мені ручку, будь ласка?"
+  },
+  {
+   "ro": "Îți spun mâine.",
+   "ua": "Скажу тобі завтра."
+  },
+  {
+   "ro": "Îi scriu în fiecare zi.",
+   "ua": "Я пишу йому (їй) щодня."
+  },
+  {
+   "ro": "Profesorul ne explică lecția.",
+   "ua": "Викладач пояснює нам урок."
+  },
+  {
+   "ro": "Vă mulțumesc!",
+   "ua": "Дякую Вам!"
+  },
+  {
+   "ro": "Le trimit o fotografie.",
+   "ua": "Я надсилаю їм фотографію."
+  },
+  {
+   "ro": "Mi-a spus că vine.",
+   "ua": "Він сказав мені, що прийде."
+  },
+  {
+   "ro": "I-am dat cartea.",
+   "ua": "Я дав йому (їй) книжку."
+  },
+  {
+   "ro": "Spuneți-mi, vă rog, unde este gara!",
+   "ua": "Скажіть мені, будь ласка, де вокзал!"
+  },
+  {
+   "ro": "Vreau să-ți arăt ceva.",
+   "ua": "Я хочу тобі щось показати."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "El mă spune.",
+   "good": "El îmi spune.",
+   "why": "«Мені» → *îmi*. *mă* — «мене»."
+  },
+  {
+   "bad": "Îmi a spus.",
+   "good": "Mi-a spus.",
+   "why": "Перед *a* → *mi-*."
+  },
+  {
+   "bad": "Spune mie!",
+   "good": "Spune-mi!",
+   "why": "Прохання → коротка форма через дефіс."
+  },
+  {
+   "bad": "Îl scriu un mesaj.",
+   "good": "Îi scriu un mesaj.",
+   "why": "«Йому» → *îi*. *îl* — «його»."
+  },
+  {
+   "bad": "Îi scriu (їм)",
+   "good": "Le scriu",
+   "why": "«Їм» → *le*."
+  },
+  {
+   "bad": "Mulțumesc dumneavoastră!",
+   "good": "Vă mulțumesc!",
+   "why": "«Дякую Вам» → *vă* перед дієсловом."
+  }
+ ],
+ "remember": [
+  "*îmi, îți, îi, ne, vă, le*.",
+  "Минулий: *mi-a, ți-a, i-a, ne-a, v-a, le-a*.",
+  "*Spuneți-mi… Vă mulțumesc. Îmi pare bine.* — три фрази для будь-якої розмови."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*___ dai un pix?*",
+   "ua": "Даси мені ручку?",
+   "opts": [
+    "Îmi",
+    "Mă",
+    "Mie"
+   ],
+   "a": 0,
+   "why": "«Мені» → *îmi*.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "choice",
+   "q": "*___ spun mâine.*",
+   "ua": "Скажу тобі завтра.",
+   "opts": [
+    "Îți",
+    "Te",
+    "Tu"
+   ],
+   "a": 0,
+   "why": "«Тобі» → *îți*.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana e la Iași. ___ scriu des.*",
+   "ua": "Ана в Яссах. Я їй часто пишу.",
+   "opts": [
+    "Îi",
+    "O",
+    "Îl"
+   ],
+   "a": 0,
+   "why": "«Їй» → *îi*.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "choice",
+   "q": "*Profesorul ___ explică lecția.* (noi)",
+   "ua": "Викладач пояснює нам урок.",
+   "opts": [
+    "ne",
+    "noi",
+    "nouă"
+   ],
+   "a": 0,
+   "why": "«Нам» → *ne*.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "choice",
+   "q": "*El ___ spus că vine.* (eu)",
+   "ua": "Він сказав мені, що прийде.",
+   "opts": [
+    "mi-a",
+    "îmi a",
+    "m-a"
+   ],
+   "a": 0,
+   "why": "*îmi + a* = *mi-a*.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "choice",
+   "q": "*___ mulțumesc, domnule profesor!*",
+   "ua": "Дякую Вам, пане викладачу!",
+   "opts": [
+    "Vă",
+    "Voi",
+    "Îmi"
+   ],
+   "a": 0,
+   "why": "«Вам» → *vă*.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "choice",
+   "q": "*— Cui îi este foame? — ___!*",
+   "ua": "— Хто голодний? — Я!",
+   "opts": [
+    "Mie",
+    "Îmi",
+    "Mă"
+   ],
+   "a": 0,
+   "why": "Коротка відповідь → довга форма.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "table",
+   "q": "Переклади.",
+   "rows": [
+    [
+     "мені",
+     "îmi"
+    ],
+    [
+     "тобі",
+     "îți"
+    ],
+    [
+     "йому",
+     "îi"
+    ],
+    [
+     "нам",
+     "ne"
+    ],
+    [
+     "вам",
+     "vă"
+    ],
+    [
+     "їм",
+     "le"
+    ]
+   ],
+   "why": "Шість коротких форм.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "table",
+   "q": "Постав у минулий час.",
+   "rows": [
+    [
+     "îmi spune",
+     "mi-a spus"
+    ],
+    [
+     "îți spune",
+     "ți-a spus"
+    ],
+    [
+     "îi spune",
+     "i-a spus"
+    ],
+    [
+     "ne spune",
+     "ne-a spus"
+    ],
+    [
+     "le spune",
+     "le-a spus"
+    ]
+   ],
+   "why": "Відкинь *î*, додай дефіс.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "input",
+   "q": "Spuneți-___, vă rog, unde este gara!",
+   "ua": "Скажіть мені, будь ласка, де вокзал!",
+   "a": [
+    "mi"
+   ],
+   "why": "Наказ → *-mi*.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "input",
+   "q": "___ trimit o fotografie. (їм)",
+   "ua": "Я надсилаю їм фотографію.",
+   "a": [
+    "Le"
+   ],
+   "why": "«Їм» → *le*.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "input",
+   "q": "Vreau să-___ spun ceva. (тобі)",
+   "ua": "Я хочу тобі щось сказати.",
+   "a": [
+    "ți"
+   ],
+   "why": "*să îți* = *să-ți*.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "order",
+   "ua": "Він сказав мені, що прийде.",
+   "ro": [
+    "Mi-a spus că vine."
+   ],
+   "extra": [
+    "îmi",
+    "dacă"
+   ],
+   "why": "*mi-a spus*.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "order",
+   "ua": "Викладач пояснює нам урок.",
+   "ro": [
+    "Profesorul ne explică lecția."
+   ],
+   "extra": [
+    "noi",
+    "explic"
+   ],
+   "why": "*ne* перед дієсловом.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "tr",
+   "ua": "Даси мені ручку?",
+   "ro": [
+    "Îmi dai un pix?",
+    "Îmi dai un stilou?",
+    "Poți să-mi dai un pix?",
+    "Poți să îmi dai un pix?"
+   ],
+   "why": "*îmi dai*.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "tr",
+   "ua": "Я пишу їй щодня.",
+   "ro": [
+    "Îi scriu în fiecare zi.",
+    "Eu îi scriu în fiecare zi.",
+    "Îi scriu zilnic."
+   ],
+   "why": "«Їй» → *îi*.",
+   "rule": "dat-pron"
+  },
+  {
+   "t": "tr",
+   "ua": "Дякую Вам за допомогу!",
+   "ro": [
+    "Vă mulțumesc pentru ajutor!",
+    "Mulțumesc pentru ajutor!"
+   ],
+   "why": "*a mulțumi pentru*.",
+   "rule": "dat-pron"
+  }
+ ]
+}

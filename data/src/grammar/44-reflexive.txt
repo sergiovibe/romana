@@ -1,0 +1,95 @@
+title: Зворотні дієслова: mă trezesc, mă spăl
+lead: Наше «-ся» румунською відривається, стає попереду і змінюється за особою.
+== what
+«Прокидаю**сь**, вмиваю**ся**, одягаю**ся**, прогулюю**ся**» — це вся розповідь про твій день. Без цієї теми монолог *O zi obișnuită* не скласти.
+== compare
+Наше «-ся» однакове для всіх осіб. Румунське змінюється разом із дієсловом:
+| Українською | Румунською
+| я вмиваю**ся** | *_mă_ spăl*
+| ти вмиваєш**ся** | *_te_ speli*
+| він вмиваєть**ся** | *_se_ spală*
+Списки не завжди збігаються:
+- тут «-ся» є, а там нема: вчитися — *a învăța*, сміятися — *a râde*;
+- там є, а тут нема: вставати — *a _se_ scula*, гуляти — *a _se_ plimba*, думати — *a _se_ gândi*.
+== formula
+= mă / te / se / ne / vă / se + дієслово
+^ a se trezi (прокидатися)
+| Хто | Теперішній | Минулий
+| *eu* | *_mă_ trezesc* | *_m-_am trezit*
+| *tu* | *_te_ trezești* | *_te-_ai trezit*
+| *el / ea* | *_se_ trezește* | *_s-_a trezit*
+| *noi* | *_ne_ trezim* | *_ne-_am trezit*
+| *voi* | *_vă_ treziți* | *_v-_ați trezit*
+| *ei / ele* | *_se_ trezesc* | *_s-_au trezit*
+^ Дієслова для розповіді про день
+| Дієслово | Форма «я» | Переклад
+| *a se trezi* | *mă trezesc* | прокидатися
+| *a se scula* | *mă scol* | вставати
+| *a se spăla* | *mă spăl* | вмиватися, митися
+| *a se îmbrăca* | *mă îmbrac* | одягатися
+| *a se duce* | *mă duc* | іти
+| *a se întoarce* | *mă întorc* | повертатися
+| *a se odihni* | *mă odihnesc* | відпочивати
+| *a se plimba* | *mă plimb* | гуляти
+| *a se uita (la)* | *mă uit* | дивитися (на)
+| *a se întâlni (cu)* | *mă întâlnesc* | зустрічатися (з)
+| *a se culca* | *mă culc* | лягати спати
+| *a se simți* | *mă simt* | почуватися
+| *a se numi* | *mă numesc* | називатися
+^ Куди ставити
+| Випадок | Приклад
+| *nu* + … | *_Nu mă_ trezesc devreme.*
+| *să* + … | *Vreau _să mă_ odihnesc.*
+| *o să* + … | *O _să mă_ duc la munte.*
+| книжний майбутній | *_Mă voi_ duce la munte.*
+| наказ «так» | *Trezește-_te_! Duceți-_vă_!*
+| наказ «ні» | *Nu _te_ duce!*
+== steps
+Згадай дієслово разом із *se*: *a _se_ spăla*.
+Хто діє? Вибери: *mă, te, se, ne, vă, se*.
+Постав перед дієсловом, а саме дієслово — у потрібну особу: *mă spăl*.
+«Не» → *nu mă spăl*.
+Минулий час → злий: *m-am spălat, s-a spălat*.
+Дієприкметник після *s-a* **не змінюється**: *Ana s-a spăla_t_*.
+== examples
+Mă trezesc la ora șapte. | Я прокидаюся о сьомій.
+Cum te numești? | Як тебе звати?
+Ana se îmbracă repede. | Ана швидко одягається.
+Ne plimbăm prin parc. | Ми гуляємо парком.
+Vă simțiți bine? | Ви добре почуваєтеся?
+Seara mă uit la un film. | Увечері я дивлюся фільм.
+Nu mă culc târziu. | Я не лягаю пізно.
+Vreau să mă odihnesc. | Я хочу відпочити.
+Ieri m-am trezit târziu. | Вчора я прокинувся пізно.
+Ne-am întâlnit la cantină. | Ми зустрілися в їдальні.
+== mistakes
+Eu trezesc la șapte. | Eu mă trezesc la șapte. | Без *mă* вийде «я буджу когось».
+Eu se trezesc. | Eu mă trezesc. | «Ся» змінюється: «я» → *mă*.
+Noi se plimbăm. | Noi ne plimbăm. | «Ми» → *ne*.
+Mă nu trezesc. | Nu mă trezesc. | *nu* — перед *mă*.
+Eu mă învăț româna. | Eu învăț româna. | «Вчуся» румунською без *mă*.
+Ana s-a trezită. | Ana s-a trezit. | У минулому часі форма незмінна.
+Eu plimb în parc. | Eu mă plimb în parc. | «Гуляти» — *a _se_ plimba*.
+== remember
+*mă, te, se, ne, vă, se*.
+Минулий: *m-am, te-ai, s-a, ne-am, v-ați, s-au*.
+*Mă trezesc, mă spăl, mă îmbrac, mă duc, mă întorc, mă culc* — готовий день.
+== ex
+c | reflex | *Eu ___ trezesc la șapte.* | Я прокидаюся о сьомій. | mă / se / te | «Я» → *mă*.
+c | reflex | *Ana ___ îmbracă repede.* | Ана швидко одягається. | se / mă / o | «Вона» → *se*.
+c | reflex | *Noi ___ plimbăm prin parc.* | Ми гуляємо парком. | ne / se / noi | «Ми» → *ne*.
+c | reflex | *Cum ___ numești?* | Як тебе звати? | te / tu / se | «Ти» → *te*.
+c | reflex | *Ieri ___ trezit târziu.* (eu) | Вчора я прокинувся пізно. | m-am / mă am / am mă | *mă + am* = *m-am*.
+c | reflex | *Ana ___ culcat la zece.* | Ана лягла о десятій. | s-a / se a / a se | *se + a* = *s-a*.
+c | reflex | *Eu ___ româna.* | Я вчу румунську. | învăț / mă învăț / se învață | «Вчитися» — без *mă*.
+c | reflex | *___ trezesc devreme.* | Я не прокидаюся рано. | Nu mă / Mă nu / Nu se | *nu* перед *mă*.
+t | reflex | Постав *a se spăla*. | eu = mă spăl ; tu = te speli ; el = se spală ; noi = ne spălăm ; voi = vă spălați ; ei = se spală | Міняються обидві частини.
+t | reflex | Постав *a se trezi* в минулий час. | eu = m-am trezit ; tu = te-ai trezit ; ea = s-a trezit ; noi = ne-am trezit ; voi = v-ați trezit ; ei = s-au trezit | Злиття з дефісом.
+i | reflex | Seara ___ uit la un film. | Увечері я дивлюся фільм. | mă | *a se uita la* — дивитися на.
+i | reflex | Vreau să ___ odihnesc. | Я хочу відпочити. | mă | *mă* між *să* та дієсловом.
+i | reflex | ___ simțiți bine? (voi) | Ви добре почуваєтеся? | Vă | «Ви» → *vă*.
+o | reflex | Я прокидаюся о сьомій. | Mă trezesc la ora șapte. | se, eu | *mă* + *trezesc*.
+o | reflex | Вчора ми зустрілися в їдальні. | Ieri ne-am întâlnit la cantină. | s-am, noi | *ne + am* = *ne-am*.
+r | reflex | Я лягаю спати об одинадцятій. | Mă culc la ora unsprezece. / Mă culc la unsprezece. / Eu mă culc la ora unsprezece. | *a se culca* → *mă culc*.
+r | reflex | Я хочу відпочити. | Vreau să mă odihnesc. / Eu vreau să mă odihnesc. | *să mă odihnesc*.
+r | reflex | Ми гуляємо парком. | Ne plimbăm prin parc. / Ne plimbăm în parc. / Noi ne plimbăm prin parc. / Noi ne plimbăm în parc. | *ne plimbăm*.

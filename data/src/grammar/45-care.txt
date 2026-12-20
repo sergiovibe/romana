@@ -1,0 +1,64 @@
+title: Який, що, хто: care, ce, cine
+lead: «Хлопець, який…» і «фільм, що…» — одним словом care. З прийменником воно йде вперед.
+== what
+Щоб з'єднати два речення про одну людину чи річ: «У мене є друг. Він живе в Яссах» → «У мене є друг, **який** живе в Яссах».
+Мова одразу звучить доросліше. Для монологу двох-трьох таких речень достатньо.
+== compare
+Українською «який» змінюється: «як**ий**, як**а**, як**і**, як**ого**». Румунською *_care_* — **одне** слово для всіх.
+| Українською | Румунською
+| друг, **який** живе тут | *prietenul _care_ locuiește aici*
+| подруга, **яка** живе тут | *prietena _care_ locuiește aici*
+| друзі, **які** живуть тут | *prietenii _care_ locuiesc aici*
+Складніше з «якого»: додаємо *_pe_* і ще раз кажемо «його»: *filmul _pe care l-_am văzut* — «фільм, **якого його** я бачив».
+== formula
+^ Три випадки
+| Українською | Румунською | Приклад
+| який (сам діє) | *care* | *fata _care_ cântă* — дівчина, яка співає
+| якого, яку (його бачать, читають) | *pe care* + *îl / o / îi / le* | *cartea _pe care o_ citesc* — книжка, яку я читаю
+| з яким, про який | прийменник + *care* | *colegul _cu care_ lucrez* — колега, з яким я працюю
+^ Без іменника попереду
+| Слово | Значення | Приклад
+| *ce* | що | *Nu știu _ce_ vrei.* — Не знаю, що ти хочеш.
+| *cine* | хто | *Știu _cine_ este.* — Я знаю, хто це.
+| *ceea ce* | те, що | *Fac _ceea ce_ îmi place.* — Роблю те, що мені подобається.
+| *unde* | де, куди | *orașul _unde_ locuiesc* — місто, де я живу
+Питальне *care* — «котрий»: *Care este numele tău?* — «Яке твоє ім'я?»
+== steps
+Скажи два прості речення: *Am un prieten. El locuiește la Iași.*
+Знайди спільне: *prieten = el*.
+Він **сам діє**? Заміни «він» на *care*: *Am un prieten _care_ locuiește la Iași.*
+Його **бачать, читають, чекають**? → *pe care* + займенник: *cartea _pe care o_ citesc*.
+Є прийменник? Постав його **перед** *care*: *cu care, despre care, la care*.
+== examples
+Am un prieten care locuiește la Iași. | У мене є друг, який живе в Яссах.
+Cartea pe care o citesc este interesantă. | Книжка, яку я читаю, цікава.
+Filmul pe care l-am văzut ieri a fost bun. | Фільм, який я бачив учора, був хороший.
+Colegul cu care locuiesc este din Moldova. | Колега, з яким я живу, з Молдови.
+Orașul în care locuiesc este mic. | Місто, в якому я живу, маленьке.
+Nu știu ce să fac. | Я не знаю, що робити.
+Știi cine este doamna aceea? | Ти знаєш, хто та пані?
+Care este mâncarea ta preferată? | Яка твоя улюблена страва?
+== mistakes
+Cartea care citesc… | Cartea pe care o citesc… | Книжка не читає сама, її читають → *pe care o*.
+Filmul pe care am văzut… | Filmul pe care l-am văzut… | Після *pe care* повтори «його»: *l-*.
+Colegul care lucrez cu… | Colegul cu care lucrez… | Прийменник — перед *care*.
+prietenul ce locuiește (у розмові) | prietenul care locuiește | *ce* після іменника — книжне. Кажи *care*.
+Nu știu care vrei. (що хочеш) | Nu știu ce vrei. | «Що» без іменника → *ce*.
+== remember
+Сам діє → *care*. Його … → *pe care* + *îl, o, îi, le*.
+З прийменником: *cu care, la care, despre care, în care*.
+*care* не змінюється за родом і числом.
+== ex
+c | care | *Am un prieten ___ locuiește la Iași.* | У мене є друг, який живе в Яссах. | care / pe care / cine | Друг сам діє → *care*.
+c | care | *Cartea ___ citesc este bună.* | Книжка, яку я читаю, гарна. | pe care o / care / pe care | Її читають → *pe care o*.
+c | care | *Filmul pe care ___ văzut a fost bun.* | Фільм, який я бачив, був хороший. | l-am / am / o am | *n:filmul* → *îl* → *l-am*.
+c | care | *Colegul ___ locuiesc este din Moldova.* | Колега, з яким я живу, з Молдови. | cu care / care cu / pe care | Прийменник перед *care*.
+c | care | *Nu știu ___ vrei.* | Я не знаю, що ти хочеш. | ce / care / cine | Без іменника → *ce*.
+c | care | *Știi ___ este domnul acela?* | Ти знаєш, хто той пан? | cine / care / ce | «Хто» → *cine*.
+t | care | Додай після *pe care*. | cartea (eu citesc) = o ; filmul (eu văd) = îl ; florile (eu cumpăr) = le ; pantofii (eu port) = îi | Той самий вибір, що в темі 41.
+t | care | З'єднай прийменник. | з яким = cu care ; про який = despre care ; у якому = în care ; до якого = la care | Прийменник + *care*.
+i | care | Orașul în ___ locuiesc este mic. | Місто, в якому я живу, маленьке. | care | *în care*.
+i | care | ___ este mâncarea ta preferată? | Яка твоя улюблена страва? | Care | «Котра?» → *care*.
+o | care | Книжка, яку я читаю, цікава. | Cartea pe care o citesc este interesantă. | îl, ce | *pe care o*.
+r | care | У мене є друг, який живе в Яссах. | Am un prieten care locuiește la Iași. / Am un prieten care stă la Iași. / Am un prieten care locuiește în Iași. | *care* + дієслово.
+r | care | Я не знаю, що робити. | Nu știu ce să fac. | *ce să* + «я».

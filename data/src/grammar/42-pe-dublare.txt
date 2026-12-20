@@ -1,0 +1,70 @@
+title: Бачу Марію: O văd pe Maria
+lead: Людину називаємо двічі: займенником перед дієсловом і словом pe перед іменем.
+== what
+Українською кажемо «Бачу **Марію**». Румунською виходить: «**Її** бачу **на** Марію» — *_O_ văd _pe_ Maria*.
+Незвично, але правило просте й стосується тільки **конкретних людей**.
+== compare
+В українській «бачу Марі**ю**» видно за закінченням. Румунські імена не змінюються, тому хто кого бачить, показує слово *_pe_*.
+| Українською | Румунською
+| Я знаю **Йона**. | *_Îl_ cunosc _pe_ Ion.*
+| Я знаю **Ану**. | *_O_ cunosc _pe_ Ana.*
+| Я знаю **місто**. | *Cunosc orașul.* ← без *pe*, бо це річ
+Тут *pe* не означає «на». Це просто позначка «кого».
+== formula
+= îl / o / îi / le + дієслово + pe + людина
+^ Коли потрібне pe
+| Що | Чи потрібне | Приклад
+| ім'я людини | **так** | *O aștept pe Ana.*
+| конкретна людина | **так** | *Îl întreb pe profesor.*
+| «мене, тебе» з підсиленням | **так** | *Mă vrea pe mine.*
+| «кого?» | **так** | *Pe cine aștepți?*
+| річ | ні | *Citesc cartea.*
+| якась людина, невідомо хто | ні | *Caut un medic.*
+Після *pe* іменник зазвичай без хвостика: *pe profesor, pe mama*. Але з «мій» чи прикметником хвостик повертається: *pe profesor_ul_ meu*. Слова *mama, tata* тут лишаються як є.
+^ У минулому часі
+| Він | Вона
+| *L-am văzut pe Ion.* | *Am văzut-o pe Ana.*
+== steps
+«Кого?» — чи це конкретна людина?
+Ні (річ або «якийсь») → просто дієслово + іменник.
+Так → постав *pe* перед людиною.
+Додай займенник перед дієсловом за родом: {m|îl}, {f|o}, {m|îi}, {f|le}.
+Перевір обидві частини: *_îl_ … _pe_*.
+== examples
+O cunosc pe Maria. | Я знаю Марію.
+Îl aștept pe Ion. | Я чекаю Йона.
+Pe cine cauți? | Кого ти шукаєш?
+O sun pe mama în fiecare zi. | Я дзвоню мамі щодня.
+Îi văd pe colegii mei. | Я бачу своїх колег.
+L-am întrebat pe profesor. | Я спитав викладача.
+Am văzut-o pe Ana la bibliotecă. | Я бачив Ану в бібліотеці.
+Cunosc orașul bine. | Я добре знаю місто.
+Caut un medic bun. | Я шукаю доброго лікаря.
+== mistakes
+Văd Maria. | O văd pe Maria. | Людина → *pe* + займенник.
+Văd pe Maria. | O văd pe Maria. | Сам *pe* недостатньо, потрібен ще займенник.
+O citesc pe cartea. | Citesc cartea. | Річ → без *pe* й без займенника.
+Cine aștepți? | Pe cine aștepți? | «**Кого**» → *pe cine*.
+Îl sun pe mama. | O sun pe mama. | *f:mama* → *o*.
+Îl văd pe profesorul. | Îl văd pe profesor. | Після *pe* без «мій» чи прикметника — без хвостика.
+== remember
+Людина: *_O_ văd _pe_ Ana. _Îl_ văd _pe_ Ion.*
+Річ: *Văd casa.*
+«Кого?» — *_Pe_ cine?*
+== ex
+c | pe | *O văd ___ Maria.* | Я бачу Марію. | pe / la / pentru | Людина → *pe*.
+c | pe | *___ cunosc pe Ion.* | Я знаю Йона. | Îl / O / Îi | *Ion* → *îl*.
+c | pe | *___ sun pe mama.* | Я дзвоню мамі. | O / Îl / Le | *f:mama* → *o*.
+c | pe | Як сказати «Я читаю книжку»? | - | Citesc cartea. / O citesc pe cartea. / Citesc pe cartea. | Річ → без *pe*.
+c | pe | *___ cauți?* | Кого ти шукаєш? | Pe cine / Cine / Ce | «Кого» → *pe cine*.
+c | pe | *L-am întrebat pe ___.* | Я спитав викладача. | profesor / profesorul / un profesorul | Після *pe* — без хвостика.
+c | pe | *___ văd pe colegii mei.* | Я бачу своїх колег. | Îi / Le / Îl | Чоловіча множина → *îi*.
+t | pe | Додай перше слово. | … aștept pe Ana. = O ; … aștept pe Ion. = Îl ; … aștept pe băieți. = Îi ; … aștept pe fete. = Le | За родом і числом людини.
+i | pe | Îl aștept ___ Ion. | Я чекаю Йона. | pe | Ім'я людини → *pe*.
+i | pe | Am văzut-___ pe Ana. | Я бачив Ану. | o | *f:Ana* → *-o*.
+i | pe | Pe ___ aștepți? | Кого ти чекаєш? | cine | «Кого» → *pe cine*.
+o | pe | Я чекаю Ану. | O aștept pe Ana. | îl, la | *o … pe Ana*.
+o | pe | Я спитав викладача. | L-am întrebat pe profesor. | o, profesorul | *l-am … pe profesor*.
+r | pe | Я знаю Марію. | O cunosc pe Maria. / O știu pe Maria. | «Знати людину» — *a cunoaște*.
+r | pe | Кого ти шукаєш? | Pe cine cauți? | *pe cine*.
+r | pe | Я дзвоню мамі щодня. | O sun pe mama în fiecare zi. / În fiecare zi o sun pe mama. / O sun pe mama zilnic. | *a suna pe cineva* — дзвонити комусь.

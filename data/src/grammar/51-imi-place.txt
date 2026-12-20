@@ -1,0 +1,87 @@
+title: Мені подобається, мені холодно: îmi place, mi-e frig
+lead: Шість готових зразків. Із них складається тема про вподобання, їжу й самопочуття.
+== what
+«Мені подобається», «мені холодно», «мені треба», «мені шкода» — українською все це давальний. Румунською теж!
+Для усного іспиту це золото: *Îmi place…* підходить до будь-якої теми.
+== compare
+| Українською | Румунською
+| **Мені** подобається фільм. | *_Îmi_ place filmul.*
+| **Мені** холодно. | *_Mi-_e frig.*
+| **Мені** потрібна ручка. | *_Îmi_ trebuie un pix.*
+| **Мені** шкода. | *_Îmi_ pare rău.*
+Дві відмінності:
+- «Люблю каву» теж найчастіше *Îmi place cafeaua*. *Iubesc* — про кохання;
+- «Я голодний» і «я хочу пити» румунською — теж «мені»: *Mi-e foame. Mi-e sete.*
+== formula
+^ 1. Подобається
+| Що подобається | Форма | Приклад
+| одна річ | *place* | *Îmi _place_ muzic_a_.*
+| багато речей | *plac* | *Îmi _plac_ flor_ile_.*
+| дія | *place să* | *Îmi _place să_ citesc.*
+= îmi / îți / îi / ne / vă / le + place / plac
+Річ — **з хвостиком**: *cafea_ua_, fructe_le_*. Минулий: *Mi-a plăcut filmul.*
+^ 2. Стан: mi-e + слово
+| Кому | *frig* | Переклад
+| мені | *_mi-e_ frig* | мені холодно
+| тобі | *_ți-e_ frig* | тобі холодно
+| йому, їй | *_îi e_ frig* (*_îi este_*) | йому холодно
+| нам | *_ne e_ frig* (*_ne este_*) | нам холодно
+| вам | *_vă e_ frig* (*_vă este_*) | вам холодно
+| їм | *_le e_ frig* (*_le este_*) | їм холодно
+Так само: *foame* (голодно), *sete* (хочеться пити), *cald* (спекотно), *somn* (хочеться спати), *dor de* (сумую за), *teamă de* (боюся), *rău* (погано), *greu* (важко).
+^ 3. Решта зразків
+| Фраза | Переклад
+| *Îmi trebuie un dicționar.* | Мені потрібен словник.
+| *Îmi pare rău.* | Мені шкода. / Вибачте.
+| *Îmi pare bine.* | Приємно (познайомитися).
+| *Îmi stă bine.* | Мені личить.
+| *Îmi vine să râd.* | Мені хочеться сміятися.
+== steps
+Кому? *îmi, îți, îi, ne, vă, le*.
+Подобається одне → *place*. Багато → *plac*. Дія → *place să* + дієслово за особою.
+Річ постав із хвостиком: *Îmi place _ceaiul_*.
+Стан (холодно, голодно)? → *mi-e, ți-e, îi e* + слово.
+«Не» → спереду: *Nu-mi place. Nu mi-e frig.*
+== examples
+Îmi place muzica. | Мені подобається музика.
+Îmi plac fructele. | Я люблю фрукти.
+Îmi place să călătoresc. | Я люблю подорожувати.
+Ce îți place să faci? | Що ти любиш робити?
+Nu-mi place frigul. | Мені не подобається холод.
+Mi-e foame și mi-e sete. | Я голодний і хочу пити.
+Mi-e dor de casă. | Я сумую за домівкою.
+Îmi trebuie un dicționar. | Мені потрібен словник.
+Mi-a plăcut filmul. | Мені сподобався фільм.
+Rochia asta îți stă bine. | Ця сукня тобі личить.
+== mistakes
+Eu plac muzica. | Îmi place muzica. | «Мені» подобається, а не «я».
+Îmi place fructele. | Îmi plac fructele. | Багато речей → *plac*.
+Îmi place cafea. | Îmi place cafeaua. | Річ — з хвостиком.
+Îmi place citesc. | Îmi place să citesc. | Дія → через *să*.
+Sunt foame. | Mi-e foame. | «Мені голодно» → *mi-e*.
+Sunt frig. | Mi-e frig. | Так само «мені холодно».
+Îi place să citesc. (про друга) | Îi place să citească. | «Йому» → *îi*, а дієслово у формі «він».
+== remember
+*Îmi place* + одне, *îmi plac* + багато, *îmi place să* + дія.
+*Mi-e foame, mi-e sete, mi-e frig, mi-e cald, mi-e somn, mi-e dor de…*
+*Îmi pare rău* — шкода, *îmi pare bine* — приємно.
+== ex
+c | place | *Îmi ___ muzica.* | Мені подобається музика. | place / plac / placi | Одне → *place*.
+c | place | *Îmi ___ fructele.* | Я люблю фрукти. | plac / place / placem | Багато → *plac*.
+c | place | *Îmi place ___.* | Я люблю каву. | cafeaua / cafea / o cafea | Річ — з хвостиком.
+c | place | *Îmi place ___.* | Я люблю читати. | să citesc / citesc / a citi | Дія → *să* + «я».
+c | mie | *___ foame.* | Я голодний. | Mi-e / Sunt / Am | «Мені голодно» → *mi-e*.
+c | mie | *___ frig?* (tu) | Тобі холодно? | Ți-e / Ești / Te | «Тобі» → *ți-e*.
+c | mie | *Mi-e dor ___ casă.* | Я сумую за домівкою. | de / la / pe | *dor de*.
+c | mie | Ти наступив комусь на ногу. Що скажеш? | - | Îmi pare rău! / Îmi pare bine! / Mi-e rău! | Шкода → *îmi pare rău*.
+t | place | *place* чи *plac*? | filmul = place ; florile = plac ; să dansez = place ; câinii = plac ; marea = place | Багато → *plac*, усе інше → *place*.
+t | mie | Переклади (я). | я голодний = mi-e foame ; я хочу пити = mi-e sete ; мені холодно = mi-e frig ; мені жарко = mi-e cald ; я хочу спати = mi-e somn | Усе з *mi-e*.
+i | place | Ce îți place ___ faci? | Що ти любиш робити? | să | Дія → *să*.
+i | place | Mi-a ___ filmul. | Мені сподобався фільм. | plăcut | *a plăcea* → *plăcut*.
+i | mie | Îmi ___ un dicționar. | Мені потрібен словник. | trebuie | «Мені потрібно» → *îmi trebuie*.
+o | place | Я люблю подорожувати. | Îmi place să călătoresc. | eu, plac | *îmi place să* + «я».
+o | mie | Я сумую за домівкою. | Mi-e dor de casă. | sunt, îmi | *mi-e dor de*.
+r | place | Мені подобається румунська музика. | Îmi place muzica românească. | *muzica* з хвостиком.
+r | place | Мені не подобається холод. | Nu-mi place frigul. / Nu îmi place frigul. | *nu-mi place*.
+r | mie | Я голодний і хочу пити. | Mi-e foame și mi-e sete. / Mi-e foame și sete. / Îmi este foame și sete. / Îmi este foame și îmi este sete. | *mi-e foame, mi-e sete*.
+r | mie | Вибачте, я запізнився. | Îmi pare rău, am întârziat. / Îmi pare rău că am întârziat. | *îmi pare rău*.

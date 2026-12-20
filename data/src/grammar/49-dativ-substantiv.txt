@@ -1,0 +1,78 @@
+title: Давальний іменника: îi dau mamei
+lead: «Мамі, Йонові, студентам». Форма та сама, що й у «кого? чого?», тому вчимо раз на двох.
+== what
+Давальний відповідає на «**кому?**»: даю **мамі**, пишу **Йонові**, пояснюю **студентам**.
+Добра новина: закінчення давального й родового **однакові**. Вивчивши тему тут, отримаєш половину теми 47.
+== compare
+Українською: «Даю книжку мам**і**». Румунською, як і з *pe*, людину називаємо двічі: займенником і словом.
+| Українською | Румунською | Дослівно
+| Даю мамі книжку. | *_Îi_ dau mam_ei_ o carte.* | Їй даю мамі книжку.
+| Даю Йонові книжку. | *_Îi_ dau _lui_ Ion o carte.* | Йому даю Йонові книжку.
+| Даю дітям книжки. | *_Le_ dau copii_lor_ cărți.* | Їм даю дітям книжки.
+== formula
+= îi (один) / le (багато) + дієслово + кому
+^ Закінчення з артиклем
+| | Один | Багато
+| {m|чол.}, {n|сер.} | *-lui* *student_ului_* | *-lor* *studenți_lor_*
+| {f|жін.} | *-ei* / *-ii* *fet_ei_*, *colege_i_* | *-lor* *fete_lor_*
+^ Жіночий рід: бери множину й додавай -i
+| Словник | Множина | Кому?
+| *mamă* | *mame* | *mame_i_*
+| *studentă* | *studente* | *studente_i_*
+| *soră* | *surori* | *suror_ii_*
+| *carte* | *cărți* | *cărți_i_*
+| *prietenă* | *prietene* | *prietene_i_*
+^ Імена
+| Чиє ім'я | Як | Приклад
+| чоловіче | *lui* + ім'я | *_lui_ Ion, _lui_ Mihai*
+| жіноче на *-a* | *-ei* / *-iei* | *An_ei_, Mari_ei_*
+| жіноче без *-a* | *lui* + ім'я | *_lui_ Carmen*
+| жіноче на *-ca, -ga* | *-ăi* | *Olg_ăi_*
+^ «Якомусь»
+| {m|чол.} | {f|жін.} | багато
+| *_unui_ student* | *_unei_ studente* | *_unor_ studenți*
+Дієслова, після яких «кому?»: *a da* (давати), *a spune* (казати), *a scrie* (писати), *a explica* (пояснювати), *a răspunde* (відповідати), *a cumpăra* (купувати), *a trimite* (надсилати), *a mulțumi* (дякувати).
+== steps
+Постав запитання «кому?».
+Чоловіче ім'я → *lui Ion*. Жіноче на *-a* → *Anei*.
+Чоловік зі словом → *-lui*: *profesor_ului_*.
+Жінка зі словом → множина + *-i*: *mame_i_, suror_ii_*.
+Багато → *-lor*: *studenți_lor_*.
+Попереду постав *îi* (одному) або *le* (багатьом).
+== examples
+Îi dau mamei o floare. | Я даю мамі квітку.
+Îi scriu lui Ion un mesaj. | Я пишу Йонові повідомлення.
+Profesorul le explică studenților lecția. | Викладач пояснює студентам урок.
+Îi spun Mariei adevărul. | Я кажу Марії правду.
+Îi răspund profesorului. | Я відповідаю викладачеві.
+Le cumpăr copiilor mere. | Я купую дітям яблука.
+I-am dat surorii mele un cadou. | Я подарував сестрі подарунок.
+Îi mulțumesc doamnei profesoare. | Я дякую пані викладачці.
+== mistakes
+Dau la mama o carte. | Îi dau mamei o carte. | «Кому?» — це закінчення, а не *la*.
+Scriu Ion un mesaj. | Îi scriu lui Ion un mesaj. | Чоловіче ім'я → *lui Ion*.
+Îi dau lui Ana o carte. | Îi dau Anei o carte. | Жіноче ім'я на *-a* → *-ei*.
+Le dau mamei o floare. | Îi dau mamei o floare. | Одна мама → *îi*.
+Îi explică studenților. | Le explică studenților. | Багато → *le*.
+surorei mele | surorii mele | Множина *surori* + *-i* → *surorii*.
+== remember
+*studentului, studentei, studenților*.
+*lui Ion*, але *Anei, Mariei*.
+*îi* … одному, *le* … багатьом.
+== ex
+c | dat-noun | *Îi dau ___ o carte.* (мама) | Я даю мамі книжку. | mamei / mama / la mama | «Кому?» → *mamei*.
+c | dat-noun | *Îi scriu ___ un mesaj.* | Я пишу Йонові повідомлення. | lui Ion / Ion / Ionului | Чоловіче ім'я → *lui Ion*.
+c | dat-noun | *Îi spun ___ adevărul.* | Я кажу Марії правду. | Mariei / lui Maria / la Maria | Жіноче ім'я на *-a* → *-ei*.
+c | dat-noun | *___ explic studenților lecția.* | Я пояснюю студентам урок. | Le / Îi / Îl | Багато → *le*.
+c | dat-noun | *Îi răspund ___.* | Я відповідаю викладачеві. | profesorului / profesorul / profesorilor | Один чоловік → *-lui*.
+c | dat-noun | *Le cumpăr ___ mere.* | Я купую дітям яблука. | copiilor / copiii / copilului | Багато → *-lor*.
+c | dat-noun | *Îi dau ___ mele un cadou.* | Я даю сестрі подарунок. | surorii / sora / surorei | *surori* + *-i*.
+t | dat-noun | Скажи «кому?». | studentul = studentului ; studenta = studentei ; studenții = studenților ; mama = mamei ; fetele = fetelor | *-lui, -ei, -lor*.
+t | dat-noun | Скажи «кому?» з іменем. | Ion = lui Ion ; Ana = Anei ; Maria = Mariei ; Mihai = lui Mihai ; Carmen = lui Carmen | *Carmen* не на *-a*, тому *lui*.
+i | dat-noun | ___ dau mamei o floare. | Я даю мамі квітку. | Îi | Одній людині → *îi*.
+i | dat-noun | Îi scriu ___ Mihai. | Я пишу Міхаєві. | lui | Чоловіче ім'я → *lui*.
+i | dat-noun | Îi mulțumesc ___. (*profesorul*) | Я дякую викладачеві. | profesorului | *-ul* → *-ului*.
+o | dat-noun | Я даю мамі квітку. | Îi dau mamei o floare. | mama, le | *îi* … *mamei*.
+o | dat-noun | Я пишу Йонові повідомлення. | Îi scriu lui Ion un mesaj. | la, îl | *îi* … *lui Ion*.
+r | dat-noun | Я купую дітям яблука. | Le cumpăr copiilor mere. / Eu le cumpăr copiilor mere. / Cumpăr mere copiilor. | *le* … *copiilor*.
+r | dat-noun | Я пишу Ані. | Îi scriu Anei. / Eu îi scriu Anei. | *îi* … *Anei*.

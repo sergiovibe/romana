@@ -1,0 +1,84 @@
+title: Родовий відмінок: cartea Mariei, casa profesorului
+lead: Книжка Марії, дім викладача. Закінчення ти вже знаєш із «кому?».
+== what
+Родовий відповідає на «**чий?**»: книжка **Марії**, дім **викладача**, центр **міста**.
+Без нього не розповісти про родину: «брат моєї мами», «машина батька».
+== compare
+| Українською | Румунською
+| книжка Марі**ї** | *cartea Mari_ei_*
+| дім викладач**а** | *casa profesor_ului_*
+| зошити студент**ів** | *caietele studenți_lor_*
+| мати Йон**а** | *mama _lui_ Ion*
+Порядок той самий, що в нас: спершу річ, потім власник.
+Англійське «Maria's book» тут не допоможе, а українське «книжка Марії» — допоможе повністю.
+== formula
+= річ із хвостиком + власник із закінченням
+^ Закінчення власника: ті самі, що в «кому?»
+| | Один | Багато
+| {m|чол.}, {n|сер.} | *-lui* *casa profesor_ului_* | *-lor* *casa profesori_lor_*
+| {f|жін.} | *-ei* / *-ii* *casa fet_ei_* | *-lor* *casa fete_lor_*
+| чоловіче ім'я | *_lui_ Ion* |
+| жіноче ім'я | *An_ei_, Mari_ei_* |
+^ Часті зразки
+| Фраза | Переклад
+| *centrul orașului* | центр міста
+| *numele străzii* | назва вулиці
+| *ușa camerei* | двері кімнати
+| *sfârșitul anului* | кінець року
+| *ziua mamei* | день мами
+| *fratele mamei mele* | брат моєї мами
+| *casa bunicilor* | дім бабусі й дідуся
+^ al, a, ai, ale: коли річ без хвостика або далеко
+| Річ | Слово | Приклад
+| {m|він} | *al* | *un prieten _al_ Mariei* — один із друзів Марії
+| {f|вона} | *a* | *o colegă _a_ lui Ion* — колега Йона
+| {m|вони} | *ai* | *doi prieteni _ai_ mei* — двоє моїх друзів
+| {f|вони} | *ale* | *două cărți _ale_ Anei* — дві Аниних книжки
+«Чий?»: *_Al_ cui este pixul? _A_ cui este cartea?* — «Це мій»: *Este _al_ meu. Este _a_ mea.*
+== steps
+Назви річ із хвостиком: *casa*.
+Хто власник? Чоловіче ім'я → *lui Ion*. Жіноче → *Anei*.
+Звичайне слово, {m|він} → *-ului*: *profesorului*.
+Звичайне слово, {f|вона} → множина + *-i*: *mame_i_, străzi_i_*.
+Багато → *-lor*.
+Річ із *un, o, doi* або окремо після *este*? Додай *al, a, ai, ale* за родом **речі**.
+== examples
+Cartea Mariei este pe masă. | Книжка Марії на столі.
+Casa profesorului este mare. | Дім викладача великий.
+Mașina lui Ion este nouă. | Машина Йона нова.
+Locuiesc în centrul orașului. | Я живу в центрі міста.
+Fratele mamei mele este inginer. | Брат моєї мами інженер.
+Caietele studenților sunt aici. | Зошити студентів тут.
+Vara merg la casa bunicilor. | Влітку я їжджу в дім бабусі й дідуся.
+Ana este o prietenă a Mariei. | Ана — подруга Марії.
+A cui este cartea? Este a mea. | Чия книжка? Моя.
+== mistakes
+cartea lui Maria | cartea Mariei | Жіноче ім'я на *-a* → *-ei*.
+cartea Ionului | cartea lui Ion | Чоловіче ім'я → *lui* перед ним.
+casa de profesor | casa profesorului | «Чий?» — закінченням, а не *de*.
+carte Mariei | cartea Mariei | Річ — з хвостиком.
+o prietenă Mariei | o prietenă a Mariei | Після *o prietenă* потрібне *a*.
+Cartea este mea. | Cartea este a mea. | Окремо після *este* → *a mea*.
+== remember
+*casa profesorului, casa Anei, casa lui Ion, casa bunicilor*.
+*al, a, ai, ale* — коли річ з *un / o* або після *este*.
+*centrul orașului* — вивчи як одне слово.
+== ex
+c | genitiv | *cartea ___* | книжка Марії | Mariei / lui Maria / Maria | Жіноче ім'я → *-ei*.
+c | genitiv | *mașina ___* | машина Йона | lui Ion / Ionului / Ion | Чоловіче ім'я → *lui Ion*.
+c | genitiv | *casa ___* | дім викладача | profesorului / profesorul / de profesor | *-ul* → *-ului*.
+c | genitiv | *centrul ___* | центр міста | orașului / oraș / orașul | *n:oraș* → *-ului*.
+c | genitiv | *caietele ___* | зошити студентів | studenților / studentului / studenții | Багато → *-lor*.
+c | genitiv | *fratele ___ mele* | брат моєї мами | mamei / mama / mame | *mame + i* → *mamei*.
+c | genitiv | *Cartea este ___.* | Книжка моя. | a mea / mea / al meu | Окремо, жіночий рід → *a mea*.
+c | genitiv | *Ana este o prietenă ___ Mariei.* | Ана — подруга Марії. | a / al / de | *f:o prietenă* → *a*.
+t | genitiv | Скажи «чий?». | profesorul = profesorului ; mama = mamei ; studenții = studenților ; orașul = orașului ; Ana = Anei ; Ion = lui Ion | Ті самі закінчення, що й «кому?».
+t | genitiv | *al, a, ai* чи *ale*? | pixul … meu = al ; cartea … mea = a ; pantofii … mei = ai ; florile … mele = ale | За родом і числом речі.
+i | genitiv | Locuiesc în centrul ___. (*orașul*) | Я живу в центрі міста. | orașului | *-ul* → *-ului*.
+i | genitiv | Aceasta este mașina ___ Mihai. | Це машина Міхая. | lui | Чоловіче ім'я → *lui*.
+i | genitiv | ___ cui este pixul? | Чия ручка? | Al | *n:pixul* в однині → *al*.
+o | genitiv | Дім викладача великий. | Casa profesorului este mare. | casă, profesorul | *casa* + *profesorului*.
+o | genitiv | Брат моєї мами інженер. | Fratele mamei mele este inginer. | mea, mama | *mamei mele*.
+r | genitiv | Я живу в центрі міста. | Locuiesc în centrul orașului. / Stau în centrul orașului. | *centrul orașului*.
+r | genitiv | Книжка Ани тут. | Cartea Anei este aici. / Cartea Anei e aici. | *cartea Anei*.
+r | genitiv | Чия це книжка? | A cui este cartea? / A cui este cartea aceasta? / A cui este această carte? / A cui e cartea? | *f:cartea* → *a cui*.

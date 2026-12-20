@@ -1,0 +1,461 @@
+{
+ "n": 49,
+ "title": "Давальний іменника: îi dau mamei",
+ "lead": "«Мамі, Йонові, студентам». Форма та сама, що й у «кого? чого?», тому вчимо раз на двох.",
+ "what": [
+  "Давальний відповідає на «**кому?**»: даю **мамі**, пишу **Йонові**, пояснюю **студентам**.",
+  "Добра новина: закінчення давального й родового **однакові**. Вивчивши тему тут, отримаєш половину теми 47."
+ ],
+ "compare": [
+  "Українською: «Даю книжку мам**і**». Румунською, як і з *pe*, людину називаємо двічі: займенником і словом.",
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською",
+     "Дослівно"
+    ],
+    "rows": [
+     [
+      "Даю мамі книжку.",
+      "*_Îi_ dau mam_ei_ o carte.*",
+      "Їй даю мамі книжку."
+     ],
+     [
+      "Даю Йонові книжку.",
+      "*_Îi_ dau _lui_ Ion o carte.*",
+      "Йому даю Йонові книжку."
+     ],
+     [
+      "Даю дітям книжки.",
+      "*_Le_ dau copii_lor_ cărți.*",
+      "Їм даю дітям книжки."
+     ]
+    ]
+   }
+  }
+ ],
+ "formula": [
+  {
+   "f": [
+    "îi (один) / le (багато)",
+    "дієслово",
+    "кому"
+   ]
+  },
+  {
+   "table": {
+    "cap": "Закінчення з артиклем",
+    "head": [
+     "",
+     "Один",
+     "Багато"
+    ],
+    "rows": [
+     [
+      "{m|чол.}, {n|сер.}",
+      "*-lui* *student_ului_*",
+      "*-lor* *studenți_lor_*"
+     ],
+     [
+      "{f|жін.}",
+      "*-ei* / *-ii* *fet_ei_*, *colege_i_*",
+      "*-lor* *fete_lor_*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Жіночий рід: бери множину й додавай -i",
+    "head": [
+     "Словник",
+     "Множина",
+     "Кому?"
+    ],
+    "rows": [
+     [
+      "*mamă*",
+      "*mame*",
+      "*mame_i_*"
+     ],
+     [
+      "*studentă*",
+      "*studente*",
+      "*studente_i_*"
+     ],
+     [
+      "*soră*",
+      "*surori*",
+      "*suror_ii_*"
+     ],
+     [
+      "*carte*",
+      "*cărți*",
+      "*cărți_i_*"
+     ],
+     [
+      "*prietenă*",
+      "*prietene*",
+      "*prietene_i_*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Імена",
+    "head": [
+     "Чиє ім'я",
+     "Як",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "чоловіче",
+      "*lui* + ім'я",
+      "*_lui_ Ion, _lui_ Mihai*"
+     ],
+     [
+      "жіноче на *-a*",
+      "*-ei* / *-iei*",
+      "*An_ei_, Mari_ei_*"
+     ],
+     [
+      "жіноче без *-a*",
+      "*lui* + ім'я",
+      "*_lui_ Carmen*"
+     ],
+     [
+      "жіноче на *-ca, -ga*",
+      "*-ăi*",
+      "*Olg_ăi_*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "«Якомусь»",
+    "head": [
+     "{m|чол.}",
+     "{f|жін.}",
+     "багато"
+    ],
+    "rows": [
+     [
+      "*_unui_ student*",
+      "*_unei_ studente*",
+      "*_unor_ studenți*"
+     ]
+    ]
+   }
+  },
+  "Дієслова, після яких «кому?»: *a da* (давати), *a spune* (казати), *a scrie* (писати), *a explica* (пояснювати), *a răspunde* (відповідати), *a cumpăra* (купувати), *a trimite* (надсилати), *a mulțumi* (дякувати)."
+ ],
+ "steps": [
+  "Постав запитання «кому?».",
+  "Чоловіче ім'я → *lui Ion*. Жіноче на *-a* → *Anei*.",
+  "Чоловік зі словом → *-lui*: *profesor_ului_*.",
+  "Жінка зі словом → множина + *-i*: *mame_i_, suror_ii_*.",
+  "Багато → *-lor*: *studenți_lor_*.",
+  "Попереду постав *îi* (одному) або *le* (багатьом)."
+ ],
+ "examples": [
+  {
+   "ro": "Îi dau mamei o floare.",
+   "ua": "Я даю мамі квітку."
+  },
+  {
+   "ro": "Îi scriu lui Ion un mesaj.",
+   "ua": "Я пишу Йонові повідомлення."
+  },
+  {
+   "ro": "Profesorul le explică studenților lecția.",
+   "ua": "Викладач пояснює студентам урок."
+  },
+  {
+   "ro": "Îi spun Mariei adevărul.",
+   "ua": "Я кажу Марії правду."
+  },
+  {
+   "ro": "Îi răspund profesorului.",
+   "ua": "Я відповідаю викладачеві."
+  },
+  {
+   "ro": "Le cumpăr copiilor mere.",
+   "ua": "Я купую дітям яблука."
+  },
+  {
+   "ro": "I-am dat surorii mele un cadou.",
+   "ua": "Я подарував сестрі подарунок."
+  },
+  {
+   "ro": "Îi mulțumesc doamnei profesoare.",
+   "ua": "Я дякую пані викладачці."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Dau la mama o carte.",
+   "good": "Îi dau mamei o carte.",
+   "why": "«Кому?» — це закінчення, а не *la*."
+  },
+  {
+   "bad": "Scriu Ion un mesaj.",
+   "good": "Îi scriu lui Ion un mesaj.",
+   "why": "Чоловіче ім'я → *lui Ion*."
+  },
+  {
+   "bad": "Îi dau lui Ana o carte.",
+   "good": "Îi dau Anei o carte.",
+   "why": "Жіноче ім'я на *-a* → *-ei*."
+  },
+  {
+   "bad": "Le dau mamei o floare.",
+   "good": "Îi dau mamei o floare.",
+   "why": "Одна мама → *îi*."
+  },
+  {
+   "bad": "Îi explică studenților.",
+   "good": "Le explică studenților.",
+   "why": "Багато → *le*."
+  },
+  {
+   "bad": "surorei mele",
+   "good": "surorii mele",
+   "why": "Множина *surori* + *-i* → *surorii*."
+  }
+ ],
+ "remember": [
+  "*studentului, studentei, studenților*.",
+  "*lui Ion*, але *Anei, Mariei*.",
+  "*îi* … одному, *le* … багатьом."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Îi dau ___ o carte.* (мама)",
+   "ua": "Я даю мамі книжку.",
+   "opts": [
+    "mamei",
+    "mama",
+    "la mama"
+   ],
+   "a": 0,
+   "why": "«Кому?» → *mamei*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "choice",
+   "q": "*Îi scriu ___ un mesaj.*",
+   "ua": "Я пишу Йонові повідомлення.",
+   "opts": [
+    "lui Ion",
+    "Ion",
+    "Ionului"
+   ],
+   "a": 0,
+   "why": "Чоловіче ім'я → *lui Ion*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "choice",
+   "q": "*Îi spun ___ adevărul.*",
+   "ua": "Я кажу Марії правду.",
+   "opts": [
+    "Mariei",
+    "lui Maria",
+    "la Maria"
+   ],
+   "a": 0,
+   "why": "Жіноче ім'я на *-a* → *-ei*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "choice",
+   "q": "*___ explic studenților lecția.*",
+   "ua": "Я пояснюю студентам урок.",
+   "opts": [
+    "Le",
+    "Îi",
+    "Îl"
+   ],
+   "a": 0,
+   "why": "Багато → *le*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "choice",
+   "q": "*Îi răspund ___.*",
+   "ua": "Я відповідаю викладачеві.",
+   "opts": [
+    "profesorului",
+    "profesorul",
+    "profesorilor"
+   ],
+   "a": 0,
+   "why": "Один чоловік → *-lui*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "choice",
+   "q": "*Le cumpăr ___ mere.*",
+   "ua": "Я купую дітям яблука.",
+   "opts": [
+    "copiilor",
+    "copiii",
+    "copilului"
+   ],
+   "a": 0,
+   "why": "Багато → *-lor*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "choice",
+   "q": "*Îi dau ___ mele un cadou.*",
+   "ua": "Я даю сестрі подарунок.",
+   "opts": [
+    "surorii",
+    "sora",
+    "surorei"
+   ],
+   "a": 0,
+   "why": "*surori* + *-i*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "table",
+   "q": "Скажи «кому?».",
+   "rows": [
+    [
+     "studentul",
+     "studentului"
+    ],
+    [
+     "studenta",
+     "studentei"
+    ],
+    [
+     "studenții",
+     "studenților"
+    ],
+    [
+     "mama",
+     "mamei"
+    ],
+    [
+     "fetele",
+     "fetelor"
+    ]
+   ],
+   "why": "*-lui, -ei, -lor*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "table",
+   "q": "Скажи «кому?» з іменем.",
+   "rows": [
+    [
+     "Ion",
+     "lui Ion"
+    ],
+    [
+     "Ana",
+     "Anei"
+    ],
+    [
+     "Maria",
+     "Mariei"
+    ],
+    [
+     "Mihai",
+     "lui Mihai"
+    ],
+    [
+     "Carmen",
+     "lui Carmen"
+    ]
+   ],
+   "why": "*Carmen* не на *-a*, тому *lui*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "input",
+   "q": "___ dau mamei o floare.",
+   "ua": "Я даю мамі квітку.",
+   "a": [
+    "Îi"
+   ],
+   "why": "Одній людині → *îi*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "input",
+   "q": "Îi scriu ___ Mihai.",
+   "ua": "Я пишу Міхаєві.",
+   "a": [
+    "lui"
+   ],
+   "why": "Чоловіче ім'я → *lui*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "input",
+   "q": "Îi mulțumesc ___. (*profesorul*)",
+   "ua": "Я дякую викладачеві.",
+   "a": [
+    "profesorului"
+   ],
+   "why": "*-ul* → *-ului*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "order",
+   "ua": "Я даю мамі квітку.",
+   "ro": [
+    "Îi dau mamei o floare."
+   ],
+   "extra": [
+    "mama",
+    "le"
+   ],
+   "why": "*îi* … *mamei*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "order",
+   "ua": "Я пишу Йонові повідомлення.",
+   "ro": [
+    "Îi scriu lui Ion un mesaj."
+   ],
+   "extra": [
+    "la",
+    "îl"
+   ],
+   "why": "*îi* … *lui Ion*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "tr",
+   "ua": "Я купую дітям яблука.",
+   "ro": [
+    "Le cumpăr copiilor mere.",
+    "Eu le cumpăr copiilor mere.",
+    "Cumpăr mere copiilor."
+   ],
+   "why": "*le* … *copiilor*.",
+   "rule": "dat-noun"
+  },
+  {
+   "t": "tr",
+   "ua": "Я пишу Ані.",
+   "ro": [
+    "Îi scriu Anei.",
+    "Eu îi scriu Anei."
+   ],
+   "why": "*îi* … *Anei*.",
+   "rule": "dat-noun"
+  }
+ ]
+}

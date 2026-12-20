@@ -1,0 +1,65 @@
+title: Прийменники з родовим: în fața, în spatele
+lead: Перед школою, за домом, навколо парку. Після цих слів — «чого?», як і в нас.
+== what
+Деякі прийменники складаються з кількох слів і вимагають родового: «**перед** (чим?) школою» — *în fața școl_ii_*.
+Треба для опису міста й дороги. Тема невелика: закінчення ти знаєш з теми 47.
+== compare
+Дослівно все прозоро: *în fața* — «в обличчі», *în spatele* — «у спині», *în mijlocul* — «у середині».
+Українською теж є такі: «**посеред** парк**у**», «**навколо** дом**у**», «**протягом** рок**у**» — усюди родовий.
+== formula
+= прийменник + іменник у родовому
+^ Де
+| Прийменник | Значення | Приклад
+| *în fața* | перед | *_în fața_ școlii*
+| *în spatele* | за, позаду | *_în spatele_ casei*
+| *în mijlocul* | посеред | *_în mijlocul_ parcului*
+| *în jurul* | навколо | *_în jurul_ lacului*
+| *în dreapta / în stânga* | праворуч / ліворуч від | *_în dreapta_ băncii*
+| *deasupra* | над | *_deasupra_ mesei*
+^ Коли й чому
+| Прийменник | Значення | Приклад
+| *în timpul* | під час | *_în timpul_ cursului*
+| *din cauza* | через (погану причину) | *_din cauza_ ploii*
+| *împotriva* | проти | *_împotriva_ războiului*
+^ Із займенниками: «переді мною»
+| Українською | Румунською
+| переді мною | *în fața _mea_*
+| за тобою | *în spatele _tău_*
+| над ним | *deasupra _lui_*
+Прості прийменники (*lângă, pe, sub, în, la, după*) родового **не** вимагають: *lângă școală*, *după curs*.
+== steps
+Прийменник закінчується на *-a* чи *-le, -ul* (*în faț_a_, în spate_le_*)? Отже, далі родовий.
+Постав іменник у форму «чого?»: *școala → școl_ii_*, *parcul → parc_ului_*.
+Прийменник простий (*lângă, după*)? Далі звичайна форма без хвостика.
+== examples
+Ne întâlnim în fața universității. | Зустрічаємося перед університетом.
+În spatele casei este o grădină. | За домом є сад.
+În mijlocul parcului este un lac. | Посеред парку є озеро.
+Nu vorbiți în timpul examenului! | Не розмовляйте під час іспиту!
+Am întârziat din cauza ploii. | Я запізнився через дощ.
+Farmacia este în dreapta băncii. | Аптека праворуч від банку.
+Deasupra mesei este o lampă. | Над столом лампа.
+Ion stă în fața mea. | Йон сидить переді мною.
+== mistakes
+în fața școala | în fața școlii | Після *în fața* → «чого?».
+în fața de școală | în fața școlii | Без *de*.
+în spatele casa | în spatele casei | Родовий: *casei*.
+lângă școlii | lângă școală | *lângă* — простий прийменник, без родового.
+în fața eu | în fața mea | «Переді мною» → *în fața mea*.
+== remember
+*în fața, în spatele, în mijlocul, în jurul, deasupra, în timpul, din cauza* + «чого?».
+*lângă, pe, sub, după* — без родового.
+*în fața mea, în spatele tău*.
+== ex
+c | prep-gen | *Ne întâlnim în fața ___.* | Зустрічаємося перед університетом. | universității / universitatea / universitate | «Чого?» → *universității*.
+c | prep-gen | *În spatele ___ este o grădină.* | За домом є сад. | casei / casa / casă | «Чого?» → *casei*.
+c | prep-gen | *Nu vorbiți în timpul ___!* | Не розмовляйте під час іспиту! | examenului / examenul / examen | *n:examen* → *-ului*.
+c | prep-gen | *Magazinul este lângă ___.* | Магазин біля школи. | școală / școlii / școala | *lângă* без родового.
+c | prep-gen | *Ion stă în fața ___.* | Йон сидить переді мною. | mea / eu / mine | *în fața mea*.
+t | prep-gen | Переклади. | перед = în fața ; за = în spatele ; посеред = în mijlocul ; навколо = în jurul ; під час = în timpul | Усі з родовим.
+t | prep-gen | Постав у «чого?» після *în fața*. | școala = școlii ; casa = casei ; parcul = parcului ; magazinul = magazinului ; banca = băncii | *-ului* або множина + *-i*.
+i | prep-gen | Am întârziat din cauza ___. (*ploaia*) | Я запізнився через дощ. | ploii | *ploaie — ploi* + *-i*.
+i | prep-gen | În mijlocul ___ este un lac. (*parcul*) | Посеред парку озеро. | parcului | *-ul* → *-ului*.
+o | prep-gen | За домом є сад. | În spatele casei este o grădină. | casa, de | *în spatele* + *casei*.
+r | prep-gen | Зустрічаємося перед університетом. | Ne întâlnim în fața universității. | *universitatea → universității*.
+r | prep-gen | Аптека праворуч від банку. | Farmacia este în dreapta băncii. / Farmacia e în dreapta băncii. / Farmacia este la dreapta băncii. | *banca → băncii*.

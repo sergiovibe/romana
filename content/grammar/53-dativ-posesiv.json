@@ -1,0 +1,302 @@
+{
+ "n": 53,
+ "title": "Присвійний давальний: mi s-a stricat telefonul",
+ "lead": "«У мене зламався телефон». Замість «мій» ставимо «мені».",
+ "what": [
+  "Коли щось сталося з **твоєю** річчю, румуни не кажуть «мій телефон зламався», а «**мені** зламався телефон». Звучить природно й коротко.",
+  "Тема з другого підручника. Для іспиту досить упізнавати й мати дві-три готові фрази."
+ ],
+ "compare": [
+  "Українською так само: «**У мене** зламався телефон» замість «мій телефон зламався».",
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "**У мене** зламався телефон.",
+      "*_Mi_ s-a stricat telefonul.*"
+     ],
+     [
+      "Я мию **собі** руки.",
+      "*_Îmi_ spăl mâinile.*"
+     ],
+     [
+      "Він загубив **свої** ключі.",
+      "*_Și-_a pierdut cheile.*"
+     ]
+    ]
+   }
+  }
+ ],
+ "formula": [
+  {
+   "f": [
+    "îmi / îți / își / îi / ne / vă / le",
+    "дієслово",
+    "річ із хвостиком"
+   ]
+  },
+  {
+   "table": {
+    "cap": "Своя річ",
+    "head": [
+     "Що сталося",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "роблю зі своїм",
+      "*_Îmi_ iau haina.* — Беру своє пальто."
+     ],
+     [
+      "«він» зі своїм",
+      "*_Își_ face tema.* — Робить своє завдання."
+     ],
+     [
+      "минулий",
+      "*_Mi-_am uitat caietul.* — Я забув свій зошит."
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Саме зламалося, скінчилося",
+    "head": [
+     "Кому",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "мені",
+      "*_Mi_ s-a stricat telefonul.*"
+     ],
+     [
+      "тобі",
+      "*_Ți_ s-a stricat telefonul?*"
+     ],
+     [
+      "йому, їй",
+      "*_I_ s-a stricat telefonul.*"
+     ],
+     [
+      "нам",
+      "*_Ni_ s-a stricat mașina.*"
+     ]
+    ]
+   }
+  },
+  "«Мій» тоді вже **не потрібне**: саме *mi* показує, чий телефон."
+ ],
+ "steps": [
+  "Чия річ? Моя → *îmi*, твоя → *îți*, його власна → *își*.",
+  "Постав перед дієсловом.",
+  "Річ назви з хвостиком і без «мій»: *telefonul*.",
+  "Зламалося саме? Готовий зразок: *Mi s-a stricat…*"
+ ],
+ "examples": [
+  {
+   "ro": "Mi s-a stricat telefonul.",
+   "ua": "У мене зламався телефон."
+  },
+  {
+   "ro": "Îmi fac temele seara.",
+   "ua": "Я роблю уроки ввечері."
+  },
+  {
+   "ro": "Mi-am uitat caietul acasă.",
+   "ua": "Я забув зошит удома."
+  },
+  {
+   "ro": "Ana își caută cheile.",
+   "ua": "Ана шукає свої ключі."
+  },
+  {
+   "ro": "Mi-am pierdut biletul.",
+   "ua": "Я загубив квиток."
+  },
+  {
+   "ro": "Îți iei umbrela?",
+   "ua": "Береш парасольку?"
+  },
+  {
+   "ro": "Își iubește familia.",
+   "ua": "Він любить свою родину."
+  },
+  {
+   "ro": "I s-a terminat cafeaua.",
+   "ua": "У нього скінчилася кава."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Mi s-a stricat telefonul meu.",
+   "good": "Mi s-a stricat telefonul.",
+   "why": "Є *mi* — «мій» зайве."
+  },
+  {
+   "bad": "Îmi spăl mâini.",
+   "good": "Îmi spăl mâinile.",
+   "why": "Річ — з хвостиком."
+  },
+  {
+   "bad": "Ana îi caută cheile. (свої)",
+   "good": "Ana își caută cheile.",
+   "why": "Свої → *își*. *îi* — чужі, його чи її."
+  },
+  {
+   "bad": "Îmi am uitat caietul.",
+   "good": "Mi-am uitat caietul.",
+   "why": "*îmi + am* = *mi-am*."
+  }
+ ],
+ "remember": [
+  "*Mi s-a stricat telefonul.* — зламалося.",
+  "*Mi-am uitat tema acasă.* — забув.",
+  "*își* — своє, *îi* — чуже."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*___ s-a stricat telefonul.*",
+   "ua": "У мене зламався телефон.",
+   "opts": [
+    "Mi",
+    "Mă",
+    "Meu"
+   ],
+   "a": 0,
+   "why": "«Мені» перед *s-a* → *mi*.",
+   "rule": "pos-dat"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana ___ caută cheile.* (свої)",
+   "ua": "Ана шукає свої ключі.",
+   "opts": [
+    "își",
+    "îi",
+    "se"
+   ],
+   "a": 0,
+   "why": "Свої → *își*.",
+   "rule": "pos-dat"
+  },
+  {
+   "t": "choice",
+   "q": "*___ uitat caietul acasă.*",
+   "ua": "Я забув зошит удома.",
+   "opts": [
+    "Mi-am",
+    "M-am",
+    "Îmi am"
+   ],
+   "a": 0,
+   "why": "*îmi + am* = *mi-am*.",
+   "rule": "pos-dat"
+  },
+  {
+   "t": "choice",
+   "q": "*Îmi spăl ___.*",
+   "ua": "Я мию руки.",
+   "opts": [
+    "mâinile",
+    "mâini",
+    "mâna mea"
+   ],
+   "a": 0,
+   "why": "Річ із хвостиком, без «мій».",
+   "rule": "pos-dat"
+  },
+  {
+   "t": "choice",
+   "q": "*___ iei umbrela?*",
+   "ua": "Береш парасольку?",
+   "opts": [
+    "Îți",
+    "Te",
+    "Tu"
+   ],
+   "a": 0,
+   "why": "Твоя → *îți*.",
+   "rule": "pos-dat"
+  },
+  {
+   "t": "table",
+   "q": "Переклади.",
+   "rows": [
+    [
+     "у мене зламався телефон",
+     "mi s-a stricat telefonul"
+    ],
+    [
+     "я загубив квиток",
+     "mi-am pierdut biletul"
+    ],
+    [
+     "я роблю уроки",
+     "îmi fac temele"
+    ]
+   ],
+   "why": "Три фрази, готові для життя.",
+   "rule": "pos-dat"
+  },
+  {
+   "t": "input",
+   "q": "Mi-am ___ biletul. (*a pierde*)",
+   "ua": "Я загубив квиток.",
+   "a": [
+    "pierdut"
+   ],
+   "why": "*a pierde → pierdut*.",
+   "rule": "pos-dat"
+  },
+  {
+   "t": "input",
+   "q": "Ion ___ iubește familia.",
+   "ua": "Йон любить свою родину.",
+   "a": [
+    "își"
+   ],
+   "why": "Свою → *își*.",
+   "rule": "pos-dat"
+  },
+  {
+   "t": "order",
+   "ua": "У мене зламався телефон.",
+   "ro": [
+    "Mi s-a stricat telefonul."
+   ],
+   "extra": [
+    "meu",
+    "mă"
+   ],
+   "why": "*mi s-a stricat*.",
+   "rule": "pos-dat"
+  },
+  {
+   "t": "tr",
+   "ua": "Я роблю уроки ввечері.",
+   "ro": [
+    "Îmi fac temele seara.",
+    "Seara îmi fac temele.",
+    "Fac temele seara."
+   ],
+   "why": "*îmi fac temele*.",
+   "rule": "pos-dat"
+  },
+  {
+   "t": "tr",
+   "ua": "Я забув зошит удома.",
+   "ro": [
+    "Mi-am uitat caietul acasă.",
+    "Am uitat caietul acasă."
+   ],
+   "why": "*mi-am uitat*.",
+   "rule": "pos-dat"
+  }
+ ]
+}

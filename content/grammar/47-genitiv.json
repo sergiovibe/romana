@@ -1,0 +1,484 @@
+{
+ "n": 47,
+ "title": "Родовий відмінок: cartea Mariei, casa profesorului",
+ "lead": "Книжка Марії, дім викладача. Закінчення ти вже знаєш із «кому?».",
+ "what": [
+  "Родовий відповідає на «**чий?**»: книжка **Марії**, дім **викладача**, центр **міста**.",
+  "Без нього не розповісти про родину: «брат моєї мами», «машина батька»."
+ ],
+ "compare": [
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "книжка Марі**ї**",
+      "*cartea Mari_ei_*"
+     ],
+     [
+      "дім викладач**а**",
+      "*casa profesor_ului_*"
+     ],
+     [
+      "зошити студент**ів**",
+      "*caietele studenți_lor_*"
+     ],
+     [
+      "мати Йон**а**",
+      "*mama _lui_ Ion*"
+     ]
+    ]
+   }
+  },
+  "Порядок той самий, що в нас: спершу річ, потім власник.",
+  "Англійське «Maria's book» тут не допоможе, а українське «книжка Марії» — допоможе повністю."
+ ],
+ "formula": [
+  {
+   "f": [
+    "річ із хвостиком",
+    "власник із закінченням"
+   ]
+  },
+  {
+   "table": {
+    "cap": "Закінчення власника: ті самі, що в «кому?»",
+    "head": [
+     "",
+     "Один",
+     "Багато"
+    ],
+    "rows": [
+     [
+      "{m|чол.}, {n|сер.}",
+      "*-lui* *casa profesor_ului_*",
+      "*-lor* *casa profesori_lor_*"
+     ],
+     [
+      "{f|жін.}",
+      "*-ei* / *-ii* *casa fet_ei_*",
+      "*-lor* *casa fete_lor_*"
+     ],
+     [
+      "чоловіче ім'я",
+      "*_lui_ Ion*",
+      ""
+     ],
+     [
+      "жіноче ім'я",
+      "*An_ei_, Mari_ei_*",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Часті зразки",
+    "head": [
+     "Фраза",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "*centrul orașului*",
+      "центр міста"
+     ],
+     [
+      "*numele străzii*",
+      "назва вулиці"
+     ],
+     [
+      "*ușa camerei*",
+      "двері кімнати"
+     ],
+     [
+      "*sfârșitul anului*",
+      "кінець року"
+     ],
+     [
+      "*ziua mamei*",
+      "день мами"
+     ],
+     [
+      "*fratele mamei mele*",
+      "брат моєї мами"
+     ],
+     [
+      "*casa bunicilor*",
+      "дім бабусі й дідуся"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "al, a, ai, ale: коли річ без хвостика або далеко",
+    "head": [
+     "Річ",
+     "Слово",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "{m|він}",
+      "*al*",
+      "*un prieten _al_ Mariei* — один із друзів Марії"
+     ],
+     [
+      "{f|вона}",
+      "*a*",
+      "*o colegă _a_ lui Ion* — колега Йона"
+     ],
+     [
+      "{m|вони}",
+      "*ai*",
+      "*doi prieteni _ai_ mei* — двоє моїх друзів"
+     ],
+     [
+      "{f|вони}",
+      "*ale*",
+      "*două cărți _ale_ Anei* — дві Аниних книжки"
+     ]
+    ]
+   }
+  },
+  "«Чий?»: *_Al_ cui este pixul? _A_ cui este cartea?* — «Це мій»: *Este _al_ meu. Este _a_ mea.*"
+ ],
+ "steps": [
+  "Назви річ із хвостиком: *casa*.",
+  "Хто власник? Чоловіче ім'я → *lui Ion*. Жіноче → *Anei*.",
+  "Звичайне слово, {m|він} → *-ului*: *profesorului*.",
+  "Звичайне слово, {f|вона} → множина + *-i*: *mame_i_, străzi_i_*.",
+  "Багато → *-lor*.",
+  "Річ із *un, o, doi* або окремо після *este*? Додай *al, a, ai, ale* за родом **речі**."
+ ],
+ "examples": [
+  {
+   "ro": "Cartea Mariei este pe masă.",
+   "ua": "Книжка Марії на столі."
+  },
+  {
+   "ro": "Casa profesorului este mare.",
+   "ua": "Дім викладача великий."
+  },
+  {
+   "ro": "Mașina lui Ion este nouă.",
+   "ua": "Машина Йона нова."
+  },
+  {
+   "ro": "Locuiesc în centrul orașului.",
+   "ua": "Я живу в центрі міста."
+  },
+  {
+   "ro": "Fratele mamei mele este inginer.",
+   "ua": "Брат моєї мами інженер."
+  },
+  {
+   "ro": "Caietele studenților sunt aici.",
+   "ua": "Зошити студентів тут."
+  },
+  {
+   "ro": "Vara merg la casa bunicilor.",
+   "ua": "Влітку я їжджу в дім бабусі й дідуся."
+  },
+  {
+   "ro": "Ana este o prietenă a Mariei.",
+   "ua": "Ана — подруга Марії."
+  },
+  {
+   "ro": "A cui este cartea? Este a mea.",
+   "ua": "Чия книжка? Моя."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "cartea lui Maria",
+   "good": "cartea Mariei",
+   "why": "Жіноче ім'я на *-a* → *-ei*."
+  },
+  {
+   "bad": "cartea Ionului",
+   "good": "cartea lui Ion",
+   "why": "Чоловіче ім'я → *lui* перед ним."
+  },
+  {
+   "bad": "casa de profesor",
+   "good": "casa profesorului",
+   "why": "«Чий?» — закінченням, а не *de*."
+  },
+  {
+   "bad": "carte Mariei",
+   "good": "cartea Mariei",
+   "why": "Річ — з хвостиком."
+  },
+  {
+   "bad": "o prietenă Mariei",
+   "good": "o prietenă a Mariei",
+   "why": "Після *o prietenă* потрібне *a*."
+  },
+  {
+   "bad": "Cartea este mea.",
+   "good": "Cartea este a mea.",
+   "why": "Окремо після *este* → *a mea*."
+  }
+ ],
+ "remember": [
+  "*casa profesorului, casa Anei, casa lui Ion, casa bunicilor*.",
+  "*al, a, ai, ale* — коли річ з *un / o* або після *este*.",
+  "*centrul orașului* — вивчи як одне слово."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*cartea ___*",
+   "ua": "книжка Марії",
+   "opts": [
+    "Mariei",
+    "lui Maria",
+    "Maria"
+   ],
+   "a": 0,
+   "why": "Жіноче ім'я → *-ei*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "choice",
+   "q": "*mașina ___*",
+   "ua": "машина Йона",
+   "opts": [
+    "lui Ion",
+    "Ionului",
+    "Ion"
+   ],
+   "a": 0,
+   "why": "Чоловіче ім'я → *lui Ion*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "choice",
+   "q": "*casa ___*",
+   "ua": "дім викладача",
+   "opts": [
+    "profesorului",
+    "profesorul",
+    "de profesor"
+   ],
+   "a": 0,
+   "why": "*-ul* → *-ului*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "choice",
+   "q": "*centrul ___*",
+   "ua": "центр міста",
+   "opts": [
+    "orașului",
+    "oraș",
+    "orașul"
+   ],
+   "a": 0,
+   "why": "*n:oraș* → *-ului*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "choice",
+   "q": "*caietele ___*",
+   "ua": "зошити студентів",
+   "opts": [
+    "studenților",
+    "studentului",
+    "studenții"
+   ],
+   "a": 0,
+   "why": "Багато → *-lor*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "choice",
+   "q": "*fratele ___ mele*",
+   "ua": "брат моєї мами",
+   "opts": [
+    "mamei",
+    "mama",
+    "mame"
+   ],
+   "a": 0,
+   "why": "*mame + i* → *mamei*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "choice",
+   "q": "*Cartea este ___.*",
+   "ua": "Книжка моя.",
+   "opts": [
+    "a mea",
+    "mea",
+    "al meu"
+   ],
+   "a": 0,
+   "why": "Окремо, жіночий рід → *a mea*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana este o prietenă ___ Mariei.*",
+   "ua": "Ана — подруга Марії.",
+   "opts": [
+    "a",
+    "al",
+    "de"
+   ],
+   "a": 0,
+   "why": "*f:o prietenă* → *a*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "table",
+   "q": "Скажи «чий?».",
+   "rows": [
+    [
+     "profesorul",
+     "profesorului"
+    ],
+    [
+     "mama",
+     "mamei"
+    ],
+    [
+     "studenții",
+     "studenților"
+    ],
+    [
+     "orașul",
+     "orașului"
+    ],
+    [
+     "Ana",
+     "Anei"
+    ],
+    [
+     "Ion",
+     "lui Ion"
+    ]
+   ],
+   "why": "Ті самі закінчення, що й «кому?».",
+   "rule": "genitiv"
+  },
+  {
+   "t": "table",
+   "q": "*al, a, ai* чи *ale*?",
+   "rows": [
+    [
+     "pixul … meu",
+     "al"
+    ],
+    [
+     "cartea … mea",
+     "a"
+    ],
+    [
+     "pantofii … mei",
+     "ai"
+    ],
+    [
+     "florile … mele",
+     "ale"
+    ]
+   ],
+   "why": "За родом і числом речі.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "input",
+   "q": "Locuiesc în centrul ___. (*orașul*)",
+   "ua": "Я живу в центрі міста.",
+   "a": [
+    "orașului"
+   ],
+   "why": "*-ul* → *-ului*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "input",
+   "q": "Aceasta este mașina ___ Mihai.",
+   "ua": "Це машина Міхая.",
+   "a": [
+    "lui"
+   ],
+   "why": "Чоловіче ім'я → *lui*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "input",
+   "q": "___ cui este pixul?",
+   "ua": "Чия ручка?",
+   "a": [
+    "Al"
+   ],
+   "why": "*n:pixul* в однині → *al*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "order",
+   "ua": "Дім викладача великий.",
+   "ro": [
+    "Casa profesorului este mare."
+   ],
+   "extra": [
+    "casă",
+    "profesorul"
+   ],
+   "why": "*casa* + *profesorului*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "order",
+   "ua": "Брат моєї мами інженер.",
+   "ro": [
+    "Fratele mamei mele este inginer."
+   ],
+   "extra": [
+    "mea",
+    "mama"
+   ],
+   "why": "*mamei mele*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "tr",
+   "ua": "Я живу в центрі міста.",
+   "ro": [
+    "Locuiesc în centrul orașului.",
+    "Stau în centrul orașului."
+   ],
+   "why": "*centrul orașului*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "tr",
+   "ua": "Книжка Ани тут.",
+   "ro": [
+    "Cartea Anei este aici.",
+    "Cartea Anei e aici."
+   ],
+   "why": "*cartea Anei*.",
+   "rule": "genitiv"
+  },
+  {
+   "t": "tr",
+   "ua": "Чия це книжка?",
+   "ro": [
+    "A cui este cartea?",
+    "A cui este cartea aceasta?",
+    "A cui este această carte?",
+    "A cui e cartea?"
+   ],
+   "why": "*f:cartea* → *a cui*.",
+   "rule": "genitiv"
+  }
+ ]
+}

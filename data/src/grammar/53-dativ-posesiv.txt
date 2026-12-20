@@ -1,0 +1,60 @@
+title: Присвійний давальний: mi s-a stricat telefonul
+lead: «У мене зламався телефон». Замість «мій» ставимо «мені».
+== what
+Коли щось сталося з **твоєю** річчю, румуни не кажуть «мій телефон зламався», а «**мені** зламався телефон». Звучить природно й коротко.
+Тема з другого підручника. Для іспиту досить упізнавати й мати дві-три готові фрази.
+== compare
+Українською так само: «**У мене** зламався телефон» замість «мій телефон зламався».
+| Українською | Румунською
+| **У мене** зламався телефон. | *_Mi_ s-a stricat telefonul.*
+| Я мию **собі** руки. | *_Îmi_ spăl mâinile.*
+| Він загубив **свої** ключі. | *_Și-_a pierdut cheile.*
+== formula
+= îmi / îți / își / îi / ne / vă / le + дієслово + річ із хвостиком
+^ Своя річ
+| Що сталося | Приклад
+| роблю зі своїм | *_Îmi_ iau haina.* — Беру своє пальто.
+| «він» зі своїм | *_Își_ face tema.* — Робить своє завдання.
+| минулий | *_Mi-_am uitat caietul.* — Я забув свій зошит.
+^ Саме зламалося, скінчилося
+| Кому | Приклад
+| мені | *_Mi_ s-a stricat telefonul.*
+| тобі | *_Ți_ s-a stricat telefonul?*
+| йому, їй | *_I_ s-a stricat telefonul.*
+| нам | *_Ni_ s-a stricat mașina.*
+«Мій» тоді вже **не потрібне**: саме *mi* показує, чий телефон.
+== steps
+Чия річ? Моя → *îmi*, твоя → *îți*, його власна → *își*.
+Постав перед дієсловом.
+Річ назви з хвостиком і без «мій»: *telefonul*.
+Зламалося саме? Готовий зразок: *Mi s-a stricat…*
+== examples
+Mi s-a stricat telefonul. | У мене зламався телефон.
+Îmi fac temele seara. | Я роблю уроки ввечері.
+Mi-am uitat caietul acasă. | Я забув зошит удома.
+Ana își caută cheile. | Ана шукає свої ключі.
+Mi-am pierdut biletul. | Я загубив квиток.
+Îți iei umbrela? | Береш парасольку?
+Își iubește familia. | Він любить свою родину.
+I s-a terminat cafeaua. | У нього скінчилася кава.
+== mistakes
+Mi s-a stricat telefonul meu. | Mi s-a stricat telefonul. | Є *mi* — «мій» зайве.
+Îmi spăl mâini. | Îmi spăl mâinile. | Річ — з хвостиком.
+Ana îi caută cheile. (свої) | Ana își caută cheile. | Свої → *își*. *îi* — чужі, його чи її.
+Îmi am uitat caietul. | Mi-am uitat caietul. | *îmi + am* = *mi-am*.
+== remember
+*Mi s-a stricat telefonul.* — зламалося.
+*Mi-am uitat tema acasă.* — забув.
+*își* — своє, *îi* — чуже.
+== ex
+c | pos-dat | *___ s-a stricat telefonul.* | У мене зламався телефон. | Mi / Mă / Meu | «Мені» перед *s-a* → *mi*.
+c | pos-dat | *Ana ___ caută cheile.* (свої) | Ана шукає свої ключі. | își / îi / se | Свої → *își*.
+c | pos-dat | *___ uitat caietul acasă.* | Я забув зошит удома. | Mi-am / M-am / Îmi am | *îmi + am* = *mi-am*.
+c | pos-dat | *Îmi spăl ___.* | Я мию руки. | mâinile / mâini / mâna mea | Річ із хвостиком, без «мій».
+c | pos-dat | *___ iei umbrela?* | Береш парасольку? | Îți / Te / Tu | Твоя → *îți*.
+t | pos-dat | Переклади. | у мене зламався телефон = mi s-a stricat telefonul ; я загубив квиток = mi-am pierdut biletul ; я роблю уроки = îmi fac temele | Три фрази, готові для життя.
+i | pos-dat | Mi-am ___ biletul. (*a pierde*) | Я загубив квиток. | pierdut | *a pierde → pierdut*.
+i | pos-dat | Ion ___ iubește familia. | Йон любить свою родину. | își | Свою → *își*.
+o | pos-dat | У мене зламався телефон. | Mi s-a stricat telefonul. | meu, mă | *mi s-a stricat*.
+r | pos-dat | Я роблю уроки ввечері. | Îmi fac temele seara. / Seara îmi fac temele. / Fac temele seara. | *îmi fac temele*.
+r | pos-dat | Я забув зошит удома. | Mi-am uitat caietul acasă. / Am uitat caietul acasă. | *mi-am uitat*.

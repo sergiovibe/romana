@@ -1,0 +1,387 @@
+{
+ "n": 42,
+ "title": "Бачу Марію: O văd pe Maria",
+ "lead": "Людину називаємо двічі: займенником перед дієсловом і словом pe перед іменем.",
+ "what": [
+  "Українською кажемо «Бачу **Марію**». Румунською виходить: «**Її** бачу **на** Марію» — *_O_ văd _pe_ Maria*.",
+  "Незвично, але правило просте й стосується тільки **конкретних людей**."
+ ],
+ "compare": [
+  "В українській «бачу Марі**ю**» видно за закінченням. Румунські імена не змінюються, тому хто кого бачить, показує слово *_pe_*.",
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "Я знаю **Йона**.",
+      "*_Îl_ cunosc _pe_ Ion.*"
+     ],
+     [
+      "Я знаю **Ану**.",
+      "*_O_ cunosc _pe_ Ana.*"
+     ],
+     [
+      "Я знаю **місто**.",
+      "*Cunosc orașul.* ← без *pe*, бо це річ"
+     ]
+    ]
+   }
+  },
+  "Тут *pe* не означає «на». Це просто позначка «кого»."
+ ],
+ "formula": [
+  {
+   "f": [
+    "îl / o / îi / le",
+    "дієслово",
+    "pe",
+    "людина"
+   ]
+  },
+  {
+   "table": {
+    "cap": "Коли потрібне pe",
+    "head": [
+     "Що",
+     "Чи потрібне",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "ім'я людини",
+      "**так**",
+      "*O aștept pe Ana.*"
+     ],
+     [
+      "конкретна людина",
+      "**так**",
+      "*Îl întreb pe profesor.*"
+     ],
+     [
+      "«мене, тебе» з підсиленням",
+      "**так**",
+      "*Mă vrea pe mine.*"
+     ],
+     [
+      "«кого?»",
+      "**так**",
+      "*Pe cine aștepți?*"
+     ],
+     [
+      "річ",
+      "ні",
+      "*Citesc cartea.*"
+     ],
+     [
+      "якась людина, невідомо хто",
+      "ні",
+      "*Caut un medic.*"
+     ]
+    ]
+   }
+  },
+  "Після *pe* іменник зазвичай без хвостика: *pe profesor, pe mama*. Але з «мій» чи прикметником хвостик повертається: *pe profesor_ul_ meu*. Слова *mama, tata* тут лишаються як є.",
+  {
+   "table": {
+    "cap": "У минулому часі",
+    "head": [
+     "Він",
+     "Вона"
+    ],
+    "rows": [
+     [
+      "*L-am văzut pe Ion.*",
+      "*Am văzut-o pe Ana.*"
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "«Кого?» — чи це конкретна людина?",
+  "Ні (річ або «якийсь») → просто дієслово + іменник.",
+  "Так → постав *pe* перед людиною.",
+  "Додай займенник перед дієсловом за родом: {m|îl}, {f|o}, {m|îi}, {f|le}.",
+  "Перевір обидві частини: *_îl_ … _pe_*."
+ ],
+ "examples": [
+  {
+   "ro": "O cunosc pe Maria.",
+   "ua": "Я знаю Марію."
+  },
+  {
+   "ro": "Îl aștept pe Ion.",
+   "ua": "Я чекаю Йона."
+  },
+  {
+   "ro": "Pe cine cauți?",
+   "ua": "Кого ти шукаєш?"
+  },
+  {
+   "ro": "O sun pe mama în fiecare zi.",
+   "ua": "Я дзвоню мамі щодня."
+  },
+  {
+   "ro": "Îi văd pe colegii mei.",
+   "ua": "Я бачу своїх колег."
+  },
+  {
+   "ro": "L-am întrebat pe profesor.",
+   "ua": "Я спитав викладача."
+  },
+  {
+   "ro": "Am văzut-o pe Ana la bibliotecă.",
+   "ua": "Я бачив Ану в бібліотеці."
+  },
+  {
+   "ro": "Cunosc orașul bine.",
+   "ua": "Я добре знаю місто."
+  },
+  {
+   "ro": "Caut un medic bun.",
+   "ua": "Я шукаю доброго лікаря."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Văd Maria.",
+   "good": "O văd pe Maria.",
+   "why": "Людина → *pe* + займенник."
+  },
+  {
+   "bad": "Văd pe Maria.",
+   "good": "O văd pe Maria.",
+   "why": "Сам *pe* недостатньо, потрібен ще займенник."
+  },
+  {
+   "bad": "O citesc pe cartea.",
+   "good": "Citesc cartea.",
+   "why": "Річ → без *pe* й без займенника."
+  },
+  {
+   "bad": "Cine aștepți?",
+   "good": "Pe cine aștepți?",
+   "why": "«**Кого**» → *pe cine*."
+  },
+  {
+   "bad": "Îl sun pe mama.",
+   "good": "O sun pe mama.",
+   "why": "*f:mama* → *o*."
+  },
+  {
+   "bad": "Îl văd pe profesorul.",
+   "good": "Îl văd pe profesor.",
+   "why": "Після *pe* без «мій» чи прикметника — без хвостика."
+  }
+ ],
+ "remember": [
+  "Людина: *_O_ văd _pe_ Ana. _Îl_ văd _pe_ Ion.*",
+  "Річ: *Văd casa.*",
+  "«Кого?» — *_Pe_ cine?*"
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*O văd ___ Maria.*",
+   "ua": "Я бачу Марію.",
+   "opts": [
+    "pe",
+    "la",
+    "pentru"
+   ],
+   "a": 0,
+   "why": "Людина → *pe*.",
+   "rule": "pe"
+  },
+  {
+   "t": "choice",
+   "q": "*___ cunosc pe Ion.*",
+   "ua": "Я знаю Йона.",
+   "opts": [
+    "Îl",
+    "O",
+    "Îi"
+   ],
+   "a": 0,
+   "why": "*Ion* → *îl*.",
+   "rule": "pe"
+  },
+  {
+   "t": "choice",
+   "q": "*___ sun pe mama.*",
+   "ua": "Я дзвоню мамі.",
+   "opts": [
+    "O",
+    "Îl",
+    "Le"
+   ],
+   "a": 0,
+   "why": "*f:mama* → *o*.",
+   "rule": "pe"
+  },
+  {
+   "t": "choice",
+   "q": "Як сказати «Я читаю книжку»?",
+   "opts": [
+    "Citesc cartea.",
+    "O citesc pe cartea.",
+    "Citesc pe cartea."
+   ],
+   "a": 0,
+   "why": "Річ → без *pe*.",
+   "rule": "pe"
+  },
+  {
+   "t": "choice",
+   "q": "*___ cauți?*",
+   "ua": "Кого ти шукаєш?",
+   "opts": [
+    "Pe cine",
+    "Cine",
+    "Ce"
+   ],
+   "a": 0,
+   "why": "«Кого» → *pe cine*.",
+   "rule": "pe"
+  },
+  {
+   "t": "choice",
+   "q": "*L-am întrebat pe ___.*",
+   "ua": "Я спитав викладача.",
+   "opts": [
+    "profesor",
+    "profesorul",
+    "un profesorul"
+   ],
+   "a": 0,
+   "why": "Після *pe* — без хвостика.",
+   "rule": "pe"
+  },
+  {
+   "t": "choice",
+   "q": "*___ văd pe colegii mei.*",
+   "ua": "Я бачу своїх колег.",
+   "opts": [
+    "Îi",
+    "Le",
+    "Îl"
+   ],
+   "a": 0,
+   "why": "Чоловіча множина → *îi*.",
+   "rule": "pe"
+  },
+  {
+   "t": "table",
+   "q": "Додай перше слово.",
+   "rows": [
+    [
+     "… aștept pe Ana.",
+     "O"
+    ],
+    [
+     "… aștept pe Ion.",
+     "Îl"
+    ],
+    [
+     "… aștept pe băieți.",
+     "Îi"
+    ],
+    [
+     "… aștept pe fete.",
+     "Le"
+    ]
+   ],
+   "why": "За родом і числом людини.",
+   "rule": "pe"
+  },
+  {
+   "t": "input",
+   "q": "Îl aștept ___ Ion.",
+   "ua": "Я чекаю Йона.",
+   "a": [
+    "pe"
+   ],
+   "why": "Ім'я людини → *pe*.",
+   "rule": "pe"
+  },
+  {
+   "t": "input",
+   "q": "Am văzut-___ pe Ana.",
+   "ua": "Я бачив Ану.",
+   "a": [
+    "o"
+   ],
+   "why": "*f:Ana* → *-o*.",
+   "rule": "pe"
+  },
+  {
+   "t": "input",
+   "q": "Pe ___ aștepți?",
+   "ua": "Кого ти чекаєш?",
+   "a": [
+    "cine"
+   ],
+   "why": "«Кого» → *pe cine*.",
+   "rule": "pe"
+  },
+  {
+   "t": "order",
+   "ua": "Я чекаю Ану.",
+   "ro": [
+    "O aștept pe Ana."
+   ],
+   "extra": [
+    "îl",
+    "la"
+   ],
+   "why": "*o … pe Ana*.",
+   "rule": "pe"
+  },
+  {
+   "t": "order",
+   "ua": "Я спитав викладача.",
+   "ro": [
+    "L-am întrebat pe profesor."
+   ],
+   "extra": [
+    "o",
+    "profesorul"
+   ],
+   "why": "*l-am … pe profesor*.",
+   "rule": "pe"
+  },
+  {
+   "t": "tr",
+   "ua": "Я знаю Марію.",
+   "ro": [
+    "O cunosc pe Maria.",
+    "O știu pe Maria."
+   ],
+   "why": "«Знати людину» — *a cunoaște*.",
+   "rule": "pe"
+  },
+  {
+   "t": "tr",
+   "ua": "Кого ти шукаєш?",
+   "ro": [
+    "Pe cine cauți?"
+   ],
+   "why": "*pe cine*.",
+   "rule": "pe"
+  },
+  {
+   "t": "tr",
+   "ua": "Я дзвоню мамі щодня.",
+   "ro": [
+    "O sun pe mama în fiecare zi.",
+    "În fiecare zi o sun pe mama.",
+    "O sun pe mama zilnic."
+   ],
+   "why": "*a suna pe cineva* — дзвонити комусь.",
+   "rule": "pe"
+  }
+ ]
+}

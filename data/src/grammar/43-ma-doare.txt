@@ -1,0 +1,72 @@
+title: Мене болить: mă doare capul
+lead: Готова конструкція для теми «У лікаря». Слово в слово як українською.
+== what
+Розповісти лікарю, що болить, а також сказати «мене турбує», «мене цікавить». Усе одним зразком.
+== compare
+Тут румунська й українська **збігаються повністю**: «**Мене** болить голова» — *_Mă_ doare capul*. Не «я маю біль», а саме «мене болить».
+Одна голова болить — *doare*. Болять очі — *dor*.
+== formula
+= mă / te / îl / o / ne / vă / îi / le + doare + один орган
+= mă / te / îl / o / ne / vă / îi / le + dor + кілька
+^ Хто хворий
+| Хто | Фраза
+| мене | *_Mă_ doare capul.*
+| тебе | *_Te_ doare capul?*
+| його / її | *_Îl_ doare capul.* / *_O_ doare capul.*
+| нас, вас | *_Ne_ doare… / _Vă_ doare…*
+| їх | *_Îi_ doare… / _Le_ doare…*
+^ Що болить
+| Один → *doare* | Багато → *dor*
+| *capul* (голова) | *ochii* (очі)
+| *gâtul* (горло) | *dinții* (зуби)
+| *stomacul, burta* (шлунок, живіт) | *picioarele* (ноги)
+| *spatele* (спина) | *urechile* (вуха)
+| *mâna, piciorul* (рука, нога) | *mâinile* (руки)
+Частина тіла — з хвостиком і без «мій».
+^ Як болить ще
+| Фраза | Переклад
+| *Am febră.* | У мене температура.
+| *Sunt răcit. / Sunt răcită.* | Я застудився / застудилася.
+| *Tușesc.* | Я кашляю.
+| *Mi-e rău.* | Мені погано.
+Так само працює *Mă interesează muzica* — «Мене цікавить музика».
+== steps
+Кого болить? Постав *mă, te, îl, o…*
+Один орган чи кілька? *doare* або *dor*.
+Назви орган **із хвостиком**: *capul, ochii*.
+Про минуле: *M-a durut capul.*
+== examples
+Mă doare capul. | Мене болить голова.
+Ce te doare? | Що тебе болить?
+Mă dor ochii. | Мене болять очі.
+Pe Hans îl doare piciorul. | Ганса болить нога.
+O doare gâtul. | Її болить горло.
+Vă doare spatele? | Вас болить спина?
+Am febră și mă doare gâtul. | У мене температура, і болить горло.
+Nu mă mai doare. | Мене більше не болить.
+M-a durut burta toată noaptea. | Мене всю ніч болів живіт.
+== mistakes
+Eu doare capul. | Mă doare capul. | «Мене» → *mă*.
+Mă doare ochii. | Mă dor ochii. | Кілька → *dor*.
+Mă doare capul meu. | Mă doare capul. | Чия голова, і так зрозуміло: «мій» зайве.
+Mă doare cap. | Mă doare capul. | Частина тіла — з хвостиком.
+Am durere capul. | Mă doare capul. | Українською ж теж: «мене болить».
+== remember
+*Mă doare* + один, *mă dor* + багато.
+Хвостик є, «мій» нема: *capul, gâtul, burta*.
+*Ce vă doare?* — запитання лікаря. *Am febră.* — відповідь.
+== ex
+c | doare | *___ doare capul.* | Мене болить голова. | Mă / Eu / Mie | «Мене» → *mă*.
+c | doare | *Mă ___ ochii.* | Мене болять очі. | dor / doare / durut | Кілька → *dor*.
+c | doare | *Mă doare ___.* | Мене болить горло. | gâtul / gât / gâtul meu | З хвостиком, без «мій».
+c | doare | *Ana este bolnavă. ___ doare burta.* | Ана хвора. Її болить живіт. | O / Îl / Ea | «Її» → *o*.
+c | doare | Лікар питає: «Що Вас болить?» | - | Ce vă doare? / Ce sunteți bolnav? / Cine vă doare? | *ce* + *vă* + *doare*.
+t | doare | *doare* чи *dor*? | capul = doare ; dinții = dor ; spatele = doare ; picioarele = dor ; gâtul = doare | Один → *doare*, кілька → *dor*.
+t | doare | Переклади частину тіла. | голова = capul ; очі = ochii ; спина = spatele ; рука = mâna ; живіт = burta | Одразу з хвостиком.
+i | doare | Ce te ___? | Що тебе болить? | doare | Однина.
+i | doare | Mă ___ picioarele. | Мене болять ноги. | dor | Множина.
+i | doare | Am ___ și tușesc. (температура) | У мене температура, і я кашляю. | febră | *a avea febră*.
+o | doare | У мене температура, і болить горло. | Am febră și mă doare gâtul. | sunt, dor | *am febră* + *mă doare*.
+r | doare | Мене болить голова. | Mă doare capul. | *mă doare* + *capul*.
+r | doare | Мене болять очі. | Mă dor ochii. | Кілька → *dor*.
+r | doare | Я застудився. | Sunt răcit. / Sunt răcită. / Am răcit. | Або *Am răcit*.

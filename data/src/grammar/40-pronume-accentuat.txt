@@ -1,0 +1,62 @@
+title: Зі мною, для тебе: cu mine, pentru tine
+lead: Після прийменника «я» стає mine, а «ти» — tine. Решта не змінюється.
+== what
+«Ходімо **зі мною**», «це **для тебе**», «я думаю **про неї**». Після прийменників потрібна особлива, **наголошена** форма займенника.
+Запам'ятати треба лише дві: *mine* і *tine*.
+== compare
+Українською після прийменника змінюються всі: «зі мн**ою**, для т**ебе**, про н**еї**». Румунською тільки «я» й «ти»:
+| Хто | Після прийменника | Приклад
+| *eu* | *_mine_* | *cu mine* — зі мною
+| *tu* | *_tine_* | *pentru tine* — для тебе
+| *el* | *el* | *despre el* — про нього
+| *ea* | *ea* | *la ea* — у неї, до неї
+| *noi* | *noi* | *cu noi* — з нами
+| *voi* | *voi* | *pentru voi* — для вас
+| *ei / ele* | *ei / ele* | *cu ei* — з ними
+| *dumneavoastră* | *dumneavoastră* | *cu dumneavoastră* — з Вами
+== formula
+= прийменник + mine / tine / el / ea / noi / voi / ei / ele
+^ З якими прийменниками
+| Прийменник | Приклад | Переклад
+| *cu* | *Vino cu mine!* | Ходімо зі мною!
+| *pentru* | *E pentru tine.* | Це для тебе.
+| *despre* | *Vorbim despre ei.* | Ми говоримо про них.
+| *la* | *Vino la mine!* | Приходь до мене!
+| *fără* | *Nu plec fără voi.* | Я не піду без вас.
+| *lângă* | *Stai lângă mine.* | Сядь біля мене.
+| *de la* | *Un mesaj de la ea.* | Повідомлення від неї.
+*la mine* має ще значення «в мене вдома»: *Hai la mine!* — «Ходімо до мене!»
+== steps
+Є прийменник? Отже, потрібна наголошена форма.
+«Я» → *mine*. «Ти» → *tine*.
+Інші особи — як у підметі: *el, ea, noi, voi, ei, ele*.
+== examples
+Vrei să vii cu mine? | Хочеш піти зі мною?
+Cadoul este pentru tine. | Подарунок для тебе.
+Vorbim despre ea. | Ми говоримо про неї.
+Ana locuiește cu noi. | Ана живе з нами.
+Pot să stau lângă voi? | Можна сісти біля вас?
+Nu plec fără el. | Я не піду без нього.
+Diseară mergem la ei. | Увечері йдемо до них.
+Am un mesaj de la ea. | У мене повідомлення від неї.
+== mistakes
+Vino cu eu! | Vino cu mine! | Після прийменника «я» → *mine*.
+Este pentru tu. | Este pentru tine. | «Ти» → *tine*.
+Vorbim despre lui. | Vorbim despre el. | *lui* — «його» (чий). Після прийменника — *el*.
+Merg cu ei două. (про дівчат) | Merg cu ele două. | Про дівчат → *ele*.
+== remember
+*cu mine, cu tine* — змінюються лише ці дві.
+*cu el, cu ea, cu noi, cu voi, cu ei, cu ele* — як завжди.
+== ex
+c | pron-ton | *Vino cu ___!* | Ходімо зі мною! | mine / eu / mă | Після прийменника → *mine*.
+c | pron-ton | *Este pentru ___.* (tu) | Це для тебе. | tine / tu / te | Після прийменника → *tine*.
+c | pron-ton | *Vorbim despre ___.* (Ion) | Ми говоримо про нього. | el / lui / îl | «Він» після прийменника не змінюється.
+c | pron-ton | *Locuiesc cu ___.* (Ana și Maria) | Я живу з ними. | ele / ei / lor | Дві жінки → *ele*.
+c | pron-ton | *Ana este aici. Stau lângă ___.* | Ана тут. Я сиджу біля неї. | ea / ei / o | «Вона» → *ea*.
+t | pron-ton | Додай *cu*. | eu = cu mine ; tu = cu tine ; el = cu el ; noi = cu noi ; voi = cu voi | Змінюються лише «я» і «ти».
+t | pron-ton | Переклади. | для мене = pentru mine ; без тебе = fără tine ; про неї = despre ea ; до нас = la noi | *pentru, fără, despre, la*.
+i | pron-ton | Cadoul este pentru ___. (я) | Подарунок для мене. | mine | Після *pentru* → *mine*.
+i | pron-ton | Nu plec fără ___. (ти) | Я не піду без тебе. | tine | Після *fără* → *tine*.
+o | pron-ton | Хочеш піти зі мною? | Vrei să vii cu mine? | eu, mă | *cu mine*.
+r | pron-ton | Ана живе з нами. | Ana locuiește cu noi. / Ana stă cu noi. | *cu noi* — без змін.
+r | pron-ton | Це для тебе. | Este pentru tine. / E pentru tine. / Asta este pentru tine. / Asta e pentru tine. | *pentru tine*.

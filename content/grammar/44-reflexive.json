@@ -1,0 +1,553 @@
+{
+ "n": 44,
+ "title": "Зворотні дієслова: mă trezesc, mă spăl",
+ "lead": "Наше «-ся» румунською відривається, стає попереду і змінюється за особою.",
+ "what": [
+  "«Прокидаю**сь**, вмиваю**ся**, одягаю**ся**, прогулюю**ся**» — це вся розповідь про твій день. Без цієї теми монолог *O zi obișnuită* не скласти."
+ ],
+ "compare": [
+  "Наше «-ся» однакове для всіх осіб. Румунське змінюється разом із дієсловом:",
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "я вмиваю**ся**",
+      "*_mă_ spăl*"
+     ],
+     [
+      "ти вмиваєш**ся**",
+      "*_te_ speli*"
+     ],
+     [
+      "він вмиваєть**ся**",
+      "*_se_ spală*"
+     ]
+    ]
+   }
+  },
+  "Списки не завжди збігаються:",
+  {
+   "ul": [
+    "тут «-ся» є, а там нема: вчитися — *a învăța*, сміятися — *a râde*;",
+    "там є, а тут нема: вставати — *a _se_ scula*, гуляти — *a _se_ plimba*, думати — *a _se_ gândi*."
+   ]
+  }
+ ],
+ "formula": [
+  {
+   "f": [
+    "mă / te / se / ne / vă / se",
+    "дієслово"
+   ]
+  },
+  {
+   "table": {
+    "cap": "a se trezi (прокидатися)",
+    "head": [
+     "Хто",
+     "Теперішній",
+     "Минулий"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*_mă_ trezesc*",
+      "*_m-_am trezit*"
+     ],
+     [
+      "*tu*",
+      "*_te_ trezești*",
+      "*_te-_ai trezit*"
+     ],
+     [
+      "*el / ea*",
+      "*_se_ trezește*",
+      "*_s-_a trezit*"
+     ],
+     [
+      "*noi*",
+      "*_ne_ trezim*",
+      "*_ne-_am trezit*"
+     ],
+     [
+      "*voi*",
+      "*_vă_ treziți*",
+      "*_v-_ați trezit*"
+     ],
+     [
+      "*ei / ele*",
+      "*_se_ trezesc*",
+      "*_s-_au trezit*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Дієслова для розповіді про день",
+    "head": [
+     "Дієслово",
+     "Форма «я»",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "*a se trezi*",
+      "*mă trezesc*",
+      "прокидатися"
+     ],
+     [
+      "*a se scula*",
+      "*mă scol*",
+      "вставати"
+     ],
+     [
+      "*a se spăla*",
+      "*mă spăl*",
+      "вмиватися, митися"
+     ],
+     [
+      "*a se îmbrăca*",
+      "*mă îmbrac*",
+      "одягатися"
+     ],
+     [
+      "*a se duce*",
+      "*mă duc*",
+      "іти"
+     ],
+     [
+      "*a se întoarce*",
+      "*mă întorc*",
+      "повертатися"
+     ],
+     [
+      "*a se odihni*",
+      "*mă odihnesc*",
+      "відпочивати"
+     ],
+     [
+      "*a se plimba*",
+      "*mă plimb*",
+      "гуляти"
+     ],
+     [
+      "*a se uita (la)*",
+      "*mă uit*",
+      "дивитися (на)"
+     ],
+     [
+      "*a se întâlni (cu)*",
+      "*mă întâlnesc*",
+      "зустрічатися (з)"
+     ],
+     [
+      "*a se culca*",
+      "*mă culc*",
+      "лягати спати"
+     ],
+     [
+      "*a se simți*",
+      "*mă simt*",
+      "почуватися"
+     ],
+     [
+      "*a se numi*",
+      "*mă numesc*",
+      "називатися"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Куди ставити",
+    "head": [
+     "Випадок",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*nu* + …",
+      "*_Nu mă_ trezesc devreme.*"
+     ],
+     [
+      "*să* + …",
+      "*Vreau _să mă_ odihnesc.*"
+     ],
+     [
+      "*o să* + …",
+      "*O _să mă_ duc la munte.*"
+     ],
+     [
+      "книжний майбутній",
+      "*_Mă voi_ duce la munte.*"
+     ],
+     [
+      "наказ «так»",
+      "*Trezește-_te_! Duceți-_vă_!*"
+     ],
+     [
+      "наказ «ні»",
+      "*Nu _te_ duce!*"
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "Згадай дієслово разом із *se*: *a _se_ spăla*.",
+  "Хто діє? Вибери: *mă, te, se, ne, vă, se*.",
+  "Постав перед дієсловом, а саме дієслово — у потрібну особу: *mă spăl*.",
+  "«Не» → *nu mă spăl*.",
+  "Минулий час → злий: *m-am spălat, s-a spălat*.",
+  "Дієприкметник після *s-a* **не змінюється**: *Ana s-a spăla_t_*."
+ ],
+ "examples": [
+  {
+   "ro": "Mă trezesc la ora șapte.",
+   "ua": "Я прокидаюся о сьомій."
+  },
+  {
+   "ro": "Cum te numești?",
+   "ua": "Як тебе звати?"
+  },
+  {
+   "ro": "Ana se îmbracă repede.",
+   "ua": "Ана швидко одягається."
+  },
+  {
+   "ro": "Ne plimbăm prin parc.",
+   "ua": "Ми гуляємо парком."
+  },
+  {
+   "ro": "Vă simțiți bine?",
+   "ua": "Ви добре почуваєтеся?"
+  },
+  {
+   "ro": "Seara mă uit la un film.",
+   "ua": "Увечері я дивлюся фільм."
+  },
+  {
+   "ro": "Nu mă culc târziu.",
+   "ua": "Я не лягаю пізно."
+  },
+  {
+   "ro": "Vreau să mă odihnesc.",
+   "ua": "Я хочу відпочити."
+  },
+  {
+   "ro": "Ieri m-am trezit târziu.",
+   "ua": "Вчора я прокинувся пізно."
+  },
+  {
+   "ro": "Ne-am întâlnit la cantină.",
+   "ua": "Ми зустрілися в їдальні."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Eu trezesc la șapte.",
+   "good": "Eu mă trezesc la șapte.",
+   "why": "Без *mă* вийде «я буджу когось»."
+  },
+  {
+   "bad": "Eu se trezesc.",
+   "good": "Eu mă trezesc.",
+   "why": "«Ся» змінюється: «я» → *mă*."
+  },
+  {
+   "bad": "Noi se plimbăm.",
+   "good": "Noi ne plimbăm.",
+   "why": "«Ми» → *ne*."
+  },
+  {
+   "bad": "Mă nu trezesc.",
+   "good": "Nu mă trezesc.",
+   "why": "*nu* — перед *mă*."
+  },
+  {
+   "bad": "Eu mă învăț româna.",
+   "good": "Eu învăț româna.",
+   "why": "«Вчуся» румунською без *mă*."
+  },
+  {
+   "bad": "Ana s-a trezită.",
+   "good": "Ana s-a trezit.",
+   "why": "У минулому часі форма незмінна."
+  },
+  {
+   "bad": "Eu plimb în parc.",
+   "good": "Eu mă plimb în parc.",
+   "why": "«Гуляти» — *a _se_ plimba*."
+  }
+ ],
+ "remember": [
+  "*mă, te, se, ne, vă, se*.",
+  "Минулий: *m-am, te-ai, s-a, ne-am, v-ați, s-au*.",
+  "*Mă trezesc, mă spăl, mă îmbrac, mă duc, mă întorc, mă culc* — готовий день."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Eu ___ trezesc la șapte.*",
+   "ua": "Я прокидаюся о сьомій.",
+   "opts": [
+    "mă",
+    "se",
+    "te"
+   ],
+   "a": 0,
+   "why": "«Я» → *mă*.",
+   "rule": "reflex"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana ___ îmbracă repede.*",
+   "ua": "Ана швидко одягається.",
+   "opts": [
+    "se",
+    "mă",
+    "o"
+   ],
+   "a": 0,
+   "why": "«Вона» → *se*.",
+   "rule": "reflex"
+  },
+  {
+   "t": "choice",
+   "q": "*Noi ___ plimbăm prin parc.*",
+   "ua": "Ми гуляємо парком.",
+   "opts": [
+    "ne",
+    "se",
+    "noi"
+   ],
+   "a": 0,
+   "why": "«Ми» → *ne*.",
+   "rule": "reflex"
+  },
+  {
+   "t": "choice",
+   "q": "*Cum ___ numești?*",
+   "ua": "Як тебе звати?",
+   "opts": [
+    "te",
+    "tu",
+    "se"
+   ],
+   "a": 0,
+   "why": "«Ти» → *te*.",
+   "rule": "reflex"
+  },
+  {
+   "t": "choice",
+   "q": "*Ieri ___ trezit târziu.* (eu)",
+   "ua": "Вчора я прокинувся пізно.",
+   "opts": [
+    "m-am",
+    "mă am",
+    "am mă"
+   ],
+   "a": 0,
+   "why": "*mă + am* = *m-am*.",
+   "rule": "reflex"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana ___ culcat la zece.*",
+   "ua": "Ана лягла о десятій.",
+   "opts": [
+    "s-a",
+    "se a",
+    "a se"
+   ],
+   "a": 0,
+   "why": "*se + a* = *s-a*.",
+   "rule": "reflex"
+  },
+  {
+   "t": "choice",
+   "q": "*Eu ___ româna.*",
+   "ua": "Я вчу румунську.",
+   "opts": [
+    "învăț",
+    "mă învăț",
+    "se învață"
+   ],
+   "a": 0,
+   "why": "«Вчитися» — без *mă*.",
+   "rule": "reflex"
+  },
+  {
+   "t": "choice",
+   "q": "*___ trezesc devreme.*",
+   "ua": "Я не прокидаюся рано.",
+   "opts": [
+    "Nu mă",
+    "Mă nu",
+    "Nu se"
+   ],
+   "a": 0,
+   "why": "*nu* перед *mă*.",
+   "rule": "reflex"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a se spăla*.",
+   "rows": [
+    [
+     "eu",
+     "mă spăl"
+    ],
+    [
+     "tu",
+     "te speli"
+    ],
+    [
+     "el",
+     "se spală"
+    ],
+    [
+     "noi",
+     "ne spălăm"
+    ],
+    [
+     "voi",
+     "vă spălați"
+    ],
+    [
+     "ei",
+     "se spală"
+    ]
+   ],
+   "why": "Міняються обидві частини.",
+   "rule": "reflex"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a se trezi* в минулий час.",
+   "rows": [
+    [
+     "eu",
+     "m-am trezit"
+    ],
+    [
+     "tu",
+     "te-ai trezit"
+    ],
+    [
+     "ea",
+     "s-a trezit"
+    ],
+    [
+     "noi",
+     "ne-am trezit"
+    ],
+    [
+     "voi",
+     "v-ați trezit"
+    ],
+    [
+     "ei",
+     "s-au trezit"
+    ]
+   ],
+   "why": "Злиття з дефісом.",
+   "rule": "reflex"
+  },
+  {
+   "t": "input",
+   "q": "Seara ___ uit la un film.",
+   "ua": "Увечері я дивлюся фільм.",
+   "a": [
+    "mă"
+   ],
+   "why": "*a se uita la* — дивитися на.",
+   "rule": "reflex"
+  },
+  {
+   "t": "input",
+   "q": "Vreau să ___ odihnesc.",
+   "ua": "Я хочу відпочити.",
+   "a": [
+    "mă"
+   ],
+   "why": "*mă* між *să* та дієсловом.",
+   "rule": "reflex"
+  },
+  {
+   "t": "input",
+   "q": "___ simțiți bine? (voi)",
+   "ua": "Ви добре почуваєтеся?",
+   "a": [
+    "Vă"
+   ],
+   "why": "«Ви» → *vă*.",
+   "rule": "reflex"
+  },
+  {
+   "t": "order",
+   "ua": "Я прокидаюся о сьомій.",
+   "ro": [
+    "Mă trezesc la ora șapte."
+   ],
+   "extra": [
+    "se",
+    "eu"
+   ],
+   "why": "*mă* + *trezesc*.",
+   "rule": "reflex"
+  },
+  {
+   "t": "order",
+   "ua": "Вчора ми зустрілися в їдальні.",
+   "ro": [
+    "Ieri ne-am întâlnit la cantină."
+   ],
+   "extra": [
+    "s-am",
+    "noi"
+   ],
+   "why": "*ne + am* = *ne-am*.",
+   "rule": "reflex"
+  },
+  {
+   "t": "tr",
+   "ua": "Я лягаю спати об одинадцятій.",
+   "ro": [
+    "Mă culc la ora unsprezece.",
+    "Mă culc la unsprezece.",
+    "Eu mă culc la ora unsprezece."
+   ],
+   "why": "*a se culca* → *mă culc*.",
+   "rule": "reflex"
+  },
+  {
+   "t": "tr",
+   "ua": "Я хочу відпочити.",
+   "ro": [
+    "Vreau să mă odihnesc.",
+    "Eu vreau să mă odihnesc."
+   ],
+   "why": "*să mă odihnesc*.",
+   "rule": "reflex"
+  },
+  {
+   "t": "tr",
+   "ua": "Ми гуляємо парком.",
+   "ro": [
+    "Ne plimbăm prin parc.",
+    "Ne plimbăm în parc.",
+    "Noi ne plimbăm prin parc.",
+    "Noi ne plimbăm în parc."
+   ],
+   "why": "*ne plimbăm*.",
+   "rule": "reflex"
+  }
+ ]
+}

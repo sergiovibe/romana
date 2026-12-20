@@ -1,0 +1,352 @@
+{
+ "n": 52,
+ "title": "Зворотний давальний: îmi amintesc, îmi dau seama",
+ "lead": "Дієслова, де «собі» обов'язкове: згадувати, уявляти, бажати.",
+ "what": [
+  "Деякі дієслова завжди ходять із «мені, тобі, собі». Без нього вони або нічого не значать, або значать інше.",
+  "Тема з другого підручника. Найкорисніші три: *îmi amintesc* (пам'ятаю, згадую), *îmi doresc* (бажаю), *îmi dau seama* (усвідомлюю)."
+ ],
+ "compare": [
+  "Українською теж буває «собі»: «уявляю **собі**», «купую **собі**». Румунською таких дієслів більше, а слово змінюється за особою:",
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "я уявляю собі",
+      "*_îmi_ imaginez*"
+     ],
+     [
+      "ти уявляєш собі",
+      "*_îți_ imaginezi*"
+     ],
+     [
+      "він уявляє собі",
+      "*_își_ imaginează*"
+     ]
+    ]
+   }
+  }
+ ],
+ "formula": [
+  {
+   "f": [
+    "îmi / îți / își / ne / vă / își",
+    "дієслово"
+   ]
+  },
+  {
+   "table": {
+    "cap": "a-și aminti (згадувати, пам'ятати)",
+    "head": [
+     "Хто",
+     "Теперішній",
+     "Минулий"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*_îmi_ amintesc*",
+      "*_mi-_am amintit*"
+     ],
+     [
+      "*tu*",
+      "*_îți_ amintești*",
+      "*_ți-_ai amintit*"
+     ],
+     [
+      "*el / ea*",
+      "*_își_ amintește*",
+      "*_și-_a amintit*"
+     ],
+     [
+      "*noi*",
+      "*_ne_ amintim*",
+      "*_ne-_am amintit*"
+     ],
+     [
+      "*voi*",
+      "*_vă_ amintiți*",
+      "*_v-_ați amintit*"
+     ],
+     [
+      "*ei / ele*",
+      "*_își_ amintesc*",
+      "*_și-_au amintit*"
+     ]
+    ]
+   }
+  },
+  "Від звичайного давального (тема 50) відрізняється лише «він» і «вони»: *_își_* замість *îi, le*.",
+  {
+   "table": {
+    "cap": "Найпотрібніші",
+    "head": [
+     "Дієслово",
+     "Форма «я»",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "*a-și aminti*",
+      "*îmi amintesc*",
+      "пам'ятати, згадувати"
+     ],
+     [
+      "*a-și dori*",
+      "*îmi doresc*",
+      "бажати"
+     ],
+     [
+      "*a-și da seama*",
+      "*îmi dau seama*",
+      "усвідомлювати"
+     ],
+     [
+      "*a-și imagina*",
+      "*îmi imaginez*",
+      "уявляти"
+     ],
+     [
+      "*a-și cumpăra*",
+      "*îmi cumpăr*",
+      "купувати собі"
+     ],
+     [
+      "*a-și face griji*",
+      "*îmi fac griji*",
+      "хвилюватися"
+     ],
+     [
+      "*a-și cere scuze*",
+      "*îmi cer scuze*",
+      "перепрошувати"
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "Згадай дієслово разом із *își*: *a-_și_ aminti*.",
+  "«Я» → *îmi*, «ти» → *îți*, «він, вони» → *își*, «ми» → *ne*, «ви» → *vă*.",
+  "Постав перед дієсловом.",
+  "Минулий час → злий: *mi-am amintit, și-a amintit*."
+ ],
+ "examples": [
+  {
+   "ro": "Îmi amintesc de vacanța de vară.",
+   "ua": "Я пам'ятаю літні канікули."
+  },
+  {
+   "ro": "Îți dai seama că este târziu?",
+   "ua": "Ти розумієш, що вже пізно?"
+  },
+  {
+   "ro": "Ana își dorește o mașină.",
+   "ua": "Ана мріє про машину."
+  },
+  {
+   "ro": "Nu-mi amintesc cuvântul.",
+   "ua": "Я не пам'ятаю слова."
+  },
+  {
+   "ro": "Îmi cer scuze!",
+   "ua": "Перепрошую!"
+  },
+  {
+   "ro": "Nu-ți face griji!",
+   "ua": "Не хвилюйся!"
+  },
+  {
+   "ro": "Mi-am cumpărat un dicționar.",
+   "ua": "Я купив собі словник."
+  },
+  {
+   "ro": "Ei își imaginează viitorul.",
+   "ua": "Вони уявляють собі майбутнє."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Eu amintesc.",
+   "good": "Eu îmi amintesc.",
+   "why": "Без *îmi* це «я нагадую, згадую вголос»."
+  },
+  {
+   "bad": "Ana îi dorește o mașină. (собі)",
+   "good": "Ana își dorește o mașină.",
+   "why": "Собі → *își*. *îi* — комусь іншому."
+  },
+  {
+   "bad": "Mă amintesc.",
+   "good": "Îmi amintesc.",
+   "why": "Тут «собі», а не «себе» → *îmi*."
+  },
+  {
+   "bad": "Își am amintit.",
+   "good": "Mi-am amintit.",
+   "why": "«Я» → *mi-am*."
+  }
+ ],
+ "remember": [
+  "*îmi, îți, își, ne, vă, își*.",
+  "*Nu-mi amintesc cuvântul.* — рятівна фраза для усного іспиту.",
+  "*Îmi cer scuze! Nu-ți face griji!*"
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Nu ___ amintesc cuvântul.*",
+   "ua": "Я не пам'ятаю слова.",
+   "opts": [
+    "îmi",
+    "mă",
+    "mie"
+   ],
+   "a": 0,
+   "why": "«Собі», «я» → *îmi*.",
+   "rule": "refl-dat"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana ___ dorește o mașină.*",
+   "ua": "Ана мріє про машину.",
+   "opts": [
+    "își",
+    "îi",
+    "se"
+   ],
+   "a": 0,
+   "why": "«Вона» собі → *își*.",
+   "rule": "refl-dat"
+  },
+  {
+   "t": "choice",
+   "q": "*Noi ___ amintim de vacanță.*",
+   "ua": "Ми згадуємо канікули.",
+   "opts": [
+    "ne",
+    "își",
+    "nouă"
+   ],
+   "a": 0,
+   "why": "«Ми» → *ne*.",
+   "rule": "refl-dat"
+  },
+  {
+   "t": "choice",
+   "q": "*___ cer scuze!*",
+   "ua": "Перепрошую!",
+   "opts": [
+    "Îmi",
+    "Mă",
+    "Își"
+   ],
+   "a": 0,
+   "why": "«Я» → *îmi*.",
+   "rule": "refl-dat"
+  },
+  {
+   "t": "choice",
+   "q": "*Ieri ___ cumpărat un dicționar.*",
+   "ua": "Вчора я купив собі словник.",
+   "opts": [
+    "mi-am",
+    "m-am",
+    "îmi am"
+   ],
+   "a": 0,
+   "why": "*îmi + am* = *mi-am*.",
+   "rule": "refl-dat"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a-și aminti*.",
+   "rows": [
+    [
+     "eu",
+     "îmi amintesc"
+    ],
+    [
+     "tu",
+     "îți amintești"
+    ],
+    [
+     "el",
+     "își amintește"
+    ],
+    [
+     "noi",
+     "ne amintim"
+    ],
+    [
+     "voi",
+     "vă amintiți"
+    ],
+    [
+     "ei",
+     "își amintesc"
+    ]
+   ],
+   "why": "«Він» і «вони» → *își*.",
+   "rule": "refl-dat"
+  },
+  {
+   "t": "input",
+   "q": "Nu-ți face ___!",
+   "ua": "Не хвилюйся!",
+   "a": [
+    "griji"
+   ],
+   "why": "*a-și face griji*.",
+   "rule": "refl-dat"
+  },
+  {
+   "t": "input",
+   "q": "Îți dai ___ că este târziu?",
+   "ua": "Ти розумієш, що пізно?",
+   "a": [
+    "seama"
+   ],
+   "why": "*a-și da seama*.",
+   "rule": "refl-dat"
+  },
+  {
+   "t": "order",
+   "ua": "Я не пам'ятаю слова.",
+   "ro": [
+    "Nu-mi amintesc cuvântul."
+   ],
+   "extra": [
+    "mă",
+    "cuvânt"
+   ],
+   "why": "*nu îmi* = *nu-mi*.",
+   "rule": "refl-dat"
+  },
+  {
+   "t": "tr",
+   "ua": "Я купив собі словник.",
+   "ro": [
+    "Mi-am cumpărat un dicționar.",
+    "Eu mi-am cumpărat un dicționar."
+   ],
+   "why": "*mi-am cumpărat*.",
+   "rule": "refl-dat"
+  },
+  {
+   "t": "tr",
+   "ua": "Перепрошую!",
+   "ro": [
+    "Îmi cer scuze!",
+    "Scuze!",
+    "Scuzați-mă!"
+   ],
+   "why": "*îmi cer scuze*.",
+   "rule": "refl-dat"
+  }
+ ]
+}

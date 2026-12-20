@@ -1,0 +1,389 @@
+{
+ "n": 43,
+ "title": "Мене болить: mă doare capul",
+ "lead": "Готова конструкція для теми «У лікаря». Слово в слово як українською.",
+ "what": [
+  "Розповісти лікарю, що болить, а також сказати «мене турбує», «мене цікавить». Усе одним зразком."
+ ],
+ "compare": [
+  "Тут румунська й українська **збігаються повністю**: «**Мене** болить голова» — *_Mă_ doare capul*. Не «я маю біль», а саме «мене болить».",
+  "Одна голова болить — *doare*. Болять очі — *dor*."
+ ],
+ "formula": [
+  {
+   "f": [
+    "mă / te / îl / o / ne / vă / îi / le",
+    "doare",
+    "один орган"
+   ]
+  },
+  {
+   "f": [
+    "mă / te / îl / o / ne / vă / îi / le",
+    "dor",
+    "кілька"
+   ]
+  },
+  {
+   "table": {
+    "cap": "Хто хворий",
+    "head": [
+     "Хто",
+     "Фраза"
+    ],
+    "rows": [
+     [
+      "мене",
+      "*_Mă_ doare capul.*"
+     ],
+     [
+      "тебе",
+      "*_Te_ doare capul?*"
+     ],
+     [
+      "його / її",
+      "*_Îl_ doare capul.* / *_O_ doare capul.*"
+     ],
+     [
+      "нас, вас",
+      "*_Ne_ doare… / _Vă_ doare…*"
+     ],
+     [
+      "їх",
+      "*_Îi_ doare… / _Le_ doare…*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Що болить",
+    "head": [
+     "Один → *doare*",
+     "Багато → *dor*"
+    ],
+    "rows": [
+     [
+      "*capul* (голова)",
+      "*ochii* (очі)"
+     ],
+     [
+      "*gâtul* (горло)",
+      "*dinții* (зуби)"
+     ],
+     [
+      "*stomacul, burta* (шлунок, живіт)",
+      "*picioarele* (ноги)"
+     ],
+     [
+      "*spatele* (спина)",
+      "*urechile* (вуха)"
+     ],
+     [
+      "*mâna, piciorul* (рука, нога)",
+      "*mâinile* (руки)"
+     ]
+    ]
+   }
+  },
+  "Частина тіла — з хвостиком і без «мій».",
+  {
+   "table": {
+    "cap": "Як болить ще",
+    "head": [
+     "Фраза",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "*Am febră.*",
+      "У мене температура."
+     ],
+     [
+      "*Sunt răcit. / Sunt răcită.*",
+      "Я застудився / застудилася."
+     ],
+     [
+      "*Tușesc.*",
+      "Я кашляю."
+     ],
+     [
+      "*Mi-e rău.*",
+      "Мені погано."
+     ]
+    ]
+   }
+  },
+  "Так само працює *Mă interesează muzica* — «Мене цікавить музика»."
+ ],
+ "steps": [
+  "Кого болить? Постав *mă, te, îl, o…*",
+  "Один орган чи кілька? *doare* або *dor*.",
+  "Назви орган **із хвостиком**: *capul, ochii*.",
+  "Про минуле: *M-a durut capul.*"
+ ],
+ "examples": [
+  {
+   "ro": "Mă doare capul.",
+   "ua": "Мене болить голова."
+  },
+  {
+   "ro": "Ce te doare?",
+   "ua": "Що тебе болить?"
+  },
+  {
+   "ro": "Mă dor ochii.",
+   "ua": "Мене болять очі."
+  },
+  {
+   "ro": "Pe Hans îl doare piciorul.",
+   "ua": "Ганса болить нога."
+  },
+  {
+   "ro": "O doare gâtul.",
+   "ua": "Її болить горло."
+  },
+  {
+   "ro": "Vă doare spatele?",
+   "ua": "Вас болить спина?"
+  },
+  {
+   "ro": "Am febră și mă doare gâtul.",
+   "ua": "У мене температура, і болить горло."
+  },
+  {
+   "ro": "Nu mă mai doare.",
+   "ua": "Мене більше не болить."
+  },
+  {
+   "ro": "M-a durut burta toată noaptea.",
+   "ua": "Мене всю ніч болів живіт."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Eu doare capul.",
+   "good": "Mă doare capul.",
+   "why": "«Мене» → *mă*."
+  },
+  {
+   "bad": "Mă doare ochii.",
+   "good": "Mă dor ochii.",
+   "why": "Кілька → *dor*."
+  },
+  {
+   "bad": "Mă doare capul meu.",
+   "good": "Mă doare capul.",
+   "why": "Чия голова, і так зрозуміло: «мій» зайве."
+  },
+  {
+   "bad": "Mă doare cap.",
+   "good": "Mă doare capul.",
+   "why": "Частина тіла — з хвостиком."
+  },
+  {
+   "bad": "Am durere capul.",
+   "good": "Mă doare capul.",
+   "why": "Українською ж теж: «мене болить»."
+  }
+ ],
+ "remember": [
+  "*Mă doare* + один, *mă dor* + багато.",
+  "Хвостик є, «мій» нема: *capul, gâtul, burta*.",
+  "*Ce vă doare?* — запитання лікаря. *Am febră.* — відповідь."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*___ doare capul.*",
+   "ua": "Мене болить голова.",
+   "opts": [
+    "Mă",
+    "Eu",
+    "Mie"
+   ],
+   "a": 0,
+   "why": "«Мене» → *mă*.",
+   "rule": "doare"
+  },
+  {
+   "t": "choice",
+   "q": "*Mă ___ ochii.*",
+   "ua": "Мене болять очі.",
+   "opts": [
+    "dor",
+    "doare",
+    "durut"
+   ],
+   "a": 0,
+   "why": "Кілька → *dor*.",
+   "rule": "doare"
+  },
+  {
+   "t": "choice",
+   "q": "*Mă doare ___.*",
+   "ua": "Мене болить горло.",
+   "opts": [
+    "gâtul",
+    "gât",
+    "gâtul meu"
+   ],
+   "a": 0,
+   "why": "З хвостиком, без «мій».",
+   "rule": "doare"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana este bolnavă. ___ doare burta.*",
+   "ua": "Ана хвора. Її болить живіт.",
+   "opts": [
+    "O",
+    "Îl",
+    "Ea"
+   ],
+   "a": 0,
+   "why": "«Її» → *o*.",
+   "rule": "doare"
+  },
+  {
+   "t": "choice",
+   "q": "Лікар питає: «Що Вас болить?»",
+   "opts": [
+    "Ce vă doare?",
+    "Ce sunteți bolnav?",
+    "Cine vă doare?"
+   ],
+   "a": 0,
+   "why": "*ce* + *vă* + *doare*.",
+   "rule": "doare"
+  },
+  {
+   "t": "table",
+   "q": "*doare* чи *dor*?",
+   "rows": [
+    [
+     "capul",
+     "doare"
+    ],
+    [
+     "dinții",
+     "dor"
+    ],
+    [
+     "spatele",
+     "doare"
+    ],
+    [
+     "picioarele",
+     "dor"
+    ],
+    [
+     "gâtul",
+     "doare"
+    ]
+   ],
+   "why": "Один → *doare*, кілька → *dor*.",
+   "rule": "doare"
+  },
+  {
+   "t": "table",
+   "q": "Переклади частину тіла.",
+   "rows": [
+    [
+     "голова",
+     "capul"
+    ],
+    [
+     "очі",
+     "ochii"
+    ],
+    [
+     "спина",
+     "spatele"
+    ],
+    [
+     "рука",
+     "mâna"
+    ],
+    [
+     "живіт",
+     "burta"
+    ]
+   ],
+   "why": "Одразу з хвостиком.",
+   "rule": "doare"
+  },
+  {
+   "t": "input",
+   "q": "Ce te ___?",
+   "ua": "Що тебе болить?",
+   "a": [
+    "doare"
+   ],
+   "why": "Однина.",
+   "rule": "doare"
+  },
+  {
+   "t": "input",
+   "q": "Mă ___ picioarele.",
+   "ua": "Мене болять ноги.",
+   "a": [
+    "dor"
+   ],
+   "why": "Множина.",
+   "rule": "doare"
+  },
+  {
+   "t": "input",
+   "q": "Am ___ și tușesc. (температура)",
+   "ua": "У мене температура, і я кашляю.",
+   "a": [
+    "febră"
+   ],
+   "why": "*a avea febră*.",
+   "rule": "doare"
+  },
+  {
+   "t": "order",
+   "ua": "У мене температура, і болить горло.",
+   "ro": [
+    "Am febră și mă doare gâtul."
+   ],
+   "extra": [
+    "sunt",
+    "dor"
+   ],
+   "why": "*am febră* + *mă doare*.",
+   "rule": "doare"
+  },
+  {
+   "t": "tr",
+   "ua": "Мене болить голова.",
+   "ro": [
+    "Mă doare capul."
+   ],
+   "why": "*mă doare* + *capul*.",
+   "rule": "doare"
+  },
+  {
+   "t": "tr",
+   "ua": "Мене болять очі.",
+   "ro": [
+    "Mă dor ochii."
+   ],
+   "why": "Кілька → *dor*.",
+   "rule": "doare"
+  },
+  {
+   "t": "tr",
+   "ua": "Я застудився.",
+   "ro": [
+    "Sunt răcit.",
+    "Sunt răcită.",
+    "Am răcit."
+   ],
+   "why": "Або *Am răcit*.",
+   "rule": "doare"
+  }
+ ]
+}

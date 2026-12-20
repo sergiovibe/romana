@@ -1,0 +1,77 @@
+title: Мені, тобі, йому: îmi, îți, îi
+lead: Îmi dai, îți spun, îi scriu. Знову маленьке слово перед дієсловом.
+== what
+«Дай **мені**», «я **тобі** кажу», «він **нам** пояснює». Це найпотрібніша частина давального: з неї виростає *îmi place* (тема 51).
+== compare
+| Українською | Коротка (перед дієсловом) | Довга (з наголосом)
+| мені | *_îmi_* | *mie*
+| тобі | *_îți_* | *ție*
+| йому / їй | *_îi_* | *lui / ei*
+| нам | *_ne_* | *nouă*
+| вам, Вам | *_vă_* | *vouă*
+| їм | *_le_* | *lor*
+Коротка потрібна **завжди**. Довга — лише для підсилення чи коротких відповідей: *— Cui? — _Mie_!* («— Кому? — Мені!»).
+«Йому» і «їй» — одне слово *îi*. Зрозуміло з контексту, або додай: *Îi dau _ei_*.
+== formula
+= îmi / îți / îi / ne / vă / le + дієслово
+^ У минулому часі: злиття
+| Кому | Теперішній | Минулий
+| мені | *îmi dă* | *_mi-_a dat*
+| тобі | *îți dă* | *_ți-_a dat*
+| йому, їй | *îi dă* | *_i-_a dat*
+| нам | *ne dă* | *_ne-_a dat*
+| вам | *vă dă* | *_v-_a dat*
+| їм | *le dă* | *_le-_a dat*
+^ Інші місця
+| Випадок | Приклад
+| *nu* + … | *Nu îmi spune.* = *Nu-mi spune.*
+| *să* + … | *Vreau să îți spun.* = *Vreau să-ți spun.*
+| наказ «так» | *Spune-_mi_! Dă-_mi_!*
+| наказ «ні» | *Nu-_mi_ spune!*
+Не плутай: *_îl_ văd* — **його** бачу (кого?), *_îi_ scriu* — **йому** пишу (кому?).
+== steps
+Спитай «кому?».
+Обери: *îmi, îți, îi, ne, vă, le*.
+Постав перед дієсловом: *îmi spune*.
+Минулий час → відкинь *î* і злий: *mi-a spus*.
+Прохання → у кінець через дефіс: *Spune-mi!*
+== examples
+Îmi dai un pix, te rog? | Даси мені ручку, будь ласка?
+Îți spun mâine. | Скажу тобі завтра.
+Îi scriu în fiecare zi. | Я пишу йому (їй) щодня.
+Profesorul ne explică lecția. | Викладач пояснює нам урок.
+Vă mulțumesc! | Дякую Вам!
+Le trimit o fotografie. | Я надсилаю їм фотографію.
+Mi-a spus că vine. | Він сказав мені, що прийде.
+I-am dat cartea. | Я дав йому (їй) книжку.
+Spuneți-mi, vă rog, unde este gara! | Скажіть мені, будь ласка, де вокзал!
+Vreau să-ți arăt ceva. | Я хочу тобі щось показати.
+== mistakes
+El mă spune. | El îmi spune. | «Мені» → *îmi*. *mă* — «мене».
+Îmi a spus. | Mi-a spus. | Перед *a* → *mi-*.
+Spune mie! | Spune-mi! | Прохання → коротка форма через дефіс.
+Îl scriu un mesaj. | Îi scriu un mesaj. | «Йому» → *îi*. *îl* — «його».
+Îi scriu (їм) | Le scriu | «Їм» → *le*.
+Mulțumesc dumneavoastră! | Vă mulțumesc! | «Дякую Вам» → *vă* перед дієсловом.
+== remember
+*îmi, îți, îi, ne, vă, le*.
+Минулий: *mi-a, ți-a, i-a, ne-a, v-a, le-a*.
+*Spuneți-mi… Vă mulțumesc. Îmi pare bine.* — три фрази для будь-якої розмови.
+== ex
+c | dat-pron | *___ dai un pix?* | Даси мені ручку? | Îmi / Mă / Mie | «Мені» → *îmi*.
+c | dat-pron | *___ spun mâine.* | Скажу тобі завтра. | Îți / Te / Tu | «Тобі» → *îți*.
+c | dat-pron | *Ana e la Iași. ___ scriu des.* | Ана в Яссах. Я їй часто пишу. | Îi / O / Îl | «Їй» → *îi*.
+c | dat-pron | *Profesorul ___ explică lecția.* (noi) | Викладач пояснює нам урок. | ne / noi / nouă | «Нам» → *ne*.
+c | dat-pron | *El ___ spus că vine.* (eu) | Він сказав мені, що прийде. | mi-a / îmi a / m-a | *îmi + a* = *mi-a*.
+c | dat-pron | *___ mulțumesc, domnule profesor!* | Дякую Вам, пане викладачу! | Vă / Voi / Îmi | «Вам» → *vă*.
+c | dat-pron | *— Cui îi este foame? — ___!* | — Хто голодний? — Я! | Mie / Îmi / Mă | Коротка відповідь → довга форма.
+t | dat-pron | Переклади. | мені = îmi ; тобі = îți ; йому = îi ; нам = ne ; вам = vă ; їм = le | Шість коротких форм.
+t | dat-pron | Постав у минулий час. | îmi spune = mi-a spus ; îți spune = ți-a spus ; îi spune = i-a spus ; ne spune = ne-a spus ; le spune = le-a spus | Відкинь *î*, додай дефіс.
+i | dat-pron | Spuneți-___, vă rog, unde este gara! | Скажіть мені, будь ласка, де вокзал! | mi | Наказ → *-mi*.
+i | dat-pron | ___ trimit o fotografie. (їм) | Я надсилаю їм фотографію. | Le | «Їм» → *le*.
+i | dat-pron | Vreau să-___ spun ceva. (тобі) | Я хочу тобі щось сказати. | ți | *să îți* = *să-ți*.
+o | dat-pron | Він сказав мені, що прийде. | Mi-a spus că vine. | îmi, dacă | *mi-a spus*.
+o | dat-pron | Викладач пояснює нам урок. | Profesorul ne explică lecția. | noi, explic | *ne* перед дієсловом.
+r | dat-pron | Даси мені ручку? | Îmi dai un pix? / Îmi dai un stilou? / Poți să-mi dai un pix? / Poți să îmi dai un pix? | *îmi dai*.
+r | dat-pron | Я пишу їй щодня. | Îi scriu în fiecare zi. / Eu îi scriu în fiecare zi. / Îi scriu zilnic. | «Їй» → *îi*.
+r | dat-pron | Дякую Вам за допомогу! | Vă mulțumesc pentru ajutor! / Mulțumesc pentru ajutor! | *a mulțumi pentru*.

@@ -1,0 +1,351 @@
+{
+ "n": 45,
+ "title": "Який, що, хто: care, ce, cine",
+ "lead": "«Хлопець, який…» і «фільм, що…» — одним словом care. З прийменником воно йде вперед.",
+ "what": [
+  "Щоб з'єднати два речення про одну людину чи річ: «У мене є друг. Він живе в Яссах» → «У мене є друг, **який** живе в Яссах».",
+  "Мова одразу звучить доросліше. Для монологу двох-трьох таких речень достатньо."
+ ],
+ "compare": [
+  "Українською «який» змінюється: «як**ий**, як**а**, як**і**, як**ого**». Румунською *_care_* — **одне** слово для всіх.",
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "друг, **який** живе тут",
+      "*prietenul _care_ locuiește aici*"
+     ],
+     [
+      "подруга, **яка** живе тут",
+      "*prietena _care_ locuiește aici*"
+     ],
+     [
+      "друзі, **які** живуть тут",
+      "*prietenii _care_ locuiesc aici*"
+     ]
+    ]
+   }
+  },
+  "Складніше з «якого»: додаємо *_pe_* і ще раз кажемо «його»: *filmul _pe care l-_am văzut* — «фільм, **якого його** я бачив»."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Три випадки",
+    "head": [
+     "Українською",
+     "Румунською",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "який (сам діє)",
+      "*care*",
+      "*fata _care_ cântă* — дівчина, яка співає"
+     ],
+     [
+      "якого, яку (його бачать, читають)",
+      "*pe care* + *îl / o / îi / le*",
+      "*cartea _pe care o_ citesc* — книжка, яку я читаю"
+     ],
+     [
+      "з яким, про який",
+      "прийменник + *care*",
+      "*colegul _cu care_ lucrez* — колега, з яким я працюю"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Без іменника попереду",
+    "head": [
+     "Слово",
+     "Значення",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*ce*",
+      "що",
+      "*Nu știu _ce_ vrei.* — Не знаю, що ти хочеш."
+     ],
+     [
+      "*cine*",
+      "хто",
+      "*Știu _cine_ este.* — Я знаю, хто це."
+     ],
+     [
+      "*ceea ce*",
+      "те, що",
+      "*Fac _ceea ce_ îmi place.* — Роблю те, що мені подобається."
+     ],
+     [
+      "*unde*",
+      "де, куди",
+      "*orașul _unde_ locuiesc* — місто, де я живу"
+     ]
+    ]
+   }
+  },
+  "Питальне *care* — «котрий»: *Care este numele tău?* — «Яке твоє ім'я?»"
+ ],
+ "steps": [
+  "Скажи два прості речення: *Am un prieten. El locuiește la Iași.*",
+  "Знайди спільне: *prieten = el*.",
+  "Він **сам діє**? Заміни «він» на *care*: *Am un prieten _care_ locuiește la Iași.*",
+  "Його **бачать, читають, чекають**? → *pe care* + займенник: *cartea _pe care o_ citesc*.",
+  "Є прийменник? Постав його **перед** *care*: *cu care, despre care, la care*."
+ ],
+ "examples": [
+  {
+   "ro": "Am un prieten care locuiește la Iași.",
+   "ua": "У мене є друг, який живе в Яссах."
+  },
+  {
+   "ro": "Cartea pe care o citesc este interesantă.",
+   "ua": "Книжка, яку я читаю, цікава."
+  },
+  {
+   "ro": "Filmul pe care l-am văzut ieri a fost bun.",
+   "ua": "Фільм, який я бачив учора, був хороший."
+  },
+  {
+   "ro": "Colegul cu care locuiesc este din Moldova.",
+   "ua": "Колега, з яким я живу, з Молдови."
+  },
+  {
+   "ro": "Orașul în care locuiesc este mic.",
+   "ua": "Місто, в якому я живу, маленьке."
+  },
+  {
+   "ro": "Nu știu ce să fac.",
+   "ua": "Я не знаю, що робити."
+  },
+  {
+   "ro": "Știi cine este doamna aceea?",
+   "ua": "Ти знаєш, хто та пані?"
+  },
+  {
+   "ro": "Care este mâncarea ta preferată?",
+   "ua": "Яка твоя улюблена страва?"
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Cartea care citesc…",
+   "good": "Cartea pe care o citesc…",
+   "why": "Книжка не читає сама, її читають → *pe care o*."
+  },
+  {
+   "bad": "Filmul pe care am văzut…",
+   "good": "Filmul pe care l-am văzut…",
+   "why": "Після *pe care* повтори «його»: *l-*."
+  },
+  {
+   "bad": "Colegul care lucrez cu…",
+   "good": "Colegul cu care lucrez…",
+   "why": "Прийменник — перед *care*."
+  },
+  {
+   "bad": "prietenul ce locuiește (у розмові)",
+   "good": "prietenul care locuiește",
+   "why": "*ce* після іменника — книжне. Кажи *care*."
+  },
+  {
+   "bad": "Nu știu care vrei. (що хочеш)",
+   "good": "Nu știu ce vrei.",
+   "why": "«Що» без іменника → *ce*."
+  }
+ ],
+ "remember": [
+  "Сам діє → *care*. Його … → *pe care* + *îl, o, îi, le*.",
+  "З прийменником: *cu care, la care, despre care, în care*.",
+  "*care* не змінюється за родом і числом."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Am un prieten ___ locuiește la Iași.*",
+   "ua": "У мене є друг, який живе в Яссах.",
+   "opts": [
+    "care",
+    "pe care",
+    "cine"
+   ],
+   "a": 0,
+   "why": "Друг сам діє → *care*.",
+   "rule": "care"
+  },
+  {
+   "t": "choice",
+   "q": "*Cartea ___ citesc este bună.*",
+   "ua": "Книжка, яку я читаю, гарна.",
+   "opts": [
+    "pe care o",
+    "care",
+    "pe care"
+   ],
+   "a": 0,
+   "why": "Її читають → *pe care o*.",
+   "rule": "care"
+  },
+  {
+   "t": "choice",
+   "q": "*Filmul pe care ___ văzut a fost bun.*",
+   "ua": "Фільм, який я бачив, був хороший.",
+   "opts": [
+    "l-am",
+    "am",
+    "o am"
+   ],
+   "a": 0,
+   "why": "*n:filmul* → *îl* → *l-am*.",
+   "rule": "care"
+  },
+  {
+   "t": "choice",
+   "q": "*Colegul ___ locuiesc este din Moldova.*",
+   "ua": "Колега, з яким я живу, з Молдови.",
+   "opts": [
+    "cu care",
+    "care cu",
+    "pe care"
+   ],
+   "a": 0,
+   "why": "Прийменник перед *care*.",
+   "rule": "care"
+  },
+  {
+   "t": "choice",
+   "q": "*Nu știu ___ vrei.*",
+   "ua": "Я не знаю, що ти хочеш.",
+   "opts": [
+    "ce",
+    "care",
+    "cine"
+   ],
+   "a": 0,
+   "why": "Без іменника → *ce*.",
+   "rule": "care"
+  },
+  {
+   "t": "choice",
+   "q": "*Știi ___ este domnul acela?*",
+   "ua": "Ти знаєш, хто той пан?",
+   "opts": [
+    "cine",
+    "care",
+    "ce"
+   ],
+   "a": 0,
+   "why": "«Хто» → *cine*.",
+   "rule": "care"
+  },
+  {
+   "t": "table",
+   "q": "Додай після *pe care*.",
+   "rows": [
+    [
+     "cartea (eu citesc)",
+     "o"
+    ],
+    [
+     "filmul (eu văd)",
+     "îl"
+    ],
+    [
+     "florile (eu cumpăr)",
+     "le"
+    ],
+    [
+     "pantofii (eu port)",
+     "îi"
+    ]
+   ],
+   "why": "Той самий вибір, що в темі 41.",
+   "rule": "care"
+  },
+  {
+   "t": "table",
+   "q": "З'єднай прийменник.",
+   "rows": [
+    [
+     "з яким",
+     "cu care"
+    ],
+    [
+     "про який",
+     "despre care"
+    ],
+    [
+     "у якому",
+     "în care"
+    ],
+    [
+     "до якого",
+     "la care"
+    ]
+   ],
+   "why": "Прийменник + *care*.",
+   "rule": "care"
+  },
+  {
+   "t": "input",
+   "q": "Orașul în ___ locuiesc este mic.",
+   "ua": "Місто, в якому я живу, маленьке.",
+   "a": [
+    "care"
+   ],
+   "why": "*în care*.",
+   "rule": "care"
+  },
+  {
+   "t": "input",
+   "q": "___ este mâncarea ta preferată?",
+   "ua": "Яка твоя улюблена страва?",
+   "a": [
+    "Care"
+   ],
+   "why": "«Котра?» → *care*.",
+   "rule": "care"
+  },
+  {
+   "t": "order",
+   "ua": "Книжка, яку я читаю, цікава.",
+   "ro": [
+    "Cartea pe care o citesc este interesantă."
+   ],
+   "extra": [
+    "îl",
+    "ce"
+   ],
+   "why": "*pe care o*.",
+   "rule": "care"
+  },
+  {
+   "t": "tr",
+   "ua": "У мене є друг, який живе в Яссах.",
+   "ro": [
+    "Am un prieten care locuiește la Iași.",
+    "Am un prieten care stă la Iași.",
+    "Am un prieten care locuiește în Iași."
+   ],
+   "why": "*care* + дієслово.",
+   "rule": "care"
+  },
+  {
+   "t": "tr",
+   "ua": "Я не знаю, що робити.",
+   "ro": [
+    "Nu știu ce să fac."
+   ],
+   "why": "*ce să* + «я».",
+   "rule": "care"
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+{
+ "n": 40,
+ "title": "Зі мною, для тебе: cu mine, pentru tine",
+ "lead": "Після прийменника «я» стає mine, а «ти» — tine. Решта не змінюється.",
+ "what": [
+  "«Ходімо **зі мною**», «це **для тебе**», «я думаю **про неї**». Після прийменників потрібна особлива, **наголошена** форма займенника.",
+  "Запам'ятати треба лише дві: *mine* і *tine*."
+ ],
+ "compare": [
+  "Українською після прийменника змінюються всі: «зі мн**ою**, для т**ебе**, про н**еї**». Румунською тільки «я» й «ти»:",
+  {
+   "table": {
+    "head": [
+     "Хто",
+     "Після прийменника",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*_mine_*",
+      "*cu mine* — зі мною"
+     ],
+     [
+      "*tu*",
+      "*_tine_*",
+      "*pentru tine* — для тебе"
+     ],
+     [
+      "*el*",
+      "*el*",
+      "*despre el* — про нього"
+     ],
+     [
+      "*ea*",
+      "*ea*",
+      "*la ea* — у неї, до неї"
+     ],
+     [
+      "*noi*",
+      "*noi*",
+      "*cu noi* — з нами"
+     ],
+     [
+      "*voi*",
+      "*voi*",
+      "*pentru voi* — для вас"
+     ],
+     [
+      "*ei / ele*",
+      "*ei / ele*",
+      "*cu ei* — з ними"
+     ],
+     [
+      "*dumneavoastră*",
+      "*dumneavoastră*",
+      "*cu dumneavoastră* — з Вами"
+     ]
+    ]
+   }
+  }
+ ],
+ "formula": [
+  {
+   "f": [
+    "прийменник",
+    "mine / tine / el / ea / noi / voi / ei / ele"
+   ]
+  },
+  {
+   "table": {
+    "cap": "З якими прийменниками",
+    "head": [
+     "Прийменник",
+     "Приклад",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "*cu*",
+      "*Vino cu mine!*",
+      "Ходімо зі мною!"
+     ],
+     [
+      "*pentru*",
+      "*E pentru tine.*",
+      "Це для тебе."
+     ],
+     [
+      "*despre*",
+      "*Vorbim despre ei.*",
+      "Ми говоримо про них."
+     ],
+     [
+      "*la*",
+      "*Vino la mine!*",
+      "Приходь до мене!"
+     ],
+     [
+      "*fără*",
+      "*Nu plec fără voi.*",
+      "Я не піду без вас."
+     ],
+     [
+      "*lângă*",
+      "*Stai lângă mine.*",
+      "Сядь біля мене."
+     ],
+     [
+      "*de la*",
+      "*Un mesaj de la ea.*",
+      "Повідомлення від неї."
+     ]
+    ]
+   }
+  },
+  "*la mine* має ще значення «в мене вдома»: *Hai la mine!* — «Ходімо до мене!»"
+ ],
+ "steps": [
+  "Є прийменник? Отже, потрібна наголошена форма.",
+  "«Я» → *mine*. «Ти» → *tine*.",
+  "Інші особи — як у підметі: *el, ea, noi, voi, ei, ele*."
+ ],
+ "examples": [
+  {
+   "ro": "Vrei să vii cu mine?",
+   "ua": "Хочеш піти зі мною?"
+  },
+  {
+   "ro": "Cadoul este pentru tine.",
+   "ua": "Подарунок для тебе."
+  },
+  {
+   "ro": "Vorbim despre ea.",
+   "ua": "Ми говоримо про неї."
+  },
+  {
+   "ro": "Ana locuiește cu noi.",
+   "ua": "Ана живе з нами."
+  },
+  {
+   "ro": "Pot să stau lângă voi?",
+   "ua": "Можна сісти біля вас?"
+  },
+  {
+   "ro": "Nu plec fără el.",
+   "ua": "Я не піду без нього."
+  },
+  {
+   "ro": "Diseară mergem la ei.",
+   "ua": "Увечері йдемо до них."
+  },
+  {
+   "ro": "Am un mesaj de la ea.",
+   "ua": "У мене повідомлення від неї."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Vino cu eu!",
+   "good": "Vino cu mine!",
+   "why": "Після прийменника «я» → *mine*."
+  },
+  {
+   "bad": "Este pentru tu.",
+   "good": "Este pentru tine.",
+   "why": "«Ти» → *tine*."
+  },
+  {
+   "bad": "Vorbim despre lui.",
+   "good": "Vorbim despre el.",
+   "why": "*lui* — «його» (чий). Після прийменника — *el*."
+  },
+  {
+   "bad": "Merg cu ei două. (про дівчат)",
+   "good": "Merg cu ele două.",
+   "why": "Про дівчат → *ele*."
+  }
+ ],
+ "remember": [
+  "*cu mine, cu tine* — змінюються лише ці дві.",
+  "*cu el, cu ea, cu noi, cu voi, cu ei, cu ele* — як завжди."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Vino cu ___!*",
+   "ua": "Ходімо зі мною!",
+   "opts": [
+    "mine",
+    "eu",
+    "mă"
+   ],
+   "a": 0,
+   "why": "Після прийменника → *mine*.",
+   "rule": "pron-ton"
+  },
+  {
+   "t": "choice",
+   "q": "*Este pentru ___.* (tu)",
+   "ua": "Це для тебе.",
+   "opts": [
+    "tine",
+    "tu",
+    "te"
+   ],
+   "a": 0,
+   "why": "Після прийменника → *tine*.",
+   "rule": "pron-ton"
+  },
+  {
+   "t": "choice",
+   "q": "*Vorbim despre ___.* (Ion)",
+   "ua": "Ми говоримо про нього.",
+   "opts": [
+    "el",
+    "lui",
+    "îl"
+   ],
+   "a": 0,
+   "why": "«Він» після прийменника не змінюється.",
+   "rule": "pron-ton"
+  },
+  {
+   "t": "choice",
+   "q": "*Locuiesc cu ___.* (Ana și Maria)",
+   "ua": "Я живу з ними.",
+   "opts": [
+    "ele",
+    "ei",
+    "lor"
+   ],
+   "a": 0,
+   "why": "Дві жінки → *ele*.",
+   "rule": "pron-ton"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana este aici. Stau lângă ___.*",
+   "ua": "Ана тут. Я сиджу біля неї.",
+   "opts": [
+    "ea",
+    "ei",
+    "o"
+   ],
+   "a": 0,
+   "why": "«Вона» → *ea*.",
+   "rule": "pron-ton"
+  },
+  {
+   "t": "table",
+   "q": "Додай *cu*.",
+   "rows": [
+    [
+     "eu",
+     "cu mine"
+    ],
+    [
+     "tu",
+     "cu tine"
+    ],
+    [
+     "el",
+     "cu el"
+    ],
+    [
+     "noi",
+     "cu noi"
+    ],
+    [
+     "voi",
+     "cu voi"
+    ]
+   ],
+   "why": "Змінюються лише «я» і «ти».",
+   "rule": "pron-ton"
+  },
+  {
+   "t": "table",
+   "q": "Переклади.",
+   "rows": [
+    [
+     "для мене",
+     "pentru mine"
+    ],
+    [
+     "без тебе",
+     "fără tine"
+    ],
+    [
+     "про неї",
+     "despre ea"
+    ],
+    [
+     "до нас",
+     "la noi"
+    ]
+   ],
+   "why": "*pentru, fără, despre, la*.",
+   "rule": "pron-ton"
+  },
+  {
+   "t": "input",
+   "q": "Cadoul este pentru ___. (я)",
+   "ua": "Подарунок для мене.",
+   "a": [
+    "mine"
+   ],
+   "why": "Після *pentru* → *mine*.",
+   "rule": "pron-ton"
+  },
+  {
+   "t": "input",
+   "q": "Nu plec fără ___. (ти)",
+   "ua": "Я не піду без тебе.",
+   "a": [
+    "tine"
+   ],
+   "why": "Після *fără* → *tine*.",
+   "rule": "pron-ton"
+  },
+  {
+   "t": "order",
+   "ua": "Хочеш піти зі мною?",
+   "ro": [
+    "Vrei să vii cu mine?"
+   ],
+   "extra": [
+    "eu",
+    "mă"
+   ],
+   "why": "*cu mine*.",
+   "rule": "pron-ton"
+  },
+  {
+   "t": "tr",
+   "ua": "Ана живе з нами.",
+   "ro": [
+    "Ana locuiește cu noi.",
+    "Ana stă cu noi."
+   ],
+   "why": "*cu noi* — без змін.",
+   "rule": "pron-ton"
+  },
+  {
+   "t": "tr",
+   "ua": "Це для тебе.",
+   "ro": [
+    "Este pentru tine.",
+    "E pentru tine.",
+    "Asta este pentru tine.",
+    "Asta e pentru tine."
+   ],
+   "why": "*pentru tine*.",
+   "rule": "pron-ton"
+  }
+ ]
+}

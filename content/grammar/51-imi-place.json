@@ -1,0 +1,503 @@
+{
+ "n": 51,
+ "title": "Мені подобається, мені холодно: îmi place, mi-e frig",
+ "lead": "Шість готових зразків. Із них складається тема про вподобання, їжу й самопочуття.",
+ "what": [
+  "«Мені подобається», «мені холодно», «мені треба», «мені шкода» — українською все це давальний. Румунською теж!",
+  "Для усного іспиту це золото: *Îmi place…* підходить до будь-якої теми."
+ ],
+ "compare": [
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "**Мені** подобається фільм.",
+      "*_Îmi_ place filmul.*"
+     ],
+     [
+      "**Мені** холодно.",
+      "*_Mi-_e frig.*"
+     ],
+     [
+      "**Мені** потрібна ручка.",
+      "*_Îmi_ trebuie un pix.*"
+     ],
+     [
+      "**Мені** шкода.",
+      "*_Îmi_ pare rău.*"
+     ]
+    ]
+   }
+  },
+  "Дві відмінності:",
+  {
+   "ul": [
+    "«Люблю каву» теж найчастіше *Îmi place cafeaua*. *Iubesc* — про кохання;",
+    "«Я голодний» і «я хочу пити» румунською — теж «мені»: *Mi-e foame. Mi-e sete.*"
+   ]
+  }
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "1. Подобається",
+    "head": [
+     "Що подобається",
+     "Форма",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "одна річ",
+      "*place*",
+      "*Îmi _place_ muzic_a_.*"
+     ],
+     [
+      "багато речей",
+      "*plac*",
+      "*Îmi _plac_ flor_ile_.*"
+     ],
+     [
+      "дія",
+      "*place să*",
+      "*Îmi _place să_ citesc.*"
+     ]
+    ]
+   }
+  },
+  {
+   "f": [
+    "îmi / îți / îi / ne / vă / le",
+    "place / plac"
+   ]
+  },
+  "Річ — **з хвостиком**: *cafea_ua_, fructe_le_*. Минулий: *Mi-a plăcut filmul.*",
+  {
+   "table": {
+    "cap": "2. Стан: mi-e + слово",
+    "head": [
+     "Кому",
+     "*frig*",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "мені",
+      "*_mi-e_ frig*",
+      "мені холодно"
+     ],
+     [
+      "тобі",
+      "*_ți-e_ frig*",
+      "тобі холодно"
+     ],
+     [
+      "йому, їй",
+      "*_îi e_ frig* (*_îi este_*)",
+      "йому холодно"
+     ],
+     [
+      "нам",
+      "*_ne e_ frig* (*_ne este_*)",
+      "нам холодно"
+     ],
+     [
+      "вам",
+      "*_vă e_ frig* (*_vă este_*)",
+      "вам холодно"
+     ],
+     [
+      "їм",
+      "*_le e_ frig* (*_le este_*)",
+      "їм холодно"
+     ]
+    ]
+   }
+  },
+  "Так само: *foame* (голодно), *sete* (хочеться пити), *cald* (спекотно), *somn* (хочеться спати), *dor de* (сумую за), *teamă de* (боюся), *rău* (погано), *greu* (важко).",
+  {
+   "table": {
+    "cap": "3. Решта зразків",
+    "head": [
+     "Фраза",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "*Îmi trebuie un dicționar.*",
+      "Мені потрібен словник."
+     ],
+     [
+      "*Îmi pare rău.*",
+      "Мені шкода. / Вибачте."
+     ],
+     [
+      "*Îmi pare bine.*",
+      "Приємно (познайомитися)."
+     ],
+     [
+      "*Îmi stă bine.*",
+      "Мені личить."
+     ],
+     [
+      "*Îmi vine să râd.*",
+      "Мені хочеться сміятися."
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "Кому? *îmi, îți, îi, ne, vă, le*.",
+  "Подобається одне → *place*. Багато → *plac*. Дія → *place să* + дієслово за особою.",
+  "Річ постав із хвостиком: *Îmi place _ceaiul_*.",
+  "Стан (холодно, голодно)? → *mi-e, ți-e, îi e* + слово.",
+  "«Не» → спереду: *Nu-mi place. Nu mi-e frig.*"
+ ],
+ "examples": [
+  {
+   "ro": "Îmi place muzica.",
+   "ua": "Мені подобається музика."
+  },
+  {
+   "ro": "Îmi plac fructele.",
+   "ua": "Я люблю фрукти."
+  },
+  {
+   "ro": "Îmi place să călătoresc.",
+   "ua": "Я люблю подорожувати."
+  },
+  {
+   "ro": "Ce îți place să faci?",
+   "ua": "Що ти любиш робити?"
+  },
+  {
+   "ro": "Nu-mi place frigul.",
+   "ua": "Мені не подобається холод."
+  },
+  {
+   "ro": "Mi-e foame și mi-e sete.",
+   "ua": "Я голодний і хочу пити."
+  },
+  {
+   "ro": "Mi-e dor de casă.",
+   "ua": "Я сумую за домівкою."
+  },
+  {
+   "ro": "Îmi trebuie un dicționar.",
+   "ua": "Мені потрібен словник."
+  },
+  {
+   "ro": "Mi-a plăcut filmul.",
+   "ua": "Мені сподобався фільм."
+  },
+  {
+   "ro": "Rochia asta îți stă bine.",
+   "ua": "Ця сукня тобі личить."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Eu plac muzica.",
+   "good": "Îmi place muzica.",
+   "why": "«Мені» подобається, а не «я»."
+  },
+  {
+   "bad": "Îmi place fructele.",
+   "good": "Îmi plac fructele.",
+   "why": "Багато речей → *plac*."
+  },
+  {
+   "bad": "Îmi place cafea.",
+   "good": "Îmi place cafeaua.",
+   "why": "Річ — з хвостиком."
+  },
+  {
+   "bad": "Îmi place citesc.",
+   "good": "Îmi place să citesc.",
+   "why": "Дія → через *să*."
+  },
+  {
+   "bad": "Sunt foame.",
+   "good": "Mi-e foame.",
+   "why": "«Мені голодно» → *mi-e*."
+  },
+  {
+   "bad": "Sunt frig.",
+   "good": "Mi-e frig.",
+   "why": "Так само «мені холодно»."
+  },
+  {
+   "bad": "Îi place să citesc. (про друга)",
+   "good": "Îi place să citească.",
+   "why": "«Йому» → *îi*, а дієслово у формі «він»."
+  }
+ ],
+ "remember": [
+  "*Îmi place* + одне, *îmi plac* + багато, *îmi place să* + дія.",
+  "*Mi-e foame, mi-e sete, mi-e frig, mi-e cald, mi-e somn, mi-e dor de…*",
+  "*Îmi pare rău* — шкода, *îmi pare bine* — приємно."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Îmi ___ muzica.*",
+   "ua": "Мені подобається музика.",
+   "opts": [
+    "place",
+    "plac",
+    "placi"
+   ],
+   "a": 0,
+   "why": "Одне → *place*.",
+   "rule": "place"
+  },
+  {
+   "t": "choice",
+   "q": "*Îmi ___ fructele.*",
+   "ua": "Я люблю фрукти.",
+   "opts": [
+    "plac",
+    "place",
+    "placem"
+   ],
+   "a": 0,
+   "why": "Багато → *plac*.",
+   "rule": "place"
+  },
+  {
+   "t": "choice",
+   "q": "*Îmi place ___.*",
+   "ua": "Я люблю каву.",
+   "opts": [
+    "cafeaua",
+    "cafea",
+    "o cafea"
+   ],
+   "a": 0,
+   "why": "Річ — з хвостиком.",
+   "rule": "place"
+  },
+  {
+   "t": "choice",
+   "q": "*Îmi place ___.*",
+   "ua": "Я люблю читати.",
+   "opts": [
+    "să citesc",
+    "citesc",
+    "a citi"
+   ],
+   "a": 0,
+   "why": "Дія → *să* + «я».",
+   "rule": "place"
+  },
+  {
+   "t": "choice",
+   "q": "*___ foame.*",
+   "ua": "Я голодний.",
+   "opts": [
+    "Mi-e",
+    "Sunt",
+    "Am"
+   ],
+   "a": 0,
+   "why": "«Мені голодно» → *mi-e*.",
+   "rule": "mie"
+  },
+  {
+   "t": "choice",
+   "q": "*___ frig?* (tu)",
+   "ua": "Тобі холодно?",
+   "opts": [
+    "Ți-e",
+    "Ești",
+    "Te"
+   ],
+   "a": 0,
+   "why": "«Тобі» → *ți-e*.",
+   "rule": "mie"
+  },
+  {
+   "t": "choice",
+   "q": "*Mi-e dor ___ casă.*",
+   "ua": "Я сумую за домівкою.",
+   "opts": [
+    "de",
+    "la",
+    "pe"
+   ],
+   "a": 0,
+   "why": "*dor de*.",
+   "rule": "mie"
+  },
+  {
+   "t": "choice",
+   "q": "Ти наступив комусь на ногу. Що скажеш?",
+   "opts": [
+    "Îmi pare rău!",
+    "Îmi pare bine!",
+    "Mi-e rău!"
+   ],
+   "a": 0,
+   "why": "Шкода → *îmi pare rău*.",
+   "rule": "mie"
+  },
+  {
+   "t": "table",
+   "q": "*place* чи *plac*?",
+   "rows": [
+    [
+     "filmul",
+     "place"
+    ],
+    [
+     "florile",
+     "plac"
+    ],
+    [
+     "să dansez",
+     "place"
+    ],
+    [
+     "câinii",
+     "plac"
+    ],
+    [
+     "marea",
+     "place"
+    ]
+   ],
+   "why": "Багато → *plac*, усе інше → *place*.",
+   "rule": "place"
+  },
+  {
+   "t": "table",
+   "q": "Переклади (я).",
+   "rows": [
+    [
+     "я голодний",
+     "mi-e foame"
+    ],
+    [
+     "я хочу пити",
+     "mi-e sete"
+    ],
+    [
+     "мені холодно",
+     "mi-e frig"
+    ],
+    [
+     "мені жарко",
+     "mi-e cald"
+    ],
+    [
+     "я хочу спати",
+     "mi-e somn"
+    ]
+   ],
+   "why": "Усе з *mi-e*.",
+   "rule": "mie"
+  },
+  {
+   "t": "input",
+   "q": "Ce îți place ___ faci?",
+   "ua": "Що ти любиш робити?",
+   "a": [
+    "să"
+   ],
+   "why": "Дія → *să*.",
+   "rule": "place"
+  },
+  {
+   "t": "input",
+   "q": "Mi-a ___ filmul.",
+   "ua": "Мені сподобався фільм.",
+   "a": [
+    "plăcut"
+   ],
+   "why": "*a plăcea* → *plăcut*.",
+   "rule": "place"
+  },
+  {
+   "t": "input",
+   "q": "Îmi ___ un dicționar.",
+   "ua": "Мені потрібен словник.",
+   "a": [
+    "trebuie"
+   ],
+   "why": "«Мені потрібно» → *îmi trebuie*.",
+   "rule": "mie"
+  },
+  {
+   "t": "order",
+   "ua": "Я люблю подорожувати.",
+   "ro": [
+    "Îmi place să călătoresc."
+   ],
+   "extra": [
+    "eu",
+    "plac"
+   ],
+   "why": "*îmi place să* + «я».",
+   "rule": "place"
+  },
+  {
+   "t": "order",
+   "ua": "Я сумую за домівкою.",
+   "ro": [
+    "Mi-e dor de casă."
+   ],
+   "extra": [
+    "sunt",
+    "îmi"
+   ],
+   "why": "*mi-e dor de*.",
+   "rule": "mie"
+  },
+  {
+   "t": "tr",
+   "ua": "Мені подобається румунська музика.",
+   "ro": [
+    "Îmi place muzica românească."
+   ],
+   "why": "*muzica* з хвостиком.",
+   "rule": "place"
+  },
+  {
+   "t": "tr",
+   "ua": "Мені не подобається холод.",
+   "ro": [
+    "Nu-mi place frigul.",
+    "Nu îmi place frigul."
+   ],
+   "why": "*nu-mi place*.",
+   "rule": "place"
+  },
+  {
+   "t": "tr",
+   "ua": "Я голодний і хочу пити.",
+   "ro": [
+    "Mi-e foame și mi-e sete.",
+    "Mi-e foame și sete.",
+    "Îmi este foame și sete.",
+    "Îmi este foame și îmi este sete."
+   ],
+   "why": "*mi-e foame, mi-e sete*.",
+   "rule": "mie"
+  },
+  {
+   "t": "tr",
+   "ua": "Вибачте, я запізнився.",
+   "ro": [
+    "Îmi pare rău, am întârziat.",
+    "Îmi pare rău că am întârziat."
+   ],
+   "why": "*îmi pare rău*.",
+   "rule": "mie"
+  }
+ ]
+}
