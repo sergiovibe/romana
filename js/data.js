@@ -37,14 +37,17 @@ export const pronWord = w => {
   const k = w.toLowerCase();
   return D.pron[k] ?? D.forms?.get(k)?.find(e => e.pr)?.pr ?? null;
 };
+// скорочені слова перед дефісом і після нього: l-am, n-am, să-i
+const CLITIC = { i: 'й', l: 'л', s: 'с', n: 'н', v: 'в', c: 'к', d: 'д', ș: 'ш', ț: 'ц', m: 'м' };
 export function pronText(s) {
   const own = profile();
   let miss = false;
-  const r = s.replace(WORD, w => {
+  const r = s.replace(WORD, (w, at) => {
     if (w === own.nume) return own.nume_ua;
     if (w === own.oras) return own.oras_ua;
-    const p = pronWord(w);
-    if (p == null) miss = true;
+    const p = pronWord(w) ?? (s[at - 1] === '-' || s[at + w.length] === '-' ? CLITIC[w.toLowerCase()] : w.toLowerCase() === 'i' ? 'і' : null);
+    // чуже ім'я всередині речення лишаємо латиницею
+    if (p == null && !(at > 0 && w[0] !== w[0].toLowerCase())) miss = true;
     return p ?? w;
   });
   return miss ? '' : r.replace(/[„”]/g, '"').replace(/[.…]+$/, '').toLowerCase();
