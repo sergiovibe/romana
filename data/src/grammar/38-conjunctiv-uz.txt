@@ -1,0 +1,80 @@
+title: Хочу, можу, треба: vreau să, pot să, trebuie să
+lead: Українською два дієслова просто стоять поруч. Румунською між ними міст — să.
+== what
+Речення «хочу їсти», «можу прийти», «треба вчитися», «люблю читати» становлять добру половину усного мовлення. Усі вони будуються однаково.
+== compare
+| Українською | Дослівно | Румунською
+| Хочу **їсти**. | Хочу, щоб їм. | *Vreau _să mănânc_.*
+| Можу **прийти**. | Можу, щоб прийду. | *Pot _să vin_.*
+| Треба **вчитися**. | Треба, щоб вчуся. | *Trebuie _să învăț_.*
+| Люблю **читати**. | Мені подобається, щоб читаю. | *Îmi place _să citesc_.*
+Наш інфінітив («їсти, прийти») румунською після цих слів **не працює**. Забудь про *vreau a mânca*.
+Ще одна різниця: «Мені треба» — *trebuie* без «мені». Хто саме, видно з другого дієслова: *Trebuie să merg_em_* — «**Нам** треба йти».
+== formula
+= дієслово 1 + să + дієслово 2 за особою
+^ Після чого ставимо să
+| Дієслово | Значення | Приклад
+| *vreau, vrei, vrea…* | хочу | *Vreau să dorm.*
+| *pot, poți, poate…* | можу | *Pot să te ajut.*
+| *trebuie* (не змінюється) | треба | *Trebuie să plec.*
+| *îmi place* | люблю, подобається | *Îmi place să călătoresc.*
+| *știu* | умію | *Știu să înot.*
+| *sper* | сподіваюся | *Sper să iau examenul.*
+| *încep, continui* | починаю, продовжую | *Încep să înțeleg.*
+| *aș vrea* | я б хотів (ввічливо) | *Aș vrea să întreb ceva.*
+^ Оцінки: e + слово + să
+| Фраза | Значення
+| *E bine să…* | Добре (б)…
+| *E important să…* | Важливо…
+| *E greu să… / E ușor să…* | Важко… / Легко…
+| *E posibil să…* | Можливо…
+| *E nevoie să…* | Потрібно…
+Мета — теж *să* або *ca să*: *Am venit _să_ învăț* — «Я приїхав вчитися».
+== steps
+Скажи перше дієслово за особою: *vreau*.
+Постав *să*.
+Друге дієслово теж постав за особою: *să merg*.
+Одна людина хоче й робить? Особи однакові: *_Vreau_ să _merg_.*
+Хочеш, щоб зробив інший? Особи різні: *_Vreau_ să _mergi_* — «Хочу, щоб **ти** пішов».
+*trebuie* не змінюй, змінюй лише друге дієслово.
+== examples
+Vreau să beau un ceai. | Я хочу випити чаю.
+Poți să mă ajuți? | Можеш мені допомогти?
+Trebuie să învățăm mult. | Нам треба багато вчитися.
+Îmi place să ascult muzică. | Я люблю слухати музику.
+Știu să gătesc. | Я вмію готувати.
+E important să vorbim în fiecare zi. | Важливо говорити щодня.
+Aș vrea să întreb ceva. | Я хотів би щось запитати.
+Vreau să vii cu mine. | Я хочу, щоб ти пішов зі мною.
+Am venit în România să studiez. | Я приїхав до Румунії навчатися.
+Sper să iau examenul. | Сподіваюся скласти іспит.
+== mistakes
+Vreau a mânca. | Vreau să mănânc. | Після *vreau* інфінітив не вживаємо.
+Vreau mănânc. | Vreau să mănânc. | Між двома дієсловами — *să*.
+Trebui să merg. | Trebuie să merg. | Безособова форма — *trebuie*.
+Eu trebuiesc să învăț. | Trebuie să învăț. | *trebuie* не змінюється за особами.
+Vreau să mergem. (про себе одного) | Vreau să merg. | Друге дієслово показує, хто робить. *mergem* — «ми».
+Îmi place citesc. | Îmi place să citesc. | Після *îmi place* перед дієсловом — *să*.
+== remember
+Дієслово + *să* + дієслово **за особою**.
+*Vreau să…, Pot să…, Trebuie să…, Îmi place să…* — чотири початки, якими відповіси на половину питань.
+*Aș vrea să…* — ввічливе «я хотів би».
+== ex
+c | sa | *Vreau ___ dorm.* | Я хочу спати. | să / a / că | Між дієсловами — *să*.
+c | sa | *Trebuie să ___.* (eu, *a pleca*) | Мені треба йти. | plec / pleca / plecăm | «Мені» → форма «я».
+c | sa | *Trebuie să ___ mult.* (noi, *a învăța*) | Нам треба багато вчитися. | învățăm / învăț / învăța | «Нам» → форма «ми».
+c | sa | *Vreau să ___ cu mine.* (tu, *a veni*) | Я хочу, щоб ти пішов зі мною. | vii / vin / veni | Діяти має «ти» → *vii*.
+c | sa | *Îmi place ___.* | Я люблю читати. | să citesc / citesc / a citesc | Після *îmi place* → *să* + «я».
+c | sa | *E important ___ în fiecare zi.* | Важливо вчитися щодня (нам). | să învățăm / învățăm / a învățăm | Оцінка + *să*.
+c | sa | *___ să întreb ceva.* | Я хотів би щось запитати. | Aș vrea / Trebui / Sunt | Ввічливе прохання.
+t | sa | З'єднай із *vreau*. | merg = vreau să merg ; mănânc = vreau să mănânc ; sunt = vreau să fiu ; am = vreau să am | *a fi* → *să fiu*.
+t | sa | З'єднай із *trebuie*. Хто — у дужках. | a merge (eu) = trebuie să merg ; a merge (el) = trebuie să meargă ; a învăța (noi) = trebuie să învățăm ; a fi (tu) = trebuie să fii | *trebuie* не змінюється.
+i | sa | Poți ___ mă ajuți? | Можеш мені допомогти? | să | *să* стоїть перед *mă*.
+i | sa | Îmi place să ___ muzică. (*a asculta*) | Я люблю слухати музику. | ascult | «Мені» → форма «я».
+i | sa | Știu să ___. (*a înota*) | Я вмію плавати. | înot | «Умію» → *știu să*.
+o | sa | Нам треба багато вчитися. | Trebuie să învățăm mult. | a, învăț | Діють «ми» → *învățăm*.
+o | sa | Я хочу випити чаю. | Vreau să beau un ceai. | a, bea | Обидва дієслова — «я».
+r | sa | Я хочу піти додому. | Vreau să merg acasă. / Eu vreau să merg acasă. / Vreau să plec acasă. | *vreau să* + «я».
+r | sa | Мені треба вчитися. | Trebuie să învăț. / Trebuie să studiez. | *trebuie să* + «я».
+r | sa | Я люблю читати. | Îmi place să citesc. | *îmi place să* + «я».
+r | sa | Можна мені прийти завтра? | Pot să vin mâine? / Pot veni mâine? | Прохання про дозвіл: *pot*.

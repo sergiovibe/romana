@@ -1,0 +1,80 @@
+title: Наказовий спосіб: Vino! Stai! Scrieți!
+lead: «Ви» — без жодних нових форм. «Ти» — одне правило й дев'ять винятків.
+== what
+Так просять, радять і дають вказівки: «зачекай», «повторіть, будь ласка», «не хвилюйся».
+На іспиті викладач казатиме *Citiți! Scrieți! Răspundeți!* — треба впізнати. А ти скажеш *Repetați, vă rog!*
+== compare
+«Ви»: майже як у нас. «Ви читає**те**» — «Читай**те**!»; *citiți* — *Citiți!* Повністю однаково.
+«Не»: українською «не читай». Румунською до «ти» — *nu* + **інфінітив**: *Nu citi!* — дослівно «не читати».
+== formula
+^ «Ви»: = теперішній час
+| Так | Ні
+| *Citiți!* | *Nu citiți!*
+| *Așteptați!* | *Nu așteptați!*
+| *Fiți atenți!* ← виняток *a fi* | *Nu fiți triști!*
+^ «Ти», стверджувально
+| Група | Форма = | Приклад
+| I та IV з *-esc* | «він» | *Așteapt_ă_! Cite_ște_! Ascult_ă_!*
+| II, III з предметом | «він» | *Scri_e_! Răspund_e_!*
+| II, III, IV без предмета | «ти» | *Merg_i_! Fug_i_! Dorm_i_!*
+^ «Ти»: вивчи окремо
+| Дієслово | Наказ | Переклад
+| *a face* | *Fă!* | Зроби!
+| *a zice* | *Zi!* | Скажи!
+| *a veni* | *Vino!* | Прийди!
+| *a fi* | *Fii!* | Будь!
+| *a sta* | *Stai!* | Стій! Зачекай!
+| *a da* | *Dă!* | Дай!
+| *a lua* | *Ia!* | Візьми!
+| *a duce* | *Du!* | Віднеси!
+| *a aduce* | *Adu!* | Принеси!
+= nu + інфінітив без a
+*Nu pleca! Nu sta! Nu face! Nu fi trist!* — «ти», заперечно.
+Займенник чіпляємо **після**: *Ajută-_mă_! Spune-_mi_!* А в запереченні — перед: *Nu _mă_ ajuta!*
+М'якше прохання: *te rog* (до «ти»), *vă rog* (до «Ви») або *Poți să…?*
+== steps
+До кого? До «Ви» → теперішній час: *Repetați!*
+До «ти»: перевір список із дев'яти винятків.
+Нема в списку? Візьми форму «він»: *așteaptă, citește, scrie*.
+Рух або стан (*merge, fugi, dormi*)? Форма «ти»: *mergi!*
+«Не» до «ти» → *nu* + інфінітив: *Nu merge!*
+Додай *te rog* або *vă rog*.
+== examples
+Repetați, vă rog! | Повторіть, будь ласка!
+Vorbiți mai rar! | Говоріть повільніше!
+Așteaptă puțin! | Зачекай трохи!
+Vino aici! | Йди сюди!
+Spune-mi adevărul! | Скажи мені правду!
+Nu pleca încă! | Не йди ще!
+Fii atent! | Будь уважний!
+Citiți textul și răspundeți la întrebări. | Прочитайте текст і дайте відповіді на питання.
+Ajută-mă, te rog! | Допоможи мені, будь ласка!
+== mistakes
+Nu citește! (до «ти») | Nu citi! | «Не» + інфінітив.
+Face tema! | Fă tema! | *a face* → *fă*.
+Vine aici! | Vino aici! | *a veni* → *vino*.
+Sunteți atenți! | Fiți atenți! | *a fi* → *fiți* («Ви»), *fii* («ти»).
+Mă ajută! (прохання) | Ajută-mă! | У наказі займенник після дієслова.
+Nu ajută-mă! | Nu mă ajuta! | У запереченні займенник повертається вперед, а далі — інфінітив.
+== remember
+«Ви» = теперішній час: *citiți!*
+«Ти» = найчастіше форма «він»: *citește! așteaptă!*
+«Не» + «ти» = *nu* + інфінітив: *nu citi!*
+*fă, zi, vino, fii, stai, dă, ia, du, adu*.
+== ex
+c | imperativ | *___, vă rog!* (*a repeta*) | Повторіть, будь ласка! | Repetați / Repetă / Repeta | До «Ви» → теперішній час.
+c | imperativ | *___ aici!* (*a veni*, tu) | Йди сюди! | Vino / Vine / Vii | Виняток → *vino*.
+c | imperativ | *___ tema!* (*a face*, tu) | Зроби домашнє завдання! | Fă / Face / Faci | Виняток → *fă*.
+c | imperativ | *Nu ___!* (*a pleca*, tu) | Не йди! | pleca / pleacă / pleci | Заперечення «ти» → інфінітив.
+c | imperativ | *___ puțin!* (*a aștepta*, tu) | Зачекай трохи! | Așteaptă / Aștepți / Aștepta | I група → форма «він».
+c | imperativ | *___ atent!* (*a fi*, tu) | Будь уважний! | Fii / Ești / Fi | Виняток → *fii*, з двома *i*.
+c | imperativ | *Ajută-___!* | Допоможи мені! | mă / eu / mine | Займенник після дієслова.
+t | imperativ | Наказ до «ти». | a face = fă ; a veni = vino ; a fi = fii ; a sta = stai ; a da = dă ; a lua = ia | Шість із дев'яти винятків.
+t | imperativ | Наказ до «ти». | a citi = citește ; a asculta = ascultă ; a scrie = scrie ; a întreba = întreabă | = форма «він».
+t | imperativ | Скажи «не» до «ти». | citește = nu citi ; pleacă = nu pleca ; fă = nu face ; vino = nu veni ; stai = nu sta | *nu* + інфінітив.
+i | imperativ | ___ textul! (*a citi*, voi) | Прочитайте текст! | Citiți | «Ви» = теперішній час.
+i | imperativ | Nu ___ trist! (*a fi*, tu) | Не сумуй! | fi | Заперечення → інфінітив *fi*, з одною *i*.
+o | imperativ | Говоріть повільніше, будь ласка! | Vorbiți mai rar, vă rog! | vorbește, te | «Ви» → *vorbiți*, *vă rog*.
+r | imperativ | Зачекай трохи! | Așteaptă puțin! / Stai puțin! | Обидва варіанти звичайні.
+r | imperativ | Повторіть питання, будь ласка! | Repetați întrebarea, vă rog! / Vă rog, repetați întrebarea! | Рятівна фраза для іспиту.
+r | imperativ | Не йди! (до «ти») | Nu pleca! / Nu merge! / Nu te duce! | *nu* + інфінітив.

@@ -1,0 +1,488 @@
+{
+ "n": 37,
+ "title": "Кон'юнктив: să merg, să meargă",
+ "lead": "Після să змінюється лише одна форма з шести. Та, що для «він, вона, вони».",
+ "what": [
+  "Кон'юнктив — це дієслово після *să*. Без нього не скажеш «хочу їсти», «можеш прийти», «треба вчитися».",
+  "Звучить страшно, а насправді ти вже знаєш п'ять форм із шести: вони **такі самі**, як у теперішньому часі."
+ ],
+ "compare": [
+  "Найближче до нашого «щоб»: «хочу, **щоб** він прийшов» — *vreau _să_ vină*.",
+  "Тільки румуни кажуть так завжди, навіть про себе: «хочу піти» = «хочу, щоб піду» — *vreau _să_ merg*."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "a merge",
+    "head": [
+     "Хто",
+     "Теперішній",
+     "Після *să*"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*merg*",
+      "*să merg*"
+     ],
+     [
+      "*tu*",
+      "*mergi*",
+      "*să mergi*"
+     ],
+     [
+      "*el / ea*",
+      "*merge*",
+      "*să m_ea_rg_ă_* ← інша!"
+     ],
+     [
+      "*noi*",
+      "*mergem*",
+      "*să mergem*"
+     ],
+     [
+      "*voi*",
+      "*mergeți*",
+      "*să mergeți*"
+     ],
+     [
+      "*ei / ele*",
+      "*merg*",
+      "*să m_ea_rg_ă_* ← інша!"
+     ]
+    ]
+   }
+  },
+  "Для «він» і «вони» форма **одна** й та сама.",
+  {
+   "table": {
+    "cap": "Як зробити форму «він / вони»: закінчення навпаки",
+    "head": [
+     "Було",
+     "Стало",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*-ă*",
+      "*-e*",
+      "*cântă → să cânt_e_*, *pleacă → să pl_e_c_e_*"
+     ],
+     [
+      "*-ează*",
+      "*-eze*",
+      "*lucrează → să lucr_eze_*"
+     ],
+     [
+      "*-e*",
+      "*-ă*",
+      "*merge → să m_ea_rg_ă_*, *face → să fac_ă_*"
+     ],
+     [
+      "*-ește*",
+      "*-ească*",
+      "*vorbește → să vorb_ească_*"
+     ],
+     [
+      "*-ăște*",
+      "*-ască*",
+      "*hotărăște → să hotăr_ască_*"
+     ]
+    ]
+   }
+  },
+  "Голосна теж міняється: *e → ea* перед *-ă* (*merge → meargă*), *ea → e* перед *-e* (*pleacă → plece*). А *scrie* і *știe* лишаються без змін: *să scrie, să știe*.",
+  {
+   "table": {
+    "cap": "Неправильні",
+    "head": [
+     "Дієслово",
+     "*eu*",
+     "*tu*",
+     "*el, ei*"
+    ],
+    "rows": [
+     [
+      "*a fi*",
+      "*să fiu*",
+      "*să fii*",
+      "*să fie*"
+     ],
+     [
+      "*a avea*",
+      "*să am*",
+      "*să ai*",
+      "*să aibă*"
+     ],
+     [
+      "*a da*",
+      "*să dau*",
+      "*să dai*",
+      "*să dea*"
+     ],
+     [
+      "*a sta*",
+      "*să stau*",
+      "*să stai*",
+      "*să stea*"
+     ],
+     [
+      "*a lua*",
+      "*să iau*",
+      "*să iei*",
+      "*să ia*"
+     ],
+     [
+      "*a bea*",
+      "*să beau*",
+      "*să bei*",
+      "*să bea*"
+     ],
+     [
+      "*a mânca*",
+      "*să mănânc*",
+      "*să mănânci*",
+      "*să mănânce*"
+     ],
+     [
+      "*a veni*",
+      "*să vin*",
+      "*să vii*",
+      "*să vină*"
+     ]
+    ]
+   }
+  },
+  "*a fi* особливе повністю: *să fiu, să fii, să fie, să fim, să fiți, să fie*."
+ ],
+ "steps": [
+  "Постав *să*.",
+  "Хто діє? «Я, ти, ми, ви» → бери звичайний теперішній час.",
+  "«Він, вона, вони» → переверни закінчення: *-ă → -e*, *-e → -ă*.",
+  "Перевір голосну: *e → ea* перед *-ă*.",
+  "Це *a fi* або *a avea*? Згадай *să fie, să aibă*.",
+  "«Не» → між *să* та дієсловом: *să _nu_ merg*."
+ ],
+ "examples": [
+  {
+   "ro": "Vreau să merg acasă.",
+   "ua": "Я хочу піти додому."
+  },
+  {
+   "ro": "El vrea să meargă acasă.",
+   "ua": "Він хоче піти додому."
+  },
+  {
+   "ro": "Ana vrea să învețe româna.",
+   "ua": "Ана хоче вивчити румунську."
+  },
+  {
+   "ro": "Trebuie să fii atent.",
+   "ua": "Ти маєш бути уважним."
+  },
+  {
+   "ro": "Ei vor să vină la film.",
+   "ua": "Вони хочуть прийти в кіно."
+  },
+  {
+   "ro": "Mama vrea să am note bune.",
+   "ua": "Мама хоче, щоб у мене були добрі оцінки."
+  },
+  {
+   "ro": "Copilul vrea să aibă un câine.",
+   "ua": "Дитина хоче мати собаку."
+  },
+  {
+   "ro": "Profesorul vrea să vorbească cu noi.",
+   "ua": "Викладач хоче поговорити з нами."
+  },
+  {
+   "ro": "Sper să nu plouă mâine.",
+   "ua": "Сподіваюся, завтра не буде дощу."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "El vrea să merge.",
+   "good": "El vrea să meargă.",
+   "why": "Після *să* для «він» — особлива форма."
+  },
+  {
+   "bad": "Ei vor să merg.",
+   "good": "Ei vor să meargă.",
+   "why": "«Вони» мають ту саму форму, що й «він»."
+  },
+  {
+   "bad": "Ea vrea să pleacă.",
+   "good": "Ea vrea să plece.",
+   "why": "*-ă* перевертається в *-e*, а *ea* — в *e*."
+  },
+  {
+   "bad": "Vreau să sunt medic.",
+   "good": "Vreau să fiu medic.",
+   "why": "*a fi* після *să*: *fiu, fii, fie, fim, fiți, fie*."
+  },
+  {
+   "bad": "Vrea să are timp.",
+   "good": "Vrea să aibă timp.",
+   "why": "*a avea* → *să aibă*."
+  },
+  {
+   "bad": "Sper nu să plouă.",
+   "good": "Sper să nu plouă.",
+   "why": "*nu* стоїть після *să*."
+  }
+ ],
+ "remember": [
+  "«Я, ти, ми, ви» — як у теперішньому часі.",
+  "«Він = вони» → закінчення навпаки: *-ă ↔ -e*.",
+  "*să fie, să aibă, să meargă, să facă, să vină, să vorbească* — вивчи шість."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*El vrea să ___ acasă.* (*a merge*)",
+   "ua": "Він хоче піти додому.",
+   "opts": [
+    "meargă",
+    "merge",
+    "merg"
+   ],
+   "a": 0,
+   "why": "*-e → -ă*, *e → ea*.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "choice",
+   "q": "*Ea vrea să ___ mâine.* (*a pleca*)",
+   "ua": "Вона хоче поїхати завтра.",
+   "opts": [
+    "plece",
+    "pleacă",
+    "plec"
+   ],
+   "a": 0,
+   "why": "*-ă → -e*, *ea → e*.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "choice",
+   "q": "*Ei vor să ___ română.* (*a vorbi*)",
+   "ua": "Вони хочуть говорити румунською.",
+   "opts": [
+    "vorbească",
+    "vorbește",
+    "vorbesc"
+   ],
+   "a": 0,
+   "why": "*-ește → -ească*.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "choice",
+   "q": "*Vreau să ___ medic.* (*a fi*)",
+   "ua": "Я хочу бути лікарем.",
+   "opts": [
+    "fiu",
+    "sunt",
+    "fi"
+   ],
+   "a": 0,
+   "why": "*a fi* → *să fiu*.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana vrea să ___ un câine.* (*a avea*)",
+   "ua": "Ана хоче мати собаку.",
+   "opts": [
+    "aibă",
+    "are",
+    "avea"
+   ],
+   "a": 0,
+   "why": "*a avea* → *să aibă*.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "choice",
+   "q": "*Noi vrem să ___ la mare.* (*a merge*)",
+   "ua": "Ми хочемо поїхати на море.",
+   "opts": [
+    "mergem",
+    "meargă",
+    "merge"
+   ],
+   "a": 0,
+   "why": "«Ми» — як у теперішньому часі.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "choice",
+   "q": "*El trebuie să ___.* (*a lucra*)",
+   "ua": "Йому треба працювати.",
+   "opts": [
+    "lucreze",
+    "lucrează",
+    "lucra"
+   ],
+   "a": 0,
+   "why": "*-ează → -eze*.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "table",
+   "q": "Форма «він» після *să*.",
+   "rows": [
+    [
+     "merge",
+     "să meargă"
+    ],
+    [
+     "face",
+     "să facă"
+    ],
+    [
+     "vine",
+     "să vină"
+    ],
+    [
+     "scrie",
+     "să scrie"
+    ],
+    [
+     "începe",
+     "să înceapă"
+    ]
+   ],
+   "why": "*-e → -ă*. *scrie* не змінюється.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "table",
+   "q": "Форма «він» після *să*.",
+   "rows": [
+    [
+     "cântă",
+     "să cânte"
+    ],
+    [
+     "pleacă",
+     "să plece"
+    ],
+    [
+     "învață",
+     "să învețe"
+    ],
+    [
+     "așteaptă",
+     "să aștepte"
+    ],
+    [
+     "lucrează",
+     "să lucreze"
+    ]
+   ],
+   "why": "*-ă → -e*.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a fi* після *să*.",
+   "rows": [
+    [
+     "eu",
+     "să fiu"
+    ],
+    [
+     "tu",
+     "să fii"
+    ],
+    [
+     "el",
+     "să fie"
+    ],
+    [
+     "noi",
+     "să fim"
+    ],
+    [
+     "voi",
+     "să fiți"
+    ],
+    [
+     "ei",
+     "să fie"
+    ]
+   ],
+   "why": "Усі форми особливі.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "input",
+   "q": "Copilul vrea să ___ o înghețată. (*a mânca*)",
+   "ua": "Дитина хоче з'їсти морозиво.",
+   "a": [
+    "mănânce"
+   ],
+   "why": "*mănâncă → mănânce*.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "input",
+   "q": "Trebuie să ___ atent. (*a fi*, tu)",
+   "ua": "Ти маєш бути уважним.",
+   "a": [
+    "fii"
+   ],
+   "why": "«ти» → *fii*, з двома *i*.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "input",
+   "q": "Ei vor să ___ diseară. (*a veni*)",
+   "ua": "Вони хочуть прийти ввечері.",
+   "a": [
+    "vină"
+   ],
+   "why": "*vine → vină*.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "order",
+   "ua": "Він хоче піти додому.",
+   "ro": [
+    "El vrea să meargă acasă."
+   ],
+   "extra": [
+    "merge",
+    "merg"
+   ],
+   "why": "«Він» → *meargă*.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "tr",
+   "ua": "Вона хоче вивчити румунську.",
+   "ro": [
+    "Ea vrea să învețe româna.",
+    "Ea vrea să învețe română.",
+    "Ea vrea să învețe limba română."
+   ],
+   "why": "*învață → învețe*.",
+   "rule": "conj-form"
+  },
+  {
+   "t": "tr",
+   "ua": "Я хочу бути викладачем.",
+   "ro": [
+    "Vreau să fiu profesor.",
+    "Vreau să fiu profesoară.",
+    "Eu vreau să fiu profesor.",
+    "Eu vreau să fiu profesoară."
+   ],
+   "why": "*să fiu*, професія без артикля.",
+   "rule": "conj-form"
+  }
+ ]
+}

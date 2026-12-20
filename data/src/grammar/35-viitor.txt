@@ -1,0 +1,80 @@
+title: Майбутній час: o să merg, voi merge, am să merg
+lead: Три способи сказати одне й те саме. Для розмови досить першого.
+== what
+Румунською є три майбутні часи, і всі означають те саме. Відмінність — у стилі:
+- *o să merg* — розмовний, **найчастіший**; говори так на усному іспиті;
+- *voi merge* — книжний; потрібен для письмового іспиту;
+- *am să merg* — народний, трохи застарілий; досить упізнавати.
+== compare
+Українська має два: «буду йти» і «йтиму». Теж однакові за значенням.
+| Стиль | Українською | Румунською
+| розмовний | буду читати | *o să citesc*
+| книжний | читатиму | *voi citi*
+Близькі плани, як і в нас, можна сказати теперішнім часом: *Mâine plec* — «Завтра їду».
+== formula
+^ 1. Розмовний: o să + форма
+| Хто | *a merge*
+| *eu* | *_o să_ merg*
+| *tu* | *_o să_ mergi*
+| *el / ea* | *_o să_ meargă*
+| *noi* | *_o să_ mergem*
+| *voi* | *_o să_ mergeți*
+| *ei / ele* | *_o să_ meargă*
+*o să* не змінюється ніколи. Змінюється друге дієслово, і для «він, вона, вони» в нього особлива форма (тема 37).
+^ 2. Книжний: voi + інфінітив без a
+| Хто | *a merge*
+| *eu* | *_voi_ merge*
+| *tu* | *_vei_ merge*
+| *el / ea* | *_va_ merge*
+| *noi* | *_vom_ merge*
+| *voi* | *_veți_ merge*
+| *ei / ele* | *_vor_ merge*
+^ 3. Народний: am să + форма
+*am să merg, ai să mergi, are să meargă, avem să mergem, aveți să mergeți, au să meargă*.
+Коли: *mâine* (завтра), *poimâine* (післязавтра), *diseară* (сьогодні ввечері), *săptămâna viitoare* (наступного тижня), *peste două zile* (через два дні).
+== steps
+Говориш? Бери *o să*.
+Додай дієслово у формі потрібної особи: *o să merg, o să mergi*.
+«Він / вони» → особлива форма: *o să meargă, o să vină, o să fie*.
+Пишеш? Бери *voi, vei, va, vom, veți, vor* + інфінітив без *a*.
+«Не» — **на початок**: *_Nu_ o să merg. _Nu_ voi merge.*
+== examples
+Mâine o să merg la bibliotecă. | Завтра я піду до бібліотеки.
+Ce o să faci după examen? | Що ти робитимеш після іспиту?
+O să fie foarte frumos. | Буде дуже гарно.
+Nu o să am timp. | У мене не буде часу.
+Ei o să vină diseară. | Вони прийдуть сьогодні ввечері.
+Voi studia limba română. | Я вивчатиму румунську мову.
+Examenul va fi luni. | Іспит буде в понеділок.
+Vom pleca peste două zile. | Ми поїдемо через два дні.
+Am să te aștept la gară. | Я чекатиму тебе на вокзалі.
+Mâine plec la București. | Завтра я їду до Бухареста.
+== mistakes
+Eu voi merg acasă. | Eu voi merge acasă. | Після *voi* — інфінітив: *merge*.
+Eu o să merge acasă. | Eu o să merg acasă. | Після *o să* — форма за особою.
+El o să merge acasă. | El o să meargă acasă. | Для «він» після *să* — особлива форма.
+O nu să merg. | Nu o să merg. | *nu* — на початку.
+Voi voi merge | Eu voi merge | *voi* — це і «ви», і «буду». Для «ви» майбутній час: *voi _veți_ merge*.
+Va fost frumos. | Va fi frumos. | Після *va* — інфінітив *fi*.
+== remember
+Розмова: *o să* + форма. Письмо: *voi* + інфінітив.
+*voi, vei, va, vom, veți, vor*.
+*o să fiu, o să am, o să fac, o să merg* — чотири фрази для розмови про плани.
+== ex
+c | viitor | *Mâine o să ___ la bibliotecă.* (eu) | Завтра я піду до бібліотеки. | merg / merge / meargă | Після *o să* — форма «я».
+c | viitor | *Mâine voi ___ la bibliotecă.* | Завтра я піду до бібліотеки. | merge / merg / a merge | Після *voi* — інфінітив без *a*.
+c | viitor | *El o să ___ diseară.* | Він прийде сьогодні ввечері. | vină / vine / vin | «він» після *să* → *vină*.
+c | viitor | *Noi ___ pleca mâine.* | Ми поїдемо завтра. | vom / voi / vor | «ми» → *vom*.
+c | viitor | *Examenul ___ fi luni.* | Іспит буде в понеділок. | va / vei / vor | «він» → *va*.
+c | viitor | *___ o să am timp.* | У мене не буде часу. | Nu / Ne / Nici | *nu* на початку.
+t | viitor | Постав *a pleca*, книжний майбутній. | eu = voi pleca ; tu = vei pleca ; el = va pleca ; noi = vom pleca ; voi = veți pleca ; ei = vor pleca | Змінюється лише перше слово.
+t | viitor | Постав *a merge*, розмовний майбутній. | eu = o să merg ; tu = o să mergi ; ea = o să meargă ; noi = o să mergem ; voi = o să mergeți ; ele = o să meargă | *o să* незмінне.
+t | viitor | Зміни книжний на розмовний. | voi citi = o să citesc ; voi face = o să fac ; vom veni = o să venim ; vei vedea = o să vezi | Інфінітив → форма за особою.
+i | viitor | Ei ___ veni mâine. (книжний) | Вони прийдуть завтра. | vor | «вони» → *vor*.
+i | viitor | O ___ fie frumos. | Буде гарно. | să | *o să* + *fie*.
+i | viitor | Ce o să ___ tu mâine? (*a face*) | Що ти робитимеш завтра? | faci | Форма «ти».
+o | viitor | У мене не буде часу. | Nu o să am timp. | voi, avea | *nu* + *o să* + *am*.
+o | viitor | Ми поїдемо через два дні. | Vom pleca peste două zile. / Peste două zile vom pleca. | voi, plecăm | *vom* + інфінітив.
+r | viitor | Завтра я піду до бібліотеки. | Mâine o să merg la bibliotecă. / Mâine voi merge la bibliotecă. / O să merg mâine la bibliotecă. / Voi merge mâine la bibliotecă. / Mâine am să merg la bibliotecă. / Mâine merg la bibliotecă. | Правильні всі способи.
+r | viitor | Іспит буде в понеділок. | Examenul va fi luni. / Examenul o să fie luni. / Examenul este luni. / Luni va fi examenul. | *va fi* або *o să fie*.
+r | viitor | Що ти робитимеш після іспиту? | Ce o să faci după examen? / Ce vei face după examen? / Ce faci după examen? | Форма «ти».

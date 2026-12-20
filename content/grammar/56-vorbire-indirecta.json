@@ -1,0 +1,323 @@
+{
+ "n": 56,
+ "title": "Непряма мова: a spus că…",
+ "lead": "Переказати чужі слова. Час не змінюється, лише особа.",
+ "what": [
+  "«Він сказав: „Я хворий“» — пряма мова. «Він сказав, **що** хворий» — непряма.",
+  "Потрібна, щоб переказати текст або розмову. Тема з другого підручника."
+ ],
+ "compare": [
+  "Майже повний збіг з українською. Час лишається той самий, без англійських зсувів:",
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "Він каже: «Я хворий».",
+      "*El spune: „Sunt bolnav.”*"
+     ],
+     [
+      "Він каже, **що** він хворий.",
+      "*El spune _că_ este bolnav.*"
+     ]
+    ]
+   }
+  },
+  "Одна пастка: «**чи**» в непрямому питанні перекладаємо — *_dacă_*: *Mă întreabă _dacă_ vin* — «Він питає, **чи** я прийду»."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Який місток поставити",
+    "head": [
+     "Що переказуємо",
+     "Місток",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "розповідь",
+      "*că*",
+      "*Spune că are timp.*"
+     ],
+     [
+      "питання «так / ні»",
+      "*dacă*",
+      "*Întreabă dacă ai timp.*"
+     ],
+     [
+      "питання зі словом",
+      "те саме слово",
+      "*Întreabă unde locuiești.*"
+     ],
+     [
+      "наказ, прохання",
+      "*să*",
+      "*Îmi spune să aștept.*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Що ще змінюється",
+    "head": [
+     "Було",
+     "Стало"
+    ],
+    "rows": [
+     [
+      "*eu sunt*",
+      "*el este*"
+     ],
+     [
+      "*meu, mea*",
+      "*lui, ei*"
+     ],
+     [
+      "*aici*",
+      "*acolo*"
+     ],
+     [
+      "*mâine*",
+      "*a doua zi*"
+     ],
+     [
+      "*Da. / Nu.*",
+      "*Spune că da. / Spune că nu.*"
+     ]
+    ]
+   }
+  },
+  "Дієслова для переказу: *a spune* (казати), *a zice* (говорити), *a întreba* (питати), *a răspunde* (відповідати), *a crede* (вважати), *a ști* (знати)."
+ ],
+ "steps": [
+  "Визнач: розповідь, питання чи наказ?",
+  "Розповідь → *că*. «Так / ні» → *dacă*. Питальне слово → лиши його. Наказ → *să*.",
+  "Зміни особу: «я» → «він».",
+  "Час дієслова **не чіпай**.",
+  "Лапки прибери, двокрапку теж."
+ ],
+ "examples": [
+  {
+   "ro": "Ana spune că este obosită.",
+   "ua": "Ана каже, що втомлена."
+  },
+  {
+   "ro": "Profesorul a spus că examenul este luni.",
+   "ua": "Викладач сказав, що іспит у понеділок."
+  },
+  {
+   "ro": "El mă întreabă dacă vorbesc româna.",
+   "ua": "Він питає мене, чи я говорю румунською."
+  },
+  {
+   "ro": "Ea întreabă unde este biblioteca.",
+   "ua": "Вона питає, де бібліотека."
+  },
+  {
+   "ro": "Mama îmi spune să dorm mai mult.",
+   "ua": "Мама каже мені більше спати."
+  },
+  {
+   "ro": "Ion a răspuns că nu știe.",
+   "ua": "Йон відповів, що не знає."
+  },
+  {
+   "ro": "Cred că ai dreptate.",
+   "ua": "Я думаю, що ти маєш рацію."
+  },
+  {
+   "ro": "Știu că este greu, dar vreau să reușesc.",
+   "ua": "Я знаю, що це важко, але хочу, щоб вийшло."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Ana spune este obosită.",
+   "good": "Ana spune că este obosită.",
+   "why": "«Що» пропускати не можна → *că*."
+  },
+  {
+   "bad": "El întreabă că vin.",
+   "good": "El întreabă dacă vin.",
+   "why": "«Чи» → *dacă*."
+  },
+  {
+   "bad": "Mama spune că dorm mai mult. (прохання)",
+   "good": "Mama îmi spune să dorm mai mult.",
+   "why": "Прохання → *să*. З *că* це була б розповідь."
+  },
+  {
+   "bad": "Ana spune că sunt obosită. (про неї)",
+   "good": "Ana spune că este obosită.",
+   "why": "Особа змінюється: «я» → «вона»."
+  },
+  {
+   "bad": "Ea întreabă dacă unde este gara.",
+   "good": "Ea întreabă unde este gara.",
+   "why": "Питальне слово вже є, *dacă* зайве."
+  }
+ ],
+ "remember": [
+  "*că* — що, *dacă* — чи, *să* — щоб.",
+  "Час не змінюємо, особу змінюємо.",
+  "*Cred că… / Știu că…* — добрий початок відповіді на усному іспиті."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Ana spune ___ este obosită.*",
+   "ua": "Ана каже, що втомлена.",
+   "opts": [
+    "că",
+    "dacă",
+    "să"
+   ],
+   "a": 0,
+   "why": "Розповідь → *că*.",
+   "rule": "indirect"
+  },
+  {
+   "t": "choice",
+   "q": "*El mă întreabă ___ am timp.*",
+   "ua": "Він питає, чи в мене є час.",
+   "opts": [
+    "dacă",
+    "că",
+    "să"
+   ],
+   "a": 0,
+   "why": "«Чи» → *dacă*.",
+   "rule": "indirect"
+  },
+  {
+   "t": "choice",
+   "q": "*Mama îmi spune ___ mănânc.*",
+   "ua": "Мама каже мені поїсти.",
+   "opts": [
+    "să",
+    "că",
+    "dacă"
+   ],
+   "a": 0,
+   "why": "Прохання → *să*.",
+   "rule": "indirect"
+  },
+  {
+   "t": "choice",
+   "q": "*Ea întreabă ___ este gara.*",
+   "ua": "Вона питає, де вокзал.",
+   "opts": [
+    "unde",
+    "dacă unde",
+    "că"
+   ],
+   "a": 0,
+   "why": "Питальне слово лишається.",
+   "rule": "indirect"
+  },
+  {
+   "t": "choice",
+   "q": "*Ion: „Sunt bolnav.” Ion spune că ___ bolnav.*",
+   "ua": "Йон каже, що він хворий.",
+   "opts": [
+    "este",
+    "sunt",
+    "ești"
+   ],
+   "a": 0,
+   "why": "«Я» → «він».",
+   "rule": "indirect"
+  },
+  {
+   "t": "choice",
+   "q": "*— Vii? — Nu. El spune că ___.*",
+   "ua": "Він каже, що ні.",
+   "opts": [
+    "nu",
+    "nu vii",
+    "ba da"
+   ],
+   "a": 0,
+   "why": "«Що ні» → *că nu*.",
+   "rule": "indirect"
+  },
+  {
+   "t": "table",
+   "q": "Перекажи: *Ana spune că…*",
+   "rows": [
+    [
+     "Sunt acasă.",
+     "Ana spune că este acasă"
+    ],
+    [
+     "Am timp.",
+     "Ana spune că are timp"
+    ],
+    [
+     "Merg la curs.",
+     "Ana spune că merge la curs"
+    ]
+   ],
+   "why": "«Я» → «вона», час той самий.",
+   "rule": "indirect"
+  },
+  {
+   "t": "input",
+   "q": "Cred ___ ai dreptate.",
+   "ua": "Я думаю, що ти маєш рацію.",
+   "a": [
+    "că"
+   ],
+   "why": "*cred că* — думаю, що.",
+   "rule": "indirect"
+  },
+  {
+   "t": "input",
+   "q": "Nu știu ___ vine.",
+   "ua": "Я не знаю, чи він прийде.",
+   "a": [
+    "dacă"
+   ],
+   "why": "«Чи» → *dacă*.",
+   "rule": "indirect"
+  },
+  {
+   "t": "order",
+   "ua": "Викладач сказав, що іспит у понеділок.",
+   "ro": [
+    "Profesorul a spus că examenul este luni."
+   ],
+   "extra": [
+    "dacă",
+    "să"
+   ],
+   "why": "*a spus că*.",
+   "rule": "indirect"
+  },
+  {
+   "t": "tr",
+   "ua": "Ана каже, що вона вдома.",
+   "ro": [
+    "Ana spune că este acasă.",
+    "Ana zice că este acasă."
+   ],
+   "why": "*că* + «вона».",
+   "rule": "indirect"
+  },
+  {
+   "t": "tr",
+   "ua": "Я не знаю, де вокзал.",
+   "ro": [
+    "Nu știu unde este gara.",
+    "Eu nu știu unde este gara."
+   ],
+   "why": "Питальне слово лишається містком.",
+   "rule": "indirect"
+  }
+ ]
+}

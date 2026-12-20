@@ -1,0 +1,559 @@
+{
+ "n": 33,
+ "title": "Минулий час: am mers, am văzut",
+ "lead": "am + одна незмінна форма. Увесь минулий час вміщається в одне правило.",
+ "what": [
+  "*Perfect compus* — головний минулий час. Ним розповідають про вчора, минуле літо, дитинство, про все, що вже сталося.",
+  "Він складається з двох частин: короткого *am, ai, a…* і **дієприкметника**, який не змінюється."
+ ],
+ "compare": [
+  "Схоже на англійське «I have gone» або наше розмовне «я маю зроблено».",
+  "В українській минулий час змінюється за родом: «я ходи**в** / ходи**ла**». Румунською **ні**: *am mers* — і для чоловіка, і для жінки. Змінюється лише *am, ai, a*.",
+  "Увага: «він» тут не *are*, а коротке *_a_*; «ми» не *avem*, а *_am_*."
+ ],
+ "formula": [
+  {
+   "f": [
+    "am / ai / a / am / ați / au",
+    "дієприкметник"
+   ]
+  },
+  {
+   "table": {
+    "cap": "a merge у минулому",
+    "head": [
+     "Хто",
+     "Так",
+     "Ні"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*_am_ mers*",
+      "*n-am mers*"
+     ],
+     [
+      "*tu*",
+      "*_ai_ mers*",
+      "*n-ai mers*"
+     ],
+     [
+      "*el / ea*",
+      "*_a_ mers*",
+      "*n-a mers*"
+     ],
+     [
+      "*noi*",
+      "*_am_ mers*",
+      "*n-am mers*"
+     ],
+     [
+      "*voi*",
+      "*_ați_ mers*",
+      "*n-ați mers*"
+     ],
+     [
+      "*ei / ele*",
+      "*_au_ mers*",
+      "*n-au mers*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Як утворити дієприкметник",
+    "head": [
+     "Група",
+     "Було",
+     "Стало",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "I",
+      "*-a*",
+      "*-at*",
+      "*a lucra → lucr_at_*"
+     ],
+     [
+      "II",
+      "*-ea*",
+      "*-ut*",
+      "*a vedea → văz_ut_*, *a putea → put_ut_*"
+     ],
+     [
+      "III",
+      "*-e*",
+      "*-ut*",
+      "*a face → făc_ut_*, *a începe → încep_ut_*"
+     ],
+     [
+      "III",
+      "*-e*",
+      "*-s*",
+      "*a merge → mer_s_*, *a scrie → scri_s_*, *a spune → spu_s_*"
+     ],
+     [
+      "IV",
+      "*-i*",
+      "*-it*",
+      "*a vorbi → vorb_it_*, *a veni → ven_it_*"
+     ],
+     [
+      "IV",
+      "*-î*",
+      "*-ât*",
+      "*a coborî → cobor_ât_*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Вивчи окремо",
+    "head": [
+     "Дієслово",
+     "Форма",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "*a fi*",
+      "*fost*",
+      "був"
+     ],
+     [
+      "*a avea*",
+      "*avut*",
+      "мав"
+     ],
+     [
+      "*a vrea*",
+      "*vrut*",
+      "хотів"
+     ],
+     [
+      "*a bea*",
+      "*băut*",
+      "пив"
+     ],
+     [
+      "*a ști*",
+      "*știut*",
+      "знав"
+     ],
+     [
+      "*a da, a sta, a lua*",
+      "*dat, stat, luat*",
+      "дав, був, взяв"
+     ],
+     [
+      "*a înțelege*",
+      "*înțeles*",
+      "зрозумів"
+     ],
+     [
+      "*a rămâne*",
+      "*rămas*",
+      "залишився"
+     ],
+     [
+      "*a rupe, a coace*",
+      "*rupt, copt*",
+      "порвав, спік"
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "Хто діє? Візьми *am, ai, a, am, ați, au*.",
+  "Знайди дієприкметник: *-a → -at*, *-i → -it*, *-ea → -ut*, *-e → -ut* або *-s*.",
+  "Склади: *am + lucrat*.",
+  "«Не» → постав *nu* спереду, зазвичай зі злиттям: *n-am lucrat*.",
+  "Додай час: *ieri* (вчора), *aseară* (вчора ввечері), *săptămâna trecută*, *acum doi ani* (два роки тому).",
+  "Слова *mai, și, tot* стають **усередину**: *am _mai_ fost* — «я вже бував»."
+ ],
+ "examples": [
+  {
+   "ro": "Ieri am fost la universitate.",
+   "ua": "Вчора я був в університеті."
+  },
+  {
+   "ro": "Am mers cu trenul.",
+   "ua": "Я їхав поїздом."
+  },
+  {
+   "ro": "Ce ai făcut aseară?",
+   "ua": "Що ти робив учора ввечері?"
+  },
+  {
+   "ro": "Ana a scris un mesaj.",
+   "ua": "Ана написала повідомлення."
+  },
+  {
+   "ro": "Am văzut un film bun.",
+   "ua": "Ми подивилися хороший фільм."
+  },
+  {
+   "ro": "N-am înțeles întrebarea.",
+   "ua": "Я не зрозумів питання."
+  },
+  {
+   "ro": "Ați fost vreodată în Ucraina?",
+   "ua": "Ви коли-небудь були в Україні?"
+  },
+  {
+   "ro": "Ei au venit în România în septembrie.",
+   "ua": "Вони приїхали до Румунії у вересні."
+  },
+  {
+   "ro": "Am învățat toată ziua.",
+   "ua": "Я вчився цілий день."
+  },
+  {
+   "ro": "Mi-a plăcut foarte mult.",
+   "ua": "Мені дуже сподобалося."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "El are mers acasă.",
+   "good": "El a mers acasă.",
+   "why": "У минулому часі «він» → *a*, а не *are*."
+  },
+  {
+   "bad": "Noi avem mers acasă.",
+   "good": "Noi am mers acasă.",
+   "why": "«Ми» → *am*, як і «я»."
+  },
+  {
+   "bad": "Eu mers acasă.",
+   "good": "Eu am mers acasă.",
+   "why": "Без *am* це не минулий час."
+  },
+  {
+   "bad": "Ana a mersă.",
+   "good": "Ana a mers.",
+   "why": "Дієприкметник у минулому часі не змінюється за родом."
+  },
+  {
+   "bad": "Eu am fi acolo.",
+   "good": "Eu am fost acolo.",
+   "why": "Потрібен дієприкметник: *a fi → fost*."
+  },
+  {
+   "bad": "Am nu mers.",
+   "good": "Nu am mers. / N-am mers.",
+   "why": "*nu* стоїть перед *am*."
+  },
+  {
+   "bad": "Am mergut",
+   "good": "am mers",
+   "why": "*a merge* бере *-s*."
+  }
+ ],
+ "remember": [
+  "*am, ai, a, am, ați, au* + незмінна форма.",
+  "*-at, -it, -ut, -s*.",
+  "*fost, făcut, mers, văzut, spus, scris, venit, vorbit* — вісім найчастіших.",
+  "*n-am, n-ai, n-a, n-am, n-ați, n-au*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*El ___ mers acasă.*",
+   "ua": "Він пішов додому.",
+   "opts": [
+    "a",
+    "are",
+    "au"
+   ],
+   "a": 0,
+   "why": "У минулому «він» → *a*.",
+   "rule": "perfect"
+  },
+  {
+   "t": "choice",
+   "q": "*Noi ___ fost la mare.*",
+   "ua": "Ми були на морі.",
+   "opts": [
+    "am",
+    "avem",
+    "au"
+   ],
+   "a": 0,
+   "why": "«Ми» → *am*.",
+   "rule": "perfect"
+  },
+  {
+   "t": "choice",
+   "q": "*Voi ___ înțeles?*",
+   "ua": "Ви зрозуміли?",
+   "opts": [
+    "ați",
+    "aveți",
+    "au"
+   ],
+   "a": 0,
+   "why": "«Ви» → *ați*.",
+   "rule": "perfect"
+  },
+  {
+   "t": "choice",
+   "q": "*Ieri am ___ la film.* (*a merge*)",
+   "ua": "Вчора я ходив у кіно.",
+   "opts": [
+    "mers",
+    "mergut",
+    "merge"
+   ],
+   "a": 0,
+   "why": "*a merge → mers*.",
+   "rule": "participiu"
+  },
+  {
+   "t": "choice",
+   "q": "*Ce ai ___ ieri?* (*a face*)",
+   "ua": "Що ти робив учора?",
+   "opts": [
+    "făcut",
+    "facut",
+    "făcat"
+   ],
+   "a": 0,
+   "why": "*a face → făcut*, голосна стає *ă*.",
+   "rule": "participiu"
+  },
+  {
+   "t": "choice",
+   "q": "*Am ___ la Iași.* (*a fi*)",
+   "ua": "Я був у Яссах.",
+   "opts": [
+    "fost",
+    "fi",
+    "fiut"
+   ],
+   "a": 0,
+   "why": "*a fi → fost*.",
+   "rule": "participiu"
+  },
+  {
+   "t": "choice",
+   "q": "*___ mers la curs.*",
+   "ua": "Я не ходив на заняття.",
+   "opts": [
+    "N-am",
+    "Am nu",
+    "Nu"
+   ],
+   "a": 0,
+   "why": "*nu* + *am* = *n-am*.",
+   "rule": "perfect"
+  },
+  {
+   "t": "table",
+   "q": "Напиши дієприкметник. I та IV групи.",
+   "rows": [
+    [
+     "a lucra",
+     "lucrat"
+    ],
+    [
+     "a învăța",
+     "învățat"
+    ],
+    [
+     "a vorbi",
+     "vorbit"
+    ],
+    [
+     "a veni",
+     "venit"
+    ],
+    [
+     "a coborî",
+     "coborât"
+    ]
+   ],
+   "why": "*-a → -at*, *-i → -it*, *-î → -ât*.",
+   "rule": "participiu"
+  },
+  {
+   "t": "table",
+   "q": "Напиши дієприкметник. II та III групи.",
+   "rows": [
+    [
+     "a vedea",
+     "văzut"
+    ],
+    [
+     "a face",
+     "făcut"
+    ],
+    [
+     "a merge",
+     "mers"
+    ],
+    [
+     "a scrie",
+     "scris"
+    ],
+    [
+     "a spune",
+     "spus"
+    ],
+    [
+     "a începe",
+     "început"
+    ]
+   ],
+   "why": "*-ut* або *-s*.",
+   "rule": "participiu"
+  },
+  {
+   "t": "table",
+   "q": "Особливі.",
+   "rows": [
+    [
+     "a fi",
+     "fost"
+    ],
+    [
+     "a avea",
+     "avut"
+    ],
+    [
+     "a bea",
+     "băut"
+    ],
+    [
+     "a vrea",
+     "vrut"
+    ],
+    [
+     "a lua",
+     "luat"
+    ],
+    [
+     "a sta",
+     "stat"
+    ]
+   ],
+   "why": "Шість дієслів, які кажеш щодня.",
+   "rule": "participiu"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a veni* в минулий час.",
+   "rows": [
+    [
+     "eu",
+     "am venit"
+    ],
+    [
+     "tu",
+     "ai venit"
+    ],
+    [
+     "ea",
+     "a venit"
+    ],
+    [
+     "noi",
+     "am venit"
+    ],
+    [
+     "voi",
+     "ați venit"
+    ],
+    [
+     "ei",
+     "au venit"
+    ]
+   ],
+   "why": "Змінюється лише перше слово.",
+   "rule": "perfect"
+  },
+  {
+   "t": "input",
+   "q": "Ana ___ scris un mesaj.",
+   "ua": "Ана написала повідомлення.",
+   "a": [
+    "a"
+   ],
+   "why": "«вона» → *a*.",
+   "rule": "perfect"
+  },
+  {
+   "t": "input",
+   "q": "Ieri am ___ un film bun. (*a vedea*)",
+   "ua": "Вчора я подивився хороший фільм.",
+   "a": [
+    "văzut"
+   ],
+   "why": "*a vedea → văzut*.",
+   "rule": "participiu"
+  },
+  {
+   "t": "order",
+   "ua": "Вчора я був в університеті.",
+   "ro": [
+    "Ieri am fost la universitate.",
+    "Am fost ieri la universitate.",
+    "Am fost la universitate ieri."
+   ],
+   "extra": [
+    "sunt",
+    "avut"
+   ],
+   "why": "*am* + *fost*.",
+   "rule": "perfect"
+  },
+  {
+   "t": "order",
+   "ua": "Я не зрозумів питання.",
+   "ro": [
+    "N-am înțeles întrebarea."
+   ],
+   "extra": [
+    "nu",
+    "înțeleg"
+   ],
+   "why": "*n-am* + *înțeles*.",
+   "rule": "perfect"
+  },
+  {
+   "t": "tr",
+   "ua": "Що ти робив учора?",
+   "ro": [
+    "Ce ai făcut ieri?"
+   ],
+   "why": "*ai* + *făcut*.",
+   "rule": "perfect"
+  },
+  {
+   "t": "tr",
+   "ua": "Вони приїхали у вересні.",
+   "ro": [
+    "Ei au venit în septembrie.",
+    "Au venit în septembrie.",
+    "Ele au venit în septembrie.",
+    "Au ajuns în septembrie."
+   ],
+   "why": "*au* + *venit*.",
+   "rule": "perfect"
+  },
+  {
+   "t": "tr",
+   "ua": "Я вчився цілий день.",
+   "ro": [
+    "Am învățat toată ziua.",
+    "Eu am învățat toată ziua."
+   ],
+   "why": "*am* + *învățat*.",
+   "rule": "perfect"
+  }
+ ]
+}

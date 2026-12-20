@@ -1,0 +1,64 @@
+title: Непряма мова: a spus că…
+lead: Переказати чужі слова. Час не змінюється, лише особа.
+== what
+«Він сказав: „Я хворий“» — пряма мова. «Він сказав, **що** хворий» — непряма.
+Потрібна, щоб переказати текст або розмову. Тема з другого підручника.
+== compare
+Майже повний збіг з українською. Час лишається той самий, без англійських зсувів:
+| Українською | Румунською
+| Він каже: «Я хворий». | *El spune: „Sunt bolnav.”*
+| Він каже, **що** він хворий. | *El spune _că_ este bolnav.*
+Одна пастка: «**чи**» в непрямому питанні перекладаємо — *_dacă_*: *Mă întreabă _dacă_ vin* — «Він питає, **чи** я прийду».
+== formula
+^ Який місток поставити
+| Що переказуємо | Місток | Приклад
+| розповідь | *că* | *Spune că are timp.*
+| питання «так / ні» | *dacă* | *Întreabă dacă ai timp.*
+| питання зі словом | те саме слово | *Întreabă unde locuiești.*
+| наказ, прохання | *să* | *Îmi spune să aștept.*
+^ Що ще змінюється
+| Було | Стало
+| *eu sunt* | *el este*
+| *meu, mea* | *lui, ei*
+| *aici* | *acolo*
+| *mâine* | *a doua zi*
+| *Da. / Nu.* | *Spune că da. / Spune că nu.*
+Дієслова для переказу: *a spune* (казати), *a zice* (говорити), *a întreba* (питати), *a răspunde* (відповідати), *a crede* (вважати), *a ști* (знати).
+== steps
+Визнач: розповідь, питання чи наказ?
+Розповідь → *că*. «Так / ні» → *dacă*. Питальне слово → лиши його. Наказ → *să*.
+Зміни особу: «я» → «він».
+Час дієслова **не чіпай**.
+Лапки прибери, двокрапку теж.
+== examples
+Ana spune că este obosită. | Ана каже, що втомлена.
+Profesorul a spus că examenul este luni. | Викладач сказав, що іспит у понеділок.
+El mă întreabă dacă vorbesc româna. | Він питає мене, чи я говорю румунською.
+Ea întreabă unde este biblioteca. | Вона питає, де бібліотека.
+Mama îmi spune să dorm mai mult. | Мама каже мені більше спати.
+Ion a răspuns că nu știe. | Йон відповів, що не знає.
+Cred că ai dreptate. | Я думаю, що ти маєш рацію.
+Știu că este greu, dar vreau să reușesc. | Я знаю, що це важко, але хочу, щоб вийшло.
+== mistakes
+Ana spune este obosită. | Ana spune că este obosită. | «Що» пропускати не можна → *că*.
+El întreabă că vin. | El întreabă dacă vin. | «Чи» → *dacă*.
+Mama spune că dorm mai mult. (прохання) | Mama îmi spune să dorm mai mult. | Прохання → *să*. З *că* це була б розповідь.
+Ana spune că sunt obosită. (про неї) | Ana spune că este obosită. | Особа змінюється: «я» → «вона».
+Ea întreabă dacă unde este gara. | Ea întreabă unde este gara. | Питальне слово вже є, *dacă* зайве.
+== remember
+*că* — що, *dacă* — чи, *să* — щоб.
+Час не змінюємо, особу змінюємо.
+*Cred că… / Știu că…* — добрий початок відповіді на усному іспиті.
+== ex
+c | indirect | *Ana spune ___ este obosită.* | Ана каже, що втомлена. | că / dacă / să | Розповідь → *că*.
+c | indirect | *El mă întreabă ___ am timp.* | Він питає, чи в мене є час. | dacă / că / să | «Чи» → *dacă*.
+c | indirect | *Mama îmi spune ___ mănânc.* | Мама каже мені поїсти. | să / că / dacă | Прохання → *să*.
+c | indirect | *Ea întreabă ___ este gara.* | Вона питає, де вокзал. | unde / dacă unde / că | Питальне слово лишається.
+c | indirect | *Ion: „Sunt bolnav.” Ion spune că ___ bolnav.* | Йон каже, що він хворий. | este / sunt / ești | «Я» → «він».
+c | indirect | *— Vii? — Nu. El spune că ___.* | Він каже, що ні. | nu / nu vii / ba da | «Що ні» → *că nu*.
+t | indirect | Перекажи: *Ana spune că…* | Sunt acasă. = Ana spune că este acasă ; Am timp. = Ana spune că are timp ; Merg la curs. = Ana spune că merge la curs | «Я» → «вона», час той самий.
+i | indirect | Cred ___ ai dreptate. | Я думаю, що ти маєш рацію. | că | *cred că* — думаю, що.
+i | indirect | Nu știu ___ vine. | Я не знаю, чи він прийде. | dacă | «Чи» → *dacă*.
+o | indirect | Викладач сказав, що іспит у понеділок. | Profesorul a spus că examenul este luni. | dacă, să | *a spus că*.
+r | indirect | Ана каже, що вона вдома. | Ana spune că este acasă. / Ana zice că este acasă. | *că* + «вона».
+r | indirect | Я не знаю, де вокзал. | Nu știu unde este gara. / Eu nu știu unde este gara. | Питальне слово лишається містком.

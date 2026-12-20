@@ -1,0 +1,62 @@
+title: Звертання: domnule, doamnă, Ioane
+lead: Як покликати людину. На іспиті вистачить двох фраз: domnule profesor і doamnă profesoară.
+== what
+У румунській є кличний відмінок, зовсім як в українській: «Іван — Іван**е**», *Ion — Ioan_e_*.
+Для іспиту головне — ввічливі звертання до викладача.
+== compare
+| Українською | Румунською
+| пан**е** викладачу | *domn_ule_ profesor*
+| пан**і** викладачко | *doamn_ă_ profesoară*
+| Іван**е**! | *Ioan_e_!*
+| Мар**іє**! | *Maria!*
+Румуни часто звертаються й у звичайній формі: *Maria! Ion!* Це не помилка.
+== formula
+^ Ввічливо
+| До кого | Звертання
+| чоловік | *Domnule!* / *Domnule Popescu!*
+| жінка | *Doamnă!* / *Doamnă Popescu!*
+| молода жінка | *Domnișoară!*
+| викладач | *Domnule profesor!*
+| викладачка | *Doamnă profesoară!*
+| лікар | *Domnule doctor!*
+^ Закінчення
+| Хто | Закінчення | Приклад
+| чоловічі імена | *-e* | *Ion → Ioan_e_*
+| чоловічі слова | *-e* або *-ule* | *băiat → băiet_e_*, *domn → domn_ule_*
+| жіночі імена | без змін | *Ana!*
+| багато людей | *-lor* | *Doamne_lor_ și domni_lor_!*
+*dragă* — «дорогий, дорога» — для листів: *Dragă Ana, …*
+== steps
+Офіційно? → *Domnule / Doamnă* + посада або прізвище.
+До друга? → просто ім'я: *Ana! Ion!*
+Виступаєш перед групою людей? → *Doamnelor și domnilor*.
+Не знаєш, як звернутися? → *Nu vă supărați…* («Вибачте, будь ласка…»).
+== examples
+Bună ziua, domnule profesor! | Доброго дня, пане викладачу!
+Doamnă profesoară, pot să întreb ceva? | Пані викладачко, можна щось запитати?
+Domnule, unde este gara? | Пане, де вокзал?
+Ioane, vino aici! | Іване, йди сюди!
+Copii, liniște! | Діти, тихо!
+Dragă Ana, ce mai faci? | Дорога Ано, як справи?
+Nu vă supărați, cât este ceasul? | Вибачте, котра година?
+Doamnelor și domnilor, bună ziua! | Пані та панове, добрий день!
+== mistakes
+Bună ziua, domnul profesor! | Bună ziua, domnule profesor! | Звертаємося — *domnule*. *domnul* — коли говоримо **про** нього.
+Doamna profesoară, am o întrebare. | Doamnă profesoară, am o întrebare. | Звертання — *doamnă*, з *-ă*.
+Domnule Maria! | Doamnă Maria! | До жінки — *doamnă*.
+Salut, domnule profesor! | Bună ziua, domnule profesor! | *Salut* — лише до друзів.
+== remember
+*Domnule profesor! Doamnă profesoară!*
+*domnul, doamna* — про людину. *domnule, doamnă* — до людини.
+До друзів — просто ім'я.
+== ex
+c | vocativ | *Bună ziua, ___ profesor!* | Доброго дня, пане викладачу! | domnule / domnul / domn | До людини → *domnule*.
+c | vocativ | *___ profesoară, am o întrebare.* | Пані викладачко, у мене питання. | Doamnă / Doamna / Domnule | До жінки → *doamnă*.
+c | vocativ | *___ profesor este în clasă.* | Пан викладач в аудиторії. | Domnul / Domnule / Doamnă | Говоримо **про** нього → *domnul*.
+c | vocativ | Ти заходиш на іспит. Що скажеш? | - | Bună ziua! / Salut! / Pa! | До викладачів → *Bună ziua!*
+c | vocativ | *___, vino aici!* | Іване, йди сюди! | Ioane / Ionule / Iono | Чоловіче ім'я → *-e*.
+t | vocativ | Звернися до людини. | domnul profesor = domnule profesor ; doamna profesoară = doamnă profesoară ; domnul doctor = domnule doctor ; doamna Popescu = doamnă Popescu | *domnul → domnule*, *doamna → doamnă*.
+i | vocativ | ___ Ana, ce mai faci? (дорога) | Дорога Ано, як справи? | Dragă | Початок листа.
+i | vocativ | Nu vă ___, unde este gara? | Вибачте, де вокзал? | supărați | Ввічливий початок до незнайомої людини.
+o | vocativ | Доброго дня, пане викладачу! | Bună ziua, domnule profesor! | domnul, salut | *domnule* + посада.
+r | vocativ | Пані викладачко, у мене питання. | Doamnă profesoară, am o întrebare. | Жінка → *doamnă*.

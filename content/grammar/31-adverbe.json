@@ -1,0 +1,486 @@
+{
+ "n": 31,
+ "title": "Прислівники: де, коли, як часто, як саме",
+ "lead": "Слова, що не змінюються ніколи. Чиста радість.",
+ "what": [
+  "Прислівник уточнює дію: **де** (тут), **коли** (завтра), **як часто** (завжди), **як** (добре, швидко).",
+  "Форма в нього одна. Ні роду, ні числа, ні відмінка."
+ ],
+ "compare": [
+  "Українською «швидк**ий**» і «швидк**о**» — різні закінчення. Румунською прислівник здебільшого дорівнює **чоловічій формі** прикметника:",
+  {
+   "table": {
+    "head": [
+     "Прикметник (який?)",
+     "Прислівник (як?)"
+    ],
+    "rows": [
+     [
+      "*un tren _rapid_* — швидкий поїзд",
+      "*Merge _rapid_.* — Їде швидко."
+     ],
+     [
+      "*o lecție _frumoasă_*",
+      "*Cântă _frumos_.* — Гарно співає."
+     ]
+    ]
+   }
+  },
+  "Виняток, на якому падають усі: **добрий — *bun*, добре — *_bine_***."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Де",
+    "head": [
+     "Слово",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "*aici / acolo*",
+      "тут / там"
+     ],
+     [
+      "*sus / jos*",
+      "угорі / внизу"
+     ],
+     [
+      "*aproape (de) / departe (de)*",
+      "близько (від) / далеко (від)"
+     ],
+     [
+      "*afară / înăuntru*",
+      "надворі / всередині"
+     ],
+     [
+      "*la dreapta / la stânga*",
+      "праворуч / ліворуч"
+     ],
+     [
+      "*drept înainte*",
+      "прямо"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Коли",
+    "head": [
+     "Слово",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "*acum, imediat*",
+      "зараз, негайно"
+     ],
+     [
+      "*devreme / târziu*",
+      "рано / пізно"
+     ],
+     [
+      "*deja / încă*",
+      "уже / ще"
+     ],
+     [
+      "*apoi, pe urmă*",
+      "потім"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Як часто",
+    "head": [
+     "Слово",
+     "Наскільки"
+    ],
+    "rows": [
+     [
+      "*mereu, întotdeauna*",
+      "завжди"
+     ],
+     [
+      "*de obicei*",
+      "зазвичай"
+     ],
+     [
+      "*des, adesea*",
+      "часто"
+     ],
+     [
+      "*uneori, câteodată*",
+      "іноді"
+     ],
+     [
+      "*rar, rareori*",
+      "рідко"
+     ],
+     [
+      "*niciodată* + *nu*",
+      "ніколи"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Як",
+    "head": [
+     "Слово",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "*bine / rău*",
+      "добре / погано"
+     ],
+     [
+      "*repede / încet*",
+      "швидко / повільно, тихо"
+     ],
+     [
+      "*tare*",
+      "голосно; сильно"
+     ],
+     [
+      "*împreună / singur*",
+      "разом / сам"
+     ],
+     [
+      "*așa*",
+      "так, таким чином"
+     ],
+     [
+      "*românește, ucrainește*",
+      "румунською, українською (як говорити)"
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "Спитай: це відповідь на «який?» чи на «як?»",
+  "«Який?» → прикметник, узгоджуй: *o casă frumoas_ă_*.",
+  "«Як?» → прислівник, форма одна: *Scrii frumos.*",
+  "«Добре» після дієслова → завжди *bine*.",
+  "Постав прислівник **після** дієслова: *Vorbesc _bine_. Merg _repede_.*",
+  "Час можна винести на початок: *_De obicei_ mă trezesc la șapte.*"
+ ],
+ "examples": [
+  {
+   "ro": "Vorbești bine românește.",
+   "ua": "Ти добре говориш румунською."
+  },
+  {
+   "ro": "Gara este aproape de universitate.",
+   "ua": "Вокзал близько від університету."
+  },
+  {
+   "ro": "De obicei iau masa la cantină.",
+   "ua": "Зазвичай я обідаю в їдальні."
+  },
+  {
+   "ro": "Merg des la teatru.",
+   "ua": "Я часто ходжу в театр."
+  },
+  {
+   "ro": "Vorbiți mai încet, vă rog.",
+   "ua": "Говоріть повільніше, будь ласка."
+  },
+  {
+   "ro": "Nu întârzii niciodată.",
+   "ua": "Я ніколи не запізнююся."
+  },
+  {
+   "ro": "Copiii sunt afară.",
+   "ua": "Діти надворі."
+  },
+  {
+   "ro": "Mergeți drept înainte, apoi la stânga.",
+   "ua": "Ідіть прямо, потім ліворуч."
+  },
+  {
+   "ro": "Învățăm împreună.",
+   "ua": "Ми вчимося разом."
+  },
+  {
+   "ro": "Am mâncat deja.",
+   "ua": "Я вже поїв."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Vorbesc bun română.",
+   "good": "Vorbesc bine română.",
+   "why": "«Як?» → *bine*. *bun* — «добрий»."
+  },
+  {
+   "bad": "Mâncarea este bine.",
+   "good": "Mâncarea este bună.",
+   "why": "«Яка?» → прикметник: *bună*."
+  },
+  {
+   "bad": "Ea cântă frumoasă.",
+   "good": "Ea cântă frumos.",
+   "why": "Прислівник не змінюється за родом."
+  },
+  {
+   "bad": "Gara este aproape universitate.",
+   "good": "Gara este aproape de universitate.",
+   "why": "«Близько **від**» → *aproape _de_*."
+  },
+  {
+   "bad": "Merg niciodată acolo.",
+   "good": "Nu merg niciodată acolo.",
+   "why": "*niciodată* вимагає *nu*."
+  },
+  {
+   "bad": "Sunt bun, mulțumesc. (про самопочуття)",
+   "good": "Sunt bine, mulțumesc.",
+   "why": "«У мене все добре» → *bine*. *Sunt bun* — «я добрий»."
+  }
+ ],
+ "remember": [
+  "*bun* — який, *bine* — як.",
+  "Прислівник = чоловіча форма прикметника, і не змінюється.",
+  "*mereu — de obicei — des — uneori — rar — niciodată*.",
+  "*aproape _de_, departe _de_*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Vorbești ___ română.*",
+   "ua": "Ти добре говориш румунською.",
+   "opts": [
+    "bine",
+    "bun",
+    "bună"
+   ],
+   "a": 0,
+   "why": "«Як?» → *bine*.",
+   "rule": "adverb"
+  },
+  {
+   "t": "choice",
+   "q": "*Supa este ___.*",
+   "ua": "Суп смачний.",
+   "opts": [
+    "bună",
+    "bine",
+    "bun"
+   ],
+   "a": 0,
+   "why": "«Який?» → прикметник, *f:supă*.",
+   "rule": "adverb"
+  },
+  {
+   "t": "choice",
+   "q": "*Ea cântă ___.*",
+   "ua": "Вона гарно співає.",
+   "opts": [
+    "frumos",
+    "frumoasă",
+    "frumoase"
+   ],
+   "a": 0,
+   "why": "Прислівник — одна форма.",
+   "rule": "adverb"
+  },
+  {
+   "t": "choice",
+   "q": "*Gara este aproape ___ centru.*",
+   "ua": "Вокзал близько від центру.",
+   "opts": [
+    "de",
+    "la",
+    "cu"
+   ],
+   "a": 0,
+   "why": "*aproape de*.",
+   "rule": "adverb"
+  },
+  {
+   "t": "choice",
+   "q": "*Nu merg ___ la mare.*",
+   "ua": "Я ніколи не їжджу на море.",
+   "opts": [
+    "niciodată",
+    "mereu",
+    "des"
+   ],
+   "a": 0,
+   "why": "З *nu* → *niciodată*.",
+   "rule": "adverb"
+  },
+  {
+   "t": "choice",
+   "q": "*— Ce mai faci? — ___, mulțumesc.*",
+   "ua": "— Як справи? — Добре, дякую.",
+   "opts": [
+    "Bine",
+    "Bun",
+    "Bună"
+   ],
+   "a": 0,
+   "why": "Про самопочуття → *bine*.",
+   "rule": "adverb"
+  },
+  {
+   "t": "table",
+   "q": "Напиши протилежне.",
+   "rows": [
+    [
+     "aici",
+     "acolo"
+    ],
+    [
+     "sus",
+     "jos"
+    ],
+    [
+     "repede",
+     "încet"
+    ],
+    [
+     "devreme",
+     "târziu"
+    ],
+    [
+     "aproape",
+     "departe"
+    ],
+    [
+     "des",
+     "rar"
+    ]
+   ],
+   "why": "Учи парами, так швидше.",
+   "rule": "adverb"
+  },
+  {
+   "t": "table",
+   "q": "Переклади.",
+   "rows": [
+    [
+     "завжди",
+     "mereu"
+    ],
+    [
+     "іноді",
+     "uneori"
+    ],
+    [
+     "зазвичай",
+     "de obicei"
+    ],
+    [
+     "зараз",
+     "acum"
+    ],
+    [
+     "разом",
+     "împreună"
+    ],
+    [
+     "потім",
+     "apoi"
+    ]
+   ],
+   "why": "Із цих слів складається розповідь про день.",
+   "rule": "adverb"
+  },
+  {
+   "t": "input",
+   "q": "Vorbiți mai ___, vă rog. (повільніше)",
+   "ua": "Говоріть повільніше, будь ласка.",
+   "a": [
+    "încet",
+    "rar"
+   ],
+   "why": "*mai încet* або *mai rar*.",
+   "rule": "adverb"
+  },
+  {
+   "t": "input",
+   "q": "Copiii sunt ___. (надворі)",
+   "ua": "Діти надворі.",
+   "a": [
+    "afară"
+   ],
+   "why": "*afară* — надворі.",
+   "rule": "adverb"
+  },
+  {
+   "t": "input",
+   "q": "Am mâncat ___. (уже)",
+   "ua": "Я вже поїв.",
+   "a": [
+    "deja"
+   ],
+   "why": "*deja* — уже.",
+   "rule": "adverb"
+  },
+  {
+   "t": "order",
+   "ua": "Зазвичай я обідаю в їдальні.",
+   "ro": [
+    "De obicei iau masa la cantină.",
+    "Iau masa la cantină de obicei."
+   ],
+   "extra": [
+    "niciodată",
+    "mănânc"
+   ],
+   "why": "*a lua masa* — обідати, їсти.",
+   "rule": "adverb"
+  },
+  {
+   "t": "order",
+   "ua": "Ідіть прямо, потім ліворуч.",
+   "ro": [
+    "Mergeți drept înainte, apoi la stânga."
+   ],
+   "extra": [
+    "dreapta",
+    "sus"
+   ],
+   "why": "Фраза для дороги.",
+   "rule": "adverb"
+  },
+  {
+   "t": "tr",
+   "ua": "Я часто ходжу в театр.",
+   "ro": [
+    "Merg des la teatru.",
+    "Eu merg des la teatru.",
+    "Merg adesea la teatru."
+   ],
+   "why": "Прислівник після дієслова.",
+   "rule": "adverb"
+  },
+  {
+   "t": "tr",
+   "ua": "Ми вчимося разом.",
+   "ro": [
+    "Învățăm împreună.",
+    "Noi învățăm împreună."
+   ],
+   "why": "*împreună* — разом.",
+   "rule": "adverb"
+  },
+  {
+   "t": "tr",
+   "ua": "Вокзал далеко від університету.",
+   "ro": [
+    "Gara este departe de universitate.",
+    "Gara e departe de universitate."
+   ],
+   "why": "*departe de*.",
+   "rule": "adverb"
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "n": 46,
+ "title": "Уточнення з de: cartea de pe masă",
+ "lead": "«Книжка на столі» — це ціле речення чи просто назва книжки? Румунська розрізняє це словом de.",
+ "what": [
+  "Коли місце не розповідає новину, а **уточнює, котрий предмет**, перед прийменником з'являється *de*.",
+  "Тема з другого підручника. Без неї зрозуміють, але з нею мова звучить по-справжньому."
+ ],
+ "compare": [
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Що це",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "Книжка **на столі**.",
+      "повідомлення: де книжка",
+      "*Cartea este _pe_ masă.*"
+     ],
+     [
+      "Книжка **на столі** — моя.",
+      "котра книжка? та, що на столі",
+      "*Cartea _de pe_ masă este a mea.*"
+     ]
+    ]
+   }
+  },
+  "Підказка: якщо українською можна вставити «**та, що**», потрібне *de*."
+ ],
+ "formula": [
+  {
+   "f": [
+    "іменник",
+    "de",
+    "прийменник",
+    "місце"
+   ]
+  },
+  {
+   "table": {
+    "head": [
+     "Де",
+     "Котрий",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*pe*",
+      "*_de pe_*",
+      "*cartea de pe masă* — книжка, що на столі"
+     ],
+     [
+      "*în*",
+      "*_din_* (*de + în*)",
+      "*studenții din sală* — студенти, що в залі"
+     ],
+     [
+      "*la*",
+      "*_de la_*",
+      "*colegii de la universitate* — колеги з університету"
+     ],
+     [
+      "*lângă*",
+      "*_de lângă_*",
+      "*casa de lângă parc* — дім біля парку"
+     ],
+     [
+      "*sub*",
+      "*_de sub_*",
+      "*pisica de sub masă* — кішка під столом"
+     ],
+     [
+      "*aici, acolo*",
+      "*_de aici, de acolo_*",
+      "*oamenii de aici* — тутешні люди"
+     ],
+     [
+      "*ieri, azi*",
+      "*_de ieri, de azi_*",
+      "*lecția de azi* — сьогоднішнє заняття"
+     ]
+    ]
+   }
+  },
+  "Сюди ж належать призначення й матеріал: *o cameră _de_ hotel* (готельний номер), *un pahar _de_ apă* (склянка води), *suc _de_ mere* (яблучний сік), *profesor _de_ română*."
+ ],
+ "steps": [
+  "Постав запитання до місця: «де?» чи «котрий?».",
+  "«Де?» (після *este, sunt*) → звичайний прийменник: *pe masă*.",
+  "«Котрий?» (одразу після іменника) → додай *de*: *de pe masă*.",
+  "*de + în* зливається в *din*."
+ ],
+ "examples": [
+  {
+   "ro": "Cartea de pe masă este a mea.",
+   "ua": "Книжка на столі моя."
+  },
+  {
+   "ro": "Studenții din sală sunt ucraineni.",
+   "ua": "Студенти в залі — українці."
+  },
+  {
+   "ro": "Colegii de la universitate sunt foarte buni.",
+   "ua": "Колеги з університету дуже добрі."
+  },
+  {
+   "ro": "Casa de lângă parc este veche.",
+   "ua": "Дім біля парку старий."
+  },
+  {
+   "ro": "Lecția de azi este grea.",
+   "ua": "Сьогоднішнє заняття важке."
+  },
+  {
+   "ro": "Oamenii de aici sunt amabili.",
+   "ua": "Тутешні люди привітні."
+  },
+  {
+   "ro": "Vreau un pahar de apă.",
+   "ua": "Я хочу склянку води."
+  },
+  {
+   "ro": "Îmi place sucul de mere.",
+   "ua": "Мені подобається яблучний сік."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Cartea pe masă este a mea.",
+   "good": "Cartea de pe masă este a mea.",
+   "why": "Уточнюємо, котра книжка → *de pe*."
+  },
+  {
+   "bad": "Cartea este de pe masă.",
+   "good": "Cartea este pe masă.",
+   "why": "Тут кажемо, де вона, тому *de* зайве."
+  },
+  {
+   "bad": "Studenții de în sală",
+   "good": "studenții din sală",
+   "why": "*de + în* = *din*."
+  },
+  {
+   "bad": "lecția azi",
+   "good": "lecția de azi",
+   "why": "«Сьогоднішнє» → *de azi*."
+  },
+  {
+   "bad": "un pahar apă",
+   "good": "un pahar de apă",
+   "why": "«Склянка чого?» → *de*."
+  }
+ ],
+ "remember": [
+  "«Де?» → *pe masă*. «Котрий?» → *de pe masă*.",
+  "*de + în = din*.",
+  "*lecția de azi, oamenii de aici, un pahar de apă*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Cartea ___ masă este a mea.*",
+   "ua": "Книжка на столі моя.",
+   "opts": [
+    "de pe",
+    "pe",
+    "din"
+   ],
+   "a": 0,
+   "why": "Котра книжка? → *de pe*.",
+   "rule": "de-det"
+  },
+  {
+   "t": "choice",
+   "q": "*Cartea este ___ masă.*",
+   "ua": "Книжка на столі.",
+   "opts": [
+    "pe",
+    "de pe",
+    "din"
+   ],
+   "a": 0,
+   "why": "Де книжка? → *pe*.",
+   "rule": "de-det"
+  },
+  {
+   "t": "choice",
+   "q": "*Studenții ___ sală sunt ucraineni.*",
+   "ua": "Студенти в залі — українці.",
+   "opts": [
+    "din",
+    "în",
+    "de în"
+   ],
+   "a": 0,
+   "why": "*de + în = din*.",
+   "rule": "de-det"
+  },
+  {
+   "t": "choice",
+   "q": "*Lecția ___ azi este grea.*",
+   "ua": "Сьогоднішнє заняття важке.",
+   "opts": [
+    "de",
+    "la",
+    "pe"
+   ],
+   "a": 0,
+   "why": "«Сьогоднішнє» → *de azi*.",
+   "rule": "de-det"
+  },
+  {
+   "t": "choice",
+   "q": "*Casa ___ parc este veche.*",
+   "ua": "Дім біля парку старий.",
+   "opts": [
+    "de lângă",
+    "lângă",
+    "din lângă"
+   ],
+   "a": 0,
+   "why": "Котрий дім? → *de lângă*.",
+   "rule": "de-det"
+  },
+  {
+   "t": "choice",
+   "q": "*un pahar ___ apă*",
+   "ua": "склянка води",
+   "opts": [
+    "de",
+    "cu",
+    "din"
+   ],
+   "a": 0,
+   "why": "Склянка чого? → *de*.",
+   "rule": "de-det"
+  },
+  {
+   "t": "table",
+   "q": "Перетвори «де» на «котрий».",
+   "rows": [
+    [
+     "pe masă",
+     "de pe masă"
+    ],
+    [
+     "în sală",
+     "din sală"
+    ],
+    [
+     "lângă gară",
+     "de lângă gară"
+    ],
+    [
+     "aici",
+     "de aici"
+    ],
+    [
+     "la universitate",
+     "de la universitate"
+    ]
+   ],
+   "why": "Додай *de*. *de + în = din*.",
+   "rule": "de-det"
+  },
+  {
+   "t": "input",
+   "q": "Oamenii ___ aici sunt buni.",
+   "ua": "Тутешні люди добрі.",
+   "a": [
+    "de"
+   ],
+   "why": "«Тутешні» → *de aici*.",
+   "rule": "de-det"
+  },
+  {
+   "t": "input",
+   "q": "Vreau suc ___ mere.",
+   "ua": "Я хочу яблучного соку.",
+   "a": [
+    "de"
+   ],
+   "why": "Сік із чого? → *de*.",
+   "rule": "de-det"
+  },
+  {
+   "t": "order",
+   "ua": "Дім біля парку старий.",
+   "ro": [
+    "Casa de lângă parc este veche."
+   ],
+   "extra": [
+    "pe",
+    "vechi"
+   ],
+   "why": "*de lângă* уточнює, який дім.",
+   "rule": "de-det"
+  },
+  {
+   "t": "tr",
+   "ua": "Сьогоднішнє заняття важке.",
+   "ro": [
+    "Lecția de azi este grea.",
+    "Cursul de azi este greu."
+   ],
+   "why": "*de azi*.",
+   "rule": "de-det"
+  },
+  {
+   "t": "tr",
+   "ua": "Телефон на столі мій.",
+   "ro": [
+    "Telefonul de pe masă este al meu."
+   ],
+   "why": "Котрий телефон? → *de pe masă*. «Мій» окремо → *al meu*.",
+   "rule": "de-det"
+  }
+ ]
+}

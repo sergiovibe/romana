@@ -1,0 +1,63 @@
+title: Минулий незавершений: mergeam, eram
+lead: Не «зробив», а «робив». Для спогадів, звичок і тла розповіді.
+== what
+*Imperfect* описує те, що в минулому **тривало** або **повторювалося**: «коли я був малий, ми щоліта їздили на море».
+Це тема лише другого підручника. Якщо часу мало, вивчи самі *eram* (я був) і *aveam* (я мав): їх вистачить для більшості спогадів.
+== compare
+Тут українська допомагає. Наша пара «робив — зробив» майже точно збігається:
+| Українською | Вид | Румунською
+| Я **читав**, коли він прийшов. | недоконаний, тло | *_Citeam_ când a venit.*
+| Я **прочитав** книжку. | доконаний, подія | *_Am citit_ cartea.*
+Відповідаєш на «що робив?» → *imperfect*. На «що зробив?» → *perfect compus*.
+== formula
+^ Закінчення
+| Хто | I: *a lucra* | II–IV: *a merge* | *a fi* | *a avea*
+| *eu* | *lucr_am_* | *merg_eam_* | *er_am_* | *av_eam_*
+| *tu* | *lucr_ai_* | *merg_eai_* | *er_ai_* | *av_eai_*
+| *el / ea* | *lucr_a_* | *merg_ea_* | *er_a_* | *av_ea_*
+| *noi* | *lucr_am_* | *merg_eam_* | *er_am_* | *av_eam_*
+| *voi* | *lucr_ați_* | *merg_eați_* | *er_ați_* | *av_eați_*
+| *ei / ele* | *lucr_au_* | *merg_eau_* | *er_au_* | *av_eau_*
+- I група та дієслова на *-î*: *-am, -ai, -a, -am, -ați, -au*.
+- Решта: те саме, але з *e* попереду: *-eam, -eai, -ea…*
+- «Я» і «ми» однакові: *mergeam* — «я йшов» і «ми йшли».
+Особливі: *a da → dădeam*, *a sta → stăteam*, *a ști → știam*, *a scrie → scriam*, *a vrea → voiam*.
+== steps
+Спитай: це разова подія чи щось тривале?
+Подія → *perfect compus*: *am mers*.
+Тривало, повторювалося, було тлом → *imperfect*: *mergeam*.
+Візьми інфінітив і відкинь кінець: *merge → merg-*.
+I група → *-am…*, решта → *-eam…*
+== examples
+Când eram mic, locuiam la țară. | Коли я був малий, я жив у селі.
+Aveam un câine mare. | У мене був великий собака.
+Vara mergeam la mare. | Влітку ми їздили на море.
+Citeam când a sunat telefonul. | Я читав, коли задзвонив телефон.
+Era frig și ploua. | Було холодно, і йшов дощ.
+Bunica gătea foarte bine. | Бабуся дуже добре готувала.
+Nu știam că ești aici. | Я не знав, що ти тут.
+Voiam să te întreb ceva. | Я хотів тебе щось запитати.
+== mistakes
+Când am fost mic, am locuit la țară. | Când eram mic, locuiam la țară. | Тривалий стан → *imperfect*.
+Ieri mergeam la film. (сходив) | Ieri am mers la film. | Разова завершена подія → *am mers*.
+Eu merga acasă. | Eu mergeam acasă. | «Я» має *-am*, а III група ще й *e*: *-eam*.
+Noi lucream. | Noi lucram. | I група — без *e*: *-am*.
+Eu eam student. | Eu eram student. | *a fi* → *eram*.
+== remember
+«Що робив?» → *mergeam*. «Що зробив?» → *am mers*.
+*eram, erai, era, eram, erați, erau*.
+*Când eram mic…* — готовий початок для розповіді про дитинство.
+== ex
+c | imperfect | *Când ___ mic, locuiam la țară.* | Коли я був малий, я жив у селі. | eram / am fost / sunt | Тривалий стан → *eram*.
+c | imperfect | *Ieri ___ la film.* | Вчора я сходив у кіно. | am mers / mergeam / merg | Разова подія → *am mers*.
+c | imperfect | *În fiecare vară ___ la mare.* | Щоліта ми їздили на море. | mergeam / am mers / mergem | Повторювалося → *imperfect*.
+c | imperfect | *___ când a venit Ion.* | Я читав, коли прийшов Йон. | Citeam / Am citit / Citesc | Тло події → *imperfect*.
+c | imperfect | *Ei ___ un câine.* | У них був собака. | aveau / aveam / avea | «вони» → *-eau*.
+t | imperfect | Постав *a fi*. | eu = eram ; tu = erai ; el = era ; noi = eram ; voi = erați ; ei = erau | «я» = «ми».
+t | imperfect | Постав *a merge*. | eu = mergeam ; tu = mergeai ; ea = mergea ; noi = mergeam ; voi = mergeați ; ele = mergeau | Закінчення з *e*.
+t | imperfect | Форма «я». | a lucra = lucram ; a avea = aveam ; a locui = locuiam ; a citi = citeam ; a vrea = voiam | I група без *e*. *a locui* → *locuiam*.
+i | imperfect | ___ frig și ploua. (*a fi*) | Було холодно, і йшов дощ. | Era | Опис погоди — тло.
+i | imperfect | Nu ___ că ești aici. (*a ști*, eu) | Я не знав, що ти тут. | știam | *a ști → știam*.
+o | imperfect | У мене був собака. | Aveam un câine. | am, avut | Тривалий стан → *aveam*.
+r | imperfect | Коли я був малий, я жив у селі. | Când eram mic, locuiam la țară. / Când eram mică, locuiam la țară. / Când eram mic, locuiam în sat. / Când eram mică, locuiam în sat. | Обидві частини тривалі.
+r | imperfect | Було холодно. | Era frig. / A fost frig. | Опис → *era*. *a fost* — якщо мова про завершений період.

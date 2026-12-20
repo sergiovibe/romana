@@ -1,0 +1,463 @@
+{
+ "n": 35,
+ "title": "Майбутній час: o să merg, voi merge, am să merg",
+ "lead": "Три способи сказати одне й те саме. Для розмови досить першого.",
+ "what": [
+  "Румунською є три майбутні часи, і всі означають те саме. Відмінність — у стилі:",
+  {
+   "ul": [
+    "*o să merg* — розмовний, **найчастіший**; говори так на усному іспиті;",
+    "*voi merge* — книжний; потрібен для письмового іспиту;",
+    "*am să merg* — народний, трохи застарілий; досить упізнавати."
+   ]
+  }
+ ],
+ "compare": [
+  "Українська має два: «буду йти» і «йтиму». Теж однакові за значенням.",
+  {
+   "table": {
+    "head": [
+     "Стиль",
+     "Українською",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "розмовний",
+      "буду читати",
+      "*o să citesc*"
+     ],
+     [
+      "книжний",
+      "читатиму",
+      "*voi citi*"
+     ]
+    ]
+   }
+  },
+  "Близькі плани, як і в нас, можна сказати теперішнім часом: *Mâine plec* — «Завтра їду»."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "1. Розмовний: o să + форма",
+    "head": [
+     "Хто",
+     "*a merge*"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*_o să_ merg*"
+     ],
+     [
+      "*tu*",
+      "*_o să_ mergi*"
+     ],
+     [
+      "*el / ea*",
+      "*_o să_ meargă*"
+     ],
+     [
+      "*noi*",
+      "*_o să_ mergem*"
+     ],
+     [
+      "*voi*",
+      "*_o să_ mergeți*"
+     ],
+     [
+      "*ei / ele*",
+      "*_o să_ meargă*"
+     ]
+    ]
+   }
+  },
+  "*o să* не змінюється ніколи. Змінюється друге дієслово, і для «він, вона, вони» в нього особлива форма (тема 37).",
+  {
+   "table": {
+    "cap": "2. Книжний: voi + інфінітив без a",
+    "head": [
+     "Хто",
+     "*a merge*"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*_voi_ merge*"
+     ],
+     [
+      "*tu*",
+      "*_vei_ merge*"
+     ],
+     [
+      "*el / ea*",
+      "*_va_ merge*"
+     ],
+     [
+      "*noi*",
+      "*_vom_ merge*"
+     ],
+     [
+      "*voi*",
+      "*_veți_ merge*"
+     ],
+     [
+      "*ei / ele*",
+      "*_vor_ merge*"
+     ]
+    ]
+   }
+  },
+  "*am să merg, ai să mergi, are să meargă, avem să mergem, aveți să mergeți, au să meargă*.",
+  "Коли: *mâine* (завтра), *poimâine* (післязавтра), *diseară* (сьогодні ввечері), *săptămâna viitoare* (наступного тижня), *peste două zile* (через два дні)."
+ ],
+ "steps": [
+  "Говориш? Бери *o să*.",
+  "Додай дієслово у формі потрібної особи: *o să merg, o să mergi*.",
+  "«Він / вони» → особлива форма: *o să meargă, o să vină, o să fie*.",
+  "Пишеш? Бери *voi, vei, va, vom, veți, vor* + інфінітив без *a*.",
+  "«Не» — **на початок**: *_Nu_ o să merg. _Nu_ voi merge.*"
+ ],
+ "examples": [
+  {
+   "ro": "Mâine o să merg la bibliotecă.",
+   "ua": "Завтра я піду до бібліотеки."
+  },
+  {
+   "ro": "Ce o să faci după examen?",
+   "ua": "Що ти робитимеш після іспиту?"
+  },
+  {
+   "ro": "O să fie foarte frumos.",
+   "ua": "Буде дуже гарно."
+  },
+  {
+   "ro": "Nu o să am timp.",
+   "ua": "У мене не буде часу."
+  },
+  {
+   "ro": "Ei o să vină diseară.",
+   "ua": "Вони прийдуть сьогодні ввечері."
+  },
+  {
+   "ro": "Voi studia limba română.",
+   "ua": "Я вивчатиму румунську мову."
+  },
+  {
+   "ro": "Examenul va fi luni.",
+   "ua": "Іспит буде в понеділок."
+  },
+  {
+   "ro": "Vom pleca peste două zile.",
+   "ua": "Ми поїдемо через два дні."
+  },
+  {
+   "ro": "Am să te aștept la gară.",
+   "ua": "Я чекатиму тебе на вокзалі."
+  },
+  {
+   "ro": "Mâine plec la București.",
+   "ua": "Завтра я їду до Бухареста."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Eu voi merg acasă.",
+   "good": "Eu voi merge acasă.",
+   "why": "Після *voi* — інфінітив: *merge*."
+  },
+  {
+   "bad": "Eu o să merge acasă.",
+   "good": "Eu o să merg acasă.",
+   "why": "Після *o să* — форма за особою."
+  },
+  {
+   "bad": "El o să merge acasă.",
+   "good": "El o să meargă acasă.",
+   "why": "Для «він» після *să* — особлива форма."
+  },
+  {
+   "bad": "O nu să merg.",
+   "good": "Nu o să merg.",
+   "why": "*nu* — на початку."
+  },
+  {
+   "bad": "Voi voi merge",
+   "good": "Eu voi merge",
+   "why": "*voi* — це і «ви», і «буду». Для «ви» майбутній час: *voi _veți_ merge*."
+  },
+  {
+   "bad": "Va fost frumos.",
+   "good": "Va fi frumos.",
+   "why": "Після *va* — інфінітив *fi*."
+  }
+ ],
+ "remember": [
+  "Розмова: *o să* + форма. Письмо: *voi* + інфінітив.",
+  "*voi, vei, va, vom, veți, vor*.",
+  "*o să fiu, o să am, o să fac, o să merg* — чотири фрази для розмови про плани."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Mâine o să ___ la bibliotecă.* (eu)",
+   "ua": "Завтра я піду до бібліотеки.",
+   "opts": [
+    "merg",
+    "merge",
+    "meargă"
+   ],
+   "a": 0,
+   "why": "Після *o să* — форма «я».",
+   "rule": "viitor"
+  },
+  {
+   "t": "choice",
+   "q": "*Mâine voi ___ la bibliotecă.*",
+   "ua": "Завтра я піду до бібліотеки.",
+   "opts": [
+    "merge",
+    "merg",
+    "a merge"
+   ],
+   "a": 0,
+   "why": "Після *voi* — інфінітив без *a*.",
+   "rule": "viitor"
+  },
+  {
+   "t": "choice",
+   "q": "*El o să ___ diseară.*",
+   "ua": "Він прийде сьогодні ввечері.",
+   "opts": [
+    "vină",
+    "vine",
+    "vin"
+   ],
+   "a": 0,
+   "why": "«він» після *să* → *vină*.",
+   "rule": "viitor"
+  },
+  {
+   "t": "choice",
+   "q": "*Noi ___ pleca mâine.*",
+   "ua": "Ми поїдемо завтра.",
+   "opts": [
+    "vom",
+    "voi",
+    "vor"
+   ],
+   "a": 0,
+   "why": "«ми» → *vom*.",
+   "rule": "viitor"
+  },
+  {
+   "t": "choice",
+   "q": "*Examenul ___ fi luni.*",
+   "ua": "Іспит буде в понеділок.",
+   "opts": [
+    "va",
+    "vei",
+    "vor"
+   ],
+   "a": 0,
+   "why": "«він» → *va*.",
+   "rule": "viitor"
+  },
+  {
+   "t": "choice",
+   "q": "*___ o să am timp.*",
+   "ua": "У мене не буде часу.",
+   "opts": [
+    "Nu",
+    "Ne",
+    "Nici"
+   ],
+   "a": 0,
+   "why": "*nu* на початку.",
+   "rule": "viitor"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a pleca*, книжний майбутній.",
+   "rows": [
+    [
+     "eu",
+     "voi pleca"
+    ],
+    [
+     "tu",
+     "vei pleca"
+    ],
+    [
+     "el",
+     "va pleca"
+    ],
+    [
+     "noi",
+     "vom pleca"
+    ],
+    [
+     "voi",
+     "veți pleca"
+    ],
+    [
+     "ei",
+     "vor pleca"
+    ]
+   ],
+   "why": "Змінюється лише перше слово.",
+   "rule": "viitor"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a merge*, розмовний майбутній.",
+   "rows": [
+    [
+     "eu",
+     "o să merg"
+    ],
+    [
+     "tu",
+     "o să mergi"
+    ],
+    [
+     "ea",
+     "o să meargă"
+    ],
+    [
+     "noi",
+     "o să mergem"
+    ],
+    [
+     "voi",
+     "o să mergeți"
+    ],
+    [
+     "ele",
+     "o să meargă"
+    ]
+   ],
+   "why": "*o să* незмінне.",
+   "rule": "viitor"
+  },
+  {
+   "t": "table",
+   "q": "Зміни книжний на розмовний.",
+   "rows": [
+    [
+     "voi citi",
+     "o să citesc"
+    ],
+    [
+     "voi face",
+     "o să fac"
+    ],
+    [
+     "vom veni",
+     "o să venim"
+    ],
+    [
+     "vei vedea",
+     "o să vezi"
+    ]
+   ],
+   "why": "Інфінітив → форма за особою.",
+   "rule": "viitor"
+  },
+  {
+   "t": "input",
+   "q": "Ei ___ veni mâine. (книжний)",
+   "ua": "Вони прийдуть завтра.",
+   "a": [
+    "vor"
+   ],
+   "why": "«вони» → *vor*.",
+   "rule": "viitor"
+  },
+  {
+   "t": "input",
+   "q": "O ___ fie frumos.",
+   "ua": "Буде гарно.",
+   "a": [
+    "să"
+   ],
+   "why": "*o să* + *fie*.",
+   "rule": "viitor"
+  },
+  {
+   "t": "input",
+   "q": "Ce o să ___ tu mâine? (*a face*)",
+   "ua": "Що ти робитимеш завтра?",
+   "a": [
+    "faci"
+   ],
+   "why": "Форма «ти».",
+   "rule": "viitor"
+  },
+  {
+   "t": "order",
+   "ua": "У мене не буде часу.",
+   "ro": [
+    "Nu o să am timp."
+   ],
+   "extra": [
+    "voi",
+    "avea"
+   ],
+   "why": "*nu* + *o să* + *am*.",
+   "rule": "viitor"
+  },
+  {
+   "t": "order",
+   "ua": "Ми поїдемо через два дні.",
+   "ro": [
+    "Vom pleca peste două zile.",
+    "Peste două zile vom pleca."
+   ],
+   "extra": [
+    "voi",
+    "plecăm"
+   ],
+   "why": "*vom* + інфінітив.",
+   "rule": "viitor"
+  },
+  {
+   "t": "tr",
+   "ua": "Завтра я піду до бібліотеки.",
+   "ro": [
+    "Mâine o să merg la bibliotecă.",
+    "Mâine voi merge la bibliotecă.",
+    "O să merg mâine la bibliotecă.",
+    "Voi merge mâine la bibliotecă.",
+    "Mâine am să merg la bibliotecă.",
+    "Mâine merg la bibliotecă."
+   ],
+   "why": "Правильні всі способи.",
+   "rule": "viitor"
+  },
+  {
+   "t": "tr",
+   "ua": "Іспит буде в понеділок.",
+   "ro": [
+    "Examenul va fi luni.",
+    "Examenul o să fie luni.",
+    "Examenul este luni.",
+    "Luni va fi examenul."
+   ],
+   "why": "*va fi* або *o să fie*.",
+   "rule": "viitor"
+  },
+  {
+   "t": "tr",
+   "ua": "Що ти робитимеш після іспиту?",
+   "ro": [
+    "Ce o să faci după examen?",
+    "Ce vei face după examen?",
+    "Ce faci după examen?"
+   ],
+   "why": "Форма «ти».",
+   "rule": "viitor"
+  }
+ ]
+}

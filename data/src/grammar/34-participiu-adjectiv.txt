@@ -1,0 +1,61 @@
+title: Дієприкметник як прикметник: obosit, închis
+lead: Та сама форма, що в минулому часі, але тепер вона описує предмет і змінюється за родом.
+== what
+«Зачинений магазин», «втомлена мама», «зроблені вправи» — це дієприкметники. Румунською їх роблять із тієї самої форми, що й минулий час: *a închide → închis*.
+Нового вчити нічого не треба. Треба лише не плутати дві ролі цього слова.
+== compare
+| Роль | Румунською | Чи змінюється
+| минулий час (після *am, ai, a*) | *Ana _a_ închis ușa.* — Ана зачинила двері. | **ні**
+| опис (після *este* або іменника) | *Ușa _este_ închis_ă_.* — Двері зачинені. | **так**, як *bun*
+Українською так само: «Ана зачинила» — дієслово, «двері зачинені» — опис.
+== formula
+^ Чотири форми, як у звичайного прикметника
+| {m|він}, {n|воно} | {f|вона} | {m|вони чол.} | {f|вони жін.}, {n|сер.} | 
+| *obosit* | *obosită* | *obosiți* | *obosite* | втомлений
+| *închis* | *închisă* | *închiși* | *închise* | зачинений
+| *deschis* | *deschisă* | *deschiși* | *deschise* | відчинений
+| *căsătorit* | *căsătorită* | *căsătoriți* | *căsătorite* | одружений
+| *ocupat* | *ocupată* | *ocupați* | *ocupate* | зайнятий
+= ne + дієприкметник = «не-»
+*făcut → _ne_făcut* (незроблений), *căsătorit → _ne_căsătorit* (неодружений), *cunoscut → _ne_cunoscut* (незнайомий). Пишемо разом.
+== steps
+Подивися, що стоїть перед словом.
+*am, ai, a, ați, au* → це минулий час. **Не змінюй**: *Ana a închis*.
+*este, sunt* або іменник → це опис. Узгоджуй: *ușa este închis_ă_*.
+Рід і число бери від предмета.
+Треба «не-»? Додай *ne-* на початок.
+== examples
+Magazinul este închis duminica. | Магазин зачинений щонеділі.
+Biblioteca este deschisă până la ora opt. | Бібліотека відчинена до восьмої.
+Sunt foarte obosită azi. | Я сьогодні дуже втомлена.
+Fratele meu este căsătorit. | Мій брат одружений.
+Exercițiile sunt făcute. | Вправи зроблені.
+Profesorul este ocupat acum. | Викладач зараз зайнятий.
+Locul acesta este ocupat? | Це місце зайняте?
+Îmi place peștele prăjit. | Я люблю смажену рибу.
+Temele sunt nefăcute. | Домашні завдання не зроблені.
+== mistakes
+Ușa este închis. | Ușa este închisă. | *f:ușa* — жіночий рід, а після *este* слово узгоджується.
+Ana a închisă ușa. | Ana a închis ușa. | Після *a* це минулий час: форма незмінна.
+Copiii sunt obosit. | Copiii sunt obosiți. | Чоловіча множина → *-i*, *t → ț*.
+Sunt nu căsătorit. | Sunt necăsătorit. / Nu sunt căsătorit. | *nu* — перед дієсловом, *ne-* — разом зі словом.
+Magazinele sunt închiși. | Magazinele sunt închise. | *n:magazine* — середній рід, множина → *-e*.
+== remember
+Після *am, ai, a* — не змінюється.
+Після *este, sunt* або іменника — змінюється: *-Ø, -ă, -i, -e*.
+*ne-* = «не-», пишемо разом.
+== ex
+c | participiu-adj | *Ușa este ___.* | Двері зачинені. | închisă / închis / închise | Опис, жіночий рід → *-ă*.
+c | participiu-adj | *Ana a ___ ușa.* | Ана зачинила двері. | închis / închisă / închide | Минулий час — без змін.
+c | participiu-adj | *Magazinul este ___.* | Магазин відчинений. | deschis / deschisă / deschise | Середній рід в однині → як чоловічий.
+c | participiu-adj | *Copiii sunt ___.* | Діти втомлені. | obosiți / obosit / obosite | Чоловіча множина.
+c | participiu-adj | *Temele sunt ___.* | Завдання зроблені. | făcute / făcut / făcuți | Жіноча множина → *-e*.
+c | participiu-adj | *Sunt ___.* (неодружений) | Я неодружений. | necăsătorit / nu căsătorit / fără căsătorit | «Не-» пишемо разом: *ne-*.
+t | participiu-adj | Постав *închis* у потрібну форму. | un magazin = închis ; o ușă = închisă ; două magazine = închise ; doi ochi = închiși | *m:ochi* — чоловічий рід → *-i*.
+t | participiu-adj | Утвори слово з «не-». | făcut = nefăcut ; căsătorit = necăsătorit ; cunoscut = necunoscut | *ne-* + слово.
+i | participiu-adj | Biblioteca este ___. (*a deschide*) | Бібліотека відчинена. | deschisă | Жіночий рід.
+i | participiu-adj | Mama este ___. (*a obosi*) | Мама втомлена. | obosită | Жіночий рід → *-ă*.
+i | participiu-adj | Ieri am ___ fereastra. (*a deschide*) | Вчора я відчинив вікно. | deschis | Минулий час — без змін.
+o | participiu-adj | Магазин зачинений щонеділі. | Magazinul este închis duminica. / Duminica magazinul este închis. | închisă, a | *magazinul* → *închis*.
+r | participiu-adj | Мій брат одружений. | Fratele meu este căsătorit. / Fratele meu e căsătorit. | Чоловічий рід.
+r | participiu-adj | Бібліотека зачинена. | Biblioteca este închisă. / Biblioteca e închisă. | Жіночий рід → *închisă*.

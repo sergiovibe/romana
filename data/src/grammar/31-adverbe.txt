@@ -1,0 +1,89 @@
+title: Прислівники: де, коли, як часто, як саме
+lead: Слова, що не змінюються ніколи. Чиста радість.
+== what
+Прислівник уточнює дію: **де** (тут), **коли** (завтра), **як часто** (завжди), **як** (добре, швидко).
+Форма в нього одна. Ні роду, ні числа, ні відмінка.
+== compare
+Українською «швидк**ий**» і «швидк**о**» — різні закінчення. Румунською прислівник здебільшого дорівнює **чоловічій формі** прикметника:
+| Прикметник (який?) | Прислівник (як?)
+| *un tren _rapid_* — швидкий поїзд | *Merge _rapid_.* — Їде швидко.
+| *o lecție _frumoasă_* | *Cântă _frumos_.* — Гарно співає.
+Виняток, на якому падають усі: **добрий — *bun*, добре — *_bine_***.
+== formula
+^ Де
+| Слово | Переклад
+| *aici / acolo* | тут / там
+| *sus / jos* | угорі / внизу
+| *aproape (de) / departe (de)* | близько (від) / далеко (від)
+| *afară / înăuntru* | надворі / всередині
+| *la dreapta / la stânga* | праворуч / ліворуч
+| *drept înainte* | прямо
+^ Коли
+| Слово | Переклад
+| *acum, imediat* | зараз, негайно
+| *devreme / târziu* | рано / пізно
+| *deja / încă* | уже / ще
+| *apoi, pe urmă* | потім
+^ Як часто
+| Слово | Наскільки
+| *mereu, întotdeauna* | завжди
+| *de obicei* | зазвичай
+| *des, adesea* | часто
+| *uneori, câteodată* | іноді
+| *rar, rareori* | рідко
+| *niciodată* + *nu* | ніколи
+^ Як
+| Слово | Переклад
+| *bine / rău* | добре / погано
+| *repede / încet* | швидко / повільно, тихо
+| *tare* | голосно; сильно
+| *împreună / singur* | разом / сам
+| *așa* | так, таким чином
+| *românește, ucrainește* | румунською, українською (як говорити)
+== steps
+Спитай: це відповідь на «який?» чи на «як?»
+«Який?» → прикметник, узгоджуй: *o casă frumoas_ă_*.
+«Як?» → прислівник, форма одна: *Scrii frumos.*
+«Добре» після дієслова → завжди *bine*.
+Постав прислівник **після** дієслова: *Vorbesc _bine_. Merg _repede_.*
+Час можна винести на початок: *_De obicei_ mă trezesc la șapte.*
+== examples
+Vorbești bine românește. | Ти добре говориш румунською.
+Gara este aproape de universitate. | Вокзал близько від університету.
+De obicei iau masa la cantină. | Зазвичай я обідаю в їдальні.
+Merg des la teatru. | Я часто ходжу в театр.
+Vorbiți mai încet, vă rog. | Говоріть повільніше, будь ласка.
+Nu întârzii niciodată. | Я ніколи не запізнююся.
+Copiii sunt afară. | Діти надворі.
+Mergeți drept înainte, apoi la stânga. | Ідіть прямо, потім ліворуч.
+Învățăm împreună. | Ми вчимося разом.
+Am mâncat deja. | Я вже поїв.
+== mistakes
+Vorbesc bun română. | Vorbesc bine română. | «Як?» → *bine*. *bun* — «добрий».
+Mâncarea este bine. | Mâncarea este bună. | «Яка?» → прикметник: *bună*.
+Ea cântă frumoasă. | Ea cântă frumos. | Прислівник не змінюється за родом.
+Gara este aproape universitate. | Gara este aproape de universitate. | «Близько **від**» → *aproape _de_*.
+Merg niciodată acolo. | Nu merg niciodată acolo. | *niciodată* вимагає *nu*.
+Sunt bun, mulțumesc. (про самопочуття) | Sunt bine, mulțumesc. | «У мене все добре» → *bine*. *Sunt bun* — «я добрий».
+== remember
+*bun* — який, *bine* — як.
+Прислівник = чоловіча форма прикметника, і не змінюється.
+*mereu — de obicei — des — uneori — rar — niciodată*.
+*aproape _de_, departe _de_*.
+== ex
+c | adverb | *Vorbești ___ română.* | Ти добре говориш румунською. | bine / bun / bună | «Як?» → *bine*.
+c | adverb | *Supa este ___.* | Суп смачний. | bună / bine / bun | «Який?» → прикметник, *f:supă*.
+c | adverb | *Ea cântă ___.* | Вона гарно співає. | frumos / frumoasă / frumoase | Прислівник — одна форма.
+c | adverb | *Gara este aproape ___ centru.* | Вокзал близько від центру. | de / la / cu | *aproape de*.
+c | adverb | *Nu merg ___ la mare.* | Я ніколи не їжджу на море. | niciodată / mereu / des | З *nu* → *niciodată*.
+c | adverb | *— Ce mai faci? — ___, mulțumesc.* | — Як справи? — Добре, дякую. | Bine / Bun / Bună | Про самопочуття → *bine*.
+t | adverb | Напиши протилежне. | aici = acolo ; sus = jos ; repede = încet ; devreme = târziu ; aproape = departe ; des = rar | Учи парами, так швидше.
+t | adverb | Переклади. | завжди = mereu ; іноді = uneori ; зазвичай = de obicei ; зараз = acum ; разом = împreună ; потім = apoi | Із цих слів складається розповідь про день.
+i | adverb | Vorbiți mai ___, vă rog. (повільніше) | Говоріть повільніше, будь ласка. | încet / rar | *mai încet* або *mai rar*.
+i | adverb | Copiii sunt ___. (надворі) | Діти надворі. | afară | *afară* — надворі.
+i | adverb | Am mâncat ___. (уже) | Я вже поїв. | deja | *deja* — уже.
+o | adverb | Зазвичай я обідаю в їдальні. | De obicei iau masa la cantină. / Iau masa la cantină de obicei. | niciodată, mănânc | *a lua masa* — обідати, їсти.
+o | adverb | Ідіть прямо, потім ліворуч. | Mergeți drept înainte, apoi la stânga. | dreapta, sus | Фраза для дороги.
+r | adverb | Я часто ходжу в театр. | Merg des la teatru. / Eu merg des la teatru. / Merg adesea la teatru. | Прислівник після дієслова.
+r | adverb | Ми вчимося разом. | Învățăm împreună. / Noi învățăm împreună. | *împreună* — разом.
+r | adverb | Вокзал далеко від університету. | Gara este departe de universitate. / Gara e departe de universitate. | *departe de*.

@@ -1,0 +1,307 @@
+{
+ "n": 55,
+ "title": "Звертання: domnule, doamnă, Ioane",
+ "lead": "Як покликати людину. На іспиті вистачить двох фраз: domnule profesor і doamnă profesoară.",
+ "what": [
+  "У румунській є кличний відмінок, зовсім як в українській: «Іван — Іван**е**», *Ion — Ioan_e_*.",
+  "Для іспиту головне — ввічливі звертання до викладача."
+ ],
+ "compare": [
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "пан**е** викладачу",
+      "*domn_ule_ profesor*"
+     ],
+     [
+      "пан**і** викладачко",
+      "*doamn_ă_ profesoară*"
+     ],
+     [
+      "Іван**е**!",
+      "*Ioan_e_!*"
+     ],
+     [
+      "Мар**іє**!",
+      "*Maria!*"
+     ]
+    ]
+   }
+  },
+  "Румуни часто звертаються й у звичайній формі: *Maria! Ion!* Це не помилка."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Ввічливо",
+    "head": [
+     "До кого",
+     "Звертання"
+    ],
+    "rows": [
+     [
+      "чоловік",
+      "*Domnule!* / *Domnule Popescu!*"
+     ],
+     [
+      "жінка",
+      "*Doamnă!* / *Doamnă Popescu!*"
+     ],
+     [
+      "молода жінка",
+      "*Domnișoară!*"
+     ],
+     [
+      "викладач",
+      "*Domnule profesor!*"
+     ],
+     [
+      "викладачка",
+      "*Doamnă profesoară!*"
+     ],
+     [
+      "лікар",
+      "*Domnule doctor!*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Закінчення",
+    "head": [
+     "Хто",
+     "Закінчення",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "чоловічі імена",
+      "*-e*",
+      "*Ion → Ioan_e_*"
+     ],
+     [
+      "чоловічі слова",
+      "*-e* або *-ule*",
+      "*băiat → băiet_e_*, *domn → domn_ule_*"
+     ],
+     [
+      "жіночі імена",
+      "без змін",
+      "*Ana!*"
+     ],
+     [
+      "багато людей",
+      "*-lor*",
+      "*Doamne_lor_ și domni_lor_!*"
+     ]
+    ]
+   }
+  },
+  "*dragă* — «дорогий, дорога» — для листів: *Dragă Ana, …*"
+ ],
+ "steps": [
+  "Офіційно? → *Domnule / Doamnă* + посада або прізвище.",
+  "До друга? → просто ім'я: *Ana! Ion!*",
+  "Виступаєш перед групою людей? → *Doamnelor și domnilor*.",
+  "Не знаєш, як звернутися? → *Nu vă supărați…* («Вибачте, будь ласка…»)."
+ ],
+ "examples": [
+  {
+   "ro": "Bună ziua, domnule profesor!",
+   "ua": "Доброго дня, пане викладачу!"
+  },
+  {
+   "ro": "Doamnă profesoară, pot să întreb ceva?",
+   "ua": "Пані викладачко, можна щось запитати?"
+  },
+  {
+   "ro": "Domnule, unde este gara?",
+   "ua": "Пане, де вокзал?"
+  },
+  {
+   "ro": "Ioane, vino aici!",
+   "ua": "Іване, йди сюди!"
+  },
+  {
+   "ro": "Copii, liniște!",
+   "ua": "Діти, тихо!"
+  },
+  {
+   "ro": "Dragă Ana, ce mai faci?",
+   "ua": "Дорога Ано, як справи?"
+  },
+  {
+   "ro": "Nu vă supărați, cât este ceasul?",
+   "ua": "Вибачте, котра година?"
+  },
+  {
+   "ro": "Doamnelor și domnilor, bună ziua!",
+   "ua": "Пані та панове, добрий день!"
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Bună ziua, domnul profesor!",
+   "good": "Bună ziua, domnule profesor!",
+   "why": "Звертаємося — *domnule*. *domnul* — коли говоримо **про** нього."
+  },
+  {
+   "bad": "Doamna profesoară, am o întrebare.",
+   "good": "Doamnă profesoară, am o întrebare.",
+   "why": "Звертання — *doamnă*, з *-ă*."
+  },
+  {
+   "bad": "Domnule Maria!",
+   "good": "Doamnă Maria!",
+   "why": "До жінки — *doamnă*."
+  },
+  {
+   "bad": "Salut, domnule profesor!",
+   "good": "Bună ziua, domnule profesor!",
+   "why": "*Salut* — лише до друзів."
+  }
+ ],
+ "remember": [
+  "*Domnule profesor! Doamnă profesoară!*",
+  "*domnul, doamna* — про людину. *domnule, doamnă* — до людини.",
+  "До друзів — просто ім'я."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Bună ziua, ___ profesor!*",
+   "ua": "Доброго дня, пане викладачу!",
+   "opts": [
+    "domnule",
+    "domnul",
+    "domn"
+   ],
+   "a": 0,
+   "why": "До людини → *domnule*.",
+   "rule": "vocativ"
+  },
+  {
+   "t": "choice",
+   "q": "*___ profesoară, am o întrebare.*",
+   "ua": "Пані викладачко, у мене питання.",
+   "opts": [
+    "Doamnă",
+    "Doamna",
+    "Domnule"
+   ],
+   "a": 0,
+   "why": "До жінки → *doamnă*.",
+   "rule": "vocativ"
+  },
+  {
+   "t": "choice",
+   "q": "*___ profesor este în clasă.*",
+   "ua": "Пан викладач в аудиторії.",
+   "opts": [
+    "Domnul",
+    "Domnule",
+    "Doamnă"
+   ],
+   "a": 0,
+   "why": "Говоримо **про** нього → *domnul*.",
+   "rule": "vocativ"
+  },
+  {
+   "t": "choice",
+   "q": "Ти заходиш на іспит. Що скажеш?",
+   "opts": [
+    "Bună ziua!",
+    "Salut!",
+    "Pa!"
+   ],
+   "a": 0,
+   "why": "До викладачів → *Bună ziua!*",
+   "rule": "vocativ"
+  },
+  {
+   "t": "choice",
+   "q": "*___, vino aici!*",
+   "ua": "Іване, йди сюди!",
+   "opts": [
+    "Ioane",
+    "Ionule",
+    "Iono"
+   ],
+   "a": 0,
+   "why": "Чоловіче ім'я → *-e*.",
+   "rule": "vocativ"
+  },
+  {
+   "t": "table",
+   "q": "Звернися до людини.",
+   "rows": [
+    [
+     "domnul profesor",
+     "domnule profesor"
+    ],
+    [
+     "doamna profesoară",
+     "doamnă profesoară"
+    ],
+    [
+     "domnul doctor",
+     "domnule doctor"
+    ],
+    [
+     "doamna Popescu",
+     "doamnă Popescu"
+    ]
+   ],
+   "why": "*domnul → domnule*, *doamna → doamnă*.",
+   "rule": "vocativ"
+  },
+  {
+   "t": "input",
+   "q": "___ Ana, ce mai faci? (дорога)",
+   "ua": "Дорога Ано, як справи?",
+   "a": [
+    "Dragă"
+   ],
+   "why": "Початок листа.",
+   "rule": "vocativ"
+  },
+  {
+   "t": "input",
+   "q": "Nu vă ___, unde este gara?",
+   "ua": "Вибачте, де вокзал?",
+   "a": [
+    "supărați"
+   ],
+   "why": "Ввічливий початок до незнайомої людини.",
+   "rule": "vocativ"
+  },
+  {
+   "t": "order",
+   "ua": "Доброго дня, пане викладачу!",
+   "ro": [
+    "Bună ziua, domnule profesor!"
+   ],
+   "extra": [
+    "domnul",
+    "salut"
+   ],
+   "why": "*domnule* + посада.",
+   "rule": "vocativ"
+  },
+  {
+   "t": "tr",
+   "ua": "Пані викладачко, у мене питання.",
+   "ro": [
+    "Doamnă profesoară, am o întrebare."
+   ],
+   "why": "Жінка → *doamnă*.",
+   "rule": "vocativ"
+  }
+ ]
+}

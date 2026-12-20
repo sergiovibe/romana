@@ -1,0 +1,82 @@
+title: Кон'юнктив: să merg, să meargă
+lead: Після să змінюється лише одна форма з шести. Та, що для «він, вона, вони».
+== what
+Кон'юнктив — це дієслово після *să*. Без нього не скажеш «хочу їсти», «можеш прийти», «треба вчитися».
+Звучить страшно, а насправді ти вже знаєш п'ять форм із шести: вони **такі самі**, як у теперішньому часі.
+== compare
+Найближче до нашого «щоб»: «хочу, **щоб** він прийшов» — *vreau _să_ vină*.
+Тільки румуни кажуть так завжди, навіть про себе: «хочу піти» = «хочу, щоб піду» — *vreau _să_ merg*.
+== formula
+^ a merge
+| Хто | Теперішній | Після *să*
+| *eu* | *merg* | *să merg*
+| *tu* | *mergi* | *să mergi*
+| *el / ea* | *merge* | *să m_ea_rg_ă_* ← інша!
+| *noi* | *mergem* | *să mergem*
+| *voi* | *mergeți* | *să mergeți*
+| *ei / ele* | *merg* | *să m_ea_rg_ă_* ← інша!
+Для «він» і «вони» форма **одна** й та сама.
+^ Як зробити форму «він / вони»: закінчення навпаки
+| Було | Стало | Приклад
+| *-ă* | *-e* | *cântă → să cânt_e_*, *pleacă → să pl_e_c_e_*
+| *-ează* | *-eze* | *lucrează → să lucr_eze_*
+| *-e* | *-ă* | *merge → să m_ea_rg_ă_*, *face → să fac_ă_*
+| *-ește* | *-ească* | *vorbește → să vorb_ească_*
+| *-ăște* | *-ască* | *hotărăște → să hotăr_ască_*
+Голосна теж міняється: *e → ea* перед *-ă* (*merge → meargă*), *ea → e* перед *-e* (*pleacă → plece*). А *scrie* і *știe* лишаються без змін: *să scrie, să știe*.
+^ Неправильні
+| Дієслово | *eu* | *tu* | *el, ei*
+| *a fi* | *să fiu* | *să fii* | *să fie*
+| *a avea* | *să am* | *să ai* | *să aibă*
+| *a da* | *să dau* | *să dai* | *să dea*
+| *a sta* | *să stau* | *să stai* | *să stea*
+| *a lua* | *să iau* | *să iei* | *să ia*
+| *a bea* | *să beau* | *să bei* | *să bea*
+| *a mânca* | *să mănânc* | *să mănânci* | *să mănânce*
+| *a veni* | *să vin* | *să vii* | *să vină*
+*a fi* особливе повністю: *să fiu, să fii, să fie, să fim, să fiți, să fie*.
+== steps
+Постав *să*.
+Хто діє? «Я, ти, ми, ви» → бери звичайний теперішній час.
+«Він, вона, вони» → переверни закінчення: *-ă → -e*, *-e → -ă*.
+Перевір голосну: *e → ea* перед *-ă*.
+Це *a fi* або *a avea*? Згадай *să fie, să aibă*.
+«Не» → між *să* та дієсловом: *să _nu_ merg*.
+== examples
+Vreau să merg acasă. | Я хочу піти додому.
+El vrea să meargă acasă. | Він хоче піти додому.
+Ana vrea să învețe româna. | Ана хоче вивчити румунську.
+Trebuie să fii atent. | Ти маєш бути уважним.
+Ei vor să vină la film. | Вони хочуть прийти в кіно.
+Mama vrea să am note bune. | Мама хоче, щоб у мене були добрі оцінки.
+Copilul vrea să aibă un câine. | Дитина хоче мати собаку.
+Profesorul vrea să vorbească cu noi. | Викладач хоче поговорити з нами.
+Sper să nu plouă mâine. | Сподіваюся, завтра не буде дощу.
+== mistakes
+El vrea să merge. | El vrea să meargă. | Після *să* для «він» — особлива форма.
+Ei vor să merg. | Ei vor să meargă. | «Вони» мають ту саму форму, що й «він».
+Ea vrea să pleacă. | Ea vrea să plece. | *-ă* перевертається в *-e*, а *ea* — в *e*.
+Vreau să sunt medic. | Vreau să fiu medic. | *a fi* після *să*: *fiu, fii, fie, fim, fiți, fie*.
+Vrea să are timp. | Vrea să aibă timp. | *a avea* → *să aibă*.
+Sper nu să plouă. | Sper să nu plouă. | *nu* стоїть після *să*.
+== remember
+«Я, ти, ми, ви» — як у теперішньому часі.
+«Він = вони» → закінчення навпаки: *-ă ↔ -e*.
+*să fie, să aibă, să meargă, să facă, să vină, să vorbească* — вивчи шість.
+== ex
+c | conj-form | *El vrea să ___ acasă.* (*a merge*) | Він хоче піти додому. | meargă / merge / merg | *-e → -ă*, *e → ea*.
+c | conj-form | *Ea vrea să ___ mâine.* (*a pleca*) | Вона хоче поїхати завтра. | plece / pleacă / plec | *-ă → -e*, *ea → e*.
+c | conj-form | *Ei vor să ___ română.* (*a vorbi*) | Вони хочуть говорити румунською. | vorbească / vorbește / vorbesc | *-ește → -ească*.
+c | conj-form | *Vreau să ___ medic.* (*a fi*) | Я хочу бути лікарем. | fiu / sunt / fi | *a fi* → *să fiu*.
+c | conj-form | *Ana vrea să ___ un câine.* (*a avea*) | Ана хоче мати собаку. | aibă / are / avea | *a avea* → *să aibă*.
+c | conj-form | *Noi vrem să ___ la mare.* (*a merge*) | Ми хочемо поїхати на море. | mergem / meargă / merge | «Ми» — як у теперішньому часі.
+c | conj-form | *El trebuie să ___.* (*a lucra*) | Йому треба працювати. | lucreze / lucrează / lucra | *-ează → -eze*.
+t | conj-form | Форма «він» після *să*. | merge = să meargă ; face = să facă ; vine = să vină ; scrie = să scrie ; începe = să înceapă | *-e → -ă*. *scrie* не змінюється.
+t | conj-form | Форма «він» після *să*. | cântă = să cânte ; pleacă = să plece ; învață = să învețe ; așteaptă = să aștepte ; lucrează = să lucreze | *-ă → -e*.
+t | conj-form | Постав *a fi* після *să*. | eu = să fiu ; tu = să fii ; el = să fie ; noi = să fim ; voi = să fiți ; ei = să fie | Усі форми особливі.
+i | conj-form | Copilul vrea să ___ o înghețată. (*a mânca*) | Дитина хоче з'їсти морозиво. | mănânce | *mănâncă → mănânce*.
+i | conj-form | Trebuie să ___ atent. (*a fi*, tu) | Ти маєш бути уважним. | fii | «ти» → *fii*, з двома *i*.
+i | conj-form | Ei vor să ___ diseară. (*a veni*) | Вони хочуть прийти ввечері. | vină | *vine → vină*.
+o | conj-form | Він хоче піти додому. | El vrea să meargă acasă. | merge, merg | «Він» → *meargă*.
+r | conj-form | Вона хоче вивчити румунську. | Ea vrea să învețe româna. / Ea vrea să învețe română. / Ea vrea să învețe limba română. | *învață → învețe*.
+r | conj-form | Я хочу бути викладачем. | Vreau să fiu profesor. / Vreau să fiu profesoară. / Eu vreau să fiu profesor. / Eu vreau să fiu profesoară. | *să fiu*, професія без артикля.

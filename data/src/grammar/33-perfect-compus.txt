@@ -1,0 +1,88 @@
+title: Минулий час: am mers, am văzut
+lead: am + одна незмінна форма. Увесь минулий час вміщається в одне правило.
+== what
+*Perfect compus* — головний минулий час. Ним розповідають про вчора, минуле літо, дитинство, про все, що вже сталося.
+Він складається з двох частин: короткого *am, ai, a…* і **дієприкметника**, який не змінюється.
+== compare
+Схоже на англійське «I have gone» або наше розмовне «я маю зроблено».
+В українській минулий час змінюється за родом: «я ходи**в** / ходи**ла**». Румунською **ні**: *am mers* — і для чоловіка, і для жінки. Змінюється лише *am, ai, a*.
+Увага: «він» тут не *are*, а коротке *_a_*; «ми» не *avem*, а *_am_*.
+== formula
+= am / ai / a / am / ați / au + дієприкметник
+^ a merge у минулому
+| Хто | Так | Ні
+| *eu* | *_am_ mers* | *n-am mers*
+| *tu* | *_ai_ mers* | *n-ai mers*
+| *el / ea* | *_a_ mers* | *n-a mers*
+| *noi* | *_am_ mers* | *n-am mers*
+| *voi* | *_ați_ mers* | *n-ați mers*
+| *ei / ele* | *_au_ mers* | *n-au mers*
+^ Як утворити дієприкметник
+| Група | Було | Стало | Приклад
+| I | *-a* | *-at* | *a lucra → lucr_at_*
+| II | *-ea* | *-ut* | *a vedea → văz_ut_*, *a putea → put_ut_*
+| III | *-e* | *-ut* | *a face → făc_ut_*, *a începe → încep_ut_*
+| III | *-e* | *-s* | *a merge → mer_s_*, *a scrie → scri_s_*, *a spune → spu_s_*
+| IV | *-i* | *-it* | *a vorbi → vorb_it_*, *a veni → ven_it_*
+| IV | *-î* | *-ât* | *a coborî → cobor_ât_*
+^ Вивчи окремо
+| Дієслово | Форма | Переклад
+| *a fi* | *fost* | був
+| *a avea* | *avut* | мав
+| *a vrea* | *vrut* | хотів
+| *a bea* | *băut* | пив
+| *a ști* | *știut* | знав
+| *a da, a sta, a lua* | *dat, stat, luat* | дав, був, взяв
+| *a înțelege* | *înțeles* | зрозумів
+| *a rămâne* | *rămas* | залишився
+| *a rupe, a coace* | *rupt, copt* | порвав, спік
+== steps
+Хто діє? Візьми *am, ai, a, am, ați, au*.
+Знайди дієприкметник: *-a → -at*, *-i → -it*, *-ea → -ut*, *-e → -ut* або *-s*.
+Склади: *am + lucrat*.
+«Не» → постав *nu* спереду, зазвичай зі злиттям: *n-am lucrat*.
+Додай час: *ieri* (вчора), *aseară* (вчора ввечері), *săptămâna trecută*, *acum doi ani* (два роки тому).
+Слова *mai, și, tot* стають **усередину**: *am _mai_ fost* — «я вже бував».
+== examples
+Ieri am fost la universitate. | Вчора я був в університеті.
+Am mers cu trenul. | Я їхав поїздом.
+Ce ai făcut aseară? | Що ти робив учора ввечері?
+Ana a scris un mesaj. | Ана написала повідомлення.
+Am văzut un film bun. | Ми подивилися хороший фільм.
+N-am înțeles întrebarea. | Я не зрозумів питання.
+Ați fost vreodată în Ucraina? | Ви коли-небудь були в Україні?
+Ei au venit în România în septembrie. | Вони приїхали до Румунії у вересні.
+Am învățat toată ziua. | Я вчився цілий день.
+Mi-a plăcut foarte mult. | Мені дуже сподобалося.
+== mistakes
+El are mers acasă. | El a mers acasă. | У минулому часі «він» → *a*, а не *are*.
+Noi avem mers acasă. | Noi am mers acasă. | «Ми» → *am*, як і «я».
+Eu mers acasă. | Eu am mers acasă. | Без *am* це не минулий час.
+Ana a mersă. | Ana a mers. | Дієприкметник у минулому часі не змінюється за родом.
+Eu am fi acolo. | Eu am fost acolo. | Потрібен дієприкметник: *a fi → fost*.
+Am nu mers. | Nu am mers. / N-am mers. | *nu* стоїть перед *am*.
+Am mergut | am mers | *a merge* бере *-s*.
+== remember
+*am, ai, a, am, ați, au* + незмінна форма.
+*-at, -it, -ut, -s*.
+*fost, făcut, mers, văzut, spus, scris, venit, vorbit* — вісім найчастіших.
+*n-am, n-ai, n-a, n-am, n-ați, n-au*.
+== ex
+c | perfect | *El ___ mers acasă.* | Він пішов додому. | a / are / au | У минулому «він» → *a*.
+c | perfect | *Noi ___ fost la mare.* | Ми були на морі. | am / avem / au | «Ми» → *am*.
+c | perfect | *Voi ___ înțeles?* | Ви зрозуміли? | ați / aveți / au | «Ви» → *ați*.
+c | participiu | *Ieri am ___ la film.* (*a merge*) | Вчора я ходив у кіно. | mers / mergut / merge | *a merge → mers*.
+c | participiu | *Ce ai ___ ieri?* (*a face*) | Що ти робив учора? | făcut / facut / făcat | *a face → făcut*, голосна стає *ă*.
+c | participiu | *Am ___ la Iași.* (*a fi*) | Я був у Яссах. | fost / fi / fiut | *a fi → fost*.
+c | perfect | *___ mers la curs.* | Я не ходив на заняття. | N-am / Am nu / Nu | *nu* + *am* = *n-am*.
+t | participiu | Напиши дієприкметник. I та IV групи. | a lucra = lucrat ; a învăța = învățat ; a vorbi = vorbit ; a veni = venit ; a coborî = coborât | *-a → -at*, *-i → -it*, *-î → -ât*.
+t | participiu | Напиши дієприкметник. II та III групи. | a vedea = văzut ; a face = făcut ; a merge = mers ; a scrie = scris ; a spune = spus ; a începe = început | *-ut* або *-s*.
+t | participiu | Особливі. | a fi = fost ; a avea = avut ; a bea = băut ; a vrea = vrut ; a lua = luat ; a sta = stat | Шість дієслів, які кажеш щодня.
+t | perfect | Постав *a veni* в минулий час. | eu = am venit ; tu = ai venit ; ea = a venit ; noi = am venit ; voi = ați venit ; ei = au venit | Змінюється лише перше слово.
+i | perfect | Ana ___ scris un mesaj. | Ана написала повідомлення. | a | «вона» → *a*.
+i | participiu | Ieri am ___ un film bun. (*a vedea*) | Вчора я подивився хороший фільм. | văzut | *a vedea → văzut*.
+o | perfect | Вчора я був в університеті. | Ieri am fost la universitate. / Am fost ieri la universitate. / Am fost la universitate ieri. | sunt, avut | *am* + *fost*.
+o | perfect | Я не зрозумів питання. | N-am înțeles întrebarea. | nu, înțeleg | *n-am* + *înțeles*.
+r | perfect | Що ти робив учора? | Ce ai făcut ieri? | *ai* + *făcut*.
+r | perfect | Вони приїхали у вересні. | Ei au venit în septembrie. / Au venit în septembrie. / Ele au venit în septembrie. / Au ajuns în septembrie. | *au* + *venit*.
+r | perfect | Я вчився цілий день. | Am învățat toată ziua. / Eu am învățat toată ziua. | *am* + *învățat*.

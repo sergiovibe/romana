@@ -1,0 +1,356 @@
+{
+ "n": 34,
+ "title": "Дієприкметник як прикметник: obosit, închis",
+ "lead": "Та сама форма, що в минулому часі, але тепер вона описує предмет і змінюється за родом.",
+ "what": [
+  "«Зачинений магазин», «втомлена мама», «зроблені вправи» — це дієприкметники. Румунською їх роблять із тієї самої форми, що й минулий час: *a închide → închis*.",
+  "Нового вчити нічого не треба. Треба лише не плутати дві ролі цього слова."
+ ],
+ "compare": [
+  {
+   "table": {
+    "head": [
+     "Роль",
+     "Румунською",
+     "Чи змінюється"
+    ],
+    "rows": [
+     [
+      "минулий час (після *am, ai, a*)",
+      "*Ana _a_ închis ușa.* — Ана зачинила двері.",
+      "**ні**"
+     ],
+     [
+      "опис (після *este* або іменника)",
+      "*Ușa _este_ închis_ă_.* — Двері зачинені.",
+      "**так**, як *bun*"
+     ]
+    ]
+   }
+  },
+  "Українською так само: «Ана зачинила» — дієслово, «двері зачинені» — опис."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Чотири форми, як у звичайного прикметника",
+    "head": [
+     "{m|він}, {n|воно}",
+     "{f|вона}",
+     "{m|вони чол.}",
+     "{f|вони жін.}, {n|сер.}",
+     ""
+    ],
+    "rows": [
+     [
+      "*obosit*",
+      "*obosită*",
+      "*obosiți*",
+      "*obosite*",
+      "втомлений"
+     ],
+     [
+      "*închis*",
+      "*închisă*",
+      "*închiși*",
+      "*închise*",
+      "зачинений"
+     ],
+     [
+      "*deschis*",
+      "*deschisă*",
+      "*deschiși*",
+      "*deschise*",
+      "відчинений"
+     ],
+     [
+      "*căsătorit*",
+      "*căsătorită*",
+      "*căsătoriți*",
+      "*căsătorite*",
+      "одружений"
+     ],
+     [
+      "*ocupat*",
+      "*ocupată*",
+      "*ocupați*",
+      "*ocupate*",
+      "зайнятий"
+     ]
+    ]
+   }
+  },
+  {
+   "f": [
+    "ne",
+    "дієприкметник = «не-»"
+   ]
+  },
+  "*făcut → _ne_făcut* (незроблений), *căsătorit → _ne_căsătorit* (неодружений), *cunoscut → _ne_cunoscut* (незнайомий). Пишемо разом."
+ ],
+ "steps": [
+  "Подивися, що стоїть перед словом.",
+  "*am, ai, a, ați, au* → це минулий час. **Не змінюй**: *Ana a închis*.",
+  "*este, sunt* або іменник → це опис. Узгоджуй: *ușa este închis_ă_*.",
+  "Рід і число бери від предмета.",
+  "Треба «не-»? Додай *ne-* на початок."
+ ],
+ "examples": [
+  {
+   "ro": "Magazinul este închis duminica.",
+   "ua": "Магазин зачинений щонеділі."
+  },
+  {
+   "ro": "Biblioteca este deschisă până la ora opt.",
+   "ua": "Бібліотека відчинена до восьмої."
+  },
+  {
+   "ro": "Sunt foarte obosită azi.",
+   "ua": "Я сьогодні дуже втомлена."
+  },
+  {
+   "ro": "Fratele meu este căsătorit.",
+   "ua": "Мій брат одружений."
+  },
+  {
+   "ro": "Exercițiile sunt făcute.",
+   "ua": "Вправи зроблені."
+  },
+  {
+   "ro": "Profesorul este ocupat acum.",
+   "ua": "Викладач зараз зайнятий."
+  },
+  {
+   "ro": "Locul acesta este ocupat?",
+   "ua": "Це місце зайняте?"
+  },
+  {
+   "ro": "Îmi place peștele prăjit.",
+   "ua": "Я люблю смажену рибу."
+  },
+  {
+   "ro": "Temele sunt nefăcute.",
+   "ua": "Домашні завдання не зроблені."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Ușa este închis.",
+   "good": "Ușa este închisă.",
+   "why": "*f:ușa* — жіночий рід, а після *este* слово узгоджується."
+  },
+  {
+   "bad": "Ana a închisă ușa.",
+   "good": "Ana a închis ușa.",
+   "why": "Після *a* це минулий час: форма незмінна."
+  },
+  {
+   "bad": "Copiii sunt obosit.",
+   "good": "Copiii sunt obosiți.",
+   "why": "Чоловіча множина → *-i*, *t → ț*."
+  },
+  {
+   "bad": "Sunt nu căsătorit.",
+   "good": "Sunt necăsătorit. / Nu sunt căsătorit.",
+   "why": "*nu* — перед дієсловом, *ne-* — разом зі словом."
+  },
+  {
+   "bad": "Magazinele sunt închiși.",
+   "good": "Magazinele sunt închise.",
+   "why": "*n:magazine* — середній рід, множина → *-e*."
+  }
+ ],
+ "remember": [
+  "Після *am, ai, a* — не змінюється.",
+  "Після *este, sunt* або іменника — змінюється: *-Ø, -ă, -i, -e*.",
+  "*ne-* = «не-», пишемо разом."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Ușa este ___.*",
+   "ua": "Двері зачинені.",
+   "opts": [
+    "închisă",
+    "închis",
+    "închise"
+   ],
+   "a": 0,
+   "why": "Опис, жіночий рід → *-ă*.",
+   "rule": "participiu-adj"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana a ___ ușa.*",
+   "ua": "Ана зачинила двері.",
+   "opts": [
+    "închis",
+    "închisă",
+    "închide"
+   ],
+   "a": 0,
+   "why": "Минулий час — без змін.",
+   "rule": "participiu-adj"
+  },
+  {
+   "t": "choice",
+   "q": "*Magazinul este ___.*",
+   "ua": "Магазин відчинений.",
+   "opts": [
+    "deschis",
+    "deschisă",
+    "deschise"
+   ],
+   "a": 0,
+   "why": "Середній рід в однині → як чоловічий.",
+   "rule": "participiu-adj"
+  },
+  {
+   "t": "choice",
+   "q": "*Copiii sunt ___.*",
+   "ua": "Діти втомлені.",
+   "opts": [
+    "obosiți",
+    "obosit",
+    "obosite"
+   ],
+   "a": 0,
+   "why": "Чоловіча множина.",
+   "rule": "participiu-adj"
+  },
+  {
+   "t": "choice",
+   "q": "*Temele sunt ___.*",
+   "ua": "Завдання зроблені.",
+   "opts": [
+    "făcute",
+    "făcut",
+    "făcuți"
+   ],
+   "a": 0,
+   "why": "Жіноча множина → *-e*.",
+   "rule": "participiu-adj"
+  },
+  {
+   "t": "choice",
+   "q": "*Sunt ___.* (неодружений)",
+   "ua": "Я неодружений.",
+   "opts": [
+    "necăsătorit",
+    "nu căsătorit",
+    "fără căsătorit"
+   ],
+   "a": 0,
+   "why": "«Не-» пишемо разом: *ne-*.",
+   "rule": "participiu-adj"
+  },
+  {
+   "t": "table",
+   "q": "Постав *închis* у потрібну форму.",
+   "rows": [
+    [
+     "un magazin",
+     "închis"
+    ],
+    [
+     "o ușă",
+     "închisă"
+    ],
+    [
+     "două magazine",
+     "închise"
+    ],
+    [
+     "doi ochi",
+     "închiși"
+    ]
+   ],
+   "why": "*m:ochi* — чоловічий рід → *-i*.",
+   "rule": "participiu-adj"
+  },
+  {
+   "t": "table",
+   "q": "Утвори слово з «не-».",
+   "rows": [
+    [
+     "făcut",
+     "nefăcut"
+    ],
+    [
+     "căsătorit",
+     "necăsătorit"
+    ],
+    [
+     "cunoscut",
+     "necunoscut"
+    ]
+   ],
+   "why": "*ne-* + слово.",
+   "rule": "participiu-adj"
+  },
+  {
+   "t": "input",
+   "q": "Biblioteca este ___. (*a deschide*)",
+   "ua": "Бібліотека відчинена.",
+   "a": [
+    "deschisă"
+   ],
+   "why": "Жіночий рід.",
+   "rule": "participiu-adj"
+  },
+  {
+   "t": "input",
+   "q": "Mama este ___. (*a obosi*)",
+   "ua": "Мама втомлена.",
+   "a": [
+    "obosită"
+   ],
+   "why": "Жіночий рід → *-ă*.",
+   "rule": "participiu-adj"
+  },
+  {
+   "t": "input",
+   "q": "Ieri am ___ fereastra. (*a deschide*)",
+   "ua": "Вчора я відчинив вікно.",
+   "a": [
+    "deschis"
+   ],
+   "why": "Минулий час — без змін.",
+   "rule": "participiu-adj"
+  },
+  {
+   "t": "order",
+   "ua": "Магазин зачинений щонеділі.",
+   "ro": [
+    "Magazinul este închis duminica.",
+    "Duminica magazinul este închis."
+   ],
+   "extra": [
+    "închisă",
+    "a"
+   ],
+   "why": "*magazinul* → *închis*.",
+   "rule": "participiu-adj"
+  },
+  {
+   "t": "tr",
+   "ua": "Мій брат одружений.",
+   "ro": [
+    "Fratele meu este căsătorit.",
+    "Fratele meu e căsătorit."
+   ],
+   "why": "Чоловічий рід.",
+   "rule": "participiu-adj"
+  },
+  {
+   "t": "tr",
+   "ua": "Бібліотека зачинена.",
+   "ro": [
+    "Biblioteca este închisă.",
+    "Biblioteca e închisă."
+   ],
+   "why": "Жіночий рід → *închisă*.",
+   "rule": "participiu-adj"
+  }
+ ]
+}

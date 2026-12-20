@@ -1,0 +1,387 @@
+{
+ "n": 39,
+ "title": "Минулий незавершений: mergeam, eram",
+ "lead": "Не «зробив», а «робив». Для спогадів, звичок і тла розповіді.",
+ "what": [
+  "*Imperfect* описує те, що в минулому **тривало** або **повторювалося**: «коли я був малий, ми щоліта їздили на море».",
+  "Це тема лише другого підручника. Якщо часу мало, вивчи самі *eram* (я був) і *aveam* (я мав): їх вистачить для більшості спогадів."
+ ],
+ "compare": [
+  "Тут українська допомагає. Наша пара «робив — зробив» майже точно збігається:",
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Вид",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "Я **читав**, коли він прийшов.",
+      "недоконаний, тло",
+      "*_Citeam_ când a venit.*"
+     ],
+     [
+      "Я **прочитав** книжку.",
+      "доконаний, подія",
+      "*_Am citit_ cartea.*"
+     ]
+    ]
+   }
+  },
+  "Відповідаєш на «що робив?» → *imperfect*. На «що зробив?» → *perfect compus*."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Закінчення",
+    "head": [
+     "Хто",
+     "I: *a lucra*",
+     "II–IV: *a merge*",
+     "*a fi*",
+     "*a avea*"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*lucr_am_*",
+      "*merg_eam_*",
+      "*er_am_*",
+      "*av_eam_*"
+     ],
+     [
+      "*tu*",
+      "*lucr_ai_*",
+      "*merg_eai_*",
+      "*er_ai_*",
+      "*av_eai_*"
+     ],
+     [
+      "*el / ea*",
+      "*lucr_a_*",
+      "*merg_ea_*",
+      "*er_a_*",
+      "*av_ea_*"
+     ],
+     [
+      "*noi*",
+      "*lucr_am_*",
+      "*merg_eam_*",
+      "*er_am_*",
+      "*av_eam_*"
+     ],
+     [
+      "*voi*",
+      "*lucr_ați_*",
+      "*merg_eați_*",
+      "*er_ați_*",
+      "*av_eați_*"
+     ],
+     [
+      "*ei / ele*",
+      "*lucr_au_*",
+      "*merg_eau_*",
+      "*er_au_*",
+      "*av_eau_*"
+     ]
+    ]
+   }
+  },
+  {
+   "ul": [
+    "I група та дієслова на *-î*: *-am, -ai, -a, -am, -ați, -au*.",
+    "Решта: те саме, але з *e* попереду: *-eam, -eai, -ea…*",
+    "«Я» і «ми» однакові: *mergeam* — «я йшов» і «ми йшли»."
+   ]
+  },
+  "Особливі: *a da → dădeam*, *a sta → stăteam*, *a ști → știam*, *a scrie → scriam*, *a vrea → voiam*."
+ ],
+ "steps": [
+  "Спитай: це разова подія чи щось тривале?",
+  "Подія → *perfect compus*: *am mers*.",
+  "Тривало, повторювалося, було тлом → *imperfect*: *mergeam*.",
+  "Візьми інфінітив і відкинь кінець: *merge → merg-*.",
+  "I група → *-am…*, решта → *-eam…*"
+ ],
+ "examples": [
+  {
+   "ro": "Când eram mic, locuiam la țară.",
+   "ua": "Коли я був малий, я жив у селі."
+  },
+  {
+   "ro": "Aveam un câine mare.",
+   "ua": "У мене був великий собака."
+  },
+  {
+   "ro": "Vara mergeam la mare.",
+   "ua": "Влітку ми їздили на море."
+  },
+  {
+   "ro": "Citeam când a sunat telefonul.",
+   "ua": "Я читав, коли задзвонив телефон."
+  },
+  {
+   "ro": "Era frig și ploua.",
+   "ua": "Було холодно, і йшов дощ."
+  },
+  {
+   "ro": "Bunica gătea foarte bine.",
+   "ua": "Бабуся дуже добре готувала."
+  },
+  {
+   "ro": "Nu știam că ești aici.",
+   "ua": "Я не знав, що ти тут."
+  },
+  {
+   "ro": "Voiam să te întreb ceva.",
+   "ua": "Я хотів тебе щось запитати."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Când am fost mic, am locuit la țară.",
+   "good": "Când eram mic, locuiam la țară.",
+   "why": "Тривалий стан → *imperfect*."
+  },
+  {
+   "bad": "Ieri mergeam la film. (сходив)",
+   "good": "Ieri am mers la film.",
+   "why": "Разова завершена подія → *am mers*."
+  },
+  {
+   "bad": "Eu merga acasă.",
+   "good": "Eu mergeam acasă.",
+   "why": "«Я» має *-am*, а III група ще й *e*: *-eam*."
+  },
+  {
+   "bad": "Noi lucream.",
+   "good": "Noi lucram.",
+   "why": "I група — без *e*: *-am*."
+  },
+  {
+   "bad": "Eu eam student.",
+   "good": "Eu eram student.",
+   "why": "*a fi* → *eram*."
+  }
+ ],
+ "remember": [
+  "«Що робив?» → *mergeam*. «Що зробив?» → *am mers*.",
+  "*eram, erai, era, eram, erați, erau*.",
+  "*Când eram mic…* — готовий початок для розповіді про дитинство."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Când ___ mic, locuiam la țară.*",
+   "ua": "Коли я був малий, я жив у селі.",
+   "opts": [
+    "eram",
+    "am fost",
+    "sunt"
+   ],
+   "a": 0,
+   "why": "Тривалий стан → *eram*.",
+   "rule": "imperfect"
+  },
+  {
+   "t": "choice",
+   "q": "*Ieri ___ la film.*",
+   "ua": "Вчора я сходив у кіно.",
+   "opts": [
+    "am mers",
+    "mergeam",
+    "merg"
+   ],
+   "a": 0,
+   "why": "Разова подія → *am mers*.",
+   "rule": "imperfect"
+  },
+  {
+   "t": "choice",
+   "q": "*În fiecare vară ___ la mare.*",
+   "ua": "Щоліта ми їздили на море.",
+   "opts": [
+    "mergeam",
+    "am mers",
+    "mergem"
+   ],
+   "a": 0,
+   "why": "Повторювалося → *imperfect*.",
+   "rule": "imperfect"
+  },
+  {
+   "t": "choice",
+   "q": "*___ când a venit Ion.*",
+   "ua": "Я читав, коли прийшов Йон.",
+   "opts": [
+    "Citeam",
+    "Am citit",
+    "Citesc"
+   ],
+   "a": 0,
+   "why": "Тло події → *imperfect*.",
+   "rule": "imperfect"
+  },
+  {
+   "t": "choice",
+   "q": "*Ei ___ un câine.*",
+   "ua": "У них був собака.",
+   "opts": [
+    "aveau",
+    "aveam",
+    "avea"
+   ],
+   "a": 0,
+   "why": "«вони» → *-eau*.",
+   "rule": "imperfect"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a fi*.",
+   "rows": [
+    [
+     "eu",
+     "eram"
+    ],
+    [
+     "tu",
+     "erai"
+    ],
+    [
+     "el",
+     "era"
+    ],
+    [
+     "noi",
+     "eram"
+    ],
+    [
+     "voi",
+     "erați"
+    ],
+    [
+     "ei",
+     "erau"
+    ]
+   ],
+   "why": "«я» = «ми».",
+   "rule": "imperfect"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a merge*.",
+   "rows": [
+    [
+     "eu",
+     "mergeam"
+    ],
+    [
+     "tu",
+     "mergeai"
+    ],
+    [
+     "ea",
+     "mergea"
+    ],
+    [
+     "noi",
+     "mergeam"
+    ],
+    [
+     "voi",
+     "mergeați"
+    ],
+    [
+     "ele",
+     "mergeau"
+    ]
+   ],
+   "why": "Закінчення з *e*.",
+   "rule": "imperfect"
+  },
+  {
+   "t": "table",
+   "q": "Форма «я».",
+   "rows": [
+    [
+     "a lucra",
+     "lucram"
+    ],
+    [
+     "a avea",
+     "aveam"
+    ],
+    [
+     "a locui",
+     "locuiam"
+    ],
+    [
+     "a citi",
+     "citeam"
+    ],
+    [
+     "a vrea",
+     "voiam"
+    ]
+   ],
+   "why": "I група без *e*. *a locui* → *locuiam*.",
+   "rule": "imperfect"
+  },
+  {
+   "t": "input",
+   "q": "___ frig și ploua. (*a fi*)",
+   "ua": "Було холодно, і йшов дощ.",
+   "a": [
+    "Era"
+   ],
+   "why": "Опис погоди — тло.",
+   "rule": "imperfect"
+  },
+  {
+   "t": "input",
+   "q": "Nu ___ că ești aici. (*a ști*, eu)",
+   "ua": "Я не знав, що ти тут.",
+   "a": [
+    "știam"
+   ],
+   "why": "*a ști → știam*.",
+   "rule": "imperfect"
+  },
+  {
+   "t": "order",
+   "ua": "У мене був собака.",
+   "ro": [
+    "Aveam un câine."
+   ],
+   "extra": [
+    "am",
+    "avut"
+   ],
+   "why": "Тривалий стан → *aveam*.",
+   "rule": "imperfect"
+  },
+  {
+   "t": "tr",
+   "ua": "Коли я був малий, я жив у селі.",
+   "ro": [
+    "Când eram mic, locuiam la țară.",
+    "Când eram mică, locuiam la țară.",
+    "Când eram mic, locuiam în sat.",
+    "Când eram mică, locuiam în sat."
+   ],
+   "why": "Обидві частини тривалі.",
+   "rule": "imperfect"
+  },
+  {
+   "t": "tr",
+   "ua": "Було холодно.",
+   "ro": [
+    "Era frig.",
+    "A fost frig."
+   ],
+   "why": "Опис → *era*. *a fost* — якщо мова про завершений період.",
+   "rule": "imperfect"
+  }
+ ]
+}
