@@ -1,0 +1,85 @@
+title: Дні, місяці, дата, «відколи» і «доки»
+lead: Коли? Відколи? Доки? Питання, без яких не розкажеш ні про свій день, ні про плани.
+== what
+Дата, день тижня, пора року — це половина будь-якої розмови: «іспит у понеділок», «я тут із вересня», «влітку їду додому».
+== compare
+Чотири відмінності від української:
+- «**у** понеділок» — без прийменника: *_luni_*;
+- «щопонеділка» — те саме слово з хвостиком: *luni → lun_ea_*;
+- «вранці, ввечері, взимку» — частина доби чи пора року з хвостиком: *dimineaț_a_, sear_a_, iarn_a_*;
+- число в даті — звичайне, не порядкове: «двадцяте грудня» → *douăzeci decembrie* («двадцять грудень»). Виняток — перше: *întâi ianuarie* або просто *unu ianuarie*.
+Дні й місяці пишемо з малої літери.
+== formula
+^ Дні тижня
+| День | Румунською | Щотижня
+| понеділок | *luni* | *lun_ea_*
+| вівторок | *marți* | *marț_ea_*
+| середа | *miercuri* | *miercur_ea_*
+| четвер | *joi* | *jo_ia_*
+| п'ятниця | *vineri* | *viner_ea_*
+| субота | *sâmbătă* | *sâmbăt_a_*
+| неділя | *duminică* | *duminic_a_*
+Місяці: *ianuarie, februarie, martie, aprilie, mai, iunie, iulie, august, septembrie, octombrie, noiembrie, decembrie*.
+^ Частини доби й пори року
+| Слово | Коли?
+| *dimineață* (ранок) | *dimineaț_a_* — вранці
+| *prânz* (обід) | *la prânz* — в обід
+| *după-amiază* | *după-amiaz_a_* — після обіду
+| *seară* (вечір) | *sear_a_* — ввечері
+| *noapte* (ніч) | *noapte_a_* — вночі
+| *primăvară, vară, toamnă, iarnă* | *primăvar_a_, var_a_, toamn_a_, iarn_a_*
+^ Відколи і доки
+| Що далі | Відколи | Доки
+| місяць, рік | *_din_ septembrie, din 2026* | *_până în_ iunie*
+| точна дата | *_de la_ 1 octombrie* | *_până la_ 20 ianuarie*
+| день, *ieri* | *_de_ luni, de ieri* | *_până_ luni, până mâine*
+| тривалість | *_de_ două luni* | —
+*alaltăieri — ieri — azi — mâine — poimâine*: позавчора, вчора, сьогодні, завтра, післязавтра.
+== steps
+Питають *Când?* Обери: день, частина доби, дата чи місяць.
+День → просто назва: *luni*. Щотижня → з хвостиком: *lunea*.
+Частина доби або пора року → з хвостиком: *seara, vara*.
+Дата → *pe* або *în* + число + місяць: *pe 18 ianuarie*.
+Місяць або рік → *în*: *în ianuarie, în 2027*.
+Питають *De când?* Місяць → *din*, тривалість або день → *de*, точна дата → *de la*.
+== examples
+Azi este duminică, 20 decembrie. | Сьогодні неділя, 20 грудня.
+Examenul este luni, pe 18 ianuarie. | Іспит у понеділок, 18 січня.
+Dimineața merg la cursuri, iar seara învăț. | Вранці я йду на заняття, а ввечері вчуся.
+Lunea am curs de română. | Щопонеділка в мене заняття з румунської.
+Vara este cald, iarna este frig. | Влітку тепло, взимку холодно.
+De când ești în România? Din septembrie. | Відколи ти в Румунії? З вересня.
+Învăț română de trei luni. | Я вчу румунську три місяці.
+Stau aici până în iulie. | Я тут до липня.
+Avem cursuri de la 1 octombrie. | У нас заняття з 1 жовтня.
+Ziua mea este în martie. | Мій день народження в березні.
+== mistakes
+În luni am examen. | Luni am examen. | Перед днем тижня прийменника нема.
+Seară învăț. | Seara învăț. | «Ввечері» — з хвостиком: *seara*.
+În vară merg acasă. | Vara merg acasă. | «Влітку» — *vara*. (*în vara asta* — «цього літа».)
+Sunt aici din două luni. | Sunt aici de două luni. | Тривалість → *de*. *din* — лише для місяця чи року.
+Sunt aici de septembrie. | Sunt aici din septembrie. | Місяць → *din*.
+Douăzecilea decembrie | Douăzeci decembrie | Дата — звичайне число. Лише перше: *întâi*.
+== remember
+*luni* — у понеділок, *lunea* — щопонеділка.
+*dimineața, seara, vara, iarna* — з хвостиком.
+*_din_ septembrie, _de_ luni, _de_ trei zile, _de la_ 1 octombrie*.
+*până luni, până în mai, până la 20 ianuarie*.
+== ex
+c | timp | *___ am examen.* | У понеділок у мене іспит. | Luni / În luni / La luni | День тижня — без прийменника.
+c | timp | *___ am curs de română.* | Щосереди в мене заняття з румунської. | Miercurea / Miercuri / În miercuri | «Щосереди» → з хвостиком.
+c | timp | *___ este frig.* | Взимку холодно. | Iarna / Iarnă / În iarnă | Пора року «коли?» → з хвостиком.
+c | timp | *___ învăț.* | Ввечері я вчуся. | Seara / Seară / La seară | Частина доби «коли?» → *seara*.
+c | de-cand | *Sunt în România ___ septembrie.* | Я в Румунії з вересня. | din / de / de la | Місяць → *din*.
+c | de-cand | *Învăț română ___ trei luni.* | Я вчу румунську три місяці. | de / din / de la | Тривалість → *de*.
+c | de-cand | *Avem cursuri ___ 1 octombrie.* | У нас заняття з 1 жовтня. | de la / din / de | Точна дата → *de la*.
+c | de-cand | *Stau aici ___ iulie.* | Я тут до липня. | până în / până la / până | Місяць → *până în*.
+t | timp | Напиши день тижня. | понеділок = luni ; вівторок = marți ; середа = miercuri ; четвер = joi ; п'ятниця = vineri ; субота = sâmbătă ; неділя = duminică | Сім слів, з малої літери.
+t | timp | Напиши місяць. | січень = ianuarie ; березень = martie ; травень = mai ; червень = iunie ; липень = iulie ; грудень = decembrie | Не сплутай *iunie* (червень) та *iulie* (липень).
+t | timp | Напиши «коли?» | dimineață = dimineața ; seară = seara ; noapte = noaptea ; vară = vara ; toamnă = toamna | Хвостик: *-ă → -a*, *-e → -ea*.
+i | timp | Examenul este ___ 18 ianuarie. | Іспит 18 січня. | pe / în | Перед числом у даті — *pe* або *în*.
+i | timp | Ziua mea este ___ martie. | Мій день народження в березні. | în | Місяць → *în*.
+o | timp | Вранці я йду на заняття. | Dimineața merg la cursuri. / Merg la cursuri dimineața. | dimineață, în | «Вранці» → *dimineața*.
+r | timp | Сьогодні понеділок. | Azi este luni. / Astăzi este luni. | *azi* = *astăzi*.
+r | de-cand | Я в Румунії з вересня. | Sunt în România din septembrie. / Eu sunt în România din septembrie. | Місяць → *din*.
+r | timp | Влітку тепло. | Vara este cald. / Vara e cald. | «Влітку» → *vara*.

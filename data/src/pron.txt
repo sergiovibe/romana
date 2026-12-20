@@ -128,3 +128,5 @@ italiAnă
 polOnă
 tUrcă
 ucraineAnă
+bucurEști
+tr=тр

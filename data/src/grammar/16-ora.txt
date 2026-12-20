@@ -1,0 +1,76 @@
+title: Котра година
+lead: Година, потім «і» або «без», потім хвилини. Українське «пів на третю» тут не працює.
+== what
+Час потрібен для розкладу, зустрічей і розповіді про свій день. На усному іспиті майже напевно спитають *La ce oră…?* («О котрій…?»)
+== compare
+Наше «пів на третю» дивиться **вперед**, на третю. Румунське *două și jumătate* дивиться **назад**: «друга й половина».
+| Час | Українською | Румунською | Дослівно
+| 2:30 | пів на третю | *două și jumătate* | дві й половина
+| 2:15 | чверть на третю | *două și un sfert* | дві й чверть
+| 2:45 | за чверть третя | *trei fără un sfert* | три без чверті
+| 2:50 | за десять третя | *trei fără zece* | три без десяти
+Тобто до половини — «година **і** хвилини», після половини — «наступна година **без** хвилин».
+== formula
+= Este + ora + година + și + хвилини
+= Este + ora + наступна година + fără + хвилини
+^ Питання й відповіді
+| Питання | Українською | Відповідь
+| *Ce oră este?* | Котра година? | *Este ora opt.*
+| *Cât e ceasul?* | Котра година? | *E opt și zece.*
+| *La ce oră începe cursul?* | О котрій початок? | *_La_ ora nouă.*
+| *De la ce oră până la ce oră?* | Від котрої до котрої? | *De la opt până la zece.*
+^ Години — жіночого роду
+| Час | Правильно
+| 1:00 | *ora unu*
+| 2:00 | *ora _două_*
+| 12:00 | *ora _douăsprezece_*
+| 21:00 | *ora douăzeci și unu*
+| 22:00 | *ora douăzeci și _două_*
+Корисне: *fix* — рівно, *un sfert* — чверть, *jumătate* — половина (у розмові *jumate*), *dimineața* — ранку, *seara* — вечора.
+== steps
+Подивися на хвилини: до 30 чи після?
+**До 30**: назви цю годину + *și* + хвилини: 8:20 → *opt și douăzeci*.
+**30**: *și jumătate*: 8:30 → *opt și jumătate*.
+**Після 30**: візьми **наступну** годину + *fără* + скільки бракує: 8:40 → *nouă fără douăzeci*.
+15 хвилин — це *un sfert*: 8:15 → *opt și un sfert*.
+«**О** котрій» → додай *la*: *la ora opt*.
+Заплутався? Скажи просто цифрами: 8:40 → *opt și patruzeci*. Так теж правильно.
+== examples
+Ce oră este? Este ora zece. | Котра година? Десята.
+Este ora două și un sfert. | Чверть на третю.
+Este șase și jumătate. | Пів на сьому.
+Este cinci fără zece. | За десять п'ята.
+Cursul începe la ora opt fix. | Заняття починається рівно о восьмій.
+Mă trezesc la șapte fără un sfert. | Я прокидаюся за чверть сьома.
+Magazinul este deschis de la nouă până la douăzeci și unu. | Магазин відчинений з дев'ятої до двадцять першої.
+Trenul pleacă la ora douăsprezece și cinci. | Поїзд відправляється о дванадцятій нуль п'ять.
+Lucrez opt ore pe zi. | Я працюю вісім годин на день.
+== mistakes
+Este jumătate trei. (2:30) | Este două și jumătate. | Дивимося назад: «дві й половина».
+Este ora doi. | Este ora două. | *f:oră* — жіночий рід → *două, douăsprezece*.
+Cursul începe opt. | Cursul începe la ora opt. | «О котрій» → потрібне *la*.
+Este trei fără sfert. | Este trei fără un sfert. | Чверть — *_un_ sfert*.
+Este două fără zece. (2:50) | Este trei fără zece. | Після половини беремо **наступну** годину.
+Cât oră este? | Ce oră este? | Питаємо *Ce oră este?* або *Cât e ceasul?*
+== remember
+До половини — *și*, після — *fără* + наступна година.
+2:30 = *două și jumătate*.
+*ora două, ora douăsprezece* — жіночий рід.
+«О» = *la ora*.
+== ex
+c | ora | 2:30 | - | două și jumătate / trei și jumătate / trei fără jumătate | «Дві й половина».
+c | ora | 4:45 | - | cinci fără un sfert / patru fără un sfert / cinci și un sfert | Після половини — наступна година *fără*.
+c | ora | 7:15 | - | șapte și un sfert / șapte fără un sfert / opt și un sfert | До половини — *și*.
+c | ora | 9:50 | - | zece fără zece / nouă fără zece / zece și zece | Бракує 10 хвилин до десятої.
+c | ora | *Este ora ___.* (2:00) | - | două / doi / doua | *oră* — жіночий рід.
+c | ora | *Cursul începe ___ ora nouă.* | Заняття починається о дев'ятій. | la / în / pe | «О котрій» → *la*.
+c | ora | *De la opt ___ zece.* | Від восьмої до десятої. | până la / până în / spre la | *de la … până la*.
+t | ora | Напиши словами, з *și* або *fără*. | 3:10 = trei și zece ; 6:30 = șase și jumătate ; 8:15 = opt și un sfert ; 10:55 = unsprezece fără cinci ; 12:45 = unu fără un sfert | Після половини називай наступну годину.
+t | ora | Напиши словами. | ora 1 = ora unu ; ora 2 = ora două ; ora 12 = ora douăsprezece ; ora 11 = ora unsprezece | Два й дванадцять — у жіночому роді.
+i | ora | ___ ce oră începe filmul? | О котрій починається фільм? | La | «О котрій» → *la ce oră*.
+i | ora | Este cinci ___ zece. (4:50) | За десять п'ята. | fără | До п'ятої бракує десяти хвилин → *fără*.
+i | ora | Este opt și ___. (8:30) | Пів на дев'яту. | jumătate / jumate | Половина — *jumătate*.
+o | ora | Заняття починається о восьмій. | Cursul începe la ora opt. / La ora opt începe cursul. | în, fără | *la ora* + число.
+o | ora | Котра година? | Ce oră este? | cât, la | *ce oră* + *este*.
+r | ora | Пів на сьому. | Este șase și jumătate. / Este ora șase și jumătate. / E șase și jumătate. / E ora șase și jumătate. / Șase și jumătate. | Дивимося назад: шість і половина.
+r | ora | Поїзд відправляється о десятій. | Trenul pleacă la ora zece. / Trenul pleacă la zece. | «О десятій» → *la ora zece*.

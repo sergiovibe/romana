@@ -1,0 +1,438 @@
+{
+ "n": 16,
+ "title": "Котра година",
+ "lead": "Година, потім «і» або «без», потім хвилини. Українське «пів на третю» тут не працює.",
+ "what": [
+  "Час потрібен для розкладу, зустрічей і розповіді про свій день. На усному іспиті майже напевно спитають *La ce oră…?* («О котрій…?»)"
+ ],
+ "compare": [
+  "Наше «пів на третю» дивиться **вперед**, на третю. Румунське *două și jumătate* дивиться **назад**: «друга й половина».",
+  {
+   "table": {
+    "head": [
+     "Час",
+     "Українською",
+     "Румунською",
+     "Дослівно"
+    ],
+    "rows": [
+     [
+      "2:30",
+      "пів на третю",
+      "*două și jumătate*",
+      "дві й половина"
+     ],
+     [
+      "2:15",
+      "чверть на третю",
+      "*două și un sfert*",
+      "дві й чверть"
+     ],
+     [
+      "2:45",
+      "за чверть третя",
+      "*trei fără un sfert*",
+      "три без чверті"
+     ],
+     [
+      "2:50",
+      "за десять третя",
+      "*trei fără zece*",
+      "три без десяти"
+     ]
+    ]
+   }
+  },
+  "Тобто до половини — «година **і** хвилини», після половини — «наступна година **без** хвилин»."
+ ],
+ "formula": [
+  {
+   "f": [
+    "Este",
+    "ora",
+    "година",
+    "și",
+    "хвилини"
+   ]
+  },
+  {
+   "f": [
+    "Este",
+    "ora",
+    "наступна година",
+    "fără",
+    "хвилини"
+   ]
+  },
+  {
+   "table": {
+    "cap": "Питання й відповіді",
+    "head": [
+     "Питання",
+     "Українською",
+     "Відповідь"
+    ],
+    "rows": [
+     [
+      "*Ce oră este?*",
+      "Котра година?",
+      "*Este ora opt.*"
+     ],
+     [
+      "*Cât e ceasul?*",
+      "Котра година?",
+      "*E opt și zece.*"
+     ],
+     [
+      "*La ce oră începe cursul?*",
+      "О котрій початок?",
+      "*_La_ ora nouă.*"
+     ],
+     [
+      "*De la ce oră până la ce oră?*",
+      "Від котрої до котрої?",
+      "*De la opt până la zece.*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Години — жіночого роду",
+    "head": [
+     "Час",
+     "Правильно"
+    ],
+    "rows": [
+     [
+      "1:00",
+      "*ora unu*"
+     ],
+     [
+      "2:00",
+      "*ora _două_*"
+     ],
+     [
+      "12:00",
+      "*ora _douăsprezece_*"
+     ],
+     [
+      "21:00",
+      "*ora douăzeci și unu*"
+     ],
+     [
+      "22:00",
+      "*ora douăzeci și _două_*"
+     ]
+    ]
+   }
+  },
+  "Корисне: *fix* — рівно, *un sfert* — чверть, *jumătate* — половина (у розмові *jumate*), *dimineața* — ранку, *seara* — вечора."
+ ],
+ "steps": [
+  "Подивися на хвилини: до 30 чи після?",
+  "**До 30**: назви цю годину + *și* + хвилини: 8:20 → *opt și douăzeci*.",
+  "**30**: *și jumătate*: 8:30 → *opt și jumătate*.",
+  "**Після 30**: візьми **наступну** годину + *fără* + скільки бракує: 8:40 → *nouă fără douăzeci*.",
+  "15 хвилин — це *un sfert*: 8:15 → *opt și un sfert*.",
+  "«**О** котрій» → додай *la*: *la ora opt*.",
+  "Заплутався? Скажи просто цифрами: 8:40 → *opt și patruzeci*. Так теж правильно."
+ ],
+ "examples": [
+  {
+   "ro": "Ce oră este? Este ora zece.",
+   "ua": "Котра година? Десята."
+  },
+  {
+   "ro": "Este ora două și un sfert.",
+   "ua": "Чверть на третю."
+  },
+  {
+   "ro": "Este șase și jumătate.",
+   "ua": "Пів на сьому."
+  },
+  {
+   "ro": "Este cinci fără zece.",
+   "ua": "За десять п'ята."
+  },
+  {
+   "ro": "Cursul începe la ora opt fix.",
+   "ua": "Заняття починається рівно о восьмій."
+  },
+  {
+   "ro": "Mă trezesc la șapte fără un sfert.",
+   "ua": "Я прокидаюся за чверть сьома."
+  },
+  {
+   "ro": "Magazinul este deschis de la nouă până la douăzeci și unu.",
+   "ua": "Магазин відчинений з дев'ятої до двадцять першої."
+  },
+  {
+   "ro": "Trenul pleacă la ora douăsprezece și cinci.",
+   "ua": "Поїзд відправляється о дванадцятій нуль п'ять."
+  },
+  {
+   "ro": "Lucrez opt ore pe zi.",
+   "ua": "Я працюю вісім годин на день."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Este jumătate trei. (2:30)",
+   "good": "Este două și jumătate.",
+   "why": "Дивимося назад: «дві й половина»."
+  },
+  {
+   "bad": "Este ora doi.",
+   "good": "Este ora două.",
+   "why": "*f:oră* — жіночий рід → *două, douăsprezece*."
+  },
+  {
+   "bad": "Cursul începe opt.",
+   "good": "Cursul începe la ora opt.",
+   "why": "«О котрій» → потрібне *la*."
+  },
+  {
+   "bad": "Este trei fără sfert.",
+   "good": "Este trei fără un sfert.",
+   "why": "Чверть — *_un_ sfert*."
+  },
+  {
+   "bad": "Este două fără zece. (2:50)",
+   "good": "Este trei fără zece.",
+   "why": "Після половини беремо **наступну** годину."
+  },
+  {
+   "bad": "Cât oră este?",
+   "good": "Ce oră este?",
+   "why": "Питаємо *Ce oră este?* або *Cât e ceasul?*"
+  }
+ ],
+ "remember": [
+  "До половини — *și*, після — *fără* + наступна година.",
+  "2:30 = *două și jumătate*.",
+  "*ora două, ora douăsprezece* — жіночий рід.",
+  "«О» = *la ora*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "2:30",
+   "opts": [
+    "două și jumătate",
+    "trei și jumătate",
+    "trei fără jumătate"
+   ],
+   "a": 0,
+   "why": "«Дві й половина».",
+   "rule": "ora"
+  },
+  {
+   "t": "choice",
+   "q": "4:45",
+   "opts": [
+    "cinci fără un sfert",
+    "patru fără un sfert",
+    "cinci și un sfert"
+   ],
+   "a": 0,
+   "why": "Після половини — наступна година *fără*.",
+   "rule": "ora"
+  },
+  {
+   "t": "choice",
+   "q": "7:15",
+   "opts": [
+    "șapte și un sfert",
+    "șapte fără un sfert",
+    "opt și un sfert"
+   ],
+   "a": 0,
+   "why": "До половини — *și*.",
+   "rule": "ora"
+  },
+  {
+   "t": "choice",
+   "q": "9:50",
+   "opts": [
+    "zece fără zece",
+    "nouă fără zece",
+    "zece și zece"
+   ],
+   "a": 0,
+   "why": "Бракує 10 хвилин до десятої.",
+   "rule": "ora"
+  },
+  {
+   "t": "choice",
+   "q": "*Este ora ___.* (2:00)",
+   "opts": [
+    "două",
+    "doi",
+    "doua"
+   ],
+   "a": 0,
+   "why": "*oră* — жіночий рід.",
+   "rule": "ora"
+  },
+  {
+   "t": "choice",
+   "q": "*Cursul începe ___ ora nouă.*",
+   "ua": "Заняття починається о дев'ятій.",
+   "opts": [
+    "la",
+    "în",
+    "pe"
+   ],
+   "a": 0,
+   "why": "«О котрій» → *la*.",
+   "rule": "ora"
+  },
+  {
+   "t": "choice",
+   "q": "*De la opt ___ zece.*",
+   "ua": "Від восьмої до десятої.",
+   "opts": [
+    "până la",
+    "până în",
+    "spre la"
+   ],
+   "a": 0,
+   "why": "*de la … până la*.",
+   "rule": "ora"
+  },
+  {
+   "t": "table",
+   "q": "Напиши словами, з *și* або *fără*.",
+   "rows": [
+    [
+     "3:10",
+     "trei și zece"
+    ],
+    [
+     "6:30",
+     "șase și jumătate"
+    ],
+    [
+     "8:15",
+     "opt și un sfert"
+    ],
+    [
+     "10:55",
+     "unsprezece fără cinci"
+    ],
+    [
+     "12:45",
+     "unu fără un sfert"
+    ]
+   ],
+   "why": "Після половини називай наступну годину.",
+   "rule": "ora"
+  },
+  {
+   "t": "table",
+   "q": "Напиши словами.",
+   "rows": [
+    [
+     "ora 1",
+     "ora unu"
+    ],
+    [
+     "ora 2",
+     "ora două"
+    ],
+    [
+     "ora 12",
+     "ora douăsprezece"
+    ],
+    [
+     "ora 11",
+     "ora unsprezece"
+    ]
+   ],
+   "why": "Два й дванадцять — у жіночому роді.",
+   "rule": "ora"
+  },
+  {
+   "t": "input",
+   "q": "___ ce oră începe filmul?",
+   "ua": "О котрій починається фільм?",
+   "a": [
+    "La"
+   ],
+   "why": "«О котрій» → *la ce oră*.",
+   "rule": "ora"
+  },
+  {
+   "t": "input",
+   "q": "Este cinci ___ zece. (4:50)",
+   "ua": "За десять п'ята.",
+   "a": [
+    "fără"
+   ],
+   "why": "До п'ятої бракує десяти хвилин → *fără*.",
+   "rule": "ora"
+  },
+  {
+   "t": "input",
+   "q": "Este opt și ___. (8:30)",
+   "ua": "Пів на дев'яту.",
+   "a": [
+    "jumătate",
+    "jumate"
+   ],
+   "why": "Половина — *jumătate*.",
+   "rule": "ora"
+  },
+  {
+   "t": "order",
+   "ua": "Заняття починається о восьмій.",
+   "ro": [
+    "Cursul începe la ora opt.",
+    "La ora opt începe cursul."
+   ],
+   "extra": [
+    "în",
+    "fără"
+   ],
+   "why": "*la ora* + число.",
+   "rule": "ora"
+  },
+  {
+   "t": "order",
+   "ua": "Котра година?",
+   "ro": [
+    "Ce oră este?"
+   ],
+   "extra": [
+    "cât",
+    "la"
+   ],
+   "why": "*ce oră* + *este*.",
+   "rule": "ora"
+  },
+  {
+   "t": "tr",
+   "ua": "Пів на сьому.",
+   "ro": [
+    "Este șase și jumătate.",
+    "Este ora șase și jumătate.",
+    "E șase și jumătate.",
+    "E ora șase și jumătate.",
+    "Șase și jumătate."
+   ],
+   "why": "Дивимося назад: шість і половина.",
+   "rule": "ora"
+  },
+  {
+   "t": "tr",
+   "ua": "Поїзд відправляється о десятій.",
+   "ro": [
+    "Trenul pleacă la ora zece.",
+    "Trenul pleacă la zece."
+   ],
+   "why": "«О десятій» → *la ora zece*.",
+   "rule": "ora"
+  }
+ ]
+}

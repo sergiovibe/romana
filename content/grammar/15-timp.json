@@ -1,0 +1,493 @@
+{
+ "n": 15,
+ "title": "Дні, місяці, дата, «відколи» і «доки»",
+ "lead": "Коли? Відколи? Доки? Питання, без яких не розкажеш ні про свій день, ні про плани.",
+ "what": [
+  "Дата, день тижня, пора року — це половина будь-якої розмови: «іспит у понеділок», «я тут із вересня», «влітку їду додому»."
+ ],
+ "compare": [
+  "Чотири відмінності від української:",
+  {
+   "ul": [
+    "«**у** понеділок» — без прийменника: *_luni_*;",
+    "«щопонеділка» — те саме слово з хвостиком: *luni → lun_ea_*;",
+    "«вранці, ввечері, взимку» — частина доби чи пора року з хвостиком: *dimineaț_a_, sear_a_, iarn_a_*;",
+    "число в даті — звичайне, не порядкове: «двадцяте грудня» → *douăzeci decembrie* («двадцять грудень»). Виняток — перше: *întâi ianuarie* або просто *unu ianuarie*."
+   ]
+  },
+  "Дні й місяці пишемо з малої літери."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Дні тижня",
+    "head": [
+     "День",
+     "Румунською",
+     "Щотижня"
+    ],
+    "rows": [
+     [
+      "понеділок",
+      "*luni*",
+      "*lun_ea_*"
+     ],
+     [
+      "вівторок",
+      "*marți*",
+      "*marț_ea_*"
+     ],
+     [
+      "середа",
+      "*miercuri*",
+      "*miercur_ea_*"
+     ],
+     [
+      "четвер",
+      "*joi*",
+      "*jo_ia_*"
+     ],
+     [
+      "п'ятниця",
+      "*vineri*",
+      "*viner_ea_*"
+     ],
+     [
+      "субота",
+      "*sâmbătă*",
+      "*sâmbăt_a_*"
+     ],
+     [
+      "неділя",
+      "*duminică*",
+      "*duminic_a_*"
+     ]
+    ]
+   }
+  },
+  "Місяці: *ianuarie, februarie, martie, aprilie, mai, iunie, iulie, august, septembrie, octombrie, noiembrie, decembrie*.",
+  {
+   "table": {
+    "cap": "Частини доби й пори року",
+    "head": [
+     "Слово",
+     "Коли?"
+    ],
+    "rows": [
+     [
+      "*dimineață* (ранок)",
+      "*dimineaț_a_* — вранці"
+     ],
+     [
+      "*prânz* (обід)",
+      "*la prânz* — в обід"
+     ],
+     [
+      "*după-amiază*",
+      "*după-amiaz_a_* — після обіду"
+     ],
+     [
+      "*seară* (вечір)",
+      "*sear_a_* — ввечері"
+     ],
+     [
+      "*noapte* (ніч)",
+      "*noapte_a_* — вночі"
+     ],
+     [
+      "*primăvară, vară, toamnă, iarnă*",
+      "*primăvar_a_, var_a_, toamn_a_, iarn_a_*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Відколи і доки",
+    "head": [
+     "Що далі",
+     "Відколи",
+     "Доки"
+    ],
+    "rows": [
+     [
+      "місяць, рік",
+      "*_din_ septembrie, din 2026*",
+      "*_până în_ iunie*"
+     ],
+     [
+      "точна дата",
+      "*_de la_ 1 octombrie*",
+      "*_până la_ 20 ianuarie*"
+     ],
+     [
+      "день, *ieri*",
+      "*_de_ luni, de ieri*",
+      "*_până_ luni, până mâine*"
+     ],
+     [
+      "тривалість",
+      "*_de_ două luni*",
+      "—"
+     ]
+    ]
+   }
+  },
+  "*alaltăieri — ieri — azi — mâine — poimâine*: позавчора, вчора, сьогодні, завтра, післязавтра."
+ ],
+ "steps": [
+  "Питають *Când?* Обери: день, частина доби, дата чи місяць.",
+  "День → просто назва: *luni*. Щотижня → з хвостиком: *lunea*.",
+  "Частина доби або пора року → з хвостиком: *seara, vara*.",
+  "Дата → *pe* або *în* + число + місяць: *pe 18 ianuarie*.",
+  "Місяць або рік → *în*: *în ianuarie, în 2027*.",
+  "Питають *De când?* Місяць → *din*, тривалість або день → *de*, точна дата → *de la*."
+ ],
+ "examples": [
+  {
+   "ro": "Azi este duminică, 20 decembrie.",
+   "ua": "Сьогодні неділя, 20 грудня."
+  },
+  {
+   "ro": "Examenul este luni, pe 18 ianuarie.",
+   "ua": "Іспит у понеділок, 18 січня."
+  },
+  {
+   "ro": "Dimineața merg la cursuri, iar seara învăț.",
+   "ua": "Вранці я йду на заняття, а ввечері вчуся."
+  },
+  {
+   "ro": "Lunea am curs de română.",
+   "ua": "Щопонеділка в мене заняття з румунської."
+  },
+  {
+   "ro": "Vara este cald, iarna este frig.",
+   "ua": "Влітку тепло, взимку холодно."
+  },
+  {
+   "ro": "De când ești în România? Din septembrie.",
+   "ua": "Відколи ти в Румунії? З вересня."
+  },
+  {
+   "ro": "Învăț română de trei luni.",
+   "ua": "Я вчу румунську три місяці."
+  },
+  {
+   "ro": "Stau aici până în iulie.",
+   "ua": "Я тут до липня."
+  },
+  {
+   "ro": "Avem cursuri de la 1 octombrie.",
+   "ua": "У нас заняття з 1 жовтня."
+  },
+  {
+   "ro": "Ziua mea este în martie.",
+   "ua": "Мій день народження в березні."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "În luni am examen.",
+   "good": "Luni am examen.",
+   "why": "Перед днем тижня прийменника нема."
+  },
+  {
+   "bad": "Seară învăț.",
+   "good": "Seara învăț.",
+   "why": "«Ввечері» — з хвостиком: *seara*."
+  },
+  {
+   "bad": "În vară merg acasă.",
+   "good": "Vara merg acasă.",
+   "why": "«Влітку» — *vara*. (*în vara asta* — «цього літа».)"
+  },
+  {
+   "bad": "Sunt aici din două luni.",
+   "good": "Sunt aici de două luni.",
+   "why": "Тривалість → *de*. *din* — лише для місяця чи року."
+  },
+  {
+   "bad": "Sunt aici de septembrie.",
+   "good": "Sunt aici din septembrie.",
+   "why": "Місяць → *din*."
+  },
+  {
+   "bad": "Douăzecilea decembrie",
+   "good": "Douăzeci decembrie",
+   "why": "Дата — звичайне число. Лише перше: *întâi*."
+  }
+ ],
+ "remember": [
+  "*luni* — у понеділок, *lunea* — щопонеділка.",
+  "*dimineața, seara, vara, iarna* — з хвостиком.",
+  "*_din_ septembrie, _de_ luni, _de_ trei zile, _de la_ 1 octombrie*.",
+  "*până luni, până în mai, până la 20 ianuarie*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*___ am examen.*",
+   "ua": "У понеділок у мене іспит.",
+   "opts": [
+    "Luni",
+    "În luni",
+    "La luni"
+   ],
+   "a": 0,
+   "why": "День тижня — без прийменника.",
+   "rule": "timp"
+  },
+  {
+   "t": "choice",
+   "q": "*___ am curs de română.*",
+   "ua": "Щосереди в мене заняття з румунської.",
+   "opts": [
+    "Miercurea",
+    "Miercuri",
+    "În miercuri"
+   ],
+   "a": 0,
+   "why": "«Щосереди» → з хвостиком.",
+   "rule": "timp"
+  },
+  {
+   "t": "choice",
+   "q": "*___ este frig.*",
+   "ua": "Взимку холодно.",
+   "opts": [
+    "Iarna",
+    "Iarnă",
+    "În iarnă"
+   ],
+   "a": 0,
+   "why": "Пора року «коли?» → з хвостиком.",
+   "rule": "timp"
+  },
+  {
+   "t": "choice",
+   "q": "*___ învăț.*",
+   "ua": "Ввечері я вчуся.",
+   "opts": [
+    "Seara",
+    "Seară",
+    "La seară"
+   ],
+   "a": 0,
+   "why": "Частина доби «коли?» → *seara*.",
+   "rule": "timp"
+  },
+  {
+   "t": "choice",
+   "q": "*Sunt în România ___ septembrie.*",
+   "ua": "Я в Румунії з вересня.",
+   "opts": [
+    "din",
+    "de",
+    "de la"
+   ],
+   "a": 0,
+   "why": "Місяць → *din*.",
+   "rule": "de-cand"
+  },
+  {
+   "t": "choice",
+   "q": "*Învăț română ___ trei luni.*",
+   "ua": "Я вчу румунську три місяці.",
+   "opts": [
+    "de",
+    "din",
+    "de la"
+   ],
+   "a": 0,
+   "why": "Тривалість → *de*.",
+   "rule": "de-cand"
+  },
+  {
+   "t": "choice",
+   "q": "*Avem cursuri ___ 1 octombrie.*",
+   "ua": "У нас заняття з 1 жовтня.",
+   "opts": [
+    "de la",
+    "din",
+    "de"
+   ],
+   "a": 0,
+   "why": "Точна дата → *de la*.",
+   "rule": "de-cand"
+  },
+  {
+   "t": "choice",
+   "q": "*Stau aici ___ iulie.*",
+   "ua": "Я тут до липня.",
+   "opts": [
+    "până în",
+    "până la",
+    "până"
+   ],
+   "a": 0,
+   "why": "Місяць → *până în*.",
+   "rule": "de-cand"
+  },
+  {
+   "t": "table",
+   "q": "Напиши день тижня.",
+   "rows": [
+    [
+     "понеділок",
+     "luni"
+    ],
+    [
+     "вівторок",
+     "marți"
+    ],
+    [
+     "середа",
+     "miercuri"
+    ],
+    [
+     "четвер",
+     "joi"
+    ],
+    [
+     "п'ятниця",
+     "vineri"
+    ],
+    [
+     "субота",
+     "sâmbătă"
+    ],
+    [
+     "неділя",
+     "duminică"
+    ]
+   ],
+   "why": "Сім слів, з малої літери.",
+   "rule": "timp"
+  },
+  {
+   "t": "table",
+   "q": "Напиши місяць.",
+   "rows": [
+    [
+     "січень",
+     "ianuarie"
+    ],
+    [
+     "березень",
+     "martie"
+    ],
+    [
+     "травень",
+     "mai"
+    ],
+    [
+     "червень",
+     "iunie"
+    ],
+    [
+     "липень",
+     "iulie"
+    ],
+    [
+     "грудень",
+     "decembrie"
+    ]
+   ],
+   "why": "Не сплутай *iunie* (червень) та *iulie* (липень).",
+   "rule": "timp"
+  },
+  {
+   "t": "table",
+   "q": "Напиши «коли?»",
+   "rows": [
+    [
+     "dimineață",
+     "dimineața"
+    ],
+    [
+     "seară",
+     "seara"
+    ],
+    [
+     "noapte",
+     "noaptea"
+    ],
+    [
+     "vară",
+     "vara"
+    ],
+    [
+     "toamnă",
+     "toamna"
+    ]
+   ],
+   "why": "Хвостик: *-ă → -a*, *-e → -ea*.",
+   "rule": "timp"
+  },
+  {
+   "t": "input",
+   "q": "Examenul este ___ 18 ianuarie.",
+   "ua": "Іспит 18 січня.",
+   "a": [
+    "pe",
+    "în"
+   ],
+   "why": "Перед числом у даті — *pe* або *în*.",
+   "rule": "timp"
+  },
+  {
+   "t": "input",
+   "q": "Ziua mea este ___ martie.",
+   "ua": "Мій день народження в березні.",
+   "a": [
+    "în"
+   ],
+   "why": "Місяць → *în*.",
+   "rule": "timp"
+  },
+  {
+   "t": "order",
+   "ua": "Вранці я йду на заняття.",
+   "ro": [
+    "Dimineața merg la cursuri.",
+    "Merg la cursuri dimineața."
+   ],
+   "extra": [
+    "dimineață",
+    "în"
+   ],
+   "why": "«Вранці» → *dimineața*.",
+   "rule": "timp"
+  },
+  {
+   "t": "tr",
+   "ua": "Сьогодні понеділок.",
+   "ro": [
+    "Azi este luni.",
+    "Astăzi este luni."
+   ],
+   "why": "*azi* = *astăzi*.",
+   "rule": "timp"
+  },
+  {
+   "t": "tr",
+   "ua": "Я в Румунії з вересня.",
+   "ro": [
+    "Sunt în România din septembrie.",
+    "Eu sunt în România din septembrie."
+   ],
+   "why": "Місяць → *din*.",
+   "rule": "de-cand"
+  },
+  {
+   "t": "tr",
+   "ua": "Влітку тепло.",
+   "ro": [
+    "Vara este cald.",
+    "Vara e cald."
+   ],
+   "why": "«Влітку» → *vara*.",
+   "rule": "timp"
+  }
+ ]
+}

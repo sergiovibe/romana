@@ -1,0 +1,477 @@
+{
+ "n": 14,
+ "title": "Прийменники: де, куди, звідки, з ким",
+ "lead": "Два десятки коротких слів, які тримають речення. Відмінків після них майже нема, тож це легше, ніж українською.",
+ "what": [
+  "Прийменник показує зв'язок: де лежить, куди йдеш, з ким, для кого.",
+  "Приємна новина: після прийменника слово **не відмінюється**. «У місті, до міста, з міста» — і щоразу те саме *oraș*."
+ ],
+ "compare": [
+  "Українською «в» буває і «де», і «куди», а слово змінюється: «у школ**і**» — «у школ**у**». Румунською слово те саме, а різницю робить дієслово:",
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "Я **в** школ**і**.",
+      "*_Sunt_ la școală.*"
+     ],
+     [
+      "Я йду **в** школ**у**.",
+      "*_Merg_ la școală.*"
+     ]
+    ]
+   }
+  },
+  "Найважче — вибрати між *în* і *la*. Орієнтир:",
+  {
+   "ul": [
+    "*în* — **усередині** чогось або країна: *în cameră, în oraș, în România*;",
+    "*la* — **місце, де щось відбувається**, місто за назвою, людина: *la film, la Suceava, la medic*."
+   ]
+  }
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Де і куди",
+    "head": [
+     "Прийменник",
+     "Значення",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*în*",
+      "в, усередині; країна",
+      "*în geantă, în Ucraina*"
+     ],
+     [
+      "*la*",
+      "в, на, до; установа, місто, людина",
+      "*la universitate, la Iași, la medic*"
+     ],
+     [
+      "*pe*",
+      "на поверхні",
+      "*pe masă, pe stradă*"
+     ],
+     [
+      "*sub*",
+      "під",
+      "*sub scaun*"
+     ],
+     [
+      "*lângă*",
+      "біля",
+      "*lângă gară*"
+     ],
+     [
+      "*între*",
+      "між",
+      "*între bancă și poștă*"
+     ],
+     [
+      "*spre, către*",
+      "у напрямку до",
+      "*spre casă*"
+     ],
+     [
+      "*prin*",
+      "через, по",
+      "*prin parc*"
+     ],
+     [
+      "*până la / până în*",
+      "до (межа)",
+      "*până la gară*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Звідки",
+    "head": [
+     "Прийменник",
+     "Відповідає на",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*din*",
+      "*în*",
+      "*în Ucraina* → *_din_ Ucraina*"
+     ],
+     [
+      "*de la*",
+      "*la*",
+      "*la universitate* → *_de la_ universitate*"
+     ],
+     [
+      "*de pe*",
+      "*pe*",
+      "*pe masă* → *_de pe_ masă*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Решта",
+    "head": [
+     "Прийменник",
+     "Значення",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*cu*",
+      "з (кимось, чимось)",
+      "*cu Ana, cu trenul*"
+     ],
+     [
+      "*fără*",
+      "без",
+      "*fără zahăr*"
+     ],
+     [
+      "*pentru*",
+      "для, заради",
+      "*pentru tine*"
+     ],
+     [
+      "*despre*",
+      "про",
+      "*despre familie*"
+     ],
+     [
+      "*după*",
+      "після, за",
+      "*după cursuri*"
+     ],
+     [
+      "*înainte de*",
+      "перед, до",
+      "*înainte de examen*"
+     ],
+     [
+      "*de*",
+      "з чого, який",
+      "*profesor de română*"
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "Спитай себе: де / куди, звідки, з ким, для кого, про що?",
+  "«Де / куди»: усередині чи країна → *în*; подія, установа, назва міста, людина → *la*; на поверхні → *pe*.",
+  "«Звідки»: перетвори відповідь на «де»: *în → din, la → de la, pe → de pe*.",
+  "«З»: з людиною чи річчю → *cu*; «без» → *fără*.",
+  "Слово після прийменника лиши в початковій формі, без хвостика (якщо нема уточнення)."
+ ],
+ "examples": [
+  {
+   "ro": "Merg la universitate cu autobuzul.",
+   "ua": "Я їду до університету автобусом."
+  },
+  {
+   "ro": "Sunt din Ucraina, dar locuiesc în România.",
+   "ua": "Я з України, але живу в Румунії."
+  },
+  {
+   "ro": "Vin de la bibliotecă.",
+   "ua": "Я йду з бібліотеки."
+  },
+  {
+   "ro": "Telefonul este pe masă, lângă carte.",
+   "ua": "Телефон на столі, біля книжки."
+  },
+  {
+   "ro": "Banca este între hotel și poștă.",
+   "ua": "Банк між готелем і поштою."
+  },
+  {
+   "ro": "Beau cafea fără zahăr.",
+   "ua": "Я п'ю каву без цукру."
+  },
+  {
+   "ro": "După cursuri merg la cantină.",
+   "ua": "Після занять я йду до їдальні."
+  },
+  {
+   "ro": "Vorbesc despre familia mea.",
+   "ua": "Я розповідаю про свою родину."
+  },
+  {
+   "ro": "Am un cadou pentru mama.",
+   "ua": "У мене є подарунок для мами."
+  },
+  {
+   "ro": "Mă plimb prin parc cu un prieten.",
+   "ua": "Я гуляю парком із другом."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Sunt de la Ucraina.",
+   "good": "Sunt din Ucraina.",
+   "why": "Країна: *în* → *din*."
+  },
+  {
+   "bad": "Merg în Suceava.",
+   "good": "Merg la Suceava.",
+   "why": "Назва міста зазвичай іде з *la*. *în* — коли наголошуєш «усередині міста»."
+  },
+  {
+   "bad": "Vin din universitate.",
+   "good": "Vin de la universitate.",
+   "why": "*la universitate* → *de la universitate*."
+  },
+  {
+   "bad": "Merg la România.",
+   "good": "Merg în România.",
+   "why": "Країна → *în*."
+  },
+  {
+   "bad": "Vorbesc de familie. (про тему розповіді)",
+   "good": "Vorbesc despre familie.",
+   "why": "«Про» тему — *despre*."
+  },
+  {
+   "bad": "Cafea cu fără zahăr.",
+   "good": "Cafea fără zahăr.",
+   "why": "*fără* вже означає «без», *cu* зайве."
+  }
+ ],
+ "remember": [
+  "*în* — усередині й країна. *la* — установа, місто, подія, людина. *pe* — на.",
+  "Звідки: *din* ← *în*, *de la* ← *la*, *de pe* ← *pe*.",
+  "*cu* — з, *fără* — без, *pentru* — для, *despre* — про, *după* — після."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Locuiesc ___ România.*",
+   "ua": "Я живу в Румунії.",
+   "opts": [
+    "în",
+    "la",
+    "pe"
+   ],
+   "a": 0,
+   "why": "Країна → *în*.",
+   "rule": "prep"
+  },
+  {
+   "t": "choice",
+   "q": "*Merg ___ medic.*",
+   "ua": "Я йду до лікаря.",
+   "opts": [
+    "la",
+    "în",
+    "pe"
+   ],
+   "a": 0,
+   "why": "До людини → *la*.",
+   "rule": "prep"
+  },
+  {
+   "t": "choice",
+   "q": "*Cartea este ___ masă.*",
+   "ua": "Книжка на столі.",
+   "opts": [
+    "pe",
+    "în",
+    "la"
+   ],
+   "a": 0,
+   "why": "На поверхні → *pe*.",
+   "rule": "prep"
+  },
+  {
+   "t": "choice",
+   "q": "*Sunt ___ Ucraina.*",
+   "ua": "Я з України.",
+   "opts": [
+    "din",
+    "de la",
+    "de pe"
+   ],
+   "a": 0,
+   "why": "*în Ucraina* → *din Ucraina*.",
+   "rule": "prep"
+  },
+  {
+   "t": "choice",
+   "q": "*Vin ___ bibliotecă.*",
+   "ua": "Я йду з бібліотеки.",
+   "opts": [
+    "de la",
+    "din",
+    "de pe"
+   ],
+   "a": 0,
+   "why": "*la bibliotecă* → *de la bibliotecă*.",
+   "rule": "prep"
+  },
+  {
+   "t": "choice",
+   "q": "*Iau cartea ___ masă.*",
+   "ua": "Я беру книжку зі столу.",
+   "opts": [
+    "de pe",
+    "din",
+    "de la"
+   ],
+   "a": 0,
+   "why": "*pe masă* → *de pe masă*.",
+   "rule": "prep"
+  },
+  {
+   "t": "choice",
+   "q": "*Beau ceai ___ zahăr.*",
+   "ua": "Я п'ю чай без цукру.",
+   "opts": [
+    "fără",
+    "cu",
+    "pentru"
+   ],
+   "a": 0,
+   "why": "«Без» → *fără*.",
+   "rule": "prep"
+  },
+  {
+   "t": "choice",
+   "q": "*Vorbim ___ examen.*",
+   "ua": "Ми говоримо про іспит.",
+   "opts": [
+    "despre",
+    "pentru",
+    "după"
+   ],
+   "a": 0,
+   "why": "«Про» → *despre*.",
+   "rule": "prep"
+  },
+  {
+   "t": "table",
+   "q": "Напиши «звідки».",
+   "rows": [
+    [
+     "în Ucraina",
+     "din Ucraina"
+    ],
+    [
+     "la gară",
+     "de la gară"
+    ],
+    [
+     "pe masă",
+     "de pe masă"
+    ],
+    [
+     "în oraș",
+     "din oraș"
+    ],
+    [
+     "la film",
+     "de la film"
+    ]
+   ],
+   "why": "*în → din, la → de la, pe → de pe*.",
+   "rule": "prep"
+  },
+  {
+   "t": "input",
+   "q": "Câinele este ___ masă.",
+   "ua": "Собака під столом.",
+   "a": [
+    "sub"
+   ],
+   "why": "«Під» → *sub*.",
+   "rule": "prep"
+  },
+  {
+   "t": "input",
+   "q": "Banca este ___ gară.",
+   "ua": "Банк біля вокзалу.",
+   "a": [
+    "lângă"
+   ],
+   "why": "«Біля» → *lângă*.",
+   "rule": "prep"
+  },
+  {
+   "t": "input",
+   "q": "___ cursuri merg acasă.",
+   "ua": "Після занять я йду додому.",
+   "a": [
+    "După"
+   ],
+   "why": "«Після» → *după*.",
+   "rule": "prep"
+  },
+  {
+   "t": "input",
+   "q": "Am un cadou ___ tine.",
+   "ua": "У мене є подарунок для тебе.",
+   "a": [
+    "pentru"
+   ],
+   "why": "«Для» → *pentru*.",
+   "rule": "prep"
+  },
+  {
+   "t": "order",
+   "ua": "Я їду до Сучави поїздом.",
+   "ro": [
+    "Merg la Suceava cu trenul.",
+    "Merg cu trenul la Suceava."
+   ],
+   "extra": [
+    "în",
+    "din"
+   ],
+   "why": "Місто → *la*, транспорт → *cu*.",
+   "rule": "prep"
+  },
+  {
+   "t": "order",
+   "ua": "Я з України, але живу в Румунії.",
+   "ro": [
+    "Sunt din Ucraina, dar locuiesc în România."
+   ],
+   "extra": [
+    "la",
+    "de"
+   ],
+   "why": "Звідки — *din*, де — *în*.",
+   "rule": "prep"
+  },
+  {
+   "t": "tr",
+   "ua": "Телефон на столі, біля книжки.",
+   "ro": [
+    "Telefonul este pe masă, lângă carte.",
+    "Telefonul este pe masă lângă carte."
+   ],
+   "why": "*pe* — на, *lângă* — біля.",
+   "rule": "prep"
+  },
+  {
+   "t": "tr",
+   "ua": "Після занять я йду до бібліотеки.",
+   "ro": [
+    "După cursuri merg la bibliotecă.",
+    "Merg la bibliotecă după cursuri."
+   ],
+   "why": "*după* — після, *la* — до.",
+   "rule": "prep"
+  }
+ ]
+}

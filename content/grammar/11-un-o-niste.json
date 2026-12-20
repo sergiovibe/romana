@@ -1,0 +1,406 @@
+{
+ "n": 11,
+ "title": "Неозначений артикль: un, o, niște",
+ "lead": "Маленьке слово «якийсь» перед предметом, про який згадуєш уперше.",
+ "what": [
+  "*un* і *o* означають «якийсь, один». Їх ставимо, коли предмет **новий** для співрозмовника: *Am _o_ mașină* — «у мене є машина».",
+  "Коли згадуєш той самий предмет удруге, *un* зникає, а слово отримує хвостик: *Am _o_ mașină. Mașin_a_ este nouă.*"
+ ],
+ "compare": [
+  "Українською ми кажемо просто «У мене є собака». Румунською обов'язково *Am _un_ câine*. Без *un* речення звучить так, ніби чогось бракує.",
+  "Корисний орієнтир: якщо українською можна вставити «якийсь» або «один», став *un* чи *o*.",
+  "Множина: «якісь, кілька» — *niște*. Одне слово для всіх родів."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Артикль",
+    "head": [
+     "Рід",
+     "Один",
+     "Кілька"
+    ],
+    "rows": [
+     [
+      "{m|чоловічий}",
+      "*m:_un_ student*",
+      "*m:_niște_ studenți*"
+     ],
+     [
+      "{f|жіночий}",
+      "*f:_o_ studentă*",
+      "*f:_niște_ studente*"
+     ],
+     [
+      "{n|середній}",
+      "*n:_un_ caiet*",
+      "*n:_niște_ caiete*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Злиття з прийменником",
+    "head": [
+     "Складаємо",
+     "Пишемо",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*în + un*",
+      "*_într-un_*",
+      "*Locuiesc într-un cămin.*"
+     ],
+     [
+      "*în + o*",
+      "*_într-o_*",
+      "*Locuiesc într-o casă mare.*"
+     ],
+     [
+      "*din + un*",
+      "*_dintr-un_*",
+      "*Sunt dintr-un oraș mic.*"
+     ],
+     [
+      "*din + o*",
+      "*_dintr-o_*",
+      "*Sunt dintr-o familie mare.*"
+     ]
+    ]
+   }
+  },
+  "Інші прийменники не зливаються: *cu un prieten, la o masă, pe un scaun*.",
+  {
+   "table": {
+    "cap": "Коли артикль не потрібен",
+    "head": [
+     "Випадок",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "професія, національність",
+      "*Sunt student.*"
+     ],
+     [
+      "матеріал, їжа «взагалі»",
+      "*Beau apă. Mănânc pâine.*"
+     ],
+     [
+      "після *nu am* про річ узагалі",
+      "*Nu am timp. Nu am mașină.*"
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "Предмет згадуємо вперше? Потрібен неозначений артикль.",
+  "Визнач рід: {f|жіночий} → *o*, решта → *un*.",
+  "Предметів кілька, а скільки — неважливо? → *niște*.",
+  "Перед артиклем стоїть *în* або *din*? Злий їх: *într-un, dintr-o*.",
+  "Це професія або їжа «взагалі»? Артикль прибери."
+ ],
+ "examples": [
+  {
+   "ro": "Am un câine și o pisică.",
+   "ua": "У мене є собака і кішка."
+  },
+  {
+   "ro": "Vreau o cafea, vă rog.",
+   "ua": "Каву, будь ласка."
+  },
+  {
+   "ro": "Pe masă sunt niște cărți.",
+   "ua": "На столі якісь книжки."
+  },
+  {
+   "ro": "Locuiesc într-un cămin.",
+   "ua": "Я живу в гуртожитку."
+  },
+  {
+   "ro": "Sunt dintr-un oraș mic.",
+   "ua": "Я з маленького міста."
+  },
+  {
+   "ro": "Lucrează într-o bancă.",
+   "ua": "Він працює в банку."
+  },
+  {
+   "ro": "Am o întrebare.",
+   "ua": "У мене є питання."
+  },
+  {
+   "ro": "Merg la mare cu niște prieteni.",
+   "ua": "Я їду на море з друзями."
+  },
+  {
+   "ro": "Beau apă și mănânc pâine.",
+   "ua": "Я п'ю воду і їм хліб."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Am câine.",
+   "good": "Am un câine.",
+   "why": "Предмет новий → потрібне *un*."
+  },
+  {
+   "bad": "un mașină",
+   "good": "o mașină",
+   "why": "*f:mașină* — жіночий рід → *o*."
+  },
+  {
+   "bad": "Locuiesc în un cămin.",
+   "good": "Locuiesc într-un cămin.",
+   "why": "*în + un* завжди зливається в *într-un*."
+  },
+  {
+   "bad": "Sunt din o familie mare.",
+   "good": "Sunt dintr-o familie mare.",
+   "why": "*din + o* → *dintr-o*."
+  },
+  {
+   "bad": "Am o cărți.",
+   "good": "Am niște cărți.",
+   "why": "Множина → *niște*."
+  },
+  {
+   "bad": "Beau o apă.",
+   "good": "Beau apă.",
+   "why": "Їжа й напої «взагалі» — без артикля. *o apă* — це «одна пляшка води»."
+  }
+ ],
+ "remember": [
+  "*un* — {m|чоловічий} і {n|середній}, *o* — {f|жіночий}, *niște* — множина.",
+  "*în* → *într-un, într-o*. *din* → *dintr-un, dintr-o*.",
+  "Уперше — *un / o*. Удруге — хвостик: *casa, câinele*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Am ___ soră.*",
+   "ua": "У мене є сестра.",
+   "opts": [
+    "o",
+    "un",
+    "niște"
+   ],
+   "a": 0,
+   "why": "Жіночий рід → *o*.",
+   "rule": "art-indef"
+  },
+  {
+   "t": "choice",
+   "q": "*Am ___ telefon nou.*",
+   "ua": "У мене новий телефон.",
+   "opts": [
+    "un",
+    "o",
+    "niște"
+   ],
+   "a": 0,
+   "why": "Середній рід в однині → *un*.",
+   "rule": "art-indef"
+  },
+  {
+   "t": "choice",
+   "q": "*Pe masă sunt ___ pixuri.*",
+   "ua": "На столі якісь ручки.",
+   "opts": [
+    "niște",
+    "un",
+    "o"
+   ],
+   "a": 0,
+   "why": "Множина → *niște*.",
+   "rule": "art-indef"
+  },
+  {
+   "t": "choice",
+   "q": "*Locuiesc ___ casă mare.*",
+   "ua": "Я живу у великому будинку.",
+   "opts": [
+    "într-o",
+    "într-un",
+    "în o"
+   ],
+   "a": 0,
+   "why": "*în + o* → *într-o*.",
+   "rule": "intrun"
+  },
+  {
+   "t": "choice",
+   "q": "*Sunt ___ oraș mic.*",
+   "ua": "Я з маленького міста.",
+   "opts": [
+    "dintr-un",
+    "dintr-o",
+    "din un"
+   ],
+   "a": 0,
+   "why": "*n:oraș* → *un*, *din + un* → *dintr-un*.",
+   "rule": "intrun"
+  },
+  {
+   "t": "choice",
+   "q": "*Sunt ___.*",
+   "ua": "Я студент.",
+   "opts": [
+    "student",
+    "un student",
+    "o student"
+   ],
+   "a": 0,
+   "why": "Професія після *a fi* — без артикля.",
+   "rule": "art-indef"
+  },
+  {
+   "t": "choice",
+   "q": "*Beau ___.*",
+   "ua": "Я п'ю чай (узагалі).",
+   "opts": [
+    "ceai",
+    "un ceaiul",
+    "o ceai"
+   ],
+   "a": 0,
+   "why": "Напій «узагалі» — без артикля.",
+   "rule": "art-indef"
+  },
+  {
+   "t": "table",
+   "q": "Додай *un*, *o* або *niște*.",
+   "rows": [
+    [
+     "masă",
+     "o masă"
+    ],
+    [
+     "pix",
+     "un pix"
+    ],
+    [
+     "flori",
+     "niște flori"
+    ],
+    [
+     "prieten",
+     "un prieten"
+    ],
+    [
+     "întrebare",
+     "o întrebare"
+    ],
+    [
+     "studenți",
+     "niște studenți"
+    ]
+   ],
+   "why": "Дивись на рід і число.",
+   "rule": "art-indef"
+  },
+  {
+   "t": "table",
+   "q": "Злий прийменник з артиклем.",
+   "rows": [
+    [
+     "în + un",
+     "într-un"
+    ],
+    [
+     "în + o",
+     "într-o"
+    ],
+    [
+     "din + un",
+     "dintr-un"
+    ],
+    [
+     "din + o",
+     "dintr-o"
+    ]
+   ],
+   "why": "Між частинами з'являється *tr* і дефіс.",
+   "rule": "intrun"
+  },
+  {
+   "t": "input",
+   "q": "Vreau ___ cafea, vă rog.",
+   "ua": "Каву, будь ласка.",
+   "a": [
+    "o"
+   ],
+   "why": "*f:cafea* — жіночий рід.",
+   "rule": "art-indef"
+  },
+  {
+   "t": "input",
+   "q": "Studiez ___ facultate mare.",
+   "ua": "Я навчаюся на великому факультеті.",
+   "a": [
+    "într-o"
+   ],
+   "why": "*în + o* → *într-o*.",
+   "rule": "intrun"
+  },
+  {
+   "t": "input",
+   "q": "Merg la mare cu ___ prieteni.",
+   "ua": "Я їду на море з (якимись) друзями.",
+   "a": [
+    "niște"
+   ],
+   "why": "Множина → *niște*.",
+   "rule": "art-indef"
+  },
+  {
+   "t": "order",
+   "ua": "У мене є собака і кішка.",
+   "ro": [
+    "Am un câine și o pisică."
+   ],
+   "extra": [
+    "niște",
+    "sunt"
+   ],
+   "why": "*m:un câine*, *f:o pisică*.",
+   "rule": "art-indef"
+  },
+  {
+   "t": "order",
+   "ua": "Я живу в гуртожитку.",
+   "ro": [
+    "Locuiesc într-un cămin."
+   ],
+   "extra": [
+    "în",
+    "o"
+   ],
+   "why": "*în + un* → *într-un*.",
+   "rule": "intrun"
+  },
+  {
+   "t": "tr",
+   "ua": "У мене є питання.",
+   "ro": [
+    "Am o întrebare.",
+    "Eu am o întrebare."
+   ],
+   "why": "*f:întrebare* → *o*.",
+   "rule": "art-indef"
+  },
+  {
+   "t": "tr",
+   "ua": "Я з великої родини.",
+   "ro": [
+    "Sunt dintr-o familie mare.",
+    "Eu sunt dintr-o familie mare."
+   ],
+   "why": "*din + o* → *dintr-o*, прикметник після іменника.",
+   "rule": "intrun"
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "n": 10,
+ "title": "Множина і чергування",
+ "lead": "Три роди — три набори закінчень. А голосна всередині слова інколи теж змінюється.",
+ "what": [
+  "Множина потрібна щоразу, коли предметів більше за один: «п'ять книжок», «мої друзі», «люблю квіти».",
+  "Вчити кожну множину напам'ять не доведеться: 80 % слів ідуть за кількома правилами."
+ ],
+ "compare": [
+  "Українською теж змінюється не тільки закінчення: «р**і**к — р**о**ки», «ру**к**а — ру**ц**і». Румунською те саме: *f:c_a_rte → c_ă_rți*.",
+  "Після числа українська ставить то «книжки», то «книжок». Румунська простіша: завжди та сама множина: *două cărți, cinci cărți*."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "{m|Чоловічий}: завжди -i",
+    "head": [
+     "Кінець",
+     "Множина",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "приголосний",
+      "*+ i*",
+      "*m:elev → elev_i_*, *m:student → studenț_i_*"
+     ],
+     [
+      "*-u*",
+      "*-i*",
+      "*m:leu → le_i_*"
+     ],
+     [
+      "*-e*",
+      "*-i*",
+      "*m:frate → fraț_i_*, *m:câine → câin_i_*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "{f|Жіночий}: -e, -i або -le",
+    "head": [
+     "Кінець",
+     "Множина",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*-ă*",
+      "*-e*",
+      "*f:casă → cas_e_*, *f:masă → mes_e_*"
+     ],
+     [
+      "*-ă*",
+      "або *-i*",
+      "*f:ușă → uș_i_*, *f:școală → școl_i_*"
+     ],
+     [
+      "*-e*",
+      "*-i*",
+      "*f:carte → cărț_i_*, *f:floare → flor_i_*"
+     ],
+     [
+      "приголосний + *-ie*",
+      "*-ii*",
+      "*f:lecție → lecți_i_*"
+     ],
+     [
+      "голосний + *-ie*",
+      "*-i*",
+      "*f:femeie → feme_i_*"
+     ],
+     [
+      "*-ea* під наголосом",
+      "*-ele*",
+      "*f:cafea → cafe_le_*"
+     ],
+     [
+      "*-a* під наголосом",
+      "*-ale*",
+      "*f:pijama → pijama_le_*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "{n|Середній}: -e або -uri",
+    "head": [
+     "Кінець",
+     "Множина",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "довші слова",
+      "*-e*",
+      "*n:caiet → caiet_e_*, *n:scaun → scaun_e_*"
+     ],
+     [
+      "короткі слова (1 склад)",
+      "*-uri*",
+      "*n:tren → tren_uri_*, *n:pix → pix_uri_*"
+     ],
+     [
+      "*-ou*",
+      "*-ouri*",
+      "*n:birou → birou_ri_*"
+     ],
+     [
+      "*-iu*",
+      "*-ii*",
+      "*n:exercițiu → exerciți_i_*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Що змінюється всередині",
+    "head": [
+     "Зміна",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "a → ă",
+      "*f:c_a_rte → c_ă_rți*, *f:str_a_dă → str_ă_zi*"
+     ],
+     [
+      "a → e",
+      "*f:m_a_să → m_e_se*, *f:f_a_tă → f_e_te*"
+     ],
+     [
+      "oa → o",
+      "*f:fl_oa_re → fl_o_ri*, *f:șc_oa_lă → șc_o_li*"
+     ],
+     [
+      "ea → e",
+      "*f:s_ea_ră → s_e_ri*"
+     ],
+     [
+      "t → ț, d → z",
+      "*m:frate → fra_ț_i*, *f:stradă → stră_z_i*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Винятки, які треба знати",
+    "head": [
+     "Один",
+     "Багато",
+     "Переклад"
+    ],
+    "rows": [
+     [
+      "*m:om*",
+      "*m:oameni*",
+      "людина, люди"
+     ],
+     [
+      "*m:copil*",
+      "*m:copii*",
+      "дитина, діти"
+     ],
+     [
+      "*f:zi*",
+      "*f:zile*",
+      "день, дні"
+     ],
+     [
+      "*f:soră*",
+      "*f:surori*",
+      "сестра, сестри"
+     ],
+     [
+      "*f:mână*",
+      "*f:mâini*",
+      "рука, руки"
+     ],
+     [
+      "*n:ou*",
+      "*n:ouă*",
+      "яйце, яйця"
+     ]
+    ]
+   }
+  },
+  "Слова на *-toare* у множині не змінюються: *f:vânzătoare → vânzătoare*."
+ ],
+ "steps": [
+  "Визнач рід слова.",
+  "{m|Чоловічий} → додай *-i*.",
+  "{n|Середній} → коротке слово бере *-uri*, довше — *-e*.",
+  "{f|Жіночий}: на *-e* → *-i*; на *-ie* → *-ii*; на *-ă* → найчастіше *-e*, інколи *-i*.",
+  "Перед *-i* зміни приголосний: *t → ț, d → z, s → ș*.",
+  "Перевір голосну всередині: *oa → o, a → ă / e*.",
+  "Сумніваєшся? Торкнися слова у словнику, там є множина."
+ ],
+ "examples": [
+  {
+   "ro": "Cărțile sunt pe masă.",
+   "ua": "Книжки на столі."
+  },
+  {
+   "ro": "Am doi frați și două surori.",
+   "ua": "У мене два брати і дві сестри."
+  },
+  {
+   "ro": "În oraș sunt multe străzi frumoase.",
+   "ua": "У місті багато гарних вулиць."
+  },
+  {
+   "ro": "Copiii sunt în parc.",
+   "ua": "Діти в парку."
+  },
+  {
+   "ro": "Trenurile pleacă dimineața.",
+   "ua": "Поїзди відправляються вранці."
+  },
+  {
+   "ro": "Pe masă sunt trei caiete și două pixuri.",
+   "ua": "На столі три зошити і дві ручки."
+  },
+  {
+   "ro": "Oamenii de aici sunt buni.",
+   "ua": "Люди тут добрі."
+  },
+  {
+   "ro": "Vreau două cafele.",
+   "ua": "Я хочу дві кави."
+  },
+  {
+   "ro": "Îmi plac florile.",
+   "ua": "Мені подобаються квіти."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "două carte",
+   "good": "două cărți",
+   "why": "Після числа потрібна множина: *carte → cărți*."
+  },
+  {
+   "bad": "cinci cărțe",
+   "good": "cinci cărți",
+   "why": "Жіночі на *-e* у множині мають *-i*."
+  },
+  {
+   "bad": "studenti",
+   "good": "studenți",
+   "why": "Перед *-i* літера *t* стає *ț*."
+  },
+  {
+   "bad": "doi copili",
+   "good": "doi copii",
+   "why": "*copil* у множині губить *l*: *copii*."
+  },
+  {
+   "bad": "trei zi",
+   "good": "trei zile",
+   "why": "*zi* — виняток: *zile*."
+  },
+  {
+   "bad": "masuri",
+   "good": "mese",
+   "why": "*f:masă → mese*, і голосна *a* стає *e*. *-uri* — лише для середнього роду."
+  }
+ ],
+ "remember": [
+  "{m|Чоловічий} → *-i*. {n|Середній} → *-e* або *-uri*. {f|Жіночий} → *-e* або *-i*.",
+  "Перед *-i*: *t → ț, d → z, s → ș*.",
+  "Усередині: *oa → o*, *a → ă* або *e*.",
+  "*oameni, copii, zile, surori, mâini, ouă* — вивчи окремо."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*un student, doi ___*",
+   "opts": [
+    "studenți",
+    "studente",
+    "studenturi"
+   ],
+   "a": 0,
+   "why": "Чоловічий рід → *-i*, а *t → ț*.",
+   "rule": "plural"
+  },
+  {
+   "t": "choice",
+   "q": "*o casă, două ___*",
+   "opts": [
+    "case",
+    "căsi",
+    "casuri"
+   ],
+   "a": 0,
+   "why": "*-ă → -e*.",
+   "rule": "plural"
+  },
+  {
+   "t": "choice",
+   "q": "*un tren, două ___*",
+   "opts": [
+    "trenuri",
+    "trene",
+    "treni"
+   ],
+   "a": 0,
+   "why": "Короткий іменник середнього роду → *-uri*.",
+   "rule": "plural"
+  },
+  {
+   "t": "choice",
+   "q": "*un caiet, două ___*",
+   "opts": [
+    "caiete",
+    "caieturi",
+    "caieți"
+   ],
+   "a": 0,
+   "why": "Довший іменник середнього роду → *-e*.",
+   "rule": "plural"
+  },
+  {
+   "t": "choice",
+   "q": "*o floare, trei ___*",
+   "opts": [
+    "flori",
+    "floare",
+    "floari"
+   ],
+   "a": 0,
+   "why": "*-e → -i*, а *oa → o*.",
+   "rule": "plural"
+  },
+  {
+   "t": "choice",
+   "q": "*o cafea, două ___*",
+   "opts": [
+    "cafele",
+    "cafei",
+    "cafeuri"
+   ],
+   "a": 0,
+   "why": "Наголошене *-ea → -ele*.",
+   "rule": "plural"
+  },
+  {
+   "t": "table",
+   "q": "Напиши множину. Чоловічий рід.",
+   "rows": [
+    [
+     "un frate",
+     "frați"
+    ],
+    [
+     "un elev",
+     "elevi"
+    ],
+    [
+     "un leu",
+     "lei"
+    ],
+    [
+     "un copil",
+     "copii"
+    ],
+    [
+     "un om",
+     "oameni"
+    ]
+   ],
+   "why": "Усі на *-i*. *copii* та *oameni* — винятки.",
+   "rule": "plural"
+  },
+  {
+   "t": "table",
+   "q": "Напиши множину. Жіночий рід.",
+   "rows": [
+    [
+     "o fată",
+     "fete"
+    ],
+    [
+     "o carte",
+     "cărți"
+    ],
+    [
+     "o școală",
+     "școli"
+    ],
+    [
+     "o stradă",
+     "străzi"
+    ],
+    [
+     "o lecție",
+     "lecții"
+    ],
+    [
+     "o zi",
+     "zile"
+    ]
+   ],
+   "why": "Стеж за голосною всередині: *a → e, a → ă, oa → o*.",
+   "rule": "plural"
+  },
+  {
+   "t": "table",
+   "q": "Напиши множину. Середній рід.",
+   "rows": [
+    [
+     "un pix",
+     "pixuri"
+    ],
+    [
+     "un scaun",
+     "scaune"
+    ],
+    [
+     "un birou",
+     "birouri"
+    ],
+    [
+     "un exercițiu",
+     "exerciții"
+    ],
+    [
+     "un ou",
+     "ouă"
+    ]
+   ],
+   "why": "Коротке → *-uri*, довше → *-e*.",
+   "rule": "plural"
+  },
+  {
+   "t": "choice",
+   "q": "Яка однина слова *surori*?",
+   "ua": "сестри",
+   "opts": [
+    "soră",
+    "sură",
+    "suroare"
+   ],
+   "a": 0,
+   "why": "*f:soră → surori* — виняток.",
+   "rule": "plural"
+  },
+  {
+   "t": "choice",
+   "q": "Яка однина слова *mese*?",
+   "ua": "столи",
+   "opts": [
+    "masă",
+    "mesă",
+    "mes"
+   ],
+   "a": 0,
+   "why": "*a → e*: *masă → mese*.",
+   "rule": "plural"
+  },
+  {
+   "t": "input",
+   "q": "Am trei ___. (*prieten*)",
+   "ua": "У мене троє друзів.",
+   "a": [
+    "prieteni"
+   ],
+   "why": "Чоловічий рід → *-i*.",
+   "rule": "plural"
+  },
+  {
+   "t": "input",
+   "q": "În parc sunt mulți ___. (*copil*)",
+   "ua": "У парку багато дітей.",
+   "a": [
+    "copii"
+   ],
+   "why": "*copil → copii*.",
+   "rule": "plural"
+  },
+  {
+   "t": "input",
+   "q": "Săptămâna are șapte ___. (*zi*)",
+   "ua": "Тиждень має сім днів.",
+   "a": [
+    "zile"
+   ],
+   "why": "*zi → zile*.",
+   "rule": "plural"
+  },
+  {
+   "t": "order",
+   "ua": "На столі дві книжки.",
+   "ro": [
+    "Pe masă sunt două cărți.",
+    "Două cărți sunt pe masă."
+   ],
+   "extra": [
+    "carte",
+    "este"
+   ],
+   "why": "*carte → cărți*, множина → *sunt*.",
+   "rule": "plural"
+  },
+  {
+   "t": "tr",
+   "ua": "У мене дві сестри.",
+   "ro": [
+    "Am două surori.",
+    "Eu am două surori."
+   ],
+   "why": "*soră → surori*, жіночий рід → *două*.",
+   "rule": "plural"
+  },
+  {
+   "t": "tr",
+   "ua": "Я хочу дві кави.",
+   "ro": [
+    "Vreau două cafele.",
+    "Eu vreau două cafele."
+   ],
+   "why": "*cafea → cafele*.",
+   "rule": "plural"
+  }
+ ]
+}

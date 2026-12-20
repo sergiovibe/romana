@@ -1,0 +1,85 @@
+title: Прийменники: де, куди, звідки, з ким
+lead: Два десятки коротких слів, які тримають речення. Відмінків після них майже нема, тож це легше, ніж українською.
+== what
+Прийменник показує зв'язок: де лежить, куди йдеш, з ким, для кого.
+Приємна новина: після прийменника слово **не відмінюється**. «У місті, до міста, з міста» — і щоразу те саме *oraș*.
+== compare
+Українською «в» буває і «де», і «куди», а слово змінюється: «у школ**і**» — «у школ**у**». Румунською слово те саме, а різницю робить дієслово:
+| Українською | Румунською
+| Я **в** школ**і**. | *_Sunt_ la școală.*
+| Я йду **в** школ**у**. | *_Merg_ la școală.*
+Найважче — вибрати між *în* і *la*. Орієнтир:
+- *în* — **усередині** чогось або країна: *în cameră, în oraș, în România*;
+- *la* — **місце, де щось відбувається**, місто за назвою, людина: *la film, la Suceava, la medic*.
+== formula
+^ Де і куди
+| Прийменник | Значення | Приклад
+| *în* | в, усередині; країна | *în geantă, în Ucraina*
+| *la* | в, на, до; установа, місто, людина | *la universitate, la Iași, la medic*
+| *pe* | на поверхні | *pe masă, pe stradă*
+| *sub* | під | *sub scaun*
+| *lângă* | біля | *lângă gară*
+| *între* | між | *între bancă și poștă*
+| *spre, către* | у напрямку до | *spre casă*
+| *prin* | через, по | *prin parc*
+| *până la / până în* | до (межа) | *până la gară*
+^ Звідки
+| Прийменник | Відповідає на | Приклад
+| *din* | *în* | *în Ucraina* → *_din_ Ucraina*
+| *de la* | *la* | *la universitate* → *_de la_ universitate*
+| *de pe* | *pe* | *pe masă* → *_de pe_ masă*
+^ Решта
+| Прийменник | Значення | Приклад
+| *cu* | з (кимось, чимось) | *cu Ana, cu trenul*
+| *fără* | без | *fără zahăr*
+| *pentru* | для, заради | *pentru tine*
+| *despre* | про | *despre familie*
+| *după* | після, за | *după cursuri*
+| *înainte de* | перед, до | *înainte de examen*
+| *de* | з чого, який | *profesor de română*
+== steps
+Спитай себе: де / куди, звідки, з ким, для кого, про що?
+«Де / куди»: усередині чи країна → *în*; подія, установа, назва міста, людина → *la*; на поверхні → *pe*.
+«Звідки»: перетвори відповідь на «де»: *în → din, la → de la, pe → de pe*.
+«З»: з людиною чи річчю → *cu*; «без» → *fără*.
+Слово після прийменника лиши в початковій формі, без хвостика (якщо нема уточнення).
+== examples
+Merg la universitate cu autobuzul. | Я їду до університету автобусом.
+Sunt din Ucraina, dar locuiesc în România. | Я з України, але живу в Румунії.
+Vin de la bibliotecă. | Я йду з бібліотеки.
+Telefonul este pe masă, lângă carte. | Телефон на столі, біля книжки.
+Banca este între hotel și poștă. | Банк між готелем і поштою.
+Beau cafea fără zahăr. | Я п'ю каву без цукру.
+După cursuri merg la cantină. | Після занять я йду до їдальні.
+Vorbesc despre familia mea. | Я розповідаю про свою родину.
+Am un cadou pentru mama. | У мене є подарунок для мами.
+Mă plimb prin parc cu un prieten. | Я гуляю парком із другом.
+== mistakes
+Sunt de la Ucraina. | Sunt din Ucraina. | Країна: *în* → *din*.
+Merg în Suceava. | Merg la Suceava. | Назва міста зазвичай іде з *la*. *în* — коли наголошуєш «усередині міста».
+Vin din universitate. | Vin de la universitate. | *la universitate* → *de la universitate*.
+Merg la România. | Merg în România. | Країна → *în*.
+Vorbesc de familie. (про тему розповіді) | Vorbesc despre familie. | «Про» тему — *despre*.
+Cafea cu fără zahăr. | Cafea fără zahăr. | *fără* вже означає «без», *cu* зайве.
+== remember
+*în* — усередині й країна. *la* — установа, місто, подія, людина. *pe* — на.
+Звідки: *din* ← *în*, *de la* ← *la*, *de pe* ← *pe*.
+*cu* — з, *fără* — без, *pentru* — для, *despre* — про, *după* — після.
+== ex
+c | prep | *Locuiesc ___ România.* | Я живу в Румунії. | în / la / pe | Країна → *în*.
+c | prep | *Merg ___ medic.* | Я йду до лікаря. | la / în / pe | До людини → *la*.
+c | prep | *Cartea este ___ masă.* | Книжка на столі. | pe / în / la | На поверхні → *pe*.
+c | prep | *Sunt ___ Ucraina.* | Я з України. | din / de la / de pe | *în Ucraina* → *din Ucraina*.
+c | prep | *Vin ___ bibliotecă.* | Я йду з бібліотеки. | de la / din / de pe | *la bibliotecă* → *de la bibliotecă*.
+c | prep | *Iau cartea ___ masă.* | Я беру книжку зі столу. | de pe / din / de la | *pe masă* → *de pe masă*.
+c | prep | *Beau ceai ___ zahăr.* | Я п'ю чай без цукру. | fără / cu / pentru | «Без» → *fără*.
+c | prep | *Vorbim ___ examen.* | Ми говоримо про іспит. | despre / pentru / după | «Про» → *despre*.
+t | prep | Напиши «звідки». | în Ucraina = din Ucraina ; la gară = de la gară ; pe masă = de pe masă ; în oraș = din oraș ; la film = de la film | *în → din, la → de la, pe → de pe*.
+i | prep | Câinele este ___ masă. | Собака під столом. | sub | «Під» → *sub*.
+i | prep | Banca este ___ gară. | Банк біля вокзалу. | lângă | «Біля» → *lângă*.
+i | prep | ___ cursuri merg acasă. | Після занять я йду додому. | După | «Після» → *după*.
+i | prep | Am un cadou ___ tine. | У мене є подарунок для тебе. | pentru | «Для» → *pentru*.
+o | prep | Я їду до Сучави поїздом. | Merg la Suceava cu trenul. / Merg cu trenul la Suceava. | în, din | Місто → *la*, транспорт → *cu*.
+o | prep | Я з України, але живу в Румунії. | Sunt din Ucraina, dar locuiesc în România. | la, de | Звідки — *din*, де — *în*.
+r | prep | Телефон на столі, біля книжки. | Telefonul este pe masă, lângă carte. / Telefonul este pe masă lângă carte. | *pe* — на, *lângă* — біля.
+r | prep | Після занять я йду до бібліотеки. | După cursuri merg la bibliotecă. / Merg la bibliotecă după cursuri. | *după* — після, *la* — до.

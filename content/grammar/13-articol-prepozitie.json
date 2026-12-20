@@ -1,0 +1,387 @@
+{
+ "n": 13,
+ "title": "Артикль після прийменника",
+ "lead": "la școală, але la școala mea. Одне слово-уточнення повертає хвостик.",
+ "what": [
+  "Після прийменників *la, în, pe, din, lângă* іменник зазвичай **втрачає** хвостик-артикль, навіть коли мова про цілком певне місце: *Cartea este pe masă* — «на (цьому) столі».",
+  "Хвостик повертається, щойно додаєш уточнення. На письмовому іспиті це улюблене місце для помилок."
+ ],
+ "compare": [
+  "Українською ми кажемо «в школі» і «в моїй школі», нічого не змінюючи. Румунською друге речення отримує хвостик:",
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською",
+     "Чому"
+    ],
+    "rows": [
+     [
+      "Я в школі.",
+      "*Sunt la f:școală.*",
+      "без уточнення"
+     ],
+     [
+      "Я в моїй школі.",
+      "*Sunt la f:școal_a_ mea.*",
+      "«моїй» — це уточнення"
+     ],
+     [
+      "Я їду автобусом.",
+      "*Merg cu n:autobuz_ul_.*",
+      "*cu* — особливий прийменник"
+     ]
+    ]
+   }
+  }
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Звичайні прийменники: în, la, pe, din, lângă, sub, spre",
+    "head": [
+     "Після іменника",
+     "Хвостик",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "нічого нема",
+      "**ні**",
+      "*în casă, la universitate, pe masă*"
+     ],
+     [
+      "чий: *meu, mea*",
+      "**так**",
+      "*în casa mea*"
+     ],
+     [
+      "який: прикметник про певну річ",
+      "**так**",
+      "*în casa nouă, pe masa mare*"
+     ],
+     [
+      "уточнення з *de*, назва",
+      "**так**",
+      "*la Facultatea de Litere*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Прийменник cu",
+    "head": [
+     "Значення",
+     "Хвостик",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "транспорт, знаряддя",
+      "**так**",
+      "*cu trenul, cu mașina, cu pixul*"
+     ],
+     [
+      "певна людина",
+      "**так**",
+      "*cu prietenul meu, cu profesorul*"
+     ],
+     [
+      "складник страви",
+      "ні",
+      "*cafea cu lapte, ceai cu zahăr*"
+     ],
+     [
+      "якийсь",
+      "*un / o*",
+      "*cu un prieten*"
+     ]
+    ]
+   }
+  },
+  "Власні назви вже мають свою форму: *în România, la București, din Ucraina*."
+ ],
+ "steps": [
+  "Знайди прийменник перед іменником.",
+  "Це *cu*? Транспорт, знаряддя або певна людина → **з хвостиком**. Складник («з молоком») → без.",
+  "Інший прийменник? Подивися, що стоїть **після** іменника.",
+  "Нічого → **без хвостика**: *la școală*.",
+  "Є «мій», «новий», «який саме» → **з хвостиком**: *la școala mea*.",
+  "Предмет невідомий, «якийсь»? Тоді *un / o*: *într-o casă, la un prieten*."
+ ],
+ "examples": [
+  {
+   "ro": "Sunt la universitate.",
+   "ua": "Я в університеті."
+  },
+  {
+   "ro": "Sunt la universitatea mea.",
+   "ua": "Я у своєму університеті."
+  },
+  {
+   "ro": "Cartea este pe masă.",
+   "ua": "Книжка на столі."
+  },
+  {
+   "ro": "Cartea este pe masa mare.",
+   "ua": "Книжка на великому столі."
+  },
+  {
+   "ro": "Merg la bibliotecă cu autobuzul.",
+   "ua": "Я їду до бібліотеки автобусом."
+  },
+  {
+   "ro": "Scriu cu pixul.",
+   "ua": "Я пишу ручкою."
+  },
+  {
+   "ro": "Vreau o cafea cu lapte.",
+   "ua": "Я хочу каву з молоком."
+  },
+  {
+   "ro": "Merg la film cu prietenul meu.",
+   "ua": "Я йду в кіно з моїм другом."
+  },
+  {
+   "ro": "Studiez la Facultatea de Litere.",
+   "ua": "Я навчаюся на філологічному факультеті."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Sunt la universitatea.",
+   "good": "Sunt la universitate.",
+   "why": "Уточнення нема → без хвостика."
+  },
+  {
+   "bad": "Merg la școală mea.",
+   "good": "Merg la școala mea.",
+   "why": "Є «моя» → хвостик потрібен."
+  },
+  {
+   "bad": "Merg cu autobuz.",
+   "good": "Merg cu autobuzul.",
+   "why": "Транспорт після *cu* завжди з хвостиком."
+  },
+  {
+   "bad": "Cafea cu laptele.",
+   "good": "Cafea cu lapte.",
+   "why": "Складник страви — без хвостика."
+  },
+  {
+   "bad": "Locuiesc în orașul.",
+   "good": "Locuiesc în oraș.",
+   "why": "Просто «в місті» — без хвостика. *în orașul meu* — з хвостиком."
+  }
+ ],
+ "remember": [
+  "Прийменник + слово **саме** → без хвостика.",
+  "Прийменник + слово + **уточнення** → з хвостиком.",
+  "*cu* + транспорт → з хвостиком. *cu* + складник → без."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Sunt la ___.*",
+   "ua": "Я в університеті.",
+   "opts": [
+    "universitate",
+    "universitatea",
+    "o universitatea"
+   ],
+   "a": 0,
+   "why": "Уточнення нема → без хвостика.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "choice",
+   "q": "*Sunt la ___ mea.*",
+   "ua": "Я у своєму університеті.",
+   "opts": [
+    "universitatea",
+    "universitate",
+    "o universitate"
+   ],
+   "a": 0,
+   "why": "«Моєму» — уточнення → *universitatea*.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "choice",
+   "q": "*Merg cu ___.*",
+   "ua": "Я їду поїздом.",
+   "opts": [
+    "trenul",
+    "tren",
+    "un trenul"
+   ],
+   "a": 0,
+   "why": "Транспорт після *cu* → з хвостиком.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "choice",
+   "q": "*O cafea cu ___, vă rog.*",
+   "ua": "Каву з молоком, будь ласка.",
+   "opts": [
+    "lapte",
+    "laptele",
+    "un lapte"
+   ],
+   "a": 0,
+   "why": "Складник → без хвостика.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "choice",
+   "q": "*Cartea este pe ___.*",
+   "ua": "Книжка на столі.",
+   "opts": [
+    "masă",
+    "masa",
+    "mese"
+   ],
+   "a": 0,
+   "why": "Уточнення нема.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "choice",
+   "q": "*Cartea este pe ___ mare.*",
+   "ua": "Книжка на великому столі.",
+   "opts": [
+    "masa",
+    "masă",
+    "mese"
+   ],
+   "a": 0,
+   "why": "Є «великому» про певний стіл → *masa*.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "choice",
+   "q": "*Scriu cu ___.*",
+   "ua": "Я пишу ручкою.",
+   "opts": [
+    "pixul",
+    "pix",
+    "pixuri"
+   ],
+   "a": 0,
+   "why": "Знаряддя після *cu* → з хвостиком.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "input",
+   "q": "Copiii sunt în ___. (*parc*)",
+   "ua": "Діти в парку.",
+   "a": [
+    "parc"
+   ],
+   "why": "Без уточнення → без хвостика.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "input",
+   "q": "Locuiesc în ___ meu. (*oraș*)",
+   "ua": "Я живу у своєму місті.",
+   "a": [
+    "orașul"
+   ],
+   "why": "Є *meu* → *orașul*.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "input",
+   "q": "Merg la teatru cu ___. (*mașină*)",
+   "ua": "Я їду до театру машиною.",
+   "a": [
+    "mașina"
+   ],
+   "why": "Транспорт → *mașina*.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "input",
+   "q": "Beau ceai cu ___. (*zahăr*)",
+   "ua": "Я п'ю чай із цукром.",
+   "a": [
+    "zahăr"
+   ],
+   "why": "Складник → без хвостика.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "table",
+   "q": "Додай уточнення і зміни слово.",
+   "rows": [
+    [
+     "în casă + mea",
+     "în casa mea"
+    ],
+    [
+     "la școală + mea",
+     "la școala mea"
+    ],
+    [
+     "pe birou + meu",
+     "pe biroul meu"
+    ],
+    [
+     "în cameră + mea",
+     "în camera mea"
+    ]
+   ],
+   "why": "Після іменника з'явилося «мій» → хвостик повертається.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "order",
+   "ua": "Я їду до університету автобусом.",
+   "ro": [
+    "Merg la universitate cu autobuzul.",
+    "Merg cu autobuzul la universitate."
+   ],
+   "extra": [
+    "universitatea",
+    "autobuz"
+   ],
+   "why": "*la* — без хвостика, *cu* — з хвостиком.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "order",
+   "ua": "Він у своїй кімнаті.",
+   "ro": [
+    "Este în camera lui."
+   ],
+   "extra": [
+    "cameră",
+    "la"
+   ],
+   "why": "Є *lui* → *camera*.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "tr",
+   "ua": "Я йду в кіно з моїм другом.",
+   "ro": [
+    "Merg la film cu prietenul meu.",
+    "Merg la cinema cu prietenul meu."
+   ],
+   "why": "*la film* без хвостика, *prietenul meu* з хвостиком.",
+   "rule": "art-prep"
+  },
+  {
+   "t": "tr",
+   "ua": "Я хочу каву з цукром.",
+   "ro": [
+    "Vreau o cafea cu zahăr.",
+    "Vreau cafea cu zahăr."
+   ],
+   "why": "Складник → *cu zahăr*.",
+   "rule": "art-prep"
+  }
+ ]
+}

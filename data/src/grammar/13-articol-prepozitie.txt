@@ -1,0 +1,69 @@
+title: Артикль після прийменника
+lead: la școală, але la școala mea. Одне слово-уточнення повертає хвостик.
+== what
+Після прийменників *la, în, pe, din, lângă* іменник зазвичай **втрачає** хвостик-артикль, навіть коли мова про цілком певне місце: *Cartea este pe masă* — «на (цьому) столі».
+Хвостик повертається, щойно додаєш уточнення. На письмовому іспиті це улюблене місце для помилок.
+== compare
+Українською ми кажемо «в школі» і «в моїй школі», нічого не змінюючи. Румунською друге речення отримує хвостик:
+| Українською | Румунською | Чому
+| Я в школі. | *Sunt la f:școală.* | без уточнення
+| Я в моїй школі. | *Sunt la f:școal_a_ mea.* | «моїй» — це уточнення
+| Я їду автобусом. | *Merg cu n:autobuz_ul_.* | *cu* — особливий прийменник
+== formula
+^ Звичайні прийменники: în, la, pe, din, lângă, sub, spre
+| Після іменника | Хвостик | Приклад
+| нічого нема | **ні** | *în casă, la universitate, pe masă*
+| чий: *meu, mea* | **так** | *în casa mea*
+| який: прикметник про певну річ | **так** | *în casa nouă, pe masa mare*
+| уточнення з *de*, назва | **так** | *la Facultatea de Litere*
+^ Прийменник cu
+| Значення | Хвостик | Приклад
+| транспорт, знаряддя | **так** | *cu trenul, cu mașina, cu pixul*
+| певна людина | **так** | *cu prietenul meu, cu profesorul*
+| складник страви | ні | *cafea cu lapte, ceai cu zahăr*
+| якийсь | *un / o* | *cu un prieten*
+Власні назви вже мають свою форму: *în România, la București, din Ucraina*.
+== steps
+Знайди прийменник перед іменником.
+Це *cu*? Транспорт, знаряддя або певна людина → **з хвостиком**. Складник («з молоком») → без.
+Інший прийменник? Подивися, що стоїть **після** іменника.
+Нічого → **без хвостика**: *la școală*.
+Є «мій», «новий», «який саме» → **з хвостиком**: *la școala mea*.
+Предмет невідомий, «якийсь»? Тоді *un / o*: *într-o casă, la un prieten*.
+== examples
+Sunt la universitate. | Я в університеті.
+Sunt la universitatea mea. | Я у своєму університеті.
+Cartea este pe masă. | Книжка на столі.
+Cartea este pe masa mare. | Книжка на великому столі.
+Merg la bibliotecă cu autobuzul. | Я їду до бібліотеки автобусом.
+Scriu cu pixul. | Я пишу ручкою.
+Vreau o cafea cu lapte. | Я хочу каву з молоком.
+Merg la film cu prietenul meu. | Я йду в кіно з моїм другом.
+Studiez la Facultatea de Litere. | Я навчаюся на філологічному факультеті.
+== mistakes
+Sunt la universitatea. | Sunt la universitate. | Уточнення нема → без хвостика.
+Merg la școală mea. | Merg la școala mea. | Є «моя» → хвостик потрібен.
+Merg cu autobuz. | Merg cu autobuzul. | Транспорт після *cu* завжди з хвостиком.
+Cafea cu laptele. | Cafea cu lapte. | Складник страви — без хвостика.
+Locuiesc în orașul. | Locuiesc în oraș. | Просто «в місті» — без хвостика. *în orașul meu* — з хвостиком.
+== remember
+Прийменник + слово **саме** → без хвостика.
+Прийменник + слово + **уточнення** → з хвостиком.
+*cu* + транспорт → з хвостиком. *cu* + складник → без.
+== ex
+c | art-prep | *Sunt la ___.* | Я в університеті. | universitate / universitatea / o universitatea | Уточнення нема → без хвостика.
+c | art-prep | *Sunt la ___ mea.* | Я у своєму університеті. | universitatea / universitate / o universitate | «Моєму» — уточнення → *universitatea*.
+c | art-prep | *Merg cu ___.* | Я їду поїздом. | trenul / tren / un trenul | Транспорт після *cu* → з хвостиком.
+c | art-prep | *O cafea cu ___, vă rog.* | Каву з молоком, будь ласка. | lapte / laptele / un lapte | Складник → без хвостика.
+c | art-prep | *Cartea este pe ___.* | Книжка на столі. | masă / masa / mese | Уточнення нема.
+c | art-prep | *Cartea este pe ___ mare.* | Книжка на великому столі. | masa / masă / mese | Є «великому» про певний стіл → *masa*.
+c | art-prep | *Scriu cu ___.* | Я пишу ручкою. | pixul / pix / pixuri | Знаряддя після *cu* → з хвостиком.
+i | art-prep | Copiii sunt în ___. (*parc*) | Діти в парку. | parc | Без уточнення → без хвостика.
+i | art-prep | Locuiesc în ___ meu. (*oraș*) | Я живу у своєму місті. | orașul | Є *meu* → *orașul*.
+i | art-prep | Merg la teatru cu ___. (*mașină*) | Я їду до театру машиною. | mașina | Транспорт → *mașina*.
+i | art-prep | Beau ceai cu ___. (*zahăr*) | Я п'ю чай із цукром. | zahăr | Складник → без хвостика.
+t | art-prep | Додай уточнення і зміни слово. | în casă + mea = în casa mea ; la școală + mea = la școala mea ; pe birou + meu = pe biroul meu ; în cameră + mea = în camera mea | Після іменника з'явилося «мій» → хвостик повертається.
+o | art-prep | Я їду до університету автобусом. | Merg la universitate cu autobuzul. / Merg cu autobuzul la universitate. | universitatea, autobuz | *la* — без хвостика, *cu* — з хвостиком.
+o | art-prep | Він у своїй кімнаті. | Este în camera lui. | cameră, la | Є *lui* → *camera*.
+r | art-prep | Я йду в кіно з моїм другом. | Merg la film cu prietenul meu. / Merg la cinema cu prietenul meu. | *la film* без хвостика, *prietenul meu* з хвостиком.
+r | art-prep | Я хочу каву з цукром. | Vreau o cafea cu zahăr. / Vreau cafea cu zahăr. | Складник → *cu zahăr*.

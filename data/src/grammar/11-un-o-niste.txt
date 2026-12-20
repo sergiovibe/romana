@@ -1,0 +1,71 @@
+title: Неозначений артикль: un, o, niște
+lead: Маленьке слово «якийсь» перед предметом, про який згадуєш уперше.
+== what
+*un* і *o* означають «якийсь, один». Їх ставимо, коли предмет **новий** для співрозмовника: *Am _o_ mașină* — «у мене є машина».
+Коли згадуєш той самий предмет удруге, *un* зникає, а слово отримує хвостик: *Am _o_ mașină. Mașin_a_ este nouă.*
+== compare
+Українською ми кажемо просто «У мене є собака». Румунською обов'язково *Am _un_ câine*. Без *un* речення звучить так, ніби чогось бракує.
+Корисний орієнтир: якщо українською можна вставити «якийсь» або «один», став *un* чи *o*.
+Множина: «якісь, кілька» — *niște*. Одне слово для всіх родів.
+== formula
+^ Артикль
+| Рід | Один | Кілька
+| {m|чоловічий} | *m:_un_ student* | *m:_niște_ studenți*
+| {f|жіночий} | *f:_o_ studentă* | *f:_niște_ studente*
+| {n|середній} | *n:_un_ caiet* | *n:_niște_ caiete*
+^ Злиття з прийменником
+| Складаємо | Пишемо | Приклад
+| *în + un* | *_într-un_* | *Locuiesc într-un cămin.*
+| *în + o* | *_într-o_* | *Locuiesc într-o casă mare.*
+| *din + un* | *_dintr-un_* | *Sunt dintr-un oraș mic.*
+| *din + o* | *_dintr-o_* | *Sunt dintr-o familie mare.*
+Інші прийменники не зливаються: *cu un prieten, la o masă, pe un scaun*.
+^ Коли артикль не потрібен
+| Випадок | Приклад
+| професія, національність | *Sunt student.*
+| матеріал, їжа «взагалі» | *Beau apă. Mănânc pâine.*
+| після *nu am* про річ узагалі | *Nu am timp. Nu am mașină.*
+== steps
+Предмет згадуємо вперше? Потрібен неозначений артикль.
+Визнач рід: {f|жіночий} → *o*, решта → *un*.
+Предметів кілька, а скільки — неважливо? → *niște*.
+Перед артиклем стоїть *în* або *din*? Злий їх: *într-un, dintr-o*.
+Це професія або їжа «взагалі»? Артикль прибери.
+== examples
+Am un câine și o pisică. | У мене є собака і кішка.
+Vreau o cafea, vă rog. | Каву, будь ласка.
+Pe masă sunt niște cărți. | На столі якісь книжки.
+Locuiesc într-un cămin. | Я живу в гуртожитку.
+Sunt dintr-un oraș mic. | Я з маленького міста.
+Lucrează într-o bancă. | Він працює в банку.
+Am o întrebare. | У мене є питання.
+Merg la mare cu niște prieteni. | Я їду на море з друзями.
+Beau apă și mănânc pâine. | Я п'ю воду і їм хліб.
+== mistakes
+Am câine. | Am un câine. | Предмет новий → потрібне *un*.
+un mașină | o mașină | *f:mașină* — жіночий рід → *o*.
+Locuiesc în un cămin. | Locuiesc într-un cămin. | *în + un* завжди зливається в *într-un*.
+Sunt din o familie mare. | Sunt dintr-o familie mare. | *din + o* → *dintr-o*.
+Am o cărți. | Am niște cărți. | Множина → *niște*.
+Beau o apă. | Beau apă. | Їжа й напої «взагалі» — без артикля. *o apă* — це «одна пляшка води».
+== remember
+*un* — {m|чоловічий} і {n|середній}, *o* — {f|жіночий}, *niște* — множина.
+*în* → *într-un, într-o*. *din* → *dintr-un, dintr-o*.
+Уперше — *un / o*. Удруге — хвостик: *casa, câinele*.
+== ex
+c | art-indef | *Am ___ soră.* | У мене є сестра. | o / un / niște | Жіночий рід → *o*.
+c | art-indef | *Am ___ telefon nou.* | У мене новий телефон. | un / o / niște | Середній рід в однині → *un*.
+c | art-indef | *Pe masă sunt ___ pixuri.* | На столі якісь ручки. | niște / un / o | Множина → *niște*.
+c | intrun | *Locuiesc ___ casă mare.* | Я живу у великому будинку. | într-o / într-un / în o | *în + o* → *într-o*.
+c | intrun | *Sunt ___ oraș mic.* | Я з маленького міста. | dintr-un / dintr-o / din un | *n:oraș* → *un*, *din + un* → *dintr-un*.
+c | art-indef | *Sunt ___.* | Я студент. | student / un student / o student | Професія після *a fi* — без артикля.
+c | art-indef | *Beau ___.* | Я п'ю чай (узагалі). | ceai / un ceaiul / o ceai | Напій «узагалі» — без артикля.
+t | art-indef | Додай *un*, *o* або *niște*. | masă = o masă ; pix = un pix ; flori = niște flori ; prieten = un prieten ; întrebare = o întrebare ; studenți = niște studenți | Дивись на рід і число.
+t | intrun | Злий прийменник з артиклем. | în + un = într-un ; în + o = într-o ; din + un = dintr-un ; din + o = dintr-o | Між частинами з'являється *tr* і дефіс.
+i | art-indef | Vreau ___ cafea, vă rog. | Каву, будь ласка. | o | *f:cafea* — жіночий рід.
+i | intrun | Studiez ___ facultate mare. | Я навчаюся на великому факультеті. | într-o | *în + o* → *într-o*.
+i | art-indef | Merg la mare cu ___ prieteni. | Я їду на море з (якимись) друзями. | niște | Множина → *niște*.
+o | art-indef | У мене є собака і кішка. | Am un câine și o pisică. | niște, sunt | *m:un câine*, *f:o pisică*.
+o | intrun | Я живу в гуртожитку. | Locuiesc într-un cămin. | în, o | *în + un* → *într-un*.
+r | art-indef | У мене є питання. | Am o întrebare. / Eu am o întrebare. | *f:întrebare* → *o*.
+r | intrun | Я з великої родини. | Sunt dintr-o familie mare. / Eu sunt dintr-o familie mare. | *din + o* → *dintr-o*, прикметник після іменника.
