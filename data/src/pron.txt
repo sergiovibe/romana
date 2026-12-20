@@ -130,3 +130,6 @@ tUrcă
 ucraineAnă
 bucurEști
 tr=тр
+eau=еау
+sc=ск
+prIma

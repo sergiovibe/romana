@@ -1,0 +1,79 @@
+title: Неправильні дієслова: a lua, a da, a sta, a mânca, a bea, a vrea, a ști
+lead: Сім дієслів, що не слухаються правил. Зате саме їх кажуть щодня.
+== what
+Брати, давати, стояти, їсти, пити, хотіти, знати. Їхні форми треба просто вивчити, як вірш. Їх небагато, і вони трапляються в кожній розмові.
+== compare
+В українській теж найчастіші слова — найхимерніші: «я їм, ти їси, вони їдять», «дам, даси, дасть». Румунські *mănânc, dau, stau* — з тієї самої категорії.
+*a sta* ширше за «стояти». Воно означає «жити, перебувати, сидіти, залишатися»: *Stau la cămin* — «Я живу в гуртожитку»; *Stau acasă* — «Сиджу вдома»; *Stau pe scaun* — «Сиджу на стільці».
+== formula
+^ a da, a sta, a lua
+| Хто | *a da* (давати) | *a sta* (бути, стояти) | *a lua* (брати)
+| *eu* | *dau* | *stau* | *iau*
+| *tu* | *dai* | *stai* | *iei*
+| *el / ea* | *dă* | *stă* | *ia*
+| *noi* | *dăm* | *stăm* | *luăm*
+| *voi* | *dați* | *stați* | *luați*
+| *ei / ele* | *dau* | *stau* | *iau*
+^ a bea, a vrea, a mânca
+| Хто | *a bea* (пити) | *a vrea* (хотіти) | *a mânca* (їсти)
+| *eu* | *beau* | *vreau* | *mănânc*
+| *tu* | *bei* | *vrei* | *mănânci*
+| *el / ea* | *bea* | *vrea* | *mănâncă*
+| *noi* | *bem* | *vrem* | *mâncăm*
+| *voi* | *beți* | *vreți* | *mâncați*
+| *ei / ele* | *beau* | *vor* | *mănâncă*
+*a ști* (знати): *știu, știi, știe, știm, știți, știu*.
+^ Голосна під наголосом: o / oa / u
+| Хто | *a putea* | *a ruga* (просити)
+| *eu* | *p_o_t* | *r_o_g*
+| *el / ea* | *p_oa_te* | *r_oa_gă*
+| *noi* | *p_u_tem* | *r_u_găm*
+Правило просте: наголос на цій голосній — *o* або *oa*; наголос перейшов далі — *u*.
+== steps
+Упізнай дієслово з цього списку.
+*da, sta* йдуть парою: *dau — stau, dai — stai, dă — stă*.
+*bea, vrea* йдуть парою: *beau — vreau, bei — vrei, bem — vrem*. Різниця лише у «вони»: *beau*, але *vor*.
+*a mânca*: довга форма *mănânc-* для «я, ти, він, вони», коротка *mânc-* для «ми, ви».
+*a lua*: *iau, iei, ia* — а «ми, ви» повертаються до *lu-*.
+== examples
+Vreau o cafea, vă rog. | Каву, будь ласка.
+Ce vrei să mănânci? | Що ти хочеш їсти?
+Dimineața beau ceai și mănânc pâine cu brânză. | Вранці я п'ю чай і їм хліб із сиром.
+Stau la cămin. | Я живу в гуртожитку.
+Iau autobuzul de la gară. | Я сідаю на автобус біля вокзалу.
+Îmi dai telefonul, te rog? | Даси мені телефон, будь ласка?
+Nu știu unde este gara. | Я не знаю, де вокзал.
+Ei vor să învețe română. | Вони хочуть вивчати румунську.
+Luăm masa la ora unu. | Ми обідаємо о першій.
+Vă rog să repetați. | Прошу Вас повторити.
+== mistakes
+Eu vreu o cafea. | Eu vreau o cafea. | *vreau* — три голосні: *eau*.
+Ei vreau acasă. | Ei vor acasă. | «вони хочуть» → *vor*. Це єдина особлива форма.
+Noi mănâncăm. | Noi mâncăm. | «ми, ви» — коротка основа *mânc-*.
+Eu lua autobuzul. | Eu iau autobuzul. | «я» → *iau*, «ми» → *luăm*.
+El dau o carte. | El dă o carte. | *dau* — «я» або «вони». «він» → *dă*.
+Stau în picioare acasă. (про «сиджу вдома») | Stau acasă. | *a sta* саме означає «бути вдома». *în picioare* — лише про «стояти на ногах».
+== remember
+*dau, dai, dă, dăm, dați, dau*; так само *stau*.
+*vreau, vrei, vrea, vrem, vreți, _vor_*.
+*mănânc, mănânci, mănâncă, mâncăm, mâncați, mănâncă*.
+*iau, iei, ia, luăm, luați, iau*.
+== ex
+c | neregulat | *Eu ___ o cafea.* (*a vrea*) | Я хочу каву. | vreau / vreu / vrea | «я» → *vreau*.
+c | neregulat | *Ei ___ ceai.* (*a vrea*) | Вони хочуть чаю. | vor / vreau / vrea | Особлива форма «вони» → *vor*.
+c | neregulat | *Ana ___ un măr.* (*a mânca*) | Ана їсть яблуко. | mănâncă / mâncă / mănânce | Довга основа, *-ă*.
+c | neregulat | *Noi ___ la cantină.* (*a mânca*) | Ми їмо в їдальні. | mâncăm / mănâncăm / mâncem | «ми» — коротка основа.
+c | neregulat | *Tu ___ autobuzul?* (*a lua*) | Ти сідаєш на автобус? | iei / iai / lui | *iau, iei, ia*.
+c | neregulat | *El ___ acasă azi.* (*a sta*) | Він сьогодні вдома. | stă / stau / sta | «він» → *stă*.
+t | neregulat | Постав *a vrea* в потрібну форму. | eu = vreau ; tu = vrei ; el = vrea ; noi = vrem ; voi = vreți ; ei = vor | Лише «вони» не за зразком.
+t | neregulat | Постав *a mânca* в потрібну форму. | eu = mănânc ; tu = mănânci ; ea = mănâncă ; noi = mâncăm ; voi = mâncați ; ele = mănâncă | Довга — коротка — довга.
+t | neregulat | Постав *a lua* в потрібну форму. | eu = iau ; tu = iei ; el = ia ; noi = luăm ; voi = luați ; ei = iau | «ми, ви» → *lu-*.
+t | neregulat | Постав форму «він / вона». | a da = dă ; a sta = stă ; a bea = bea ; a ști = știe ; a putea = poate ; a ruga = roagă | *o → oa* в *poate, roagă*.
+i | neregulat | Dimineața eu ___ ceai. (*a bea*) | Вранці я п'ю чай. | beau | *beau* як *vreau*.
+i | neregulat | Nu ___ unde este gara. (*a ști*, eu) | Я не знаю, де вокзал. | știu | *știu, știi, știe*.
+i | neregulat | Unde ___ voi? (*a sta*) | Де ви живете? | stați | *a sta* — «жити, бути».
+o | neregulat | Що ви хочете? | Ce vreți? | vrei, vor | «ви» → *vreți*.
+o | neregulat | Вранці я п'ю чай. | Dimineața beau ceai. / Beau ceai dimineața. | bea, dimineață | «Вранці» → *dimineața*.
+r | neregulat | Я хочу каву. | Vreau o cafea. / Eu vreau o cafea. / Vreau cafea. / Eu vreau cafea. | «я» → *vreau*.
+r | neregulat | Вони їдять у їдальні. | Ei mănâncă la cantină. / Mănâncă la cantină. / Ele mănâncă la cantină. | «вони» = «він» → *mănâncă*.
+r | neregulat | Я живу в гуртожитку. | Stau la cămin. / Locuiesc la cămin. / Stau în cămin. / Locuiesc în cămin. / Locuiesc într-un cămin. / Stau într-un cămin. | *a sta* і *a locui* тут однакові.

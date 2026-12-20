@@ -1,0 +1,432 @@
+{
+ "n": 27,
+ "title": "II дієвідміна: a vedea і a putea",
+ "lead": "Група маленька, але в ній «бачити» і «могти». Без них ні дня.",
+ "what": [
+  "До II дієвідміни належить лише десяток дієслів на наголошене *-ea*: *a vedea* (бачити), *a putea* (могти), *a plăcea* (подобатися), *a cădea* (падати), *a tăcea* (мовчати), *a părea* (здаватися).",
+  "Найважливіше — *a putea*: з ним можна щось попросити, пояснити й відмовити."
+ ],
+ "compare": [
+  "«Можу» українською змінює приголосний: «мо**ж**у — мо**г**ти». Румунською *a putea* змінює голосну: *p_o_t — p_oa_te — p_u_tem*.",
+  "Після «можу» ми ставимо інфінітив: «можу **прийти**». Румунською є два способи, обидва правильні:",
+  {
+   "table": {
+    "head": [
+     "Спосіб",
+     "Приклад",
+     "Де почуєш"
+    ],
+    "rows": [
+     [
+      "інфінітив **без** *a*",
+      "*Pot _veni_ mâine.*",
+      "у книжках, на письмі"
+     ],
+     [
+      "*să* + форма",
+      "*Pot _să vin_ mâine.*",
+      "у розмові, найчастіше"
+     ]
+    ]
+   }
+  }
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Закінчення: —, -i, -e, -em, -eți, —",
+    "head": [
+     "Хто",
+     "*a vedea*",
+     "*a putea*",
+     "*a tăcea*"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*văd*",
+      "*pot*",
+      "*tac*"
+     ],
+     [
+      "*tu*",
+      "*vezi*",
+      "*poți*",
+      "*taci*"
+     ],
+     [
+      "*el / ea*",
+      "*vede*",
+      "*poate*",
+      "*tace*"
+     ],
+     [
+      "*noi*",
+      "*vedem*",
+      "*putem*",
+      "*tăcem*"
+     ],
+     [
+      "*voi*",
+      "*vedeți*",
+      "*puteți*",
+      "*tăceți*"
+     ],
+     [
+      "*ei / ele*",
+      "*văd*",
+      "*pot*",
+      "*tac*"
+     ]
+    ]
+   }
+  },
+  {
+   "ul": [
+    "«я» = «вони»: *văd — văd, pot — pot*.",
+    "«ти»: *d → z, t → ț*: *ve_z_i, po_ț_i*."
+   ]
+  },
+  {
+   "f": [
+    "a putea",
+    "інфінітив без a"
+   ]
+  },
+  {
+   "f": [
+    "a putea",
+    "să",
+    "форма за особою"
+   ]
+  },
+  "Заперечення — перед *putea*: *_Nu_ pot veni.*"
+ ],
+ "steps": [
+  "Відкинь *-ea*: *vedea → ved-*.",
+  "Додай закінчення: *—, -i, -e, -em, -eți, —*.",
+  "Для «я» і «вони» перевір голосну: *v_ă_d, p_o_t, c_a_d*.",
+  "Хочеш сказати «можу щось зробити»? Постав *pot, poți, poate…*",
+  "Далі або інфінітив без *a* (*pot merge*), або *să* + форма (*pot să merg*)."
+ ],
+ "examples": [
+  {
+   "ro": "Văd o mașină roșie.",
+   "ua": "Я бачу червону машину."
+  },
+  {
+   "ro": "Vezi casa aceea?",
+   "ua": "Бачиш той дім?"
+  },
+  {
+   "ro": "Nu văd bine fără ochelari.",
+   "ua": "Я погано бачу без окулярів."
+  },
+  {
+   "ro": "Pot să vin mâine?",
+   "ua": "Можна мені прийти завтра?"
+  },
+  {
+   "ro": "Nu pot vorbi acum.",
+   "ua": "Я зараз не можу говорити."
+  },
+  {
+   "ro": "Puteți repeta, vă rog?",
+   "ua": "Можете повторити, будь ласка?"
+  },
+  {
+   "ro": "Poți să mă ajuți?",
+   "ua": "Можеш мені допомогти?"
+  },
+  {
+   "ro": "Putem merge la film diseară.",
+   "ua": "Ми можемо піти в кіно сьогодні ввечері."
+  },
+  {
+   "ro": "Elevii tac și ascultă.",
+   "ua": "Учні мовчать і слухають."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Eu ved o casă.",
+   "good": "Eu văd o casă.",
+   "why": "Для «я» голосна стає *ă*: *văd*."
+  },
+  {
+   "bad": "Pot a veni mâine.",
+   "good": "Pot veni mâine.",
+   "why": "Після *putea* інфінітив без *a*."
+  },
+  {
+   "bad": "Pot să venim. (про себе)",
+   "good": "Pot să vin.",
+   "why": "Після *să* дієслово має ту саму особу: «я»."
+  },
+  {
+   "bad": "El pote veni.",
+   "good": "El poate veni.",
+   "why": "«він» → *p_oa_te*."
+  },
+  {
+   "bad": "Pot nu veni.",
+   "good": "Nu pot veni.",
+   "why": "*nu* стоїть перед *pot*."
+  },
+  {
+   "bad": "Ei vede marea.",
+   "good": "Ei văd marea.",
+   "why": "«вони» = «я» → *văd*."
+  }
+ ],
+ "remember": [
+  "*văd, vezi, vede, vedem, vedeți, văd*.",
+  "*pot, poți, poate, putem, puteți, pot*.",
+  "*Pot merge* = *Pot să merg*. Ніколи не *pot a merge*.",
+  "*Puteți repeta, vă rog?* — рятівна фраза на усному іспиті."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Eu ___ o casă.* (*a vedea*)",
+   "ua": "Я бачу будинок.",
+   "opts": [
+    "văd",
+    "ved",
+    "vede"
+   ],
+   "a": 0,
+   "why": "«я» → *văd*.",
+   "rule": "conj2"
+  },
+  {
+   "t": "choice",
+   "q": "*Tu ___ muntele?* (*a vedea*)",
+   "ua": "Ти бачиш гору?",
+   "opts": [
+    "vezi",
+    "vedi",
+    "vede"
+   ],
+   "a": 0,
+   "why": "«ти» → *-i*, *d → z*.",
+   "rule": "conj2"
+  },
+  {
+   "t": "choice",
+   "q": "*Ea ___ veni mâine.* (*a putea*)",
+   "ua": "Вона може прийти завтра.",
+   "opts": [
+    "poate",
+    "pote",
+    "pot"
+   ],
+   "a": 0,
+   "why": "«вона» → *poate*.",
+   "rule": "conj2"
+  },
+  {
+   "t": "choice",
+   "q": "*Noi ___ merge la film.* (*a putea*)",
+   "ua": "Ми можемо піти в кіно.",
+   "opts": [
+    "putem",
+    "potem",
+    "poatem"
+   ],
+   "a": 0,
+   "why": "«ми» → *putem*, голосна *u*.",
+   "rule": "conj2"
+  },
+  {
+   "t": "choice",
+   "q": "*Nu pot ___ acum.*",
+   "ua": "Я зараз не можу говорити.",
+   "opts": [
+    "vorbi",
+    "a vorbi",
+    "vorbesc"
+   ],
+   "a": 0,
+   "why": "Після *pot* — інфінітив без *a*.",
+   "rule": "putea"
+  },
+  {
+   "t": "choice",
+   "q": "*Pot ___ vin mâine?*",
+   "ua": "Можна мені прийти завтра?",
+   "opts": [
+    "să",
+    "a",
+    "că"
+   ],
+   "a": 0,
+   "why": "Другий спосіб: *să* + форма за особою.",
+   "rule": "putea"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a putea* в потрібну форму.",
+   "rows": [
+    [
+     "eu",
+     "pot"
+    ],
+    [
+     "tu",
+     "poți"
+    ],
+    [
+     "el",
+     "poate"
+    ],
+    [
+     "noi",
+     "putem"
+    ],
+    [
+     "voi",
+     "puteți"
+    ],
+    [
+     "ei",
+     "pot"
+    ]
+   ],
+   "why": "Голосна: *o — o — oa — u — u — o*.",
+   "rule": "conj2"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a vedea* в потрібну форму.",
+   "rows": [
+    [
+     "eu",
+     "văd"
+    ],
+    [
+     "tu",
+     "vezi"
+    ],
+    [
+     "ea",
+     "vede"
+    ],
+    [
+     "noi",
+     "vedem"
+    ],
+    [
+     "voi",
+     "vedeți"
+    ],
+    [
+     "ele",
+     "văd"
+    ]
+   ],
+   "why": "«я» = «вони».",
+   "rule": "conj2"
+  },
+  {
+   "t": "table",
+   "q": "Скажи інакше: інфінітив → *să*.",
+   "rows": [
+    [
+     "Pot merge",
+     "Pot să merg"
+    ],
+    [
+     "Poți veni",
+     "Poți să vii"
+    ],
+    [
+     "Putem pleca",
+     "Putem să plecăm"
+    ]
+   ],
+   "why": "Після *să* дієслово стоїть у тій самій особі, що й *a putea*.",
+   "rule": "putea"
+  },
+  {
+   "t": "input",
+   "q": "___ repeta, vă rog? (*a putea*)",
+   "ua": "Можете повторити, будь ласка?",
+   "a": [
+    "Puteți"
+   ],
+   "why": "Ввічливо → форма «ви».",
+   "rule": "conj2"
+  },
+  {
+   "t": "input",
+   "q": "Ei ___ marea. (*a vedea*)",
+   "ua": "Вони бачать море.",
+   "a": [
+    "văd"
+   ],
+   "why": "«вони» = «я».",
+   "rule": "conj2"
+  },
+  {
+   "t": "input",
+   "q": "Nu ___ veni azi. (*a putea*, eu)",
+   "ua": "Я не можу прийти сьогодні.",
+   "a": [
+    "pot"
+   ],
+   "why": "*nu* + *pot*.",
+   "rule": "putea"
+  },
+  {
+   "t": "order",
+   "ua": "Можеш прийти завтра?",
+   "ro": [
+    "Poți să vii mâine?"
+   ],
+   "extra": [
+    "a",
+    "veni"
+   ],
+   "why": "*poți* + *să* + *vii* — обидва «ти».",
+   "rule": "putea"
+  },
+  {
+   "t": "order",
+   "ua": "Я не можу зараз говорити.",
+   "ro": [
+    "Nu pot vorbi acum.",
+    "Acum nu pot vorbi."
+   ],
+   "extra": [
+    "a",
+    "vorbesc"
+   ],
+   "why": "*nu* перед *pot*, далі інфінітив без *a*.",
+   "rule": "putea"
+  },
+  {
+   "t": "tr",
+   "ua": "Ми можемо піти в кіно.",
+   "ro": [
+    "Putem merge la film.",
+    "Putem să mergem la film.",
+    "Putem merge la cinema.",
+    "Putem să mergem la cinema.",
+    "Noi putem merge la film."
+   ],
+   "why": "Обидва способи правильні.",
+   "rule": "putea"
+  },
+  {
+   "t": "tr",
+   "ua": "Я бачу червону машину.",
+   "ro": [
+    "Văd o mașină roșie.",
+    "Eu văd o mașină roșie."
+   ],
+   "why": "*a vedea*, «я» → *văd*.",
+   "rule": "conj2"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+title: I дієвідміна: a pleca, a termina
+lead: Дієслова на -a без добавки. Закінчення прості: —, -i, -ă, -ăm, -ați, -ă.
+== what
+Це найбільша група. Сюди належать *a pleca* (їхати), *a învăța* (вчити), *a cumpăra* (купувати), *a asculta* (слухати), *a întreba* (питати), *a aștepta* (чекати).
+Частина дієслів на *-a* має добавку *-ez*, про неї наступна тема. Тут — ті, що обходяться без неї.
+== compare
+Як і в українській, основа інколи змінюється: «мо**ж**у — мо**г**ти», «си**дж**у — си**д**иш». Румунською змінюється голосна або приголосний перед закінченням: *într_e_b — într_ea_bă*, *aștep_t_ — aștep_ț_i*.
+Приємна різниця: «він» і «вони» — **одна форма**. *El cântă, ei cântă*.
+== formula
+^ Закінчення
+| Хто | Закінчення | *a pleca* | *a învăța*
+| *eu* | — | *plec* | *învăț*
+| *tu* | *-i* | *plec_i_* | *înveț_i_*
+| *el / ea* | *-ă* | *pleac_ă_* | *învaț_ă_*
+| *noi* | *-ăm* | *plec_ăm_* | *învăț_ăm_*
+| *voi* | *-ați* | *plec_ați_* | *învăț_ați_*
+| *ei / ele* | *-ă* | *pleac_ă_* | *învaț_ă_*
+^ Що змінюється в основі
+| Зміна | Приклад
+| e → ea перед *-ă* | *pl_e_c → pl_ea_că*, *într_e_b → într_ea_bă*
+| o → oa перед *-ă* | *r_o_g → r_oa_gă*
+| ă → a → e | *înv_ă_ț — înv_a_ță — înv_e_ți*, *cump_ă_r — cump_e_ri — cump_ă_ră*
+| t → ț, d → z, s → ș перед *-i* | *aștep_t_ → aștep_ț_i*, *ascul_t_ → ascul_ț_i*
+^ Особливі «я» і «ти»
+| Чому | *eu* | *tu* | *el / ea*
+| у кінці збіг *-fl-, -tr-* → додаємо *-u* | *intr_u_, afl_u_* | *intr_i_, afl_i_* | *intr_ă_, afl_ă_*
+| основа на *-i* | *întârzi_i_* | *întârzi_i_* | *întârzi_e_*
+== steps
+Відкинь *-a*: *asculta → ascult-*.
+Перевір, чи дієслово не з добавкою *-ez*. У словнику видно форму «я».
+Додай закінчення: *—, -i, -ă, -ăm, -ați, -ă*.
+«Ти»? Зміни приголосний перед *-i*: *asculți*.
+«Він / вони»? Глянь на голосну: *e → ea, o → oa*.
+== examples
+Plec la gară la ora opt. | Я вирушаю на вокзал о восьмій.
+Înveți limba română? | Ти вчиш румунську?
+Ea învață în fiecare seară. | Вона вчиться щовечора.
+Ascultăm muzică. | Ми слухаємо музику.
+Așteptați autobuzul? | Ви чекаєте автобус?
+Copiii cântă și dansează. | Діти співають і танцюють.
+Cumpăr pâine și lapte. | Я купую хліб і молоко.
+Profesorul întreabă, studenții răspund. | Викладач питає, студенти відповідають.
+Intru în clasă. | Я заходжу до аудиторії.
+Cursul începe la opt și se termină la zece. | Заняття починається о восьмій і закінчується о десятій.
+== mistakes
+Ei cânt. | Ei cântă. | У I групі «вони» = «він» → *-ă*.
+El întrebă. | El întreabă. | Перед *-ă* наголошене *e* стає *ea*.
+Tu ascult muzică. | Tu asculți muzică. | «ти» → *-i*, а *t* перед ним стає *ț*.
+Eu intr în clasă. | Eu intru în clasă. | Після збігу *-tr-* потрібне *-u*, інакше не вимовити.
+Noi plecem mâine. | Noi plecăm mâine. | *-em* — закінчення II та III груп. Тут *-ăm*.
+== remember
+*—, -i, -ă, -ăm, -ați, -ă*.
+Він = вони: *pleacă, învață, cântă*.
+Перед *-ă*: *e → ea, o → oa*. Перед *-i*: *t → ț, d → z*.
+*intru, aflu* — з *-u* для «я».
+== ex
+c | conj1 | *Ea ___ acasă.* (*a pleca*) | Вона йде додому. | pleacă / plecă / pleace | *-ă*, а перед ним *e → ea*.
+c | conj1 | *Ei ___ muzică.* (*a asculta*) | Вони слухають музику. | ascultă / ascult / asculte | «вони» = «він» → *-ă*.
+c | conj1 | *Tu ___ autobuzul?* (*a aștepta*) | Ти чекаєш автобус? | aștepți / aștepti / așteaptă | «ти» → *-i*, *t → ț*.
+c | conj1 | *Noi ___ română.* (*a învăța*) | Ми вчимо румунську. | învățăm / învățem / învățim | «ми» у I групі → *-ăm*.
+c | conj1 | *Eu ___ în clasă.* (*a intra*) | Я заходжу до аудиторії. | intru / intr / intrez | Після *-tr-* додаємо *-u*.
+c | conj1 | *Profesorul ___.* (*a întreba*) | Викладач питає. | întreabă / întrebă / întreb | *e → ea* перед *-ă*.
+t | conj1 | Постав *a pleca* в потрібну форму. | eu = plec ; tu = pleci ; el = pleacă ; noi = plecăm ; voi = plecați ; ei = pleacă | «він» і «вони» однакові.
+t | conj1 | Постав *a învăța* в потрібну форму. | eu = învăț ; tu = înveți ; ea = învață ; noi = învățăm ; voi = învățați ; ele = învață | Голосна змінюється: *ă — e — a — ă — ă — a*.
+t | conj1 | Постав форму «він / вона». | a cânta = cântă ; a aștepta = așteaptă ; a întreba = întreabă ; a cumpăra = cumpără ; a termina = termină | Закінчення *-ă*. У двох словах *e → ea*.
+i | conj1 | Eu ___ pâine. (*a cumpăra*) | Я купую хліб. | cumpăr | «я» → без закінчення.
+i | conj1 | Voi ___ examenul mâine? (*a termina*) | Ви закінчуєте іспит завтра? | terminați | «ви» → *-ați*.
+o | conj1 | Вона вчиться щовечора. | Ea învață în fiecare seară. / În fiecare seară ea învață. | învăț, seara | «вона» → *învață*.
+o | conj1 | Ми чекаємо автобус. | Așteptăm autobuzul. | așteaptă, autobuz | «ми» → *-ăm*.
+r | conj1 | Я слухаю музику. | Ascult muzică. / Eu ascult muzică. | «я» → *ascult*.
+r | conj1 | Вони співають. | Ei cântă. / Ele cântă. / Cântă. | «вони» → *-ă*.
+r | conj1 | Ти вчиш румунську? | Înveți română? / Înveți limba română? / Tu înveți română? / Tu înveți limba română? | «ти» → *înveți*, голосна *e*.

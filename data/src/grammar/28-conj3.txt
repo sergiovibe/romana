@@ -1,0 +1,78 @@
+title: III дієвідміна: a face, a merge, a scrie
+lead: Робити, йти, писати, казати, відповідати. Дієслова, з яких складається кожен твій день.
+== what
+Це дієслова на *-e* (без наголосу на кінці): *a merge* (йти, їхати), *a face* (робити), *a scrie* (писати), *a spune* (казати), *a înțelege* (розуміти), *a răspunde* (відповідати), *a începe* (починати).
+Закінчення такі самі, як у II групі: вивчено раз — працює двічі.
+== compare
+Як і в українській, перед закінченням може змінитися приголосний: «пе**к**у — пе**ч**еш». Румунською *c* та *g* міняють **звук**, а не літеру: *fac* [фак], але *faci* [фачь].
+*a merge* перекладаємо і «йти», і «їхати»: *Merg cu trenul* — «Їду поїздом».
+*a face* буває ширше за «робити»: *Ce faci?* — «Як справи?»
+== formula
+^ Закінчення: —, -i, -e, -em, -eți, —
+| Хто | *a merge* | *a face* | *a spune*
+| *eu* | *merg* | *fac* | *spun*
+| *tu* | *mergi* | *faci* | *spui*
+| *el / ea* | *merge* | *face* | *spune*
+| *noi* | *mergem* | *facem* | *spunem*
+| *voi* | *mergeți* | *faceți* | *spuneți*
+| *ei / ele* | *merg* | *fac* | *spun*
+«Вони» завжди дорівнює «я»: *ei merg, ei fac, ei scriu*.
+^ Зміни в «ти»
+| Зміна | Приклад
+| n зникає | *spu_n_ → spu_i_*, *pu_n_ → pu_i_*, *rămâ_n_ → rămâ_i_*
+| d → z | *răspun_d_ → răspun_z_i*, *deschi_d_ → deschi_z_i*
+| t → ț | *trimi_t_ → trimi_ț_i*
+^ a scrie і a ști
+| Хто | *a scrie* | *a ști* (знати)
+| *eu* | *scriu* | *știu*
+| *tu* | *scrii* | *știi*
+| *el / ea* | *scrie* | *știe*
+| *noi* | *scriem* | *știm*
+| *voi* | *scrieți* | *știți*
+| *ei / ele* | *scriu* | *știu*
+== steps
+Відкинь *-e*: *merge → merg-*.
+«Я» і «вони» — гола основа: *merg, fac, scri_u_*.
+«Ти» — *-i*, і перевір приголосний: *n* зникає, *d → z*.
+«Він» — *-e*: *merge, face*.
+«Ми» — *-em*, «ви» — *-eți*.
+== examples
+Merg la piață sâmbăta. | Щосуботи я ходжу на ринок.
+Ce faci diseară? | Що ти робиш сьогодні ввечері?
+Facem temele împreună. | Ми робимо домашнє завдання разом.
+Nu înțeleg întrebarea. | Я не розумію питання.
+El spune mereu adevărul. | Він завжди каже правду.
+Scriu un mesaj. | Я пишу повідомлення.
+Studenții răspund la întrebări. | Студенти відповідають на питання.
+Cursul începe la ora nouă. | Заняття починається о дев'ятій.
+Deschizi fereastra, te rog? | Відчиниш вікно, будь ласка?
+Cât costă? Nu știu. | Скільки коштує? Не знаю.
+== mistakes
+Ei merge la film. | Ei merg la film. | «вони» = «я», без закінчення.
+Noi mergăm acasă. | Noi mergem acasă. | *-ăm* — для I групи. Тут *-em*.
+Tu spuni adevărul. | Tu spui adevărul. | У «ти» літера *n* зникає: *spui, pui, rămâi*.
+Tu răspundi bine. | Tu răspunzi bine. | Перед *-i* літера *d* стає *z*.
+Eu nu înțelege. | Eu nu înțeleg. | «я» — без *-e*.
+Eu scri o scrisoare. | Eu scriu o scrisoare. | *a scrie*: *scriu, scrii, scrie*.
+== remember
+*—, -i, -e, -em, -eți, —*. Вони = я.
+*fac, faci, face, facem, faceți, fac*.
+«Ти»: *spui, pui, rămâi, răspunzi, deschizi*.
+*Nu înțeleg. Nu știu.* — дві чесні відповіді на іспиті.
+== ex
+c | conj3 | *Ce ___ azi?* (*a face*, tu) | Що ти робиш сьогодні? | faci / fac / face | «ти» → *-i*, читаємо [фачь].
+c | conj3 | *Ei ___ la universitate.* (*a merge*) | Вони йдуть до університету. | merg / merge / mergă | «вони» = «я».
+c | conj3 | *Noi ___ temele.* (*a face*) | Ми робимо домашнє завдання. | facem / facăm / facim | «ми» → *-em*.
+c | conj3 | *Tu ___ adevărul.* (*a spune*) | Ти кажеш правду. | spui / spuni / spune | *n* зникає.
+c | conj3 | *Tu ___ la întrebare.* (*a răspunde*) | Ти відповідаєш на питання. | răspunzi / răspundi / răspunde | *d → z*.
+c | conj3 | *Eu nu ___.* (*a înțelege*) | Я не розумію. | înțeleg / înțelege / înțelegi | «я» — без закінчення.
+t | conj3 | Постав *a face* в потрібну форму. | eu = fac ; tu = faci ; el = face ; noi = facem ; voi = faceți ; ei = fac | Закінчення *—, -i, -e, -em, -eți, —*.
+t | conj3 | Постав *a scrie* в потрібну форму. | eu = scriu ; tu = scrii ; ea = scrie ; noi = scriem ; voi = scrieți ; ele = scriu | «я» і «вони» → *scriu*.
+t | conj3 | Постав форму «ти». | a spune = spui ; a pune = pui ; a răspunde = răspunzi ; a deschide = deschizi ; a merge = mergi | *n* зникає, *d → z*.
+i | conj3 | Cursul ___ la ora nouă. (*a începe*) | Заняття починається о дев'ятій. | începe | «він» → *-e*.
+i | conj3 | Nu ___ răspunsul. (*a ști*, eu) | Я не знаю відповіді. | știu | *a ști*: *știu, știi, știe*.
+i | conj3 | Studenții ___ la întrebări. (*a răspunde*) | Студенти відповідають на питання. | răspund | «вони» = «я».
+o | conj3 | Я не розумію питання. | Nu înțeleg întrebarea. | înțelege, întrebare | *nu* + дієслово, предмет із хвостиком.
+o | conj3 | Що ти робиш сьогодні ввечері? | Ce faci diseară? | fac, seara | «Сьогодні ввечері» — одне слово: *diseară*.
+r | conj3 | Ми йдемо на ринок. | Mergem la piață. / Noi mergem la piață. | «ми» → *mergem*, місце → *la*.
+r | conj3 | Вони пишуть повідомлення. | Ei scriu un mesaj. / Scriu un mesaj. / Ele scriu un mesaj. / Ei scriu mesaje. / Scriu mesaje. | «вони» → *scriu*.

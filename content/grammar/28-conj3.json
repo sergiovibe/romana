@@ -1,0 +1,469 @@
+{
+ "n": 28,
+ "title": "III дієвідміна: a face, a merge, a scrie",
+ "lead": "Робити, йти, писати, казати, відповідати. Дієслова, з яких складається кожен твій день.",
+ "what": [
+  "Це дієслова на *-e* (без наголосу на кінці): *a merge* (йти, їхати), *a face* (робити), *a scrie* (писати), *a spune* (казати), *a înțelege* (розуміти), *a răspunde* (відповідати), *a începe* (починати).",
+  "Закінчення такі самі, як у II групі: вивчено раз — працює двічі."
+ ],
+ "compare": [
+  "Як і в українській, перед закінченням може змінитися приголосний: «пе**к**у — пе**ч**еш». Румунською *c* та *g* міняють **звук**, а не літеру: *fac* [фак], але *faci* [фачь].",
+  "*a merge* перекладаємо і «йти», і «їхати»: *Merg cu trenul* — «Їду поїздом».",
+  "*a face* буває ширше за «робити»: *Ce faci?* — «Як справи?»"
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Закінчення: —, -i, -e, -em, -eți, —",
+    "head": [
+     "Хто",
+     "*a merge*",
+     "*a face*",
+     "*a spune*"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*merg*",
+      "*fac*",
+      "*spun*"
+     ],
+     [
+      "*tu*",
+      "*mergi*",
+      "*faci*",
+      "*spui*"
+     ],
+     [
+      "*el / ea*",
+      "*merge*",
+      "*face*",
+      "*spune*"
+     ],
+     [
+      "*noi*",
+      "*mergem*",
+      "*facem*",
+      "*spunem*"
+     ],
+     [
+      "*voi*",
+      "*mergeți*",
+      "*faceți*",
+      "*spuneți*"
+     ],
+     [
+      "*ei / ele*",
+      "*merg*",
+      "*fac*",
+      "*spun*"
+     ]
+    ]
+   }
+  },
+  "«Вони» завжди дорівнює «я»: *ei merg, ei fac, ei scriu*.",
+  {
+   "table": {
+    "cap": "Зміни в «ти»",
+    "head": [
+     "Зміна",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "n зникає",
+      "*spu_n_ → spu_i_*, *pu_n_ → pu_i_*, *rămâ_n_ → rămâ_i_*"
+     ],
+     [
+      "d → z",
+      "*răspun_d_ → răspun_z_i*, *deschi_d_ → deschi_z_i*"
+     ],
+     [
+      "t → ț",
+      "*trimi_t_ → trimi_ț_i*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "a scrie і a ști",
+    "head": [
+     "Хто",
+     "*a scrie*",
+     "*a ști* (знати)"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*scriu*",
+      "*știu*"
+     ],
+     [
+      "*tu*",
+      "*scrii*",
+      "*știi*"
+     ],
+     [
+      "*el / ea*",
+      "*scrie*",
+      "*știe*"
+     ],
+     [
+      "*noi*",
+      "*scriem*",
+      "*știm*"
+     ],
+     [
+      "*voi*",
+      "*scrieți*",
+      "*știți*"
+     ],
+     [
+      "*ei / ele*",
+      "*scriu*",
+      "*știu*"
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "Відкинь *-e*: *merge → merg-*.",
+  "«Я» і «вони» — гола основа: *merg, fac, scri_u_*.",
+  "«Ти» — *-i*, і перевір приголосний: *n* зникає, *d → z*.",
+  "«Він» — *-e*: *merge, face*.",
+  "«Ми» — *-em*, «ви» — *-eți*."
+ ],
+ "examples": [
+  {
+   "ro": "Merg la piață sâmbăta.",
+   "ua": "Щосуботи я ходжу на ринок."
+  },
+  {
+   "ro": "Ce faci diseară?",
+   "ua": "Що ти робиш сьогодні ввечері?"
+  },
+  {
+   "ro": "Facem temele împreună.",
+   "ua": "Ми робимо домашнє завдання разом."
+  },
+  {
+   "ro": "Nu înțeleg întrebarea.",
+   "ua": "Я не розумію питання."
+  },
+  {
+   "ro": "El spune mereu adevărul.",
+   "ua": "Він завжди каже правду."
+  },
+  {
+   "ro": "Scriu un mesaj.",
+   "ua": "Я пишу повідомлення."
+  },
+  {
+   "ro": "Studenții răspund la întrebări.",
+   "ua": "Студенти відповідають на питання."
+  },
+  {
+   "ro": "Cursul începe la ora nouă.",
+   "ua": "Заняття починається о дев'ятій."
+  },
+  {
+   "ro": "Deschizi fereastra, te rog?",
+   "ua": "Відчиниш вікно, будь ласка?"
+  },
+  {
+   "ro": "Cât costă? Nu știu.",
+   "ua": "Скільки коштує? Не знаю."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Ei merge la film.",
+   "good": "Ei merg la film.",
+   "why": "«вони» = «я», без закінчення."
+  },
+  {
+   "bad": "Noi mergăm acasă.",
+   "good": "Noi mergem acasă.",
+   "why": "*-ăm* — для I групи. Тут *-em*."
+  },
+  {
+   "bad": "Tu spuni adevărul.",
+   "good": "Tu spui adevărul.",
+   "why": "У «ти» літера *n* зникає: *spui, pui, rămâi*."
+  },
+  {
+   "bad": "Tu răspundi bine.",
+   "good": "Tu răspunzi bine.",
+   "why": "Перед *-i* літера *d* стає *z*."
+  },
+  {
+   "bad": "Eu nu înțelege.",
+   "good": "Eu nu înțeleg.",
+   "why": "«я» — без *-e*."
+  },
+  {
+   "bad": "Eu scri o scrisoare.",
+   "good": "Eu scriu o scrisoare.",
+   "why": "*a scrie*: *scriu, scrii, scrie*."
+  }
+ ],
+ "remember": [
+  "*—, -i, -e, -em, -eți, —*. Вони = я.",
+  "*fac, faci, face, facem, faceți, fac*.",
+  "«Ти»: *spui, pui, rămâi, răspunzi, deschizi*.",
+  "*Nu înțeleg. Nu știu.* — дві чесні відповіді на іспиті."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Ce ___ azi?* (*a face*, tu)",
+   "ua": "Що ти робиш сьогодні?",
+   "opts": [
+    "faci",
+    "fac",
+    "face"
+   ],
+   "a": 0,
+   "why": "«ти» → *-i*, читаємо [фачь].",
+   "rule": "conj3"
+  },
+  {
+   "t": "choice",
+   "q": "*Ei ___ la universitate.* (*a merge*)",
+   "ua": "Вони йдуть до університету.",
+   "opts": [
+    "merg",
+    "merge",
+    "mergă"
+   ],
+   "a": 0,
+   "why": "«вони» = «я».",
+   "rule": "conj3"
+  },
+  {
+   "t": "choice",
+   "q": "*Noi ___ temele.* (*a face*)",
+   "ua": "Ми робимо домашнє завдання.",
+   "opts": [
+    "facem",
+    "facăm",
+    "facim"
+   ],
+   "a": 0,
+   "why": "«ми» → *-em*.",
+   "rule": "conj3"
+  },
+  {
+   "t": "choice",
+   "q": "*Tu ___ adevărul.* (*a spune*)",
+   "ua": "Ти кажеш правду.",
+   "opts": [
+    "spui",
+    "spuni",
+    "spune"
+   ],
+   "a": 0,
+   "why": "*n* зникає.",
+   "rule": "conj3"
+  },
+  {
+   "t": "choice",
+   "q": "*Tu ___ la întrebare.* (*a răspunde*)",
+   "ua": "Ти відповідаєш на питання.",
+   "opts": [
+    "răspunzi",
+    "răspundi",
+    "răspunde"
+   ],
+   "a": 0,
+   "why": "*d → z*.",
+   "rule": "conj3"
+  },
+  {
+   "t": "choice",
+   "q": "*Eu nu ___.* (*a înțelege*)",
+   "ua": "Я не розумію.",
+   "opts": [
+    "înțeleg",
+    "înțelege",
+    "înțelegi"
+   ],
+   "a": 0,
+   "why": "«я» — без закінчення.",
+   "rule": "conj3"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a face* в потрібну форму.",
+   "rows": [
+    [
+     "eu",
+     "fac"
+    ],
+    [
+     "tu",
+     "faci"
+    ],
+    [
+     "el",
+     "face"
+    ],
+    [
+     "noi",
+     "facem"
+    ],
+    [
+     "voi",
+     "faceți"
+    ],
+    [
+     "ei",
+     "fac"
+    ]
+   ],
+   "why": "Закінчення *—, -i, -e, -em, -eți, —*.",
+   "rule": "conj3"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a scrie* в потрібну форму.",
+   "rows": [
+    [
+     "eu",
+     "scriu"
+    ],
+    [
+     "tu",
+     "scrii"
+    ],
+    [
+     "ea",
+     "scrie"
+    ],
+    [
+     "noi",
+     "scriem"
+    ],
+    [
+     "voi",
+     "scrieți"
+    ],
+    [
+     "ele",
+     "scriu"
+    ]
+   ],
+   "why": "«я» і «вони» → *scriu*.",
+   "rule": "conj3"
+  },
+  {
+   "t": "table",
+   "q": "Постав форму «ти».",
+   "rows": [
+    [
+     "a spune",
+     "spui"
+    ],
+    [
+     "a pune",
+     "pui"
+    ],
+    [
+     "a răspunde",
+     "răspunzi"
+    ],
+    [
+     "a deschide",
+     "deschizi"
+    ],
+    [
+     "a merge",
+     "mergi"
+    ]
+   ],
+   "why": "*n* зникає, *d → z*.",
+   "rule": "conj3"
+  },
+  {
+   "t": "input",
+   "q": "Cursul ___ la ora nouă. (*a începe*)",
+   "ua": "Заняття починається о дев'ятій.",
+   "a": [
+    "începe"
+   ],
+   "why": "«він» → *-e*.",
+   "rule": "conj3"
+  },
+  {
+   "t": "input",
+   "q": "Nu ___ răspunsul. (*a ști*, eu)",
+   "ua": "Я не знаю відповіді.",
+   "a": [
+    "știu"
+   ],
+   "why": "*a ști*: *știu, știi, știe*.",
+   "rule": "conj3"
+  },
+  {
+   "t": "input",
+   "q": "Studenții ___ la întrebări. (*a răspunde*)",
+   "ua": "Студенти відповідають на питання.",
+   "a": [
+    "răspund"
+   ],
+   "why": "«вони» = «я».",
+   "rule": "conj3"
+  },
+  {
+   "t": "order",
+   "ua": "Я не розумію питання.",
+   "ro": [
+    "Nu înțeleg întrebarea."
+   ],
+   "extra": [
+    "înțelege",
+    "întrebare"
+   ],
+   "why": "*nu* + дієслово, предмет із хвостиком.",
+   "rule": "conj3"
+  },
+  {
+   "t": "order",
+   "ua": "Що ти робиш сьогодні ввечері?",
+   "ro": [
+    "Ce faci diseară?"
+   ],
+   "extra": [
+    "fac",
+    "seara"
+   ],
+   "why": "«Сьогодні ввечері» — одне слово: *diseară*.",
+   "rule": "conj3"
+  },
+  {
+   "t": "tr",
+   "ua": "Ми йдемо на ринок.",
+   "ro": [
+    "Mergem la piață.",
+    "Noi mergem la piață."
+   ],
+   "why": "«ми» → *mergem*, місце → *la*.",
+   "rule": "conj3"
+  },
+  {
+   "t": "tr",
+   "ua": "Вони пишуть повідомлення.",
+   "ro": [
+    "Ei scriu un mesaj.",
+    "Scriu un mesaj.",
+    "Ele scriu un mesaj.",
+    "Ei scriu mesaje.",
+    "Scriu mesaje."
+   ],
+   "why": "«вони» → *scriu*.",
+   "rule": "conj3"
+  }
+ ]
+}

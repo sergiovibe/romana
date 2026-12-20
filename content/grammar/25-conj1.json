@@ -1,0 +1,450 @@
+{
+ "n": 25,
+ "title": "I дієвідміна: a pleca, a termina",
+ "lead": "Дієслова на -a без добавки. Закінчення прості: —, -i, -ă, -ăm, -ați, -ă.",
+ "what": [
+  "Це найбільша група. Сюди належать *a pleca* (їхати), *a învăța* (вчити), *a cumpăra* (купувати), *a asculta* (слухати), *a întreba* (питати), *a aștepta* (чекати).",
+  "Частина дієслів на *-a* має добавку *-ez*, про неї наступна тема. Тут — ті, що обходяться без неї."
+ ],
+ "compare": [
+  "Як і в українській, основа інколи змінюється: «мо**ж**у — мо**г**ти», «си**дж**у — си**д**иш». Румунською змінюється голосна або приголосний перед закінченням: *într_e_b — într_ea_bă*, *aștep_t_ — aștep_ț_i*.",
+  "Приємна різниця: «він» і «вони» — **одна форма**. *El cântă, ei cântă*."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Закінчення",
+    "head": [
+     "Хто",
+     "Закінчення",
+     "*a pleca*",
+     "*a învăța*"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "—",
+      "*plec*",
+      "*învăț*"
+     ],
+     [
+      "*tu*",
+      "*-i*",
+      "*plec_i_*",
+      "*înveț_i_*"
+     ],
+     [
+      "*el / ea*",
+      "*-ă*",
+      "*pleac_ă_*",
+      "*învaț_ă_*"
+     ],
+     [
+      "*noi*",
+      "*-ăm*",
+      "*plec_ăm_*",
+      "*învăț_ăm_*"
+     ],
+     [
+      "*voi*",
+      "*-ați*",
+      "*plec_ați_*",
+      "*învăț_ați_*"
+     ],
+     [
+      "*ei / ele*",
+      "*-ă*",
+      "*pleac_ă_*",
+      "*învaț_ă_*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Що змінюється в основі",
+    "head": [
+     "Зміна",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "e → ea перед *-ă*",
+      "*pl_e_c → pl_ea_că*, *într_e_b → într_ea_bă*"
+     ],
+     [
+      "o → oa перед *-ă*",
+      "*r_o_g → r_oa_gă*"
+     ],
+     [
+      "ă → a → e",
+      "*înv_ă_ț — înv_a_ță — înv_e_ți*, *cump_ă_r — cump_e_ri — cump_ă_ră*"
+     ],
+     [
+      "t → ț, d → z, s → ș перед *-i*",
+      "*aștep_t_ → aștep_ț_i*, *ascul_t_ → ascul_ț_i*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Особливі «я» і «ти»",
+    "head": [
+     "Чому",
+     "*eu*",
+     "*tu*",
+     "*el / ea*"
+    ],
+    "rows": [
+     [
+      "у кінці збіг *-fl-, -tr-* → додаємо *-u*",
+      "*intr_u_, afl_u_*",
+      "*intr_i_, afl_i_*",
+      "*intr_ă_, afl_ă_*"
+     ],
+     [
+      "основа на *-i*",
+      "*întârzi_i_*",
+      "*întârzi_i_*",
+      "*întârzi_e_*"
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "Відкинь *-a*: *asculta → ascult-*.",
+  "Перевір, чи дієслово не з добавкою *-ez*. У словнику видно форму «я».",
+  "Додай закінчення: *—, -i, -ă, -ăm, -ați, -ă*.",
+  "«Ти»? Зміни приголосний перед *-i*: *asculți*.",
+  "«Він / вони»? Глянь на голосну: *e → ea, o → oa*."
+ ],
+ "examples": [
+  {
+   "ro": "Plec la gară la ora opt.",
+   "ua": "Я вирушаю на вокзал о восьмій."
+  },
+  {
+   "ro": "Înveți limba română?",
+   "ua": "Ти вчиш румунську?"
+  },
+  {
+   "ro": "Ea învață în fiecare seară.",
+   "ua": "Вона вчиться щовечора."
+  },
+  {
+   "ro": "Ascultăm muzică.",
+   "ua": "Ми слухаємо музику."
+  },
+  {
+   "ro": "Așteptați autobuzul?",
+   "ua": "Ви чекаєте автобус?"
+  },
+  {
+   "ro": "Copiii cântă și dansează.",
+   "ua": "Діти співають і танцюють."
+  },
+  {
+   "ro": "Cumpăr pâine și lapte.",
+   "ua": "Я купую хліб і молоко."
+  },
+  {
+   "ro": "Profesorul întreabă, studenții răspund.",
+   "ua": "Викладач питає, студенти відповідають."
+  },
+  {
+   "ro": "Intru în clasă.",
+   "ua": "Я заходжу до аудиторії."
+  },
+  {
+   "ro": "Cursul începe la opt și se termină la zece.",
+   "ua": "Заняття починається о восьмій і закінчується о десятій."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Ei cânt.",
+   "good": "Ei cântă.",
+   "why": "У I групі «вони» = «він» → *-ă*."
+  },
+  {
+   "bad": "El întrebă.",
+   "good": "El întreabă.",
+   "why": "Перед *-ă* наголошене *e* стає *ea*."
+  },
+  {
+   "bad": "Tu ascult muzică.",
+   "good": "Tu asculți muzică.",
+   "why": "«ти» → *-i*, а *t* перед ним стає *ț*."
+  },
+  {
+   "bad": "Eu intr în clasă.",
+   "good": "Eu intru în clasă.",
+   "why": "Після збігу *-tr-* потрібне *-u*, інакше не вимовити."
+  },
+  {
+   "bad": "Noi plecem mâine.",
+   "good": "Noi plecăm mâine.",
+   "why": "*-em* — закінчення II та III груп. Тут *-ăm*."
+  }
+ ],
+ "remember": [
+  "*—, -i, -ă, -ăm, -ați, -ă*.",
+  "Він = вони: *pleacă, învață, cântă*.",
+  "Перед *-ă*: *e → ea, o → oa*. Перед *-i*: *t → ț, d → z*.",
+  "*intru, aflu* — з *-u* для «я»."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Ea ___ acasă.* (*a pleca*)",
+   "ua": "Вона йде додому.",
+   "opts": [
+    "pleacă",
+    "plecă",
+    "pleace"
+   ],
+   "a": 0,
+   "why": "*-ă*, а перед ним *e → ea*.",
+   "rule": "conj1"
+  },
+  {
+   "t": "choice",
+   "q": "*Ei ___ muzică.* (*a asculta*)",
+   "ua": "Вони слухають музику.",
+   "opts": [
+    "ascultă",
+    "ascult",
+    "asculte"
+   ],
+   "a": 0,
+   "why": "«вони» = «він» → *-ă*.",
+   "rule": "conj1"
+  },
+  {
+   "t": "choice",
+   "q": "*Tu ___ autobuzul?* (*a aștepta*)",
+   "ua": "Ти чекаєш автобус?",
+   "opts": [
+    "aștepți",
+    "aștepti",
+    "așteaptă"
+   ],
+   "a": 0,
+   "why": "«ти» → *-i*, *t → ț*.",
+   "rule": "conj1"
+  },
+  {
+   "t": "choice",
+   "q": "*Noi ___ română.* (*a învăța*)",
+   "ua": "Ми вчимо румунську.",
+   "opts": [
+    "învățăm",
+    "învățem",
+    "învățim"
+   ],
+   "a": 0,
+   "why": "«ми» у I групі → *-ăm*.",
+   "rule": "conj1"
+  },
+  {
+   "t": "choice",
+   "q": "*Eu ___ în clasă.* (*a intra*)",
+   "ua": "Я заходжу до аудиторії.",
+   "opts": [
+    "intru",
+    "intr",
+    "intrez"
+   ],
+   "a": 0,
+   "why": "Після *-tr-* додаємо *-u*.",
+   "rule": "conj1"
+  },
+  {
+   "t": "choice",
+   "q": "*Profesorul ___.* (*a întreba*)",
+   "ua": "Викладач питає.",
+   "opts": [
+    "întreabă",
+    "întrebă",
+    "întreb"
+   ],
+   "a": 0,
+   "why": "*e → ea* перед *-ă*.",
+   "rule": "conj1"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a pleca* в потрібну форму.",
+   "rows": [
+    [
+     "eu",
+     "plec"
+    ],
+    [
+     "tu",
+     "pleci"
+    ],
+    [
+     "el",
+     "pleacă"
+    ],
+    [
+     "noi",
+     "plecăm"
+    ],
+    [
+     "voi",
+     "plecați"
+    ],
+    [
+     "ei",
+     "pleacă"
+    ]
+   ],
+   "why": "«він» і «вони» однакові.",
+   "rule": "conj1"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a învăța* в потрібну форму.",
+   "rows": [
+    [
+     "eu",
+     "învăț"
+    ],
+    [
+     "tu",
+     "înveți"
+    ],
+    [
+     "ea",
+     "învață"
+    ],
+    [
+     "noi",
+     "învățăm"
+    ],
+    [
+     "voi",
+     "învățați"
+    ],
+    [
+     "ele",
+     "învață"
+    ]
+   ],
+   "why": "Голосна змінюється: *ă — e — a — ă — ă — a*.",
+   "rule": "conj1"
+  },
+  {
+   "t": "table",
+   "q": "Постав форму «він / вона».",
+   "rows": [
+    [
+     "a cânta",
+     "cântă"
+    ],
+    [
+     "a aștepta",
+     "așteaptă"
+    ],
+    [
+     "a întreba",
+     "întreabă"
+    ],
+    [
+     "a cumpăra",
+     "cumpără"
+    ],
+    [
+     "a termina",
+     "termină"
+    ]
+   ],
+   "why": "Закінчення *-ă*. У двох словах *e → ea*.",
+   "rule": "conj1"
+  },
+  {
+   "t": "input",
+   "q": "Eu ___ pâine. (*a cumpăra*)",
+   "ua": "Я купую хліб.",
+   "a": [
+    "cumpăr"
+   ],
+   "why": "«я» → без закінчення.",
+   "rule": "conj1"
+  },
+  {
+   "t": "input",
+   "q": "Voi ___ examenul mâine? (*a termina*)",
+   "ua": "Ви закінчуєте іспит завтра?",
+   "a": [
+    "terminați"
+   ],
+   "why": "«ви» → *-ați*.",
+   "rule": "conj1"
+  },
+  {
+   "t": "order",
+   "ua": "Вона вчиться щовечора.",
+   "ro": [
+    "Ea învață în fiecare seară.",
+    "În fiecare seară ea învață."
+   ],
+   "extra": [
+    "învăț",
+    "seara"
+   ],
+   "why": "«вона» → *învață*.",
+   "rule": "conj1"
+  },
+  {
+   "t": "order",
+   "ua": "Ми чекаємо автобус.",
+   "ro": [
+    "Așteptăm autobuzul."
+   ],
+   "extra": [
+    "așteaptă",
+    "autobuz"
+   ],
+   "why": "«ми» → *-ăm*.",
+   "rule": "conj1"
+  },
+  {
+   "t": "tr",
+   "ua": "Я слухаю музику.",
+   "ro": [
+    "Ascult muzică.",
+    "Eu ascult muzică."
+   ],
+   "why": "«я» → *ascult*.",
+   "rule": "conj1"
+  },
+  {
+   "t": "tr",
+   "ua": "Вони співають.",
+   "ro": [
+    "Ei cântă.",
+    "Ele cântă.",
+    "Cântă."
+   ],
+   "why": "«вони» → *-ă*.",
+   "rule": "conj1"
+  },
+  {
+   "t": "tr",
+   "ua": "Ти вчиш румунську?",
+   "ro": [
+    "Înveți română?",
+    "Înveți limba română?",
+    "Tu înveți română?",
+    "Tu înveți limba română?"
+   ],
+   "why": "«ти» → *înveți*, голосна *e*.",
+   "rule": "conj1"
+  }
+ ]
+}

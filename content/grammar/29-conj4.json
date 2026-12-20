@@ -1,0 +1,526 @@
+{
+ "n": 29,
+ "title": "IV дієвідміна: fug, vorbesc, hotărăsc",
+ "lead": "Три моделі для дієслів на -i та -î. Найчастіша — з добавкою -esc.",
+ "what": [
+  "До IV групи належать дієслова на *-i*: *a vorbi* (говорити), *a citi* (читати), *a locui* (жити), *a iubi* (любити), *a veni* (приходити), *a dormi* (спати), і на *-î*: *a hotărî* (вирішувати), *a coborî* (спускатися).",
+  "Більшість бере добавку *-esc*. Решту — з десяток частих слів — вивчи окремо."
+ ],
+ "compare": [
+  "Добавка *-esc* працює так само, як *-ez* у I групі: є в «я, ти, він, вони» і зникає в «ми, ви».",
+  "Вимова допомагає запам'ятати: *-esc* [еск], *-ești* [ешть], *-ește* [е́ште].",
+  "Міжнародні слова сюди майже не потрапляють, вони йдуть у групу з *-ez*. Тут — свої, давні: говорити, читати, любити, думати."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Модель 1: з -esc (більшість)",
+    "head": [
+     "Хто",
+     "Закінчення",
+     "*a vorbi*",
+     "*a locui*"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*-esc*",
+      "*vorb_esc_*",
+      "*locui_esc_*"
+     ],
+     [
+      "*tu*",
+      "*-ești*",
+      "*vorb_ești_*",
+      "*locui_ești_*"
+     ],
+     [
+      "*el / ea*",
+      "*-ește*",
+      "*vorb_ește_*",
+      "*locui_ește_*"
+     ],
+     [
+      "*noi*",
+      "*-im*",
+      "*vorb_im_*",
+      "*locu_im_*"
+     ],
+     [
+      "*voi*",
+      "*-iți*",
+      "*vorb_iți_*",
+      "*locu_iți_*"
+     ],
+     [
+      "*ei / ele*",
+      "*-esc*",
+      "*vorb_esc_*",
+      "*locui_esc_*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Модель 2: без добавки",
+    "head": [
+     "Хто",
+     "*a dormi*",
+     "*a veni*",
+     "*a ieși*"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*dorm*",
+      "*vin*",
+      "*ies*"
+     ],
+     [
+      "*tu*",
+      "*dormi*",
+      "*vii*",
+      "*ieși*"
+     ],
+     [
+      "*el / ea*",
+      "*doarme*",
+      "*vine*",
+      "*iese*"
+     ],
+     [
+      "*noi*",
+      "*dormim*",
+      "*venim*",
+      "*ieșim*"
+     ],
+     [
+      "*voi*",
+      "*dormiți*",
+      "*veniți*",
+      "*ieșiți*"
+     ],
+     [
+      "*ei / ele*",
+      "*dorm*",
+      "*vin*",
+      "*ies*"
+     ]
+    ]
+   }
+  },
+  "Сюди ж: *a fugi* (бігти), *a simți* (відчувати), *a auzi* (чути), *a muri*.",
+  {
+   "table": {
+    "cap": "Модель 3: на -î з -ăsc",
+    "head": [
+     "Хто",
+     "*a hotărî*",
+     "*a urî* (ненавидіти)"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*hotăr_ăsc_*",
+      "*ur_ăsc_*"
+     ],
+     [
+      "*tu*",
+      "*hotăr_ăști_*",
+      "*ur_ăști_*"
+     ],
+     [
+      "*el / ea*",
+      "*hotăr_ăște_*",
+      "*ur_ăște_*"
+     ],
+     [
+      "*noi*",
+      "*hotăr_âm_*",
+      "*ur_âm_*"
+     ],
+     [
+      "*voi*",
+      "*hotăr_âți_*",
+      "*ur_âți_*"
+     ],
+     [
+      "*ei / ele*",
+      "*hotăr_ăsc_*",
+      "*ur_ăsc_*"
+     ]
+    ]
+   }
+  },
+  "*a coborî* — без добавки й з *oa*: *cobor, cobori, coboară, coborâm, coborâți, coboară*."
+ ],
+ "steps": [
+  "Кінець *-i* чи *-î*? Це IV група.",
+  "Слово з короткого списку (*dormi, veni, ieși, fugi, simți, auzi*)? → модель 2, без добавки.",
+  "Інакше бери *-esc, -ești, -ește*.",
+  "На *-î* → *-ăsc, -ăști, -ăște*.",
+  "«Ми» та «ви» — без добавки: *vorbim, vorbiți; hotărâm, hotărâți*."
+ ],
+ "examples": [
+  {
+   "ro": "Vorbesc ucraineană, engleză și puțin română.",
+   "ua": "Я розмовляю українською, англійською і трохи румунською."
+  },
+  {
+   "ro": "Unde locuiești?",
+   "ua": "Де ти живеш?"
+  },
+  {
+   "ro": "Ea citește o carte interesantă.",
+   "ua": "Вона читає цікаву книжку."
+  },
+  {
+   "ro": "Iubesc muntele.",
+   "ua": "Я люблю гори."
+  },
+  {
+   "ro": "Vii la film cu noi?",
+   "ua": "Йдеш із нами в кіно?"
+  },
+  {
+   "ro": "Copilul doarme.",
+   "ua": "Дитина спить."
+  },
+  {
+   "ro": "Ieșim în oraș sâmbăta.",
+   "ua": "Щосуботи ми виходимо в місто."
+  },
+  {
+   "ro": "Ei hotărăsc mâine.",
+   "ua": "Вони вирішать завтра."
+  },
+  {
+   "ro": "Cobor la prima stație.",
+   "ua": "Я виходжу на першій зупинці."
+  },
+  {
+   "ro": "Mulțumesc pentru ajutor!",
+   "ua": "Дякую за допомогу!"
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Eu vorb română.",
+   "good": "Eu vorbesc română.",
+   "why": "*a vorbi* потребує добавки *-esc*."
+  },
+  {
+   "bad": "Noi vorbeștim.",
+   "good": "Noi vorbim.",
+   "why": "«Ми» — без добавки."
+  },
+  {
+   "bad": "Eu venesc mâine.",
+   "good": "Eu vin mâine.",
+   "why": "*a veni* — без добавки: *vin, vii, vine*."
+  },
+  {
+   "bad": "El dorme.",
+   "good": "El doarme.",
+   "why": "Перед *-e* наголошене *o* стає *oa*."
+  },
+  {
+   "bad": "Tu citesci mult.",
+   "good": "Tu citești mult.",
+   "why": "Перед *-i* сполучення *sc* стає *șt*."
+  },
+  {
+   "bad": "Ei vorbește română.",
+   "good": "Ei vorbesc română.",
+   "why": "У IV групі «вони» = «я»: *vorbesc*. *vorbește* — це «він»."
+  }
+ ],
+ "remember": [
+  "*-esc, -ești, -ește, -im, -iți, -esc*.",
+  "Без добавки: *dorm, vin, ies, fug, simt, aud*.",
+  "На *-î*: *-ăsc, -ăști, -ăște, -âm, -âți, -ăsc*.",
+  "Вони = я: *ei vorbesc, ei vin, ei dorm*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Eu ___ română.* (*a vorbi*)",
+   "ua": "Я розмовляю румунською.",
+   "opts": [
+    "vorbesc",
+    "vorb",
+    "vorbez"
+   ],
+   "a": 0,
+   "why": "Добавка *-esc*.",
+   "rule": "conj-esc"
+  },
+  {
+   "t": "choice",
+   "q": "*Unde ___ tu?* (*a locui*)",
+   "ua": "Де ти живеш?",
+   "opts": [
+    "locuiești",
+    "locui",
+    "locuiesci"
+   ],
+   "a": 0,
+   "why": "«ти» → *-ești*.",
+   "rule": "conj-esc"
+  },
+  {
+   "t": "choice",
+   "q": "*Noi ___ o carte.* (*a citi*)",
+   "ua": "Ми читаємо книжку.",
+   "opts": [
+    "citim",
+    "citeștem",
+    "citem"
+   ],
+   "a": 0,
+   "why": "«ми» — без добавки.",
+   "rule": "conj-esc"
+  },
+  {
+   "t": "choice",
+   "q": "*Ea ___ mult.* (*a munci*)",
+   "ua": "Вона багато працює.",
+   "opts": [
+    "muncește",
+    "munce",
+    "muncesc"
+   ],
+   "a": 0,
+   "why": "«вона» → *-ește*.",
+   "rule": "conj-esc"
+  },
+  {
+   "t": "choice",
+   "q": "*Eu ___ mâine.* (*a veni*)",
+   "ua": "Я прийду завтра.",
+   "opts": [
+    "vin",
+    "venesc",
+    "ven"
+   ],
+   "a": 0,
+   "why": "*a veni* — без добавки, *vin*.",
+   "rule": "conj4"
+  },
+  {
+   "t": "choice",
+   "q": "*Copilul ___.* (*a dormi*)",
+   "ua": "Дитина спить.",
+   "opts": [
+    "doarme",
+    "dorme",
+    "dormește"
+   ],
+   "a": 0,
+   "why": "*o → oa* перед *-e*.",
+   "rule": "conj4"
+  },
+  {
+   "t": "choice",
+   "q": "*El ___ repede.* (*a hotărî*)",
+   "ua": "Він швидко вирішує.",
+   "opts": [
+    "hotărăște",
+    "hotărește",
+    "hotără"
+   ],
+   "a": 0,
+   "why": "На *-î* → *-ăște*.",
+   "rule": "conj-esc"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a vorbi* в потрібну форму.",
+   "rows": [
+    [
+     "eu",
+     "vorbesc"
+    ],
+    [
+     "tu",
+     "vorbești"
+    ],
+    [
+     "el",
+     "vorbește"
+    ],
+    [
+     "noi",
+     "vorbim"
+    ],
+    [
+     "voi",
+     "vorbiți"
+    ],
+    [
+     "ei",
+     "vorbesc"
+    ]
+   ],
+   "why": "Добавка всюди, крім «ми» та «ви».",
+   "rule": "conj-esc"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a veni* в потрібну форму.",
+   "rows": [
+    [
+     "eu",
+     "vin"
+    ],
+    [
+     "tu",
+     "vii"
+    ],
+    [
+     "ea",
+     "vine"
+    ],
+    [
+     "noi",
+     "venim"
+    ],
+    [
+     "voi",
+     "veniți"
+    ],
+    [
+     "ele",
+     "vin"
+    ]
+   ],
+   "why": "«ти» → *vii*: літера *n* зникає.",
+   "rule": "conj4"
+  },
+  {
+   "t": "table",
+   "q": "Постав форму «я». Стеж, де є добавка.",
+   "rows": [
+    [
+     "a citi",
+     "citesc"
+    ],
+    [
+     "a dormi",
+     "dorm"
+    ],
+    [
+     "a iubi",
+     "iubesc"
+    ],
+    [
+     "a ieși",
+     "ies"
+    ],
+    [
+     "a hotărî",
+     "hotărăsc"
+    ],
+    [
+     "a fugi",
+     "fug"
+    ]
+   ],
+   "why": "*dorm, ies, fug* — без добавки.",
+   "rule": "conj4"
+  },
+  {
+   "t": "input",
+   "q": "Ei ___ la Suceava. (*a locui*)",
+   "ua": "Вони живуть у Сучаві.",
+   "a": [
+    "locuiesc"
+   ],
+   "why": "«вони» = «я».",
+   "rule": "conj-esc"
+  },
+  {
+   "t": "input",
+   "q": "Noi ___ în oraș. (*a ieși*)",
+   "ua": "Ми виходимо в місто.",
+   "a": [
+    "ieșim"
+   ],
+   "why": "«ми» → *-im*.",
+   "rule": "conj4"
+  },
+  {
+   "t": "input",
+   "q": "___ pentru ajutor! (*a mulțumi*, eu)",
+   "ua": "Дякую за допомогу!",
+   "a": [
+    "Mulțumesc"
+   ],
+   "why": "Це дієслово: «(я) дякую».",
+   "rule": "conj-esc"
+  },
+  {
+   "t": "order",
+   "ua": "Вона читає цікаву книжку.",
+   "ro": [
+    "Ea citește o carte interesantă."
+   ],
+   "extra": [
+    "citesc",
+    "interesant"
+   ],
+   "why": "«вона» → *citește*.",
+   "rule": "conj-esc"
+  },
+  {
+   "t": "order",
+   "ua": "Ти йдеш із нами в кіно?",
+   "ro": [
+    "Vii la film cu noi?",
+    "Vii cu noi la film?"
+   ],
+   "extra": [
+    "vin",
+    "vine"
+   ],
+   "why": "«ти» → *vii*.",
+   "rule": "conj4"
+  },
+  {
+   "t": "tr",
+   "ua": "Я живу в Сучаві.",
+   "ro": [
+    "Locuiesc la Suceava.",
+    "Locuiesc în Suceava.",
+    "Eu locuiesc la Suceava.",
+    "Eu locuiesc în Suceava."
+   ],
+   "why": "«я» → *locuiesc*.",
+   "rule": "conj-esc"
+  },
+  {
+   "t": "tr",
+   "ua": "Я розмовляю українською і трохи румунською.",
+   "ro": [
+    "Vorbesc ucraineană și puțin română.",
+    "Vorbesc ucraineană și puțină română.",
+    "Eu vorbesc ucraineană și puțin română."
+   ],
+   "why": "Мова — без артикля й без «на».",
+   "rule": "conj-esc"
+  },
+  {
+   "t": "tr",
+   "ua": "Вони прийдуть завтра.",
+   "ro": [
+    "Ei vin mâine.",
+    "Vin mâine.",
+    "Ele vin mâine.",
+    "Mâine ei vin."
+   ],
+   "why": "Про близькі плани — теперішній час.",
+   "rule": "conj4"
+  }
+ ]
+}

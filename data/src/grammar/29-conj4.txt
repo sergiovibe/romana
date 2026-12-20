@@ -1,0 +1,84 @@
+title: IV дієвідміна: fug, vorbesc, hotărăsc
+lead: Три моделі для дієслів на -i та -î. Найчастіша — з добавкою -esc.
+== what
+До IV групи належать дієслова на *-i*: *a vorbi* (говорити), *a citi* (читати), *a locui* (жити), *a iubi* (любити), *a veni* (приходити), *a dormi* (спати), і на *-î*: *a hotărî* (вирішувати), *a coborî* (спускатися).
+Більшість бере добавку *-esc*. Решту — з десяток частих слів — вивчи окремо.
+== compare
+Добавка *-esc* працює так само, як *-ez* у I групі: є в «я, ти, він, вони» і зникає в «ми, ви».
+Вимова допомагає запам'ятати: *-esc* [еск], *-ești* [ешть], *-ește* [е́ште].
+Міжнародні слова сюди майже не потрапляють, вони йдуть у групу з *-ez*. Тут — свої, давні: говорити, читати, любити, думати.
+== formula
+^ Модель 1: з -esc (більшість)
+| Хто | Закінчення | *a vorbi* | *a locui*
+| *eu* | *-esc* | *vorb_esc_* | *locui_esc_*
+| *tu* | *-ești* | *vorb_ești_* | *locui_ești_*
+| *el / ea* | *-ește* | *vorb_ește_* | *locui_ește_*
+| *noi* | *-im* | *vorb_im_* | *locu_im_*
+| *voi* | *-iți* | *vorb_iți_* | *locu_iți_*
+| *ei / ele* | *-esc* | *vorb_esc_* | *locui_esc_*
+^ Модель 2: без добавки
+| Хто | *a dormi* | *a veni* | *a ieși*
+| *eu* | *dorm* | *vin* | *ies*
+| *tu* | *dormi* | *vii* | *ieși*
+| *el / ea* | *doarme* | *vine* | *iese*
+| *noi* | *dormim* | *venim* | *ieșim*
+| *voi* | *dormiți* | *veniți* | *ieșiți*
+| *ei / ele* | *dorm* | *vin* | *ies*
+Сюди ж: *a fugi* (бігти), *a simți* (відчувати), *a auzi* (чути), *a muri*.
+^ Модель 3: на -î з -ăsc
+| Хто | *a hotărî* | *a urî* (ненавидіти)
+| *eu* | *hotăr_ăsc_* | *ur_ăsc_*
+| *tu* | *hotăr_ăști_* | *ur_ăști_*
+| *el / ea* | *hotăr_ăște_* | *ur_ăște_*
+| *noi* | *hotăr_âm_* | *ur_âm_*
+| *voi* | *hotăr_âți_* | *ur_âți_*
+| *ei / ele* | *hotăr_ăsc_* | *ur_ăsc_*
+*a coborî* — без добавки й з *oa*: *cobor, cobori, coboară, coborâm, coborâți, coboară*.
+== steps
+Кінець *-i* чи *-î*? Це IV група.
+Слово з короткого списку (*dormi, veni, ieși, fugi, simți, auzi*)? → модель 2, без добавки.
+Інакше бери *-esc, -ești, -ește*.
+На *-î* → *-ăsc, -ăști, -ăște*.
+«Ми» та «ви» — без добавки: *vorbim, vorbiți; hotărâm, hotărâți*.
+== examples
+Vorbesc ucraineană, engleză și puțin română. | Я розмовляю українською, англійською і трохи румунською.
+Unde locuiești? | Де ти живеш?
+Ea citește o carte interesantă. | Вона читає цікаву книжку.
+Iubesc muntele. | Я люблю гори.
+Vii la film cu noi? | Йдеш із нами в кіно?
+Copilul doarme. | Дитина спить.
+Ieșim în oraș sâmbăta. | Щосуботи ми виходимо в місто.
+Ei hotărăsc mâine. | Вони вирішать завтра.
+Cobor la prima stație. | Я виходжу на першій зупинці.
+Mulțumesc pentru ajutor! | Дякую за допомогу!
+== mistakes
+Eu vorb română. | Eu vorbesc română. | *a vorbi* потребує добавки *-esc*.
+Noi vorbeștim. | Noi vorbim. | «Ми» — без добавки.
+Eu venesc mâine. | Eu vin mâine. | *a veni* — без добавки: *vin, vii, vine*.
+El dorme. | El doarme. | Перед *-e* наголошене *o* стає *oa*.
+Tu citesci mult. | Tu citești mult. | Перед *-i* сполучення *sc* стає *șt*.
+Ei vorbește română. | Ei vorbesc română. | У IV групі «вони» = «я»: *vorbesc*. *vorbește* — це «він».
+== remember
+*-esc, -ești, -ește, -im, -iți, -esc*.
+Без добавки: *dorm, vin, ies, fug, simt, aud*.
+На *-î*: *-ăsc, -ăști, -ăște, -âm, -âți, -ăsc*.
+Вони = я: *ei vorbesc, ei vin, ei dorm*.
+== ex
+c | conj-esc | *Eu ___ română.* (*a vorbi*) | Я розмовляю румунською. | vorbesc / vorb / vorbez | Добавка *-esc*.
+c | conj-esc | *Unde ___ tu?* (*a locui*) | Де ти живеш? | locuiești / locui / locuiesci | «ти» → *-ești*.
+c | conj-esc | *Noi ___ o carte.* (*a citi*) | Ми читаємо книжку. | citim / citeștem / citem | «ми» — без добавки.
+c | conj-esc | *Ea ___ mult.* (*a munci*) | Вона багато працює. | muncește / munce / muncesc | «вона» → *-ește*.
+c | conj4 | *Eu ___ mâine.* (*a veni*) | Я прийду завтра. | vin / venesc / ven | *a veni* — без добавки, *vin*.
+c | conj4 | *Copilul ___.* (*a dormi*) | Дитина спить. | doarme / dorme / dormește | *o → oa* перед *-e*.
+c | conj-esc | *El ___ repede.* (*a hotărî*) | Він швидко вирішує. | hotărăște / hotărește / hotără | На *-î* → *-ăște*.
+t | conj-esc | Постав *a vorbi* в потрібну форму. | eu = vorbesc ; tu = vorbești ; el = vorbește ; noi = vorbim ; voi = vorbiți ; ei = vorbesc | Добавка всюди, крім «ми» та «ви».
+t | conj4 | Постав *a veni* в потрібну форму. | eu = vin ; tu = vii ; ea = vine ; noi = venim ; voi = veniți ; ele = vin | «ти» → *vii*: літера *n* зникає.
+t | conj4 | Постав форму «я». Стеж, де є добавка. | a citi = citesc ; a dormi = dorm ; a iubi = iubesc ; a ieși = ies ; a hotărî = hotărăsc ; a fugi = fug | *dorm, ies, fug* — без добавки.
+i | conj-esc | Ei ___ la Suceava. (*a locui*) | Вони живуть у Сучаві. | locuiesc | «вони» = «я».
+i | conj4 | Noi ___ în oraș. (*a ieși*) | Ми виходимо в місто. | ieșim | «ми» → *-im*.
+i | conj-esc | ___ pentru ajutor! (*a mulțumi*, eu) | Дякую за допомогу! | Mulțumesc | Це дієслово: «(я) дякую».
+o | conj-esc | Вона читає цікаву книжку. | Ea citește o carte interesantă. | citesc, interesant | «вона» → *citește*.
+o | conj4 | Ти йдеш із нами в кіно? | Vii la film cu noi? / Vii cu noi la film? | vin, vine | «ти» → *vii*.
+r | conj-esc | Я живу в Сучаві. | Locuiesc la Suceava. / Locuiesc în Suceava. / Eu locuiesc la Suceava. / Eu locuiesc în Suceava. | «я» → *locuiesc*.
+r | conj-esc | Я розмовляю українською і трохи румунською. | Vorbesc ucraineană și puțin română. / Vorbesc ucraineană și puțină română. / Eu vorbesc ucraineană și puțin română. | Мова — без артикля й без «на».
+r | conj4 | Вони прийдуть завтра. | Ei vin mâine. / Vin mâine. / Ele vin mâine. / Mâine ei vin. | Про близькі плани — теперішній час.

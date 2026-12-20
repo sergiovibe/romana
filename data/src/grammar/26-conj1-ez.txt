@@ -1,0 +1,74 @@
+title: I дієвідміна з добавкою -ez: a lucra
+lead: lucrez, lucrezi, lucrează. Між основою і закінченням з'являється -ez-.
+== what
+Половина дієслів на *-a* у теперішньому часі вставляє добавку: *a lucra → lucr_ez_* («я працюю»).
+Серед них дуже потрібні: *a lucra* (працювати), *a studia* (навчатися), *a vizita* (відвідувати), *a desena* (малювати), *a dansa* (танцювати), *a fotografia*.
+== compare
+Схоже на наше «-ува-»: «мал**ю**ю», «танц**ю**ю», «фотограф**ую**». Міжнародні слова, які українською мають **-увати**, румунською майже завжди беруть *-ez*:
+- копі**ювати** → *a copia → copi_ez_*;
+- паркувати → *a parca → parch_ez_*;
+- коментувати, фотографувати, танцювати — так само.
+== formula
+^ a lucra
+| Хто | Закінчення | Форма
+| *eu* | *-ez* | *lucr_ez_*
+| *tu* | *-ezi* | *lucr_ezi_*
+| *el / ea* | *-ează* | *lucr_ează_*
+| *noi* | *-ăm* | *lucr_ăm_*
+| *voi* | *-ați* | *lucr_ați_*
+| *ei / ele* | *-ează* | *lucr_ează_*
+**У «ми» та «ви» добавки нема!** Там звичайні *-ăm, -ați*.
+^ Дієслова на -ia: a studia
+| Хто | Форма
+| *eu* | *studi_ez_*
+| *tu* | *studi_ezi_*
+| *el / ea* | *studi_ază_*
+| *noi* | *studi_em_*
+| *voi* | *studi_ați_*
+| *ei / ele* | *studi_ază_*
+Після *i* пишемо *-ază* (не *-ează*) і *-em* (не *-ăm*).
+Якщо основа на *c* або *g*, перед *e* з'являється *h*, щоб зберегти звук: *a parca → par_ch_ez*.
+== steps
+Відкинь *-a*: *lucra → lucr-*.
+Це дієслово з *-ez*? Перевір у словнику форму «я». Слово схоже на міжнародне — майже напевно так.
+«Я, ти, він, вони» → добавка: *-ez, -ezi, -ează, -ează*.
+«Ми, ви» → **без** добавки: *-ăm, -ați*.
+Основа на *-i*? Пиши *-ază* та *-em*: *studiază, studiem*.
+== examples
+Lucrez la un restaurant. | Я працюю в ресторані.
+Unde lucrezi? | Де ти працюєш?
+Tata lucrează la o firmă. | Тато працює у фірмі.
+Studiez la Suceava. | Я навчаюся в Сучаві.
+Noi studiem limba română. | Ми вивчаємо румунську мову.
+Ei vizitează un muzeu. | Вони відвідують музей.
+Copilul desenează o casă. | Дитина малює будинок.
+Dansați foarte bine! | Ви дуже добре танцюєте!
+Fotografiez orașul. | Я фотографую місто.
+== mistakes
+Eu lucru la o bancă. | Eu lucrez la o bancă. | *a lucra* потребує добавки *-ez*. *lucru* — це «річ, справа».
+Noi lucrezăm. | Noi lucrăm. | У «ми» та «ви» добавки нема.
+Ea studiează. | Ea studiază. | Після *i* пишемо *-ază*.
+Noi studiăm. | Noi studiem. | Після *i* — *-em*.
+El pleacează. | El pleacă. | *a pleca* без добавки. Її мають не всі.
+== remember
+*-ez, -ezi, -ează, -ăm, -ați, -ează*.
+«Ми» і «ви» — без добавки.
+Після *i*: *studi_ază_, studi_em_*.
+Міжнародне слово на «-увати» → майже завжди *-ez*.
+== ex
+c | conj-ez | *Eu ___ la o bancă.* (*a lucra*) | Я працюю в банку. | lucrez / lucru / lucresc | «я» → *-ez*.
+c | conj-ez | *Noi ___ mult.* (*a lucra*) | Ми багато працюємо. | lucrăm / lucrezăm / lucrem | «ми» — без добавки.
+c | conj-ez | *Ana ___ la drept.* (*a studia*) | Ана навчається на правничому. | studiază / studiează / studie | Після *i* → *-ază*.
+c | conj-ez | *Noi ___ română.* (*a studia*) | Ми вивчаємо румунську. | studiem / studiăm / studiezem | Після *i* → *-em*.
+c | conj-ez | *Copiii ___.* (*a desena*) | Діти малюють. | desenează / desenez / desenă | «вони» = «він» → *-ează*.
+c | conj-ez | *Unde ___ tu?* (*a lucra*) | Де ти працюєш? | lucrezi / lucri / lucrez | «ти» → *-ezi*.
+t | conj-ez | Постав *a lucra* в потрібну форму. | eu = lucrez ; tu = lucrezi ; el = lucrează ; noi = lucrăm ; voi = lucrați ; ei = lucrează | Добавка всюди, крім «ми» та «ви».
+t | conj-ez | Постав *a studia* в потрібну форму. | eu = studiez ; tu = studiezi ; ea = studiază ; noi = studiem ; voi = studiați ; ele = studiază | Після *i*: *-ază* і *-em*.
+t | conj-ez | Постав форму «я». Обережно: два дієслова без добавки! | a vizita = vizitez ; a dansa = dansez ; a pleca = plec ; a copia = copiez ; a cânta = cânt | *a pleca* і *a cânta* — без *-ez*.
+i | conj-ez | Tata ___ la o firmă. (*a lucra*) | Тато працює у фірмі. | lucrează | «він» → *-ează*.
+i | conj-ez | Voi ___ un muzeu azi? (*a vizita*) | Ви відвідуєте сьогодні музей? | vizitați | «ви» — без добавки.
+i | conj-ez | Eu ___ la universitate. (*a studia*) | Я навчаюся в університеті. | studiez | «я» → *-ez*.
+o | conj-ez | Де ти працюєш? | Unde lucrezi? | lucru, lucrați | Питальне слово + дієслово.
+o | conj-ez | Ми вивчаємо румунську мову. | Noi studiem limba română. / Studiem limba română. | studiez, română | «ми» → *studiem*.
+r | conj-ez | Я працюю в ресторані. | Lucrez la un restaurant. / Eu lucrez la un restaurant. / Lucrez într-un restaurant. / Eu lucrez într-un restaurant. | «я» → *lucrez*.
+r | conj-ez | Вона навчається в Сучаві. | Ea studiază la Suceava. / Studiază la Suceava. / Ea studiază în Suceava. / Studiază în Suceava. | Після *i* → *-ază*.

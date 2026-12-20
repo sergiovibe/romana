@@ -1,0 +1,70 @@
+title: II дієвідміна: a vedea і a putea
+lead: Група маленька, але в ній «бачити» і «могти». Без них ні дня.
+== what
+До II дієвідміни належить лише десяток дієслів на наголошене *-ea*: *a vedea* (бачити), *a putea* (могти), *a plăcea* (подобатися), *a cădea* (падати), *a tăcea* (мовчати), *a părea* (здаватися).
+Найважливіше — *a putea*: з ним можна щось попросити, пояснити й відмовити.
+== compare
+«Можу» українською змінює приголосний: «мо**ж**у — мо**г**ти». Румунською *a putea* змінює голосну: *p_o_t — p_oa_te — p_u_tem*.
+Після «можу» ми ставимо інфінітив: «можу **прийти**». Румунською є два способи, обидва правильні:
+| Спосіб | Приклад | Де почуєш
+| інфінітив **без** *a* | *Pot _veni_ mâine.* | у книжках, на письмі
+| *să* + форма | *Pot _să vin_ mâine.* | у розмові, найчастіше
+== formula
+^ Закінчення: —, -i, -e, -em, -eți, —
+| Хто | *a vedea* | *a putea* | *a tăcea*
+| *eu* | *văd* | *pot* | *tac*
+| *tu* | *vezi* | *poți* | *taci*
+| *el / ea* | *vede* | *poate* | *tace*
+| *noi* | *vedem* | *putem* | *tăcem*
+| *voi* | *vedeți* | *puteți* | *tăceți*
+| *ei / ele* | *văd* | *pot* | *tac*
+- «я» = «вони»: *văd — văd, pot — pot*.
+- «ти»: *d → z, t → ț*: *ve_z_i, po_ț_i*.
+= a putea + інфінітив без a
+= a putea + să + форма за особою
+Заперечення — перед *putea*: *_Nu_ pot veni.*
+== steps
+Відкинь *-ea*: *vedea → ved-*.
+Додай закінчення: *—, -i, -e, -em, -eți, —*.
+Для «я» і «вони» перевір голосну: *v_ă_d, p_o_t, c_a_d*.
+Хочеш сказати «можу щось зробити»? Постав *pot, poți, poate…*
+Далі або інфінітив без *a* (*pot merge*), або *să* + форма (*pot să merg*).
+== examples
+Văd o mașină roșie. | Я бачу червону машину.
+Vezi casa aceea? | Бачиш той дім?
+Nu văd bine fără ochelari. | Я погано бачу без окулярів.
+Pot să vin mâine? | Можна мені прийти завтра?
+Nu pot vorbi acum. | Я зараз не можу говорити.
+Puteți repeta, vă rog? | Можете повторити, будь ласка?
+Poți să mă ajuți? | Можеш мені допомогти?
+Putem merge la film diseară. | Ми можемо піти в кіно сьогодні ввечері.
+Elevii tac și ascultă. | Учні мовчать і слухають.
+== mistakes
+Eu ved o casă. | Eu văd o casă. | Для «я» голосна стає *ă*: *văd*.
+Pot a veni mâine. | Pot veni mâine. | Після *putea* інфінітив без *a*.
+Pot să venim. (про себе) | Pot să vin. | Після *să* дієслово має ту саму особу: «я».
+El pote veni. | El poate veni. | «він» → *p_oa_te*.
+Pot nu veni. | Nu pot veni. | *nu* стоїть перед *pot*.
+Ei vede marea. | Ei văd marea. | «вони» = «я» → *văd*.
+== remember
+*văd, vezi, vede, vedem, vedeți, văd*.
+*pot, poți, poate, putem, puteți, pot*.
+*Pot merge* = *Pot să merg*. Ніколи не *pot a merge*.
+*Puteți repeta, vă rog?* — рятівна фраза на усному іспиті.
+== ex
+c | conj2 | *Eu ___ o casă.* (*a vedea*) | Я бачу будинок. | văd / ved / vede | «я» → *văd*.
+c | conj2 | *Tu ___ muntele?* (*a vedea*) | Ти бачиш гору? | vezi / vedi / vede | «ти» → *-i*, *d → z*.
+c | conj2 | *Ea ___ veni mâine.* (*a putea*) | Вона може прийти завтра. | poate / pote / pot | «вона» → *poate*.
+c | conj2 | *Noi ___ merge la film.* (*a putea*) | Ми можемо піти в кіно. | putem / potem / poatem | «ми» → *putem*, голосна *u*.
+c | putea | *Nu pot ___ acum.* | Я зараз не можу говорити. | vorbi / a vorbi / vorbesc | Після *pot* — інфінітив без *a*.
+c | putea | *Pot ___ vin mâine?* | Можна мені прийти завтра? | să / a / că | Другий спосіб: *să* + форма за особою.
+t | conj2 | Постав *a putea* в потрібну форму. | eu = pot ; tu = poți ; el = poate ; noi = putem ; voi = puteți ; ei = pot | Голосна: *o — o — oa — u — u — o*.
+t | conj2 | Постав *a vedea* в потрібну форму. | eu = văd ; tu = vezi ; ea = vede ; noi = vedem ; voi = vedeți ; ele = văd | «я» = «вони».
+t | putea | Скажи інакше: інфінітив → *să*. | Pot merge = Pot să merg ; Poți veni = Poți să vii ; Putem pleca = Putem să plecăm | Після *să* дієслово стоїть у тій самій особі, що й *a putea*.
+i | conj2 | ___ repeta, vă rog? (*a putea*) | Можете повторити, будь ласка? | Puteți | Ввічливо → форма «ви».
+i | conj2 | Ei ___ marea. (*a vedea*) | Вони бачать море. | văd | «вони» = «я».
+i | putea | Nu ___ veni azi. (*a putea*, eu) | Я не можу прийти сьогодні. | pot | *nu* + *pot*.
+o | putea | Можеш прийти завтра? | Poți să vii mâine? | a, veni | *poți* + *să* + *vii* — обидва «ти».
+o | putea | Я не можу зараз говорити. | Nu pot vorbi acum. / Acum nu pot vorbi. | a, vorbesc | *nu* перед *pot*, далі інфінітив без *a*.
+r | putea | Ми можемо піти в кіно. | Putem merge la film. / Putem să mergem la film. / Putem merge la cinema. / Putem să mergem la cinema. / Noi putem merge la film. | Обидва способи правильні.
+r | conj2 | Я бачу червону машину. | Văd o mașină roșie. / Eu văd o mașină roșie. | *a vedea*, «я» → *văd*.

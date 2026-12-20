@@ -1,0 +1,74 @@
+title: Інфінітив і чотири дієвідміни
+lead: Подивися на кінець дієслова у словнику, і ти вже знаєш, як воно змінюється.
+== what
+Інфінітив — це форма зі словника: «читати, робити, йти». Румунською перед нею стоїть *a*: *a citi, a face, a merge*.
+За останньою літерою всі дієслова діляться на чотири групи — дієвідміни. Група підказує закінчення для «я, ти, він…».
+== compare
+В українській дві дієвідміни: «пиш**еш**» і «говор**иш**». У румунській чотири, зато впізнати їх легше: досить подивитися на кінець інфінітива.
+| Українською | Румунською | Група
+| працювати | *a lucr_a_* | I
+| бачити | *a ved_ea_* | II
+| робити | *a fac_e_* | III
+| говорити | *a vorb_i_* | IV
+Головне: в реченні інфінітив майже не вживаємо. «Я хочу **йти**» — це *Vreau să merg*, дослівно «хочу, щоб іду» (тема 38).
+== formula
+^ Чотири групи
+| Група | Кінець | Приклади
+| I | *-a* | *a pleca, a lucra, a cânta*
+| II | *-ea* | *a vedea, a putea, a avea*
+| III | *-e* | *a merge, a face, a scrie*
+| IV | *-i* або *-î* | *a vorbi, a citi, a hotărî*
+^ Закінчення теперішнього часу
+| Хто | I *a pleca* | II *a vedea* | III *a merge* | IV *a fugi*
+| *eu* | *plec* | *văd* | *merg* | *fug*
+| *tu* | *plec_i_* | *vez_i_* | *merg_i_* | *fug_i_*
+| *el / ea* | *pleac_ă_* | *ved_e_* | *merg_e_* | *fug_e_*
+| *noi* | *plec_ăm_* | *ved_em_* | *merg_em_* | *fug_im_*
+| *voi* | *plec_ați_* | *ved_eți_* | *merg_eți_* | *fug_iți_*
+| *ei / ele* | *pleac_ă_* | *văd* | *merg* | *fug*
+Три речі, спільні для всіх:
+- «ти» завжди має *-i* в кінці;
+- «ви» завжди закінчується на *-ți*;
+- «вони» дорівнює **«він»** у I групі (*pleacă*) і **«я»** в решті (*merg*).
+У I та IV групах багато дієслів вставляє добавку *-ez-* або *-esc-*: *lucr_ez_, vorb_esc_* (теми 26 і 29).
+== steps
+Знайди інфінітив і відкинь *a* спереду: *a merge → merge*.
+Подивися на кінець: *-a, -ea, -e, -i / -î*. Це група.
+Відкинь кінець: *merg-*. Це основа.
+Спитай: **хто** діє? Візьми закінчення з таблиці.
+Перевір, чи нема добавки *-ez* або *-esc*. Словник її показує.
+== examples
+Eu merg la universitate. | Я йду до університету.
+Tu vorbești bine română. | Ти добре говориш румунською.
+El pleacă mâine. | Він їде завтра.
+Noi vedem marea. | Ми бачимо море.
+Voi citiți o carte. | Ви читаєте книжку.
+Ei fac temele acasă. | Вони роблять домашнє завдання вдома.
+Ea scrie o scrisoare. | Вона пише листа.
+Lucrez la o bancă. | Я працюю в банку.
+== mistakes
+Eu a merge la școală. | Eu merg la școală. | Інфінітив у реченні треба змінити за особою.
+Eu merge acasă. | Eu merg acasă. | *merge* — це «він іде». Для «я» закінчення зазвичай нема.
+Ei merge la film. | Ei merg la film. | У III групі «вони» = «я»: *merg*.
+Ei pleac mâine. | Ei pleacă mâine. | У I групі «вони» = «він»: *pleacă*.
+Noi mergim acasă. | Noi mergem acasă. | *-im* лише для IV групи. III має *-em*.
+== remember
+I *-a*, II *-ea*, III *-e*, IV *-i / -î*.
+«ти» → *-i*, «ви» → *-ți*, «ми» → *-m*.
+I група: вони = він. Решта: вони = я.
+== ex
+c | verb-group | До якої групи належить *a pleca*? | - | I / II / III / IV | Кінець *-a* → I група.
+c | verb-group | До якої групи належить *a vedea*? | - | II / I / III / IV | Кінець *-ea* → II група. Не сплутай із простим *-a*.
+c | verb-group | До якої групи належить *a scrie*? | - | III / I / II / IV | Кінець *-e* → III група.
+c | verb-group | До якої групи належить *a hotărî*? | - | IV / I / II / III | Кінець *-î* → теж IV група.
+c | verb-form | *Noi ___ la film.* (*a merge*) | Ми йдемо в кіно. | mergem / mergim / mergăm | III група, «ми» → *-em*.
+c | verb-form | *Ei ___ la film.* (*a merge*) | Вони йдуть у кіно. | merg / merge / mergă | У III групі «вони» = «я» → *merg*.
+c | verb-form | *Ei ___ mâine.* (*a pleca*) | Вони їдуть завтра. | pleacă / plec / plecă | У I групі «вони» = «він» → *pleacă*.
+c | verb-form | *Tu ___ repede.* (*a fugi*) | Ти швидко біжиш. | fugi / fuge / fug | «ти» → завжди *-i*.
+t | verb-form | Постав *a merge* у потрібну форму. | eu = merg ; tu = mergi ; el = merge ; noi = mergem ; voi = mergeți ; ei = merg | Найважливіше дієслово руху. Вивчи напам'ять.
+t | verb-group | Напиши інфінітив без *a*. | eu plec = pleca ; eu văd = vedea ; eu fac = face ; eu citesc = citi ; eu scriu = scrie | Саме цю форму шукаємо у словнику.
+i | verb-form | Eu ___ la universitate. (*a merge*) | Я йду до університету. | merg | «я» → основа без закінчення.
+i | verb-form | Voi ___ marea. (*a vedea*) | Ви бачите море. | vedeți | «ви» → *-eți*.
+o | verb-form | Він їде завтра. | El pleacă mâine. / Mâine el pleacă. | plec, pleci | «він» у I групі → *-ă*.
+r | verb-form | Ми йдемо додому. | Mergem acasă. / Noi mergem acasă. | «ми» → *mergem*.
+r | verb-form | Вони роблять домашнє завдання. | Ei fac temele. / Fac temele. / Ei fac tema. / Ele fac temele. / Fac tema. | «вони» у III групі = «я» → *fac*.

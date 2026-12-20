@@ -1,0 +1,530 @@
+{
+ "n": 30,
+ "title": "Неправильні дієслова: a lua, a da, a sta, a mânca, a bea, a vrea, a ști",
+ "lead": "Сім дієслів, що не слухаються правил. Зате саме їх кажуть щодня.",
+ "what": [
+  "Брати, давати, стояти, їсти, пити, хотіти, знати. Їхні форми треба просто вивчити, як вірш. Їх небагато, і вони трапляються в кожній розмові."
+ ],
+ "compare": [
+  "В українській теж найчастіші слова — найхимерніші: «я їм, ти їси, вони їдять», «дам, даси, дасть». Румунські *mănânc, dau, stau* — з тієї самої категорії.",
+  "*a sta* ширше за «стояти». Воно означає «жити, перебувати, сидіти, залишатися»: *Stau la cămin* — «Я живу в гуртожитку»; *Stau acasă* — «Сиджу вдома»; *Stau pe scaun* — «Сиджу на стільці»."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "a da, a sta, a lua",
+    "head": [
+     "Хто",
+     "*a da* (давати)",
+     "*a sta* (бути, стояти)",
+     "*a lua* (брати)"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*dau*",
+      "*stau*",
+      "*iau*"
+     ],
+     [
+      "*tu*",
+      "*dai*",
+      "*stai*",
+      "*iei*"
+     ],
+     [
+      "*el / ea*",
+      "*dă*",
+      "*stă*",
+      "*ia*"
+     ],
+     [
+      "*noi*",
+      "*dăm*",
+      "*stăm*",
+      "*luăm*"
+     ],
+     [
+      "*voi*",
+      "*dați*",
+      "*stați*",
+      "*luați*"
+     ],
+     [
+      "*ei / ele*",
+      "*dau*",
+      "*stau*",
+      "*iau*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "a bea, a vrea, a mânca",
+    "head": [
+     "Хто",
+     "*a bea* (пити)",
+     "*a vrea* (хотіти)",
+     "*a mânca* (їсти)"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*beau*",
+      "*vreau*",
+      "*mănânc*"
+     ],
+     [
+      "*tu*",
+      "*bei*",
+      "*vrei*",
+      "*mănânci*"
+     ],
+     [
+      "*el / ea*",
+      "*bea*",
+      "*vrea*",
+      "*mănâncă*"
+     ],
+     [
+      "*noi*",
+      "*bem*",
+      "*vrem*",
+      "*mâncăm*"
+     ],
+     [
+      "*voi*",
+      "*beți*",
+      "*vreți*",
+      "*mâncați*"
+     ],
+     [
+      "*ei / ele*",
+      "*beau*",
+      "*vor*",
+      "*mănâncă*"
+     ]
+    ]
+   }
+  },
+  "*a ști* (знати): *știu, știi, știe, știm, știți, știu*.",
+  {
+   "table": {
+    "cap": "Голосна під наголосом: o / oa / u",
+    "head": [
+     "Хто",
+     "*a putea*",
+     "*a ruga* (просити)"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*p_o_t*",
+      "*r_o_g*"
+     ],
+     [
+      "*el / ea*",
+      "*p_oa_te*",
+      "*r_oa_gă*"
+     ],
+     [
+      "*noi*",
+      "*p_u_tem*",
+      "*r_u_găm*"
+     ]
+    ]
+   }
+  },
+  "Правило просте: наголос на цій голосній — *o* або *oa*; наголос перейшов далі — *u*."
+ ],
+ "steps": [
+  "Упізнай дієслово з цього списку.",
+  "*da, sta* йдуть парою: *dau — stau, dai — stai, dă — stă*.",
+  "*bea, vrea* йдуть парою: *beau — vreau, bei — vrei, bem — vrem*. Різниця лише у «вони»: *beau*, але *vor*.",
+  "*a mânca*: довга форма *mănânc-* для «я, ти, він, вони», коротка *mânc-* для «ми, ви».",
+  "*a lua*: *iau, iei, ia* — а «ми, ви» повертаються до *lu-*."
+ ],
+ "examples": [
+  {
+   "ro": "Vreau o cafea, vă rog.",
+   "ua": "Каву, будь ласка."
+  },
+  {
+   "ro": "Ce vrei să mănânci?",
+   "ua": "Що ти хочеш їсти?"
+  },
+  {
+   "ro": "Dimineața beau ceai și mănânc pâine cu brânză.",
+   "ua": "Вранці я п'ю чай і їм хліб із сиром."
+  },
+  {
+   "ro": "Stau la cămin.",
+   "ua": "Я живу в гуртожитку."
+  },
+  {
+   "ro": "Iau autobuzul de la gară.",
+   "ua": "Я сідаю на автобус біля вокзалу."
+  },
+  {
+   "ro": "Îmi dai telefonul, te rog?",
+   "ua": "Даси мені телефон, будь ласка?"
+  },
+  {
+   "ro": "Nu știu unde este gara.",
+   "ua": "Я не знаю, де вокзал."
+  },
+  {
+   "ro": "Ei vor să învețe română.",
+   "ua": "Вони хочуть вивчати румунську."
+  },
+  {
+   "ro": "Luăm masa la ora unu.",
+   "ua": "Ми обідаємо о першій."
+  },
+  {
+   "ro": "Vă rog să repetați.",
+   "ua": "Прошу Вас повторити."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Eu vreu o cafea.",
+   "good": "Eu vreau o cafea.",
+   "why": "*vreau* — три голосні: *eau*."
+  },
+  {
+   "bad": "Ei vreau acasă.",
+   "good": "Ei vor acasă.",
+   "why": "«вони хочуть» → *vor*. Це єдина особлива форма."
+  },
+  {
+   "bad": "Noi mănâncăm.",
+   "good": "Noi mâncăm.",
+   "why": "«ми, ви» — коротка основа *mânc-*."
+  },
+  {
+   "bad": "Eu lua autobuzul.",
+   "good": "Eu iau autobuzul.",
+   "why": "«я» → *iau*, «ми» → *luăm*."
+  },
+  {
+   "bad": "El dau o carte.",
+   "good": "El dă o carte.",
+   "why": "*dau* — «я» або «вони». «він» → *dă*."
+  },
+  {
+   "bad": "Stau în picioare acasă. (про «сиджу вдома»)",
+   "good": "Stau acasă.",
+   "why": "*a sta* саме означає «бути вдома». *în picioare* — лише про «стояти на ногах»."
+  }
+ ],
+ "remember": [
+  "*dau, dai, dă, dăm, dați, dau*; так само *stau*.",
+  "*vreau, vrei, vrea, vrem, vreți, _vor_*.",
+  "*mănânc, mănânci, mănâncă, mâncăm, mâncați, mănâncă*.",
+  "*iau, iei, ia, luăm, luați, iau*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Eu ___ o cafea.* (*a vrea*)",
+   "ua": "Я хочу каву.",
+   "opts": [
+    "vreau",
+    "vreu",
+    "vrea"
+   ],
+   "a": 0,
+   "why": "«я» → *vreau*.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "choice",
+   "q": "*Ei ___ ceai.* (*a vrea*)",
+   "ua": "Вони хочуть чаю.",
+   "opts": [
+    "vor",
+    "vreau",
+    "vrea"
+   ],
+   "a": 0,
+   "why": "Особлива форма «вони» → *vor*.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana ___ un măr.* (*a mânca*)",
+   "ua": "Ана їсть яблуко.",
+   "opts": [
+    "mănâncă",
+    "mâncă",
+    "mănânce"
+   ],
+   "a": 0,
+   "why": "Довга основа, *-ă*.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "choice",
+   "q": "*Noi ___ la cantină.* (*a mânca*)",
+   "ua": "Ми їмо в їдальні.",
+   "opts": [
+    "mâncăm",
+    "mănâncăm",
+    "mâncem"
+   ],
+   "a": 0,
+   "why": "«ми» — коротка основа.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "choice",
+   "q": "*Tu ___ autobuzul?* (*a lua*)",
+   "ua": "Ти сідаєш на автобус?",
+   "opts": [
+    "iei",
+    "iai",
+    "lui"
+   ],
+   "a": 0,
+   "why": "*iau, iei, ia*.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "choice",
+   "q": "*El ___ acasă azi.* (*a sta*)",
+   "ua": "Він сьогодні вдома.",
+   "opts": [
+    "stă",
+    "stau",
+    "sta"
+   ],
+   "a": 0,
+   "why": "«він» → *stă*.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a vrea* в потрібну форму.",
+   "rows": [
+    [
+     "eu",
+     "vreau"
+    ],
+    [
+     "tu",
+     "vrei"
+    ],
+    [
+     "el",
+     "vrea"
+    ],
+    [
+     "noi",
+     "vrem"
+    ],
+    [
+     "voi",
+     "vreți"
+    ],
+    [
+     "ei",
+     "vor"
+    ]
+   ],
+   "why": "Лише «вони» не за зразком.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a mânca* в потрібну форму.",
+   "rows": [
+    [
+     "eu",
+     "mănânc"
+    ],
+    [
+     "tu",
+     "mănânci"
+    ],
+    [
+     "ea",
+     "mănâncă"
+    ],
+    [
+     "noi",
+     "mâncăm"
+    ],
+    [
+     "voi",
+     "mâncați"
+    ],
+    [
+     "ele",
+     "mănâncă"
+    ]
+   ],
+   "why": "Довга — коротка — довга.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a lua* в потрібну форму.",
+   "rows": [
+    [
+     "eu",
+     "iau"
+    ],
+    [
+     "tu",
+     "iei"
+    ],
+    [
+     "el",
+     "ia"
+    ],
+    [
+     "noi",
+     "luăm"
+    ],
+    [
+     "voi",
+     "luați"
+    ],
+    [
+     "ei",
+     "iau"
+    ]
+   ],
+   "why": "«ми, ви» → *lu-*.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "table",
+   "q": "Постав форму «він / вона».",
+   "rows": [
+    [
+     "a da",
+     "dă"
+    ],
+    [
+     "a sta",
+     "stă"
+    ],
+    [
+     "a bea",
+     "bea"
+    ],
+    [
+     "a ști",
+     "știe"
+    ],
+    [
+     "a putea",
+     "poate"
+    ],
+    [
+     "a ruga",
+     "roagă"
+    ]
+   ],
+   "why": "*o → oa* в *poate, roagă*.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "input",
+   "q": "Dimineața eu ___ ceai. (*a bea*)",
+   "ua": "Вранці я п'ю чай.",
+   "a": [
+    "beau"
+   ],
+   "why": "*beau* як *vreau*.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "input",
+   "q": "Nu ___ unde este gara. (*a ști*, eu)",
+   "ua": "Я не знаю, де вокзал.",
+   "a": [
+    "știu"
+   ],
+   "why": "*știu, știi, știe*.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "input",
+   "q": "Unde ___ voi? (*a sta*)",
+   "ua": "Де ви живете?",
+   "a": [
+    "stați"
+   ],
+   "why": "*a sta* — «жити, бути».",
+   "rule": "neregulat"
+  },
+  {
+   "t": "order",
+   "ua": "Що ви хочете?",
+   "ro": [
+    "Ce vreți?"
+   ],
+   "extra": [
+    "vrei",
+    "vor"
+   ],
+   "why": "«ви» → *vreți*.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "order",
+   "ua": "Вранці я п'ю чай.",
+   "ro": [
+    "Dimineața beau ceai.",
+    "Beau ceai dimineața."
+   ],
+   "extra": [
+    "bea",
+    "dimineață"
+   ],
+   "why": "«Вранці» → *dimineața*.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "tr",
+   "ua": "Я хочу каву.",
+   "ro": [
+    "Vreau o cafea.",
+    "Eu vreau o cafea.",
+    "Vreau cafea.",
+    "Eu vreau cafea."
+   ],
+   "why": "«я» → *vreau*.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "tr",
+   "ua": "Вони їдять у їдальні.",
+   "ro": [
+    "Ei mănâncă la cantină.",
+    "Mănâncă la cantină.",
+    "Ele mănâncă la cantină."
+   ],
+   "why": "«вони» = «він» → *mănâncă*.",
+   "rule": "neregulat"
+  },
+  {
+   "t": "tr",
+   "ua": "Я живу в гуртожитку.",
+   "ro": [
+    "Stau la cămin.",
+    "Locuiesc la cămin.",
+    "Stau în cămin.",
+    "Locuiesc în cămin.",
+    "Locuiesc într-un cămin.",
+    "Stau într-un cămin."
+   ],
+   "why": "*a sta* і *a locui* тут однакові.",
+   "rule": "neregulat"
+  }
+ ]
+}

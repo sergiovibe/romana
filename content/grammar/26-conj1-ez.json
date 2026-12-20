@@ -1,0 +1,432 @@
+{
+ "n": 26,
+ "title": "I дієвідміна з добавкою -ez: a lucra",
+ "lead": "lucrez, lucrezi, lucrează. Між основою і закінченням з'являється -ez-.",
+ "what": [
+  "Половина дієслів на *-a* у теперішньому часі вставляє добавку: *a lucra → lucr_ez_* («я працюю»).",
+  "Серед них дуже потрібні: *a lucra* (працювати), *a studia* (навчатися), *a vizita* (відвідувати), *a desena* (малювати), *a dansa* (танцювати), *a fotografia*."
+ ],
+ "compare": [
+  "Схоже на наше «-ува-»: «мал**ю**ю», «танц**ю**ю», «фотограф**ую**». Міжнародні слова, які українською мають **-увати**, румунською майже завжди беруть *-ez*:",
+  {
+   "ul": [
+    "копі**ювати** → *a copia → copi_ez_*;",
+    "паркувати → *a parca → parch_ez_*;",
+    "коментувати, фотографувати, танцювати — так само."
+   ]
+  }
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "a lucra",
+    "head": [
+     "Хто",
+     "Закінчення",
+     "Форма"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*-ez*",
+      "*lucr_ez_*"
+     ],
+     [
+      "*tu*",
+      "*-ezi*",
+      "*lucr_ezi_*"
+     ],
+     [
+      "*el / ea*",
+      "*-ează*",
+      "*lucr_ează_*"
+     ],
+     [
+      "*noi*",
+      "*-ăm*",
+      "*lucr_ăm_*"
+     ],
+     [
+      "*voi*",
+      "*-ați*",
+      "*lucr_ați_*"
+     ],
+     [
+      "*ei / ele*",
+      "*-ează*",
+      "*lucr_ează_*"
+     ]
+    ]
+   }
+  },
+  "**У «ми» та «ви» добавки нема!** Там звичайні *-ăm, -ați*.",
+  {
+   "table": {
+    "cap": "Дієслова на -ia: a studia",
+    "head": [
+     "Хто",
+     "Форма"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*studi_ez_*"
+     ],
+     [
+      "*tu*",
+      "*studi_ezi_*"
+     ],
+     [
+      "*el / ea*",
+      "*studi_ază_*"
+     ],
+     [
+      "*noi*",
+      "*studi_em_*"
+     ],
+     [
+      "*voi*",
+      "*studi_ați_*"
+     ],
+     [
+      "*ei / ele*",
+      "*studi_ază_*"
+     ]
+    ]
+   }
+  },
+  "Після *i* пишемо *-ază* (не *-ează*) і *-em* (не *-ăm*).",
+  "Якщо основа на *c* або *g*, перед *e* з'являється *h*, щоб зберегти звук: *a parca → par_ch_ez*."
+ ],
+ "steps": [
+  "Відкинь *-a*: *lucra → lucr-*.",
+  "Це дієслово з *-ez*? Перевір у словнику форму «я». Слово схоже на міжнародне — майже напевно так.",
+  "«Я, ти, він, вони» → добавка: *-ez, -ezi, -ează, -ează*.",
+  "«Ми, ви» → **без** добавки: *-ăm, -ați*.",
+  "Основа на *-i*? Пиши *-ază* та *-em*: *studiază, studiem*."
+ ],
+ "examples": [
+  {
+   "ro": "Lucrez la un restaurant.",
+   "ua": "Я працюю в ресторані."
+  },
+  {
+   "ro": "Unde lucrezi?",
+   "ua": "Де ти працюєш?"
+  },
+  {
+   "ro": "Tata lucrează la o firmă.",
+   "ua": "Тато працює у фірмі."
+  },
+  {
+   "ro": "Studiez la Suceava.",
+   "ua": "Я навчаюся в Сучаві."
+  },
+  {
+   "ro": "Noi studiem limba română.",
+   "ua": "Ми вивчаємо румунську мову."
+  },
+  {
+   "ro": "Ei vizitează un muzeu.",
+   "ua": "Вони відвідують музей."
+  },
+  {
+   "ro": "Copilul desenează o casă.",
+   "ua": "Дитина малює будинок."
+  },
+  {
+   "ro": "Dansați foarte bine!",
+   "ua": "Ви дуже добре танцюєте!"
+  },
+  {
+   "ro": "Fotografiez orașul.",
+   "ua": "Я фотографую місто."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Eu lucru la o bancă.",
+   "good": "Eu lucrez la o bancă.",
+   "why": "*a lucra* потребує добавки *-ez*. *lucru* — це «річ, справа»."
+  },
+  {
+   "bad": "Noi lucrezăm.",
+   "good": "Noi lucrăm.",
+   "why": "У «ми» та «ви» добавки нема."
+  },
+  {
+   "bad": "Ea studiează.",
+   "good": "Ea studiază.",
+   "why": "Після *i* пишемо *-ază*."
+  },
+  {
+   "bad": "Noi studiăm.",
+   "good": "Noi studiem.",
+   "why": "Після *i* — *-em*."
+  },
+  {
+   "bad": "El pleacează.",
+   "good": "El pleacă.",
+   "why": "*a pleca* без добавки. Її мають не всі."
+  }
+ ],
+ "remember": [
+  "*-ez, -ezi, -ează, -ăm, -ați, -ează*.",
+  "«Ми» і «ви» — без добавки.",
+  "Після *i*: *studi_ază_, studi_em_*.",
+  "Міжнародне слово на «-увати» → майже завжди *-ez*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Eu ___ la o bancă.* (*a lucra*)",
+   "ua": "Я працюю в банку.",
+   "opts": [
+    "lucrez",
+    "lucru",
+    "lucresc"
+   ],
+   "a": 0,
+   "why": "«я» → *-ez*.",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "choice",
+   "q": "*Noi ___ mult.* (*a lucra*)",
+   "ua": "Ми багато працюємо.",
+   "opts": [
+    "lucrăm",
+    "lucrezăm",
+    "lucrem"
+   ],
+   "a": 0,
+   "why": "«ми» — без добавки.",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana ___ la drept.* (*a studia*)",
+   "ua": "Ана навчається на правничому.",
+   "opts": [
+    "studiază",
+    "studiează",
+    "studie"
+   ],
+   "a": 0,
+   "why": "Після *i* → *-ază*.",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "choice",
+   "q": "*Noi ___ română.* (*a studia*)",
+   "ua": "Ми вивчаємо румунську.",
+   "opts": [
+    "studiem",
+    "studiăm",
+    "studiezem"
+   ],
+   "a": 0,
+   "why": "Після *i* → *-em*.",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "choice",
+   "q": "*Copiii ___.* (*a desena*)",
+   "ua": "Діти малюють.",
+   "opts": [
+    "desenează",
+    "desenez",
+    "desenă"
+   ],
+   "a": 0,
+   "why": "«вони» = «він» → *-ează*.",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "choice",
+   "q": "*Unde ___ tu?* (*a lucra*)",
+   "ua": "Де ти працюєш?",
+   "opts": [
+    "lucrezi",
+    "lucri",
+    "lucrez"
+   ],
+   "a": 0,
+   "why": "«ти» → *-ezi*.",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a lucra* в потрібну форму.",
+   "rows": [
+    [
+     "eu",
+     "lucrez"
+    ],
+    [
+     "tu",
+     "lucrezi"
+    ],
+    [
+     "el",
+     "lucrează"
+    ],
+    [
+     "noi",
+     "lucrăm"
+    ],
+    [
+     "voi",
+     "lucrați"
+    ],
+    [
+     "ei",
+     "lucrează"
+    ]
+   ],
+   "why": "Добавка всюди, крім «ми» та «ви».",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a studia* в потрібну форму.",
+   "rows": [
+    [
+     "eu",
+     "studiez"
+    ],
+    [
+     "tu",
+     "studiezi"
+    ],
+    [
+     "ea",
+     "studiază"
+    ],
+    [
+     "noi",
+     "studiem"
+    ],
+    [
+     "voi",
+     "studiați"
+    ],
+    [
+     "ele",
+     "studiază"
+    ]
+   ],
+   "why": "Після *i*: *-ază* і *-em*.",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "table",
+   "q": "Постав форму «я». Обережно: два дієслова без добавки!",
+   "rows": [
+    [
+     "a vizita",
+     "vizitez"
+    ],
+    [
+     "a dansa",
+     "dansez"
+    ],
+    [
+     "a pleca",
+     "plec"
+    ],
+    [
+     "a copia",
+     "copiez"
+    ],
+    [
+     "a cânta",
+     "cânt"
+    ]
+   ],
+   "why": "*a pleca* і *a cânta* — без *-ez*.",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "input",
+   "q": "Tata ___ la o firmă. (*a lucra*)",
+   "ua": "Тато працює у фірмі.",
+   "a": [
+    "lucrează"
+   ],
+   "why": "«він» → *-ează*.",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "input",
+   "q": "Voi ___ un muzeu azi? (*a vizita*)",
+   "ua": "Ви відвідуєте сьогодні музей?",
+   "a": [
+    "vizitați"
+   ],
+   "why": "«ви» — без добавки.",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "input",
+   "q": "Eu ___ la universitate. (*a studia*)",
+   "ua": "Я навчаюся в університеті.",
+   "a": [
+    "studiez"
+   ],
+   "why": "«я» → *-ez*.",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "order",
+   "ua": "Де ти працюєш?",
+   "ro": [
+    "Unde lucrezi?"
+   ],
+   "extra": [
+    "lucru",
+    "lucrați"
+   ],
+   "why": "Питальне слово + дієслово.",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "order",
+   "ua": "Ми вивчаємо румунську мову.",
+   "ro": [
+    "Noi studiem limba română.",
+    "Studiem limba română."
+   ],
+   "extra": [
+    "studiez",
+    "română"
+   ],
+   "why": "«ми» → *studiem*.",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "tr",
+   "ua": "Я працюю в ресторані.",
+   "ro": [
+    "Lucrez la un restaurant.",
+    "Eu lucrez la un restaurant.",
+    "Lucrez într-un restaurant.",
+    "Eu lucrez într-un restaurant."
+   ],
+   "why": "«я» → *lucrez*.",
+   "rule": "conj-ez"
+  },
+  {
+   "t": "tr",
+   "ua": "Вона навчається в Сучаві.",
+   "ro": [
+    "Ea studiază la Suceava.",
+    "Studiază la Suceava.",
+    "Ea studiază în Suceava.",
+    "Studiază în Suceava."
+   ],
+   "why": "Після *i* → *-ază*.",
+   "rule": "conj-ez"
+  }
+ ]
+}

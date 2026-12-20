@@ -1,0 +1,436 @@
+{
+ "n": 32,
+ "title": "Сполучники: як з'єднати речення",
+ "lead": "Прості речення + слово-місток = відповідь, за яку ставлять високий бал.",
+ "what": [
+  "На усному іспиті оцінюють не лише слова, а й **зв'язність**. «Я студент. Я живу тут. Я працюю» — це три уламки. «Я студент, **але** ще й працюю, **тому що** потрібні гроші» — це вже розповідь.",
+  "Досить дев'яти містків, щоб говорити довгими реченнями."
+ ],
+ "compare": [
+  "Більшість перекладається прямо. Пастка одна — **три румунські «а / але»**:",
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Коли",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "«але»",
+      "друга частина заперечує очікування",
+      "*_dar_* (*însă* — книжніше)"
+     ],
+     [
+      "«а»",
+      "просто порівнюємо двох",
+      "*_iar_*"
+     ],
+     [
+      "«а» після «не»",
+      "«не це, **а** те»",
+      "*_ci_*"
+     ]
+    ]
+   }
+  },
+  {
+   "ul": [
+    "*Este frumos, _dar_ este frig.* — Гарно, **але** холодно.",
+    "*Eu sunt student, _iar_ ea este profesoară.* — Я студент, **а** вона викладачка.",
+    "*_Nu_ sunt medic, _ci_ inginer.* — Я не лікар, **а** інженер."
+   ]
+  }
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Містки",
+    "head": [
+     "Слово",
+     "Значення",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*și*",
+      "і, та",
+      "*Am un frate și o soră.*"
+     ],
+     [
+      "*sau, ori*",
+      "або, чи",
+      "*Ceai sau cafea?*"
+     ],
+     [
+      "*dar, însă*",
+      "але",
+      "*Vreau, dar nu pot.*"
+     ],
+     [
+      "*iar*",
+      "а (порівняння)",
+      "*Eu citesc, iar el doarme.*"
+     ],
+     [
+      "*ci*",
+      "а (після «не»)",
+      "*Nu luni, ci marți.*"
+     ],
+     [
+      "*pentru că, fiindcă*",
+      "тому що",
+      "*Nu vin, pentru că sunt obosit.*"
+     ],
+     [
+      "*deci, așadar*",
+      "отже",
+      "*Plouă, deci stau acasă.*"
+     ],
+     [
+      "*că*",
+      "що",
+      "*Știu că ai dreptate.*"
+     ],
+     [
+      "*dacă*",
+      "якщо; чи",
+      "*Vin dacă pot.*"
+     ],
+     [
+      "*când*",
+      "коли",
+      "*Când am timp, citesc.*"
+     ],
+     [
+      "*care*",
+      "який",
+      "*Am un prieten care vorbește română.*"
+     ]
+    ]
+   }
+  },
+  "Парні: *și … și* (і … і), *nici … nici* (ні … ні), *sau … sau* (або … або).",
+  "Кома: перед *dar, iar, însă, ci, deci* — ставимо. Перед *și, sau* — ні."
+ ],
+ "steps": [
+  "Скажи перше просте речення.",
+  "Виріши, як друге з ним пов'язане: додаю, заперечую, пояснюю причину, роблю висновок?",
+  "Додаю → *și*. Заперечую → *dar*. Порівнюю двох → *iar*. Причина → *pentru că*. Висновок → *deci*.",
+  "Перша частина з *nu*, а друга виправляє? → *ci*.",
+  "Після містка порядок слів **не змінюється**."
+ ],
+ "examples": [
+  {
+   "ro": "Am un frate și două surori.",
+   "ua": "У мене є брат і дві сестри."
+  },
+  {
+   "ro": "Vreau să vin, dar nu am timp.",
+   "ua": "Я хочу прийти, але не маю часу."
+  },
+  {
+   "ro": "Eu învăț, iar colegul meu doarme.",
+   "ua": "Я вчуся, а мій сусід спить."
+  },
+  {
+   "ro": "Examenul nu este luni, ci marți.",
+   "ua": "Іспит не в понеділок, а у вівторок."
+  },
+  {
+   "ro": "Nu vin la curs, pentru că sunt bolnav.",
+   "ua": "Я не прийду на заняття, бо хворий."
+  },
+  {
+   "ro": "Plouă, deci luăm umbrela.",
+   "ua": "Йде дощ, отже, беремо парасольку."
+  },
+  {
+   "ro": "Știu că examenul este greu.",
+   "ua": "Я знаю, що іспит важкий."
+  },
+  {
+   "ro": "Dacă am timp, merg la bibliotecă.",
+   "ua": "Якщо маю час, іду до бібліотеки."
+  },
+  {
+   "ro": "Când este frumos, mă plimb prin parc.",
+   "ua": "Коли гарна погода, я гуляю в парку."
+  },
+  {
+   "ro": "Vrei ceai sau cafea?",
+   "ua": "Хочеш чаю чи кави?"
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Nu sunt medic, dar inginer.",
+   "good": "Nu sunt medic, ci inginer.",
+   "why": "«Не …, а …» → *ci*."
+  },
+  {
+   "bad": "Eu sunt student, ci ea este profesoară.",
+   "good": "Eu sunt student, iar ea este profesoară.",
+   "why": "Порівняння двох без «не» → *iar*."
+  },
+  {
+   "bad": "Știu ce examenul este greu.",
+   "good": "Știu că examenul este greu.",
+   "why": "«Що» як місток — *că*. *ce* — питальне «що?»."
+  },
+  {
+   "bad": "Stau acasă, pentru sunt obosit.",
+   "good": "Stau acasă, pentru că sunt obosit.",
+   "why": "*pentru* — «для». «Тому що» — *pentru că*."
+  },
+  {
+   "bad": "Sunt obosit, că deci dorm.",
+   "good": "Sunt obosit, deci dorm.",
+   "why": "Один місток, а не два."
+  },
+  {
+   "bad": "Dacă vrei cafea? (Чи хочеш кави?)",
+   "good": "Vrei cafea?",
+   "why": "У прямому питанні «чи» не перекладаємо."
+  }
+ ],
+ "remember": [
+  "*dar* — але, *iar* — а (двоє), *ci* — а (після «не»).",
+  "*pentru că* — бо, *deci* — отже.",
+  "*că* — що, *dacă* — якщо, *când* — коли, *care* — який.",
+  "У кожній усній відповіді вжий хоча б один *pentru că* і один *dar*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Vreau să vin, ___ nu pot.*",
+   "ua": "Я хочу прийти, але не можу.",
+   "opts": [
+    "dar",
+    "ci",
+    "iar"
+   ],
+   "a": 0,
+   "why": "Друга частина ламає очікування → *dar*.",
+   "rule": "conj-word"
+  },
+  {
+   "t": "choice",
+   "q": "*Nu sunt medic, ___ inginer.*",
+   "ua": "Я не лікар, а інженер.",
+   "opts": [
+    "ci",
+    "dar",
+    "iar"
+   ],
+   "a": 0,
+   "why": "Після *nu* виправляємо → *ci*.",
+   "rule": "conj-word"
+  },
+  {
+   "t": "choice",
+   "q": "*Eu citesc, ___ el doarme.*",
+   "ua": "Я читаю, а він спить.",
+   "opts": [
+    "iar",
+    "ci",
+    "deci"
+   ],
+   "a": 0,
+   "why": "Порівнюємо двох → *iar*.",
+   "rule": "conj-word"
+  },
+  {
+   "t": "choice",
+   "q": "*Stau acasă, ___ plouă.*",
+   "ua": "Я сиджу вдома, бо йде дощ.",
+   "opts": [
+    "pentru că",
+    "pentru",
+    "deci"
+   ],
+   "a": 0,
+   "why": "Причина → *pentru că*.",
+   "rule": "conj-word"
+  },
+  {
+   "t": "choice",
+   "q": "*Plouă, ___ stau acasă.*",
+   "ua": "Йде дощ, отже, я сиджу вдома.",
+   "opts": [
+    "deci",
+    "pentru că",
+    "că"
+   ],
+   "a": 0,
+   "why": "Висновок → *deci*.",
+   "rule": "conj-word"
+  },
+  {
+   "t": "choice",
+   "q": "*Știu ___ ești obosit.*",
+   "ua": "Я знаю, що ти втомлений.",
+   "opts": [
+    "că",
+    "ce",
+    "care"
+   ],
+   "a": 0,
+   "why": "«Що» як місток → *că*.",
+   "rule": "conj-word"
+  },
+  {
+   "t": "choice",
+   "q": "*Am un prieten ___ vorbește română.*",
+   "ua": "У мене є друг, який говорить румунською.",
+   "opts": [
+    "care",
+    "că",
+    "ce"
+   ],
+   "a": 0,
+   "why": "«Який» → *care*.",
+   "rule": "conj-word"
+  },
+  {
+   "t": "choice",
+   "q": "*___ am timp, citesc.*",
+   "ua": "Якщо маю час, я читаю.",
+   "opts": [
+    "Dacă",
+    "Că",
+    "Dar"
+   ],
+   "a": 0,
+   "why": "Умова → *dacă*.",
+   "rule": "conj-word"
+  },
+  {
+   "t": "choice",
+   "q": "*Ceai ___ cafea?*",
+   "ua": "Чаю чи кави?",
+   "opts": [
+    "sau",
+    "și",
+    "ci"
+   ],
+   "a": 0,
+   "why": "Вибір → *sau*.",
+   "rule": "conj-word"
+  },
+  {
+   "t": "table",
+   "q": "Напиши місток.",
+   "rows": [
+    [
+     "і",
+     "și"
+    ],
+    [
+     "або",
+     "sau"
+    ],
+    [
+     "але",
+     "dar"
+    ],
+    [
+     "тому що",
+     "pentru că"
+    ],
+    [
+     "отже",
+     "deci"
+    ],
+    [
+     "якщо",
+     "dacă"
+    ],
+    [
+     "коли",
+     "când"
+    ]
+   ],
+   "why": "Сім слів, що роблять мову зв'язною.",
+   "rule": "conj-word"
+  },
+  {
+   "t": "input",
+   "q": "Nu luni, ___ marți.",
+   "ua": "Не в понеділок, а у вівторок.",
+   "a": [
+    "ci"
+   ],
+   "why": "Після *nu* → *ci*.",
+   "rule": "conj-word"
+  },
+  {
+   "t": "input",
+   "q": "Nu vin, pentru ___ sunt bolnav.",
+   "ua": "Я не прийду, бо хворий.",
+   "a": [
+    "că"
+   ],
+   "why": "*pentru că* — два слова.",
+   "rule": "conj-word"
+  },
+  {
+   "t": "order",
+   "ua": "Я хочу прийти, але не маю часу.",
+   "ro": [
+    "Vreau să vin, dar nu am timp."
+   ],
+   "extra": [
+    "iar",
+    "ci"
+   ],
+   "why": "*dar* — «але».",
+   "rule": "conj-word"
+  },
+  {
+   "t": "order",
+   "ua": "Я студент, а вона викладачка.",
+   "ro": [
+    "Eu sunt student, iar ea este profesoară."
+   ],
+   "extra": [
+    "ci",
+    "dar"
+   ],
+   "why": "Двоє різних → *iar*.",
+   "rule": "conj-word"
+  },
+  {
+   "t": "tr",
+   "ua": "Я знаю, що іспит важкий.",
+   "ro": [
+    "Știu că examenul este greu.",
+    "Eu știu că examenul este greu."
+   ],
+   "why": "*că* — «що».",
+   "rule": "conj-word"
+  },
+  {
+   "t": "tr",
+   "ua": "Йде дощ, отже, я сиджу вдома.",
+   "ro": [
+    "Plouă, deci stau acasă.",
+    "Plouă, așadar stau acasă."
+   ],
+   "why": "*deci* або *așadar*.",
+   "rule": "conj-word"
+  },
+  {
+   "t": "tr",
+   "ua": "Я не їду, бо в мене нема часу.",
+   "ro": [
+    "Nu merg, pentru că nu am timp.",
+    "Nu plec, pentru că nu am timp.",
+    "Nu merg, fiindcă nu am timp.",
+    "Nu plec, fiindcă nu am timp."
+   ],
+   "why": "Причина → *pentru că* або *fiindcă*.",
+   "rule": "conj-word"
+  }
+ ]
+}
