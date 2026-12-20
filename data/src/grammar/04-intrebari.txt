@@ -1,0 +1,85 @@
+title: Як ставити питання
+lead: Питальне слово на початок, далі дієслово. А слово «чи» забудь.
+== what
+Без питань нема діалогу, а 19 січня буде саме діалог. Треба і зрозуміти питання, і поставити своє.
+Питань два види: **з питальним словом** («де? хто? коли?») і **на «так / ні»** («Ти студент?»).
+== compare
+Українською кажемо «**Чи** ти вдома?». Румунською «чи» **не перекладаємо**: беремо звичайне речення й піднімаємо голос у кінці.
+| Українською | Румунською | Що змінилося
+| Ти вдома. | *Ești acasă.* | 
+| Чи ти вдома? | *Ești acasă?* | тільки інтонація
+Ще одна різниця — слово *ba*. Коли питають із «не», а ти хочеш заперечити, простого «так» мало:
+- *Nu ești student?* («Ти не студент?») → *_Ba da_, sunt student.* («Та ні, студент!»)
+== formula
+= питальне слово + дієслово + хто / решта
+^ Питальні слова
+| Слово | Значення | Приклад
+| *cine* | хто | *Cine este el?*
+| *ce* | що, який | *Ce este pe masă?*
+| *unde* | де, куди | *Unde este cartea?*
+| *de unde* | звідки | *De unde ești?*
+| *când* | коли | *Când este examenul?*
+| *de când* | відколи | *De când ești în România?*
+| *cum* | як, який | *Cum este vremea?*
+| *de ce* | чому | *De ce ești trist?*
+| *care* | котрий | *Care este casa ta?*
+| *câți* / *câte* | скільки | *Câți ani ai?*
+^ «Скільки» залежить від роду
+| Рід | Слово | Приклад
+| {m|чол. множина} | *câți* | *m:câți studenți*
+| {f|жін.} і {n|сер. множина} | *câte* | *f:câte studente*, *n:câte caiete*
+| щось незлічене, {m|чол.}/{n|сер.} | *cât* | *cât timp*
+| щось незлічене, {f|жін.} | *câtă* | *câtă cafea*
+^ Короткі відповіді
+| Питання | «Так» | «Ні»
+| *Ești student?* | *_Da_, sunt student.* | *_Nu_, nu sunt student.*
+| *Nu ești student?* | *_Ba da_, sunt student.* | *_Nu_, nu sunt student.*
+У відмові *nu* буває двічі: перше — «ні», друге — «не». *Nu, nu sunt.* — «Ні, не є».
+== steps
+Виріши: питаєш «так / ні» чи про щось конкретне?
+«Так / ні» → скажи звичайне речення і підніми голос: *Ești din Ucraina?*
+Про конкретне → постав питальне слово **на початок**.
+Одразу після нього — **дієслово**: *Unde _este_ cartea?*, а не *Unde cartea este?*
+Є прийменник? Він іде **перед** питальним словом: *_de_ unde, _cu_ cine, _la_ ce oră*.
+Для «скільки» визнач рід: чоловіки → *câți*, решта → *câte*.
+== examples
+Cine este acolo? | Хто там?
+Ce este pe masă? | Що на столі?
+Unde este gara? | Де вокзал?
+De unde sunteți? | Звідки Ви?
+Când este examenul? | Коли іспит?
+De când ești în România? | Відколи ти в Румунії?
+Câți ani ai? | Скільки тобі років?
+Câte studente sunt în clasă? | Скільки студенток в аудиторії?
+Cu cine locuiești? | З ким ти живеш?
+Nu ești obosit? Ba da, sunt foarte obosit. | Ти не втомлений? Та ні, дуже втомлений.
+== mistakes
+Unde tu ești? | Unde ești? | Після питального слова одразу дієслово. Займенник не потрібен.
+Unde cartea este? | Unde este cartea? | Дієслово стоїть перед предметом.
+Câți fete sunt aici? | Câte fete sunt aici? | *fete* — жіночий рід, тому *câte*.
+Ce este el? (про ім'я) | Cine este el? | *cine* — хто за ім'ям. *Ce este el?* питає про професію.
+Unde ești din? | De unde ești? | Прийменник не може стояти в кінці. «Звідки» — це *de unde*.
+Nu ești student? — Da, sunt. | Nu ești student? — Ba da, sunt. | Заперечуємо питання з «не» словом *ba da*.
+== remember
+Питальне слово → дієслово → решта.
+«Чи» не перекладаємо: досить інтонації.
+*câți* — чоловічий рід, *câte* — жіночий і середній.
+Питання з «не», а відповідь «так» → *Ba da*.
+== ex
+c | q-word | *___ este el? — El este Ion.* | - | Cine / Ce / Unde | Відповідь — ім'я, тож питаємо *cine* («хто»).
+c | q-word | *___ este el? — El este medic.* | - | Ce / Cine / Când | Про професію питаємо *ce*.
+c | q-word | *___ ești? — Sunt din Ucraina.* | - | De unde / Unde / Când | «Звідки» → *de unde*, бо у відповіді *din*.
+c | q-word | *___ este examenul? — Luni.* | - | Când / Unde / Cine | Відповідь — день, тож *când* («коли»).
+c | cati | *___ studenți sunt aici?* | Скільки студентів тут? | Câți / Câte / Cât | Чоловічий рід, множина → *câți*.
+c | cati | *___ cărți ai?* | Скільки в тебе книжок? | Câte / Câți / Câtă | *f:cărți* — жіночий рід → *câte*.
+c | cati | *___ creioane sunt pe masă?* | Скільки олівців на столі? | Câte / Câți / Câtă | *n:creion* — середній рід, у множині поводиться як жіночий → *câte*.
+c | ba-da | *Nu ești acasă? — ___, sunt acasă.* | Ти не вдома? — Та ні, вдома. | Ba da / Da / Nu | Питали з «не», а відповідь ствердна → *ba da*.
+i | q-word | ___ este cartea? | Де книжка? | Unde | «Де» → *unde*.
+i | q-word | De ___ ești în România? | Відколи ти в Румунії? | când | «Відколи» → *de când*.
+i | cati | ___ ani ai? | Скільки тобі років? | Câți | *m:ani* — чоловічий рід → *câți*.
+t | q-word | Переклади питальне слово. | хто = cine ; де = unde ; коли = când ; чому = de ce ; як = cum ; звідки = de unde | З цих шести слів складається більшість питань на іспиті.
+o | intrebare | Де вокзал? | Unde este gara? | ești | *unde* + дієслово + предмет.
+o | intrebare | Звідки Ви? | De unde sunteți? | unde, ești | Прийменник *de* стоїть перед *unde*.
+r | intrebare | Коли іспит? | Când este examenul? | Питальне слово, дієслово, а предмет певний → *examenul*.
+r | intrebare | Чи ти студент? | Ești student? / Tu ești student? / Ești studentă? / Tu ești studentă? | «Чи» не перекладаємо.
+r | q-word | Хто вдома? | Cine este acasă? | «Хто» → *cine*, далі *este*.

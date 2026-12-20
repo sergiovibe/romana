@@ -1,0 +1,86 @@
+title: Дієслово a fi (бути): так і ні
+lead: Я — студент. Ти — вдома. Він не лікар. Усе це тримається на одному дієслові.
+
+== what
+*a fi* — це «бути». Ним кажеш, **хто** ти, **який** ти, **звідки** ти і **де** ти.
+Це найчастіше дієслово в мові. Без нього не представитися, а саме з цього почнеться усний іспит.
+Форми доведеться вивчити напам'ять: вони не схожі одна на одну. Добра новина: їх лише п'ять, бо *sunt* служить і для «я», і для «вони».
+
+== compare
+Українською ми кажемо «Я студент» і дієслова не чуємо. Воно ніби заховане: «Я **є** студент». Румунською ховати його **не можна**.
+| Українською | Дослівно | Румунською
+| Я студент. | Я є студент. | *Eu _sunt_ student.*
+| Марія вдома. | Марія є вдома. | *Maria _este_ acasă.*
+| Ми з України. | Ми є з України. | *Noi _suntem_ din Ucraina.*
+А от вік румунською не «є», а «маю»: *Am 20 de ani* — дослівно «Маю 20 років». Тут *a fi* не потрібне.
+
+== formula
+= хто + a fi + хто / який / де
+^ Теперішній час
+| Хто | a fi | Вимова | Переклад
+| *eu* | *_sunt_* | [сунт] | я є
+| *tu* | *_ești_* | [єшть] | ти є
+| *el / ea* | *_este_* або *_e_* | [є́сте], [є] | він / вона є
+| *noi* | *_suntem_* | [сунте́м] | ми є
+| *voi* | *_sunteți_* | [сунте́ць] | ви є
+| *ei / ele* | *_sunt_* | [сунт] | вони є
+- *este* і *e* означають те саме. *e* коротше і частіше звучить у розмові.
+- Ввічливе «Ви» — *dumneavoastră*. З ним завжди форма *sunteți*, навіть якщо людина одна: *Dumneavoastră sunteți profesor?*
+- Замість [сунт] можеш почути [синт]. Це те саме слово, стара вимова.
+^ Так, ні, питання
+|  | Як будуємо | Приклад
+| Так | хто + *a fi* + … | *Eu sunt obosit.*
+| Ні | хто + **nu** + *a fi* + … | *Eu _nu_ sunt obosit.*
+| Питання | як «так», але з питальною інтонацією | *Ești obosit?*
+
+== steps
+Знайди, **про кого** мова: я, ти, він, ми, ви, вони.
+Візьми форму *a fi* до цієї особи: «ми» → *suntem*.
+Додай, **хто**, **який** або **де**: *student*, *obosit*, *acasă*.
+Є «не»? Постав *nu* **одразу перед** дієсловом: *nu suntem*.
+Питаєш? Слова не переставляй, лише підніми голос у кінці: *Suntem acasă?*
+Займенник можна прибрати: форма й так показує особу. *Sunt student* = *Eu sunt student*.
+
+== examples
+Eu sunt student. | Я студент.
+Tu ești acasă. | Ти вдома.
+Ana este profesoară. | Ана — викладачка.
+Noi suntem din Ucraina. | Ми з України.
+Ei sunt prieteni. | Вони друзі.
+Nu sunt obosit. | Я не втомлений.
+Ești gata? | Ти готовий?
+Cartea este pe masă. | Книжка на столі.
+Dumneavoastră sunteți profesorul de română? | Ви викладач румунської?
+Nu suntem acasă, suntem la universitate. | Ми не вдома, ми в університеті.
+
+== mistakes
+Eu student. | Eu sunt student. | Українською «є» не чути, тому його забувають. Румунською дієслово обов'язкове.
+Sunt un student. | Sunt student. | Перед професією чи національністю *un* / *o* не ставимо. Він з'являється, коли додаєш, який саме: *Sunt un student bun.*
+Eu sunt nu acasă. | Eu nu sunt acasă. | *nu* стоїть перед дієсловом, а не після нього.
+Sunt 20 de ani. | Am 20 de ani. | Вік румунською «мають»: потрібне *a avea*, а не *a fi*.
+Ana este student. | Ana este studentă. | Про дівчину або жінку беремо жіночу форму: *student* → *studentă*.
+Dumneavoastră este profesor? | Dumneavoastră sunteți profesor? | Ввічливе «Ви» завжди йде з *sunteți*, навіть коли звертаєшся до однієї людини. *este* — це про «нього» або «неї».
+
+== remember
+*sunt, ești, este, suntem, sunteți, sunt* — шість осіб, п'ять форм.
+Є хто й де, але нема дієслова? Бракує *a fi*.
+*nu* завжди **перед** дієсловом.
+Професія та національність — без *un* / *o*.
+
+== ex
+c | fi-form | *Eu ___ student.* | Я студент. | sunt / ești / este | *eu* → *sunt*. *ești* — це для *tu*, *este* — для *el / ea*.
+c | fi-form | *Tu ___ din Ucraina?* | Ти з України? | ești / este / sunteți | *tu* → *ești*. *sunteți* беремо для *voi* і ввічливого *dumneavoastră*.
+c | fi-form | *Maria ___ acasă.* | Марія вдома. | este / sunt / ești | Марія = вона = *ea* → *este* (або коротке *e*).
+c | fi-form | *Ion și Maria ___ prieteni.* | Йон і Марія — друзі. | sunt / este / suntem | Йон і Марія разом = вони = *ei* → *sunt*. *suntem* — це «ми».
+t | fi-form | Постав *a fi* в потрібну форму. | eu = sunt ; tu = ești ; el / ea = este ; noi = suntem ; voi = sunteți ; ei / ele = sunt | Ці шість форм варто довести до автоматизму: вони будуть у кожному другому реченні.
+i | fi-form | *Noi ___ la universitate.* | Ми в університеті. | suntem | *noi* → *suntem*. Закінчення *-em* часто означає «ми».
+i | politete | *Dumneavoastră ___ profesor?* | Ви викладач? | sunteți | *dumneavoastră* завжди бере форму *sunteți*, навіть коли людина одна.
+i | nu | *El ___ este acasă.* | Він не вдома. | nu | «Не» — це *nu*, і стоїть воно перед дієсловом.
+c | nu | Як правильно сказати «Я не студент»? | - | Nu sunt student. / Sunt nu student. / Nu student. | *nu* + дієслово + решта. Дієслово не зникає навіть у запереченні.
+c | no-art-prof | Як правильно сказати «Я викладач»? | - | Sunt profesor. / Sunt un profesor. / Eu profesor. | Професія йде без *un*, а дієслово *sunt* обов'язкове.
+o | nu | Ми не з Румунії. | Noi nu suntem din România. / Nu suntem din România. | este | Порядок: хто + *nu* + *a fi* + звідки.
+o | intrebare | Вони вдома? | Ei sunt acasă? / Sunt acasă? / Sunt ei acasă? | suntem | Питання має той самий порядок слів, що й звичайне речення. Змінюється лише голос.
+r | fi-form | Я вдома. | Eu sunt acasă. / Sunt acasă. | «Я є вдома» → *sunt acasă*. *acasă* йде без прийменника.
+r | nu | Він не втомлений. | El nu este obosit. / Nu este obosit. | *nu* перед *este*. Про жінку було б *obosită*.
+r | prep | Ти з України? | Ești din Ucraina? / Tu ești din Ucraina? | «Звідки» відповідаємо з *din*: *din Ucraina*, *din Suceava*.
+r | politete | Ви (ввічливо) з Румунії? | Sunteți din România? / Dumneavoastră sunteți din România? | Ввічливе «Ви» → *sunteți*. Сам займенник можна пропустити.

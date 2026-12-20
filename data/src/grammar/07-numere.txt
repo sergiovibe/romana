@@ -1,0 +1,83 @@
+title: Числа і правило de
+lead: Десять слів, дві добавки і одне маленьке de, на якому падають майже всі.
+== what
+Вік, ціна, дата, година, номер телефону — усе це числа. На усному іспиті їх питають обов'язково.
+Вчити доведеться лише 0–10. Решта збирається з них, як конструктор.
+== compare
+| Українською | Румунською | Що всередині
+| п'ятна**дцять** | *cinci_sprezece_* | п'ять + на + десять
+| п'ят**десят** | *cinci_zeci_* | п'ять + десятки
+| п'ят**сот** | *cinci _sute_* | п'ять + сотні
+Будова та сама, що й у нас. Відмінностей дві:
+- між десятками й одиницями стоїть *și* («і»): *douăzeci _și_ trei* — «двадцять **і** три»;
+- від 20 перед предметом з'являється *de*: *20 _de_ studenți*.
+«Одна, дві» теж змінюються за родом, як у нас «два — дві».
+== formula
+Від 0 до 10: 0 *zero*, 1 *unu*, 2 *doi*, 3 *trei*, 4 *patru*, 5 *cinci*, 6 *șase*, 7 *șapte*, 8 *opt*, 9 *nouă*, 10 *zece*.
+= одиниця + spre + zece
+11 *unsprezece*, 12 *doisprezece*, 13 *treisprezece*, 14 *_pai_sprezece*, 15 *cincisprezece*, 16 *_șai_sprezece*, 17 *șaptesprezece*, 18 *optsprezece*, 19 *nouăsprezece*.
+= одиниця + zeci + și + одиниця
+20 *două_zeci_*, 30 *trei_zeci_*, 40 *patru_zeci_*, 50 *cinci_zeci_*, 60 *șai_zeci_*, 70 *șapte_zeci_*, 80 *opt_zeci_*, 90 *nouă_zeci_*.
+^ Великі числа
+| Число | Одне | Багато
+| 100 | *_o_ sută* | *două _sute_*
+| 1000 | *_o_ mie* | *două _mii_*
+| 1 000 000 | *_un_ milion* | *două _milioane_*
+| мільярд | *_un_ miliard* | *două _miliarde_*
+^ Рід: «один» і «два»
+| | {m|чоловічий} | {f|жіночий} | {n|середній}
+| 1 | *m:un student* | *f:o studentă* | *n:un caiet*
+| 2 | *m:doi studenți* | *f:două studente* | *n:două caiete*
+| 12 | *m:doisprezece ani* | *f:douăsprezece ore* | *n:douăsprezece caiete*
+^ Правило de
+| Останні дві цифри | de? | Приклад
+| 1–19 | ні | *5 studenți, 19 ani, 115 lei*
+| 20–99 і 00 | **так** | *20 _de_ ani, 35 _de_ lei, 100 _de_ lei*
+У розмові 11–19 скорочують: *unșpe, doișpe, treișpe*. Розуміти треба, на іспиті кажи повністю.
+== steps
+Розбий число на частини: 234 → 200 + 30 + 4.
+Скажи сотні: *două sute*. Без «і».
+Скажи десятки: *treizeci*.
+Постав *și* й одиниці: *și patru*. Разом: *două sute treizeci și patru*.
+Додаєш предмет? Глянь на **дві останні цифри**. Від 01 до 19 — нічого, інакше *de*.
+Число закінчується на 1 або 2? Узгодь із родом: *două fete*, *doi băieți*.
+== examples
+Am douăzeci de ani. | Мені двадцять років.
+Fratele meu are nouăsprezece ani. | Моєму братові дев'ятнадцять років.
+Cafeaua costă doisprezece lei. | Кава коштує дванадцять леїв.
+Biletul costă treizeci și cinci de lei. | Квиток коштує тридцять п'ять леїв.
+În clasă sunt două studente și doi studenți. | В аудиторії дві студентки і два студенти.
+O zi are douăzeci și patru de ore. | Доба має двадцять чотири години.
+Anul are trei sute șaizeci și cinci de zile. | Рік має триста шістдесят п'ять днів.
+Cartea costă o sută de lei. | Книжка коштує сто леїв.
+Telefonul costă două mii de lei. | Телефон коштує дві тисячі леїв.
+== mistakes
+Am douăzeci ani. | Am douăzeci de ani. | Від 20 перед предметом завжди *de*.
+Am nouăsprezece de ani. | Am nouăsprezece ani. | До 19 *de* не ставимо.
+doi studente | două studente | «Дві» студентки: для жіночого роду — *două*.
+doi caiete | două caiete | Середній рід у множині поводиться як жіночий: *două*.
+șasezeci | șaizeci | 16 і 60 скорочуються: *_șai_sprezece, _șai_zeci*.
+douăzeci trei | douăzeci și trei | Між десятками й одиницями завжди *și*.
+un sută | o sută | *f:sută* і *f:mie* — жіночий рід: *o sută, două sute, o mie, două mii*.
+== remember
+1–19 без *de*, від 20 — з *de*. Далі дивись на дві останні цифри: 119 *lei*, 120 *de lei*.
+*doi* — чоловічий, *două* — жіночий і середній.
+14 *pai-*, 16 і 60 *șai-*.
+*și* лише між десятками й одиницями.
+== ex
+c | num-de | *Am 20 ___ ani.* | Мені 20 років. | de / și / — | Від 20 між числом і предметом стоїть *de*.
+c | num-de | *Fratele meu are 18 ___.* | Братові 18 років. | ani / de ani / an | До 19 — без *de*.
+c | num-de | *Cartea costă 115 ___.* | Книжка коштує 115 леїв. | lei / de lei / leu | Дві останні цифри — 15, тобто менше 20 → без *de*.
+c | num-de | *Biletul costă 100 ___.* | Квиток коштує 100 леїв. | de lei / lei / leu | Дві останні цифри — 00 → потрібне *de*.
+c | num-gen | *___ studente* | дві студентки | două / doi / doua | Жіночий рід → *două*.
+c | num-gen | *___ caiete* | два зошити | două / doi / un | *n:caiet* — середній рід, у множині як жіночий → *două*.
+c | num-gen | *___ băieți* | два хлопці | doi / două / o | Чоловічий рід → *doi*.
+c | numar | Яке це число: *șaizeci și șapte*? | - | 67 / 76 / 17 | *șaizeci* — 60, *șapte* — 7.
+t | numar | Напиши словами. | 4 = patru ; 14 = paisprezece ; 40 = patruzeci ; 6 = șase ; 16 = șaisprezece ; 60 = șaizeci | Увага на 14, 16 і 60: *pai-, șai-*.
+t | numar | Напиши словами. | 21 = douăzeci și unu ; 35 = treizeci și cinci ; 48 = patruzeci și opt ; 99 = nouăzeci și nouă | Десятки + *și* + одиниці.
+t | numar | Напиши словами. | 100 = o sută ; 200 = două sute ; 1000 = o mie ; 3000 = trei mii | *sută* і *mie* — жіночого роду.
+i | num-de | Am douăzeci și doi ___ ani. | Мені двадцять два роки. | de | 22 більше за 19 → *de*.
+i | num-gen | Am ___ surori. (2) | У мене дві сестри. | două | *f:soră* — жіночий рід → *două*.
+o | num-de | Кава коштує двадцять леїв. | Cafeaua costă douăzeci de lei. | și, leu | Число, *de*, предмет у множині.
+r | num-de | Мені двадцять п'ять років. | Am douăzeci și cinci de ani. / Am 25 de ani. | Вік — *am*, від 20 — *de*.
+r | num-gen | В аудиторії дві студентки. | În clasă sunt două studente. / Sunt două studente în clasă. | Жіночий рід → *două*, множина → *sunt*.

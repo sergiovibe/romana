@@ -1,0 +1,451 @@
+{
+ "n": 8,
+ "title": "Дієслово a avea (мати)",
+ "lead": "Українською «у мене є брат», румунською «я маю брата». Те саме слово рятує, коли питають про вік, час і голод.",
+ "what": [
+  "*a avea* — друге за важливістю дієслово після *a fi*. Ним кажуть, що в тебе є, скільки тобі років і що тобі потрібно.",
+  "Крім того, воно допоможе утворити минулий час: *Am mers* — «я ходив». Тож вивчи його назубок."
+ ],
+ "compare": [
+  "Ми говоримо «**у мене є**», а румуни «**я маю**». Постав дійову особу на початок, і все стане на місця.",
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Дослівно з румунської",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "У мене є брат.",
+      "Я маю брата.",
+      "*Am un frate.*"
+     ],
+     [
+      "У неї нема часу.",
+      "Вона не має часу.",
+      "*Nu are timp.*"
+     ],
+     [
+      "Мені 20 років.",
+      "Я маю 20 років.",
+      "*Am 20 de ani.*"
+     ],
+     [
+      "Мені потрібен зошит.",
+      "Я маю потребу в зошиті.",
+      "*Am nevoie de un caiet.*"
+     ]
+    ]
+   }
+  }
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Теперішній час",
+    "head": [
+     "Хто",
+     "Так",
+     "Ні"
+    ],
+    "rows": [
+     [
+      "*eu*",
+      "*_am_*",
+      "*nu am (n-am)*"
+     ],
+     [
+      "*tu*",
+      "*_ai_*",
+      "*nu ai (n-ai)*"
+     ],
+     [
+      "*el / ea*",
+      "*_are_*",
+      "*nu are (n-are)*"
+     ],
+     [
+      "*noi*",
+      "*_avem_*",
+      "*nu avem (n-avem)*"
+     ],
+     [
+      "*voi, dumneavoastră*",
+      "*_aveți_*",
+      "*nu aveți (n-aveți)*"
+     ],
+     [
+      "*ei / ele*",
+      "*_au_*",
+      "*nu au (n-au)*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Готові вирази",
+    "head": [
+     "Вираз",
+     "Значення",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "*a avea … ani*",
+      "бути … років",
+      "*Am 23 de ani.*"
+     ],
+     [
+      "*a avea nevoie de*",
+      "потребувати",
+      "*Am nevoie de ajutor.*"
+     ],
+     [
+      "*a avea timp*",
+      "мати час",
+      "*Nu am timp azi.*"
+     ],
+     [
+      "*a avea chef de*",
+      "мати бажання, настрій",
+      "*Nu am chef de plimbare.*"
+     ],
+     [
+      "*a avea răbdare*",
+      "мати терпіння",
+      "*Profesorul are răbdare.*"
+     ],
+     [
+      "*a avea dreptate*",
+      "мати рацію",
+      "*Ai dreptate.*"
+     ],
+     [
+      "*a avea grijă*",
+      "бути обережним, дбати",
+      "*Ai grijă!*"
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  "Почни з того, **хто має**: «у мене» → *eu*.",
+  "Візьми форму: *am, ai, are, avem, aveți, au*.",
+  "Заперечуєш? Постав *nu* перед дієсловом: *nu am* або коротко *n-am*.",
+  "Додай предмет: *un frate, o soră, timp*.",
+  "Це вік? Число + *ani*, а від 20 ще *de*.",
+  "Це «потрібно»? *Am nevoie _de_* + предмет."
+ ],
+ "examples": [
+  {
+   "ro": "Am un frate și o soră.",
+   "ua": "У мене є брат і сестра."
+  },
+  {
+   "ro": "Câți ani ai?",
+   "ua": "Скільки тобі років?"
+  },
+  {
+   "ro": "Am douăzeci și trei de ani.",
+   "ua": "Мені двадцять три роки."
+  },
+  {
+   "ro": "Ana are o mașină nouă.",
+   "ua": "В Ани нова машина."
+  },
+  {
+   "ro": "Nu avem curs azi.",
+   "ua": "У нас сьогодні нема заняття."
+  },
+  {
+   "ro": "Aveți timp mâine?",
+   "ua": "У Вас є час завтра?"
+  },
+  {
+   "ro": "Ei au doi copii.",
+   "ua": "У них двоє дітей."
+  },
+  {
+   "ro": "Am nevoie de un dicționar.",
+   "ua": "Мені потрібен словник."
+  },
+  {
+   "ro": "Nu am chef de plimbare azi.",
+   "ua": "Мені сьогодні не хочеться гуляти."
+  },
+  {
+   "ro": "Ai dreptate, examenul este luni.",
+   "ua": "Ти маєш рацію, іспит у понеділок."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Sunt 20 de ani.",
+   "good": "Am 20 de ani.",
+   "why": "Вік румунською «мають», а не «є»."
+  },
+  {
+   "bad": "La mine este un frate.",
+   "good": "Am un frate.",
+   "why": "Це переклад слово в слово. Кажи «я маю»: *am*."
+  },
+  {
+   "bad": "Ea au o soră.",
+   "good": "Ea are o soră.",
+   "why": "*au* — для «вони». Для «вона» — *are*."
+  },
+  {
+   "bad": "Am nevoie un caiet.",
+   "good": "Am nevoie de un caiet.",
+   "why": "Після *nevoie* завжди *de*."
+  },
+  {
+   "bad": "Nu timp.",
+   "good": "Nu am timp.",
+   "why": "Без дієслова речення нема."
+  },
+  {
+   "bad": "Dumneavoastră are timp?",
+   "good": "Dumneavoastră aveți timp?",
+   "why": "З ввічливим «Ви» — форма *aveți*."
+  }
+ ],
+ "remember": [
+  "*am, ai, are, avem, aveți, au*.",
+  "«У мене є» = *am*. «Мені … років» = *am … ani*.",
+  "*nevoie _de_*, *chef _de_*.",
+  "*n-am* = *nu am*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Eu ___ un frate.*",
+   "ua": "У мене є брат.",
+   "opts": [
+    "am",
+    "ai",
+    "are"
+   ],
+   "a": 0,
+   "why": "«я» → *am*.",
+   "rule": "avea-form"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana ___ o soră.*",
+   "ua": "В Ани є сестра.",
+   "opts": [
+    "are",
+    "au",
+    "am"
+   ],
+   "a": 0,
+   "why": "«вона» → *are*.",
+   "rule": "avea-form"
+  },
+  {
+   "t": "choice",
+   "q": "*Ion și Maria ___ doi copii.*",
+   "ua": "У Йона й Марії двоє дітей.",
+   "opts": [
+    "au",
+    "are",
+    "avem"
+   ],
+   "a": 0,
+   "why": "«вони» → *au*.",
+   "rule": "avea-form"
+  },
+  {
+   "t": "choice",
+   "q": "*Dumneavoastră ___ timp?*",
+   "ua": "У Вас є час?",
+   "opts": [
+    "aveți",
+    "ai",
+    "are"
+   ],
+   "a": 0,
+   "why": "З *dumneavoastră* — форма «ви».",
+   "rule": "avea-form"
+  },
+  {
+   "t": "choice",
+   "q": "*___ 22 de ani.*",
+   "ua": "Мені 22 роки.",
+   "opts": [
+    "Am",
+    "Sunt",
+    "Este"
+   ],
+   "a": 0,
+   "why": "Вік — *a avea*.",
+   "rule": "avea-age"
+  },
+  {
+   "t": "choice",
+   "q": "*Am nevoie ___ ajutor.*",
+   "ua": "Мені потрібна допомога.",
+   "opts": [
+    "de",
+    "la",
+    "cu"
+   ],
+   "a": 0,
+   "why": "*a avea nevoie _de_*.",
+   "rule": "avea-form"
+  },
+  {
+   "t": "table",
+   "q": "Постав *a avea* в потрібну форму.",
+   "rows": [
+    [
+     "eu",
+     "am"
+    ],
+    [
+     "tu",
+     "ai"
+    ],
+    [
+     "el",
+     "are"
+    ],
+    [
+     "noi",
+     "avem"
+    ],
+    [
+     "voi",
+     "aveți"
+    ],
+    [
+     "ele",
+     "au"
+    ]
+   ],
+   "why": "Шість форм. *ele* — це «вони», тому *au*.",
+   "rule": "avea-form"
+  },
+  {
+   "t": "table",
+   "q": "Зроби коротку форму.",
+   "rows": [
+    [
+     "nu am",
+     "n-am"
+    ],
+    [
+     "nu ai",
+     "n-ai"
+    ],
+    [
+     "nu are",
+     "n-are"
+    ],
+    [
+     "nu avem",
+     "n-avem"
+    ],
+    [
+     "nu au",
+     "n-au"
+    ]
+   ],
+   "why": "Перед *a* слово *nu* втрачає *u*, з'являється дефіс.",
+   "rule": "avea-form"
+  },
+  {
+   "t": "input",
+   "q": "Noi nu ___ curs azi.",
+   "ua": "У нас сьогодні нема заняття.",
+   "a": [
+    "avem"
+   ],
+   "why": "«ми» → *avem*.",
+   "rule": "avea-form"
+  },
+  {
+   "t": "input",
+   "q": "Câți ani ___?",
+   "ua": "Скільки тобі років?",
+   "a": [
+    "ai"
+   ],
+   "why": "Питаємо «ти» → *ai*.",
+   "rule": "avea-age"
+  },
+  {
+   "t": "input",
+   "q": "Ai ___, examenul este luni.",
+   "ua": "Ти маєш рацію, іспит у понеділок.",
+   "a": [
+    "dreptate"
+   ],
+   "why": "*a avea dreptate* — мати рацію.",
+   "rule": "avea-form"
+  },
+  {
+   "t": "order",
+   "ua": "У мене нема часу сьогодні.",
+   "ro": [
+    "Nu am timp azi.",
+    "Azi nu am timp.",
+    "Nu am azi timp."
+   ],
+   "extra": [
+    "sunt",
+    "este"
+   ],
+   "why": "*nu* перед *am*.",
+   "rule": "avea-form"
+  },
+  {
+   "t": "order",
+   "ua": "Мені потрібен словник.",
+   "ro": [
+    "Am nevoie de un dicționar."
+   ],
+   "extra": [
+    "sunt",
+    "la"
+   ],
+   "why": "«Маю потребу в» → *am nevoie de*.",
+   "rule": "avea-form"
+  },
+  {
+   "t": "tr",
+   "ua": "У мене є брат і сестра.",
+   "ro": [
+    "Am un frate și o soră.",
+    "Eu am un frate și o soră."
+   ],
+   "why": "«Я маю»: *am*. Чоловічий рід — *un*, жіночий — *o*.",
+   "rule": "avea-form"
+  },
+  {
+   "t": "tr",
+   "ua": "Мені двадцять років.",
+   "ro": [
+    "Am douăzeci de ani.",
+    "Am 20 de ani."
+   ],
+   "why": "*am* + число + *de ani*.",
+   "rule": "avea-age"
+  },
+  {
+   "t": "tr",
+   "ua": "У них двоє дітей.",
+   "ro": [
+    "Ei au doi copii.",
+    "Au doi copii.",
+    "Ele au doi copii."
+   ],
+   "why": "«вони» → *au*, *m:copii* — чоловічий рід → *doi*.",
+   "rule": "avea-form"
+  }
+ ]
+}

@@ -1,0 +1,478 @@
+{
+ "n": 7,
+ "title": "Числа і правило de",
+ "lead": "Десять слів, дві добавки і одне маленьке de, на якому падають майже всі.",
+ "what": [
+  "Вік, ціна, дата, година, номер телефону — усе це числа. На усному іспиті їх питають обов'язково.",
+  "Вчити доведеться лише 0–10. Решта збирається з них, як конструктор."
+ ],
+ "compare": [
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською",
+     "Що всередині"
+    ],
+    "rows": [
+     [
+      "п'ятна**дцять**",
+      "*cinci_sprezece_*",
+      "п'ять + на + десять"
+     ],
+     [
+      "п'ят**десят**",
+      "*cinci_zeci_*",
+      "п'ять + десятки"
+     ],
+     [
+      "п'ят**сот**",
+      "*cinci _sute_*",
+      "п'ять + сотні"
+     ]
+    ]
+   }
+  },
+  "Будова та сама, що й у нас. Відмінностей дві:",
+  {
+   "ul": [
+    "між десятками й одиницями стоїть *și* («і»): *douăzeci _și_ trei* — «двадцять **і** три»;",
+    "від 20 перед предметом з'являється *de*: *20 _de_ studenți*."
+   ]
+  },
+  "«Одна, дві» теж змінюються за родом, як у нас «два — дві»."
+ ],
+ "formula": [
+  "Від 0 до 10: 0 *zero*, 1 *unu*, 2 *doi*, 3 *trei*, 4 *patru*, 5 *cinci*, 6 *șase*, 7 *șapte*, 8 *opt*, 9 *nouă*, 10 *zece*.",
+  {
+   "f": [
+    "одиниця",
+    "spre",
+    "zece"
+   ]
+  },
+  "11 *unsprezece*, 12 *doisprezece*, 13 *treisprezece*, 14 *_pai_sprezece*, 15 *cincisprezece*, 16 *_șai_sprezece*, 17 *șaptesprezece*, 18 *optsprezece*, 19 *nouăsprezece*.",
+  {
+   "f": [
+    "одиниця",
+    "zeci",
+    "și",
+    "одиниця"
+   ]
+  },
+  "20 *două_zeci_*, 30 *trei_zeci_*, 40 *patru_zeci_*, 50 *cinci_zeci_*, 60 *șai_zeci_*, 70 *șapte_zeci_*, 80 *opt_zeci_*, 90 *nouă_zeci_*.",
+  {
+   "table": {
+    "cap": "Великі числа",
+    "head": [
+     "Число",
+     "Одне",
+     "Багато"
+    ],
+    "rows": [
+     [
+      "100",
+      "*_o_ sută*",
+      "*două _sute_*"
+     ],
+     [
+      "1000",
+      "*_o_ mie*",
+      "*două _mii_*"
+     ],
+     [
+      "1 000 000",
+      "*_un_ milion*",
+      "*două _milioane_*"
+     ],
+     [
+      "мільярд",
+      "*_un_ miliard*",
+      "*două _miliarde_*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Рід: «один» і «два»",
+    "head": [
+     "",
+     "{m|чоловічий}",
+     "{f|жіночий}",
+     "{n|середній}"
+    ],
+    "rows": [
+     [
+      "1",
+      "*m:un student*",
+      "*f:o studentă*",
+      "*n:un caiet*"
+     ],
+     [
+      "2",
+      "*m:doi studenți*",
+      "*f:două studente*",
+      "*n:două caiete*"
+     ],
+     [
+      "12",
+      "*m:doisprezece ani*",
+      "*f:douăsprezece ore*",
+      "*n:douăsprezece caiete*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Правило de",
+    "head": [
+     "Останні дві цифри",
+     "de?",
+     "Приклад"
+    ],
+    "rows": [
+     [
+      "1–19",
+      "ні",
+      "*5 studenți, 19 ani, 115 lei*"
+     ],
+     [
+      "20–99 і 00",
+      "**так**",
+      "*20 _de_ ani, 35 _de_ lei, 100 _de_ lei*"
+     ]
+    ]
+   }
+  },
+  "У розмові 11–19 скорочують: *unșpe, doișpe, treișpe*. Розуміти треба, на іспиті кажи повністю."
+ ],
+ "steps": [
+  "Розбий число на частини: 234 → 200 + 30 + 4.",
+  "Скажи сотні: *două sute*. Без «і».",
+  "Скажи десятки: *treizeci*.",
+  "Постав *și* й одиниці: *și patru*. Разом: *două sute treizeci și patru*.",
+  "Додаєш предмет? Глянь на **дві останні цифри**. Від 01 до 19 — нічого, інакше *de*.",
+  "Число закінчується на 1 або 2? Узгодь із родом: *două fete*, *doi băieți*."
+ ],
+ "examples": [
+  {
+   "ro": "Am douăzeci de ani.",
+   "ua": "Мені двадцять років."
+  },
+  {
+   "ro": "Fratele meu are nouăsprezece ani.",
+   "ua": "Моєму братові дев'ятнадцять років."
+  },
+  {
+   "ro": "Cafeaua costă doisprezece lei.",
+   "ua": "Кава коштує дванадцять леїв."
+  },
+  {
+   "ro": "Biletul costă treizeci și cinci de lei.",
+   "ua": "Квиток коштує тридцять п'ять леїв."
+  },
+  {
+   "ro": "În clasă sunt două studente și doi studenți.",
+   "ua": "В аудиторії дві студентки і два студенти."
+  },
+  {
+   "ro": "O zi are douăzeci și patru de ore.",
+   "ua": "Доба має двадцять чотири години."
+  },
+  {
+   "ro": "Anul are trei sute șaizeci și cinci de zile.",
+   "ua": "Рік має триста шістдесят п'ять днів."
+  },
+  {
+   "ro": "Cartea costă o sută de lei.",
+   "ua": "Книжка коштує сто леїв."
+  },
+  {
+   "ro": "Telefonul costă două mii de lei.",
+   "ua": "Телефон коштує дві тисячі леїв."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Am douăzeci ani.",
+   "good": "Am douăzeci de ani.",
+   "why": "Від 20 перед предметом завжди *de*."
+  },
+  {
+   "bad": "Am nouăsprezece de ani.",
+   "good": "Am nouăsprezece ani.",
+   "why": "До 19 *de* не ставимо."
+  },
+  {
+   "bad": "doi studente",
+   "good": "două studente",
+   "why": "«Дві» студентки: для жіночого роду — *două*."
+  },
+  {
+   "bad": "doi caiete",
+   "good": "două caiete",
+   "why": "Середній рід у множині поводиться як жіночий: *două*."
+  },
+  {
+   "bad": "șasezeci",
+   "good": "șaizeci",
+   "why": "16 і 60 скорочуються: *_șai_sprezece, _șai_zeci*."
+  },
+  {
+   "bad": "douăzeci trei",
+   "good": "douăzeci și trei",
+   "why": "Між десятками й одиницями завжди *și*."
+  },
+  {
+   "bad": "un sută",
+   "good": "o sută",
+   "why": "*f:sută* і *f:mie* — жіночий рід: *o sută, două sute, o mie, două mii*."
+  }
+ ],
+ "remember": [
+  "1–19 без *de*, від 20 — з *de*. Далі дивись на дві останні цифри: 119 *lei*, 120 *de lei*.",
+  "*doi* — чоловічий, *două* — жіночий і середній.",
+  "14 *pai-*, 16 і 60 *șai-*.",
+  "*și* лише між десятками й одиницями."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Am 20 ___ ani.*",
+   "ua": "Мені 20 років.",
+   "opts": [
+    "de",
+    "și",
+    "—"
+   ],
+   "a": 0,
+   "why": "Від 20 між числом і предметом стоїть *de*.",
+   "rule": "num-de"
+  },
+  {
+   "t": "choice",
+   "q": "*Fratele meu are 18 ___.*",
+   "ua": "Братові 18 років.",
+   "opts": [
+    "ani",
+    "de ani",
+    "an"
+   ],
+   "a": 0,
+   "why": "До 19 — без *de*.",
+   "rule": "num-de"
+  },
+  {
+   "t": "choice",
+   "q": "*Cartea costă 115 ___.*",
+   "ua": "Книжка коштує 115 леїв.",
+   "opts": [
+    "lei",
+    "de lei",
+    "leu"
+   ],
+   "a": 0,
+   "why": "Дві останні цифри — 15, тобто менше 20 → без *de*.",
+   "rule": "num-de"
+  },
+  {
+   "t": "choice",
+   "q": "*Biletul costă 100 ___.*",
+   "ua": "Квиток коштує 100 леїв.",
+   "opts": [
+    "de lei",
+    "lei",
+    "leu"
+   ],
+   "a": 0,
+   "why": "Дві останні цифри — 00 → потрібне *de*.",
+   "rule": "num-de"
+  },
+  {
+   "t": "choice",
+   "q": "*___ studente*",
+   "ua": "дві студентки",
+   "opts": [
+    "două",
+    "doi",
+    "doua"
+   ],
+   "a": 0,
+   "why": "Жіночий рід → *două*.",
+   "rule": "num-gen"
+  },
+  {
+   "t": "choice",
+   "q": "*___ caiete*",
+   "ua": "два зошити",
+   "opts": [
+    "două",
+    "doi",
+    "un"
+   ],
+   "a": 0,
+   "why": "*n:caiet* — середній рід, у множині як жіночий → *două*.",
+   "rule": "num-gen"
+  },
+  {
+   "t": "choice",
+   "q": "*___ băieți*",
+   "ua": "два хлопці",
+   "opts": [
+    "doi",
+    "două",
+    "o"
+   ],
+   "a": 0,
+   "why": "Чоловічий рід → *doi*.",
+   "rule": "num-gen"
+  },
+  {
+   "t": "choice",
+   "q": "Яке це число: *șaizeci și șapte*?",
+   "opts": [
+    "67",
+    "76",
+    "17"
+   ],
+   "a": 0,
+   "why": "*șaizeci* — 60, *șapte* — 7.",
+   "rule": "numar"
+  },
+  {
+   "t": "table",
+   "q": "Напиши словами.",
+   "rows": [
+    [
+     "4",
+     "patru"
+    ],
+    [
+     "14",
+     "paisprezece"
+    ],
+    [
+     "40",
+     "patruzeci"
+    ],
+    [
+     "6",
+     "șase"
+    ],
+    [
+     "16",
+     "șaisprezece"
+    ],
+    [
+     "60",
+     "șaizeci"
+    ]
+   ],
+   "why": "Увага на 14, 16 і 60: *pai-, șai-*.",
+   "rule": "numar"
+  },
+  {
+   "t": "table",
+   "q": "Напиши словами.",
+   "rows": [
+    [
+     "21",
+     "douăzeci și unu"
+    ],
+    [
+     "35",
+     "treizeci și cinci"
+    ],
+    [
+     "48",
+     "patruzeci și opt"
+    ],
+    [
+     "99",
+     "nouăzeci și nouă"
+    ]
+   ],
+   "why": "Десятки + *și* + одиниці.",
+   "rule": "numar"
+  },
+  {
+   "t": "table",
+   "q": "Напиши словами.",
+   "rows": [
+    [
+     "100",
+     "o sută"
+    ],
+    [
+     "200",
+     "două sute"
+    ],
+    [
+     "1000",
+     "o mie"
+    ],
+    [
+     "3000",
+     "trei mii"
+    ]
+   ],
+   "why": "*sută* і *mie* — жіночого роду.",
+   "rule": "numar"
+  },
+  {
+   "t": "input",
+   "q": "Am douăzeci și doi ___ ani.",
+   "ua": "Мені двадцять два роки.",
+   "a": [
+    "de"
+   ],
+   "why": "22 більше за 19 → *de*.",
+   "rule": "num-de"
+  },
+  {
+   "t": "input",
+   "q": "Am ___ surori. (2)",
+   "ua": "У мене дві сестри.",
+   "a": [
+    "două"
+   ],
+   "why": "*f:soră* — жіночий рід → *două*.",
+   "rule": "num-gen"
+  },
+  {
+   "t": "order",
+   "ua": "Кава коштує двадцять леїв.",
+   "ro": [
+    "Cafeaua costă douăzeci de lei."
+   ],
+   "extra": [
+    "și",
+    "leu"
+   ],
+   "why": "Число, *de*, предмет у множині.",
+   "rule": "num-de"
+  },
+  {
+   "t": "tr",
+   "ua": "Мені двадцять п'ять років.",
+   "ro": [
+    "Am douăzeci și cinci de ani.",
+    "Am 25 de ani."
+   ],
+   "why": "Вік — *am*, від 20 — *de*.",
+   "rule": "num-de"
+  },
+  {
+   "t": "tr",
+   "ua": "В аудиторії дві студентки.",
+   "ro": [
+    "În clasă sunt două studente.",
+    "Sunt două studente în clasă."
+   ],
+   "why": "Жіночий рід → *două*, множина → *sunt*.",
+   "rule": "num-gen"
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "n": 6,
+ "title": "Подвійне заперечення: nimeni, nimic, nici",
+ "lead": "Гарна новина: тут усе як в українській. «Ніхто не знає» — два «не».",
+ "what": [
+  "Слова «ніхто», «нічого», «ніколи» дозволяють сказати, чого **нема**. В англійській тут одне заперечення, а в румунській — два, як і в нас."
+ ],
+ "compare": [
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською"
+    ],
+    "rows": [
+     [
+      "Ніхто **не** знає.",
+      "*Nimeni _nu_ știe.*"
+     ],
+     [
+      "Я нічого **не** маю.",
+      "*_Nu_ am nimic.*"
+     ],
+     [
+      "Я ніколи **не** запізнююся.",
+      "*_Nu_ întârzii niciodată.*"
+     ]
+    ]
+   }
+  },
+  "Логіка однакова: заперечне слово **плюс** *nu* перед дієсловом. Не заважай собі й перекладай прямо."
+ ],
+ "formula": [
+  {
+   "f": [
+    "nimeni / nimic / niciodată",
+    "nu",
+    "дієслово"
+   ]
+  },
+  {
+   "f": [
+    "nu",
+    "дієслово",
+    "nimeni / nimic / niciodată"
+   ]
+  },
+  {
+   "table": {
+    "cap": "Заперечні слова",
+    "head": [
+     "Слово",
+     "Значення",
+     "Протилежне"
+    ],
+    "rows": [
+     [
+      "*nimeni*",
+      "ніхто, нікого",
+      "*cineva* (хтось)"
+     ],
+     [
+      "*nimic*",
+      "нічого",
+      "*ceva* (щось)"
+     ],
+     [
+      "*niciodată*",
+      "ніколи",
+      "*mereu* (завжди)"
+     ],
+     [
+      "*nicăieri*",
+      "ніде, нікуди",
+      "*undeva* (десь)"
+     ],
+     [
+      "*niciun* / *nicio*",
+      "жоден / жодна",
+      "*un* / *o*"
+     ],
+     [
+      "*nici … nici*",
+      "ні … ні",
+      "*și … și* (і … і)"
+     ]
+    ]
+   }
+  },
+  {
+   "ul": [
+    "*niciun* — для чоловічого й середнього роду, *nicio* — для жіночого: *m:niciun student*, *f:nicio carte*.",
+    "*nu am* часто зливається в *n-am*, *nu are* — у *n-are*. Це те саме.",
+    "*și eu* — «і я, я теж». *Nici eu* — «і я не, я теж ні»."
+   ]
+  }
+ ],
+ "steps": [
+  "Обери заперечне слово: людина → *nimeni*, річ → *nimic*, час → *niciodată*.",
+  "Постав **nu** перед дієсловом. Завжди, навіть якщо *nimeni* стоїть на початку.",
+  "Є іменник («жодна книжка»)? Візьми *niciun* або *nicio* за родом.",
+  "Перелічуєш два «ні»? Постав *nici* перед кожним: *Nu am nici timp, nici bani.*"
+ ],
+ "examples": [
+  {
+   "ro": "Nimeni nu este acasă.",
+   "ua": "Нікого нема вдома."
+  },
+  {
+   "ro": "Nu este nimeni în clasă.",
+   "ua": "В аудиторії нікого нема."
+  },
+  {
+   "ro": "Nu am nimic pe masă.",
+   "ua": "У мене нічого нема на столі."
+  },
+  {
+   "ro": "Nu înțeleg nimic.",
+   "ua": "Я нічого не розумію."
+  },
+  {
+   "ro": "Nu am niciun creion.",
+   "ua": "У мене нема жодного олівця."
+  },
+  {
+   "ro": "Nu am nicio întrebare.",
+   "ua": "У мене нема жодного питання."
+  },
+  {
+   "ro": "Nu am nici timp, nici bani.",
+   "ua": "У мене нема ні часу, ні грошей."
+  },
+  {
+   "ro": "Nu sunt obosit. Nici eu.",
+   "ua": "Я не втомлений. Я теж ні."
+  },
+  {
+   "ro": "Nu merg niciodată cu taxiul.",
+   "ua": "Я ніколи не їжджу на таксі."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Nimeni este acasă.",
+   "good": "Nimeni nu este acasă.",
+   "why": "*nimeni* саме по собі не заперечує. Потрібне ще *nu*."
+  },
+  {
+   "bad": "Am nimic.",
+   "good": "Nu am nimic.",
+   "why": "Те саме: без *nu* речення неправильне."
+  },
+  {
+   "bad": "Nu am niciun carte.",
+   "good": "Nu am nicio carte.",
+   "why": "*f:carte* — жіночий рід → *nicio*."
+  },
+  {
+   "bad": "Nu am nu timp, nu bani.",
+   "good": "Nu am nici timp, nici bani.",
+   "why": "«Ні … ні» — це *nici … nici*."
+  },
+  {
+   "bad": "Și eu nu sunt obosit.",
+   "good": "Nici eu nu sunt obosit.",
+   "why": "«Я теж не» — це *nici eu*, а не *și eu*."
+  },
+  {
+   "bad": "Nimic nu este aici. (про людей)",
+   "good": "Nimeni nu este aici.",
+   "why": "*nimic* — про речі, *nimeni* — про людей."
+  }
+ ],
+ "remember": [
+  "Два заперечення, як в українській: *nimeni _nu_*, *_nu_ … nimic*.",
+  "Люди → *nimeni*, речі → *nimic*, час → *niciodată*.",
+  "*m:niciun* / *f:nicio* + однина."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Nimeni ___ este acasă.*",
+   "ua": "Нікого нема вдома.",
+   "opts": [
+    "nu",
+    "nici",
+    "—"
+   ],
+   "a": 0,
+   "why": "Після *nimeni* все одно потрібне *nu*.",
+   "rule": "nici"
+  },
+  {
+   "t": "choice",
+   "q": "*Nu este ___ în clasă.*",
+   "ua": "В аудиторії нікого нема.",
+   "opts": [
+    "nimeni",
+    "nimic",
+    "cineva"
+   ],
+   "a": 0,
+   "why": "Про людей — *nimeni*.",
+   "rule": "nici"
+  },
+  {
+   "t": "choice",
+   "q": "*Nu am ___ pe masă.*",
+   "ua": "У мене нічого нема на столі.",
+   "opts": [
+    "nimic",
+    "nimeni",
+    "ceva"
+   ],
+   "a": 0,
+   "why": "Про речі — *nimic*.",
+   "rule": "nici"
+  },
+  {
+   "t": "choice",
+   "q": "*Nu am ___ carte.*",
+   "ua": "Я не маю жодної книжки.",
+   "opts": [
+    "nicio",
+    "niciun",
+    "nici"
+   ],
+   "a": 0,
+   "why": "*f:carte* — жіночий рід → *nicio*.",
+   "rule": "nici"
+  },
+  {
+   "t": "choice",
+   "q": "*Nu am ___ caiet.*",
+   "ua": "Я не маю жодного зошита.",
+   "opts": [
+    "niciun",
+    "nicio",
+    "nimic"
+   ],
+   "a": 0,
+   "why": "*n:caiet* — середній рід, в однині як чоловічий → *niciun*.",
+   "rule": "nici"
+  },
+  {
+   "t": "choice",
+   "q": "*Nu sunt ___ student, ___ profesor.*",
+   "ua": "Я ні студент, ні викладач.",
+   "opts": [
+    "nici, nici",
+    "și, și",
+    "nu, nu"
+   ],
+   "a": 0,
+   "why": "«Ні … ні» → *nici … nici*.",
+   "rule": "nici"
+  },
+  {
+   "t": "choice",
+   "q": "*— Nu sunt obosit. — ___ eu.*",
+   "ua": "— Я не втомлений. — Я теж ні.",
+   "opts": [
+    "Nici",
+    "Și",
+    "Nu"
+   ],
+   "a": 0,
+   "why": "«Я теж ні» → *nici eu*.",
+   "rule": "nici"
+  },
+  {
+   "t": "input",
+   "q": "Nu înțeleg ___.",
+   "ua": "Я нічого не розумію.",
+   "a": [
+    "nimic"
+   ],
+   "why": "Про речі й слова — *nimic*.",
+   "rule": "nici"
+  },
+  {
+   "t": "input",
+   "q": "___ nu știe.",
+   "ua": "Ніхто не знає.",
+   "a": [
+    "Nimeni"
+   ],
+   "why": "Про людей — *nimeni*.",
+   "rule": "nici"
+  },
+  {
+   "t": "input",
+   "q": "Nu merg ___ cu taxiul.",
+   "ua": "Я ніколи не їжджу на таксі.",
+   "a": [
+    "niciodată"
+   ],
+   "why": "Про час — *niciodată*.",
+   "rule": "nici"
+  },
+  {
+   "t": "table",
+   "q": "Напиши протилежне слово.",
+   "rows": [
+    [
+     "cineva",
+     "nimeni"
+    ],
+    [
+     "ceva",
+     "nimic"
+    ],
+    [
+     "mereu",
+     "niciodată"
+    ],
+    [
+     "undeva",
+     "nicăieri"
+    ]
+   ],
+   "why": "Хтось → ніхто, щось → нічого, завжди → ніколи, десь → ніде.",
+   "rule": "nici"
+  },
+  {
+   "t": "order",
+   "ua": "У мене нема ні часу, ні грошей.",
+   "ro": [
+    "Nu am nici timp, nici bani."
+   ],
+   "extra": [
+    "și",
+    "nimic"
+   ],
+   "why": "*nu* перед дієсловом і *nici* перед кожним словом.",
+   "rule": "nici"
+  },
+  {
+   "t": "order",
+   "ua": "Нікого нема вдома.",
+   "ro": [
+    "Nimeni nu este acasă.",
+    "Nu este nimeni acasă."
+   ],
+   "extra": [
+    "nimic",
+    "sunt"
+   ],
+   "why": "Можна почати з *nimeni* або з *nu*, але *nu* має бути завжди.",
+   "rule": "nici"
+  },
+  {
+   "t": "tr",
+   "ua": "У мене нема нічого.",
+   "ro": [
+    "Nu am nimic.",
+    "N-am nimic.",
+    "Eu nu am nimic."
+   ],
+   "why": "*nu* + дієслово + *nimic*.",
+   "rule": "nici"
+  },
+  {
+   "t": "tr",
+   "ua": "Я нічого не розумію.",
+   "ro": [
+    "Nu înțeleg nimic.",
+    "Eu nu înțeleg nimic."
+   ],
+   "why": "Порядок: *nu*, дієслово, *nimic*.",
+   "rule": "nici"
+  }
+ ]
+}

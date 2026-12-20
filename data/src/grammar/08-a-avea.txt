@@ -1,0 +1,77 @@
+title: Дієслово a avea (мати)
+lead: Українською «у мене є брат», румунською «я маю брата». Те саме слово рятує, коли питають про вік, час і голод.
+== what
+*a avea* — друге за важливістю дієслово після *a fi*. Ним кажуть, що в тебе є, скільки тобі років і що тобі потрібно.
+Крім того, воно допоможе утворити минулий час: *Am mers* — «я ходив». Тож вивчи його назубок.
+== compare
+Ми говоримо «**у мене є**», а румуни «**я маю**». Постав дійову особу на початок, і все стане на місця.
+| Українською | Дослівно з румунської | Румунською
+| У мене є брат. | Я маю брата. | *Am un frate.*
+| У неї нема часу. | Вона не має часу. | *Nu are timp.*
+| Мені 20 років. | Я маю 20 років. | *Am 20 de ani.*
+| Мені потрібен зошит. | Я маю потребу в зошиті. | *Am nevoie de un caiet.*
+== formula
+^ Теперішній час
+| Хто | Так | Ні
+| *eu* | *_am_* | *nu am (n-am)*
+| *tu* | *_ai_* | *nu ai (n-ai)*
+| *el / ea* | *_are_* | *nu are (n-are)*
+| *noi* | *_avem_* | *nu avem (n-avem)*
+| *voi, dumneavoastră* | *_aveți_* | *nu aveți (n-aveți)*
+| *ei / ele* | *_au_* | *nu au (n-au)*
+^ Готові вирази
+| Вираз | Значення | Приклад
+| *a avea … ani* | бути … років | *Am 23 de ani.*
+| *a avea nevoie de* | потребувати | *Am nevoie de ajutor.*
+| *a avea timp* | мати час | *Nu am timp azi.*
+| *a avea chef de* | мати бажання, настрій | *Nu am chef de plimbare.*
+| *a avea răbdare* | мати терпіння | *Profesorul are răbdare.*
+| *a avea dreptate* | мати рацію | *Ai dreptate.*
+| *a avea grijă* | бути обережним, дбати | *Ai grijă!*
+== steps
+Почни з того, **хто має**: «у мене» → *eu*.
+Візьми форму: *am, ai, are, avem, aveți, au*.
+Заперечуєш? Постав *nu* перед дієсловом: *nu am* або коротко *n-am*.
+Додай предмет: *un frate, o soră, timp*.
+Це вік? Число + *ani*, а від 20 ще *de*.
+Це «потрібно»? *Am nevoie _de_* + предмет.
+== examples
+Am un frate și o soră. | У мене є брат і сестра.
+Câți ani ai? | Скільки тобі років?
+Am douăzeci și trei de ani. | Мені двадцять три роки.
+Ana are o mașină nouă. | В Ани нова машина.
+Nu avem curs azi. | У нас сьогодні нема заняття.
+Aveți timp mâine? | У Вас є час завтра?
+Ei au doi copii. | У них двоє дітей.
+Am nevoie de un dicționar. | Мені потрібен словник.
+Nu am chef de plimbare azi. | Мені сьогодні не хочеться гуляти.
+Ai dreptate, examenul este luni. | Ти маєш рацію, іспит у понеділок.
+== mistakes
+Sunt 20 de ani. | Am 20 de ani. | Вік румунською «мають», а не «є».
+La mine este un frate. | Am un frate. | Це переклад слово в слово. Кажи «я маю»: *am*.
+Ea au o soră. | Ea are o soră. | *au* — для «вони». Для «вона» — *are*.
+Am nevoie un caiet. | Am nevoie de un caiet. | Після *nevoie* завжди *de*.
+Nu timp. | Nu am timp. | Без дієслова речення нема.
+Dumneavoastră are timp? | Dumneavoastră aveți timp? | З ввічливим «Ви» — форма *aveți*.
+== remember
+*am, ai, are, avem, aveți, au*.
+«У мене є» = *am*. «Мені … років» = *am … ani*.
+*nevoie _de_*, *chef _de_*.
+*n-am* = *nu am*.
+== ex
+c | avea-form | *Eu ___ un frate.* | У мене є брат. | am / ai / are | «я» → *am*.
+c | avea-form | *Ana ___ o soră.* | В Ани є сестра. | are / au / am | «вона» → *are*.
+c | avea-form | *Ion și Maria ___ doi copii.* | У Йона й Марії двоє дітей. | au / are / avem | «вони» → *au*.
+c | avea-form | *Dumneavoastră ___ timp?* | У Вас є час? | aveți / ai / are | З *dumneavoastră* — форма «ви».
+c | avea-age | *___ 22 de ani.* | Мені 22 роки. | Am / Sunt / Este | Вік — *a avea*.
+c | avea-form | *Am nevoie ___ ajutor.* | Мені потрібна допомога. | de / la / cu | *a avea nevoie _de_*.
+t | avea-form | Постав *a avea* в потрібну форму. | eu = am ; tu = ai ; el = are ; noi = avem ; voi = aveți ; ele = au | Шість форм. *ele* — це «вони», тому *au*.
+t | avea-form | Зроби коротку форму. | nu am = n-am ; nu ai = n-ai ; nu are = n-are ; nu avem = n-avem ; nu au = n-au | Перед *a* слово *nu* втрачає *u*, з'являється дефіс.
+i | avea-form | Noi nu ___ curs azi. | У нас сьогодні нема заняття. | avem | «ми» → *avem*.
+i | avea-age | Câți ani ___? | Скільки тобі років? | ai | Питаємо «ти» → *ai*.
+i | avea-form | Ai ___, examenul este luni. | Ти маєш рацію, іспит у понеділок. | dreptate | *a avea dreptate* — мати рацію.
+o | avea-form | У мене нема часу сьогодні. | Nu am timp azi. / Azi nu am timp. / Nu am azi timp. | sunt, este | *nu* перед *am*.
+o | avea-form | Мені потрібен словник. | Am nevoie de un dicționar. | sunt, la | «Маю потребу в» → *am nevoie de*.
+r | avea-form | У мене є брат і сестра. | Am un frate și o soră. / Eu am un frate și o soră. | «Я маю»: *am*. Чоловічий рід — *un*, жіночий — *o*.
+r | avea-age | Мені двадцять років. | Am douăzeci de ani. / Am 20 de ani. | *am* + число + *de ani*.
+r | avea-form | У них двоє дітей. | Ei au doi copii. / Au doi copii. / Ele au doi copii. | «вони» → *au*, *m:copii* — чоловічий рід → *doi*.

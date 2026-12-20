@@ -1,0 +1,442 @@
+{
+ "n": 5,
+ "title": "Національності та професії: він і вона",
+ "lead": "Студент — studentă, українець — ucraineancă. П'ять закінчень для жінки, і можна розповідати про себе.",
+ "what": [
+  "Перше питання на усному іспиті буде про тебе: хто ти, звідки, ким працюєш. Для цього треба знати дві форми кожного слова: для чоловіка і для жінки.",
+  "І ще одне правило: після «я є» професія йде **без артикля**."
+ ],
+ "compare": [
+  "В українській так само є пари: студент — студент**ка**, українець — україн**ка**. Тільки закінчення інші.",
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською",
+     "Різниця"
+    ],
+    "rows": [
+     [
+      "Я українець.",
+      "*Sunt m:ucrainean.*",
+      "є дієслово *sunt*"
+     ],
+     [
+      "Я студентка.",
+      "*Sunt f:studentă.*",
+      "без *o* перед словом"
+     ],
+     [
+      "Я хороша студентка.",
+      "*Sunt _o_ studentă bună.*",
+      "є уточнення «хороша», тому з'являється *o*"
+     ]
+    ]
+   }
+  },
+  "Назви національностей пишемо **з малої** літери, як і в нас: *ucrainean*. А країни — з великої: *Ucraina*."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Як зробити жіночу форму",
+    "head": [
+     "Закінчення",
+     "Він",
+     "Вона"
+    ],
+    "rows": [
+     [
+      "*-ă*",
+      "*m:student*",
+      "*f:student_ă_*"
+     ],
+     [
+      "*-iță*",
+      "*m:actor, doctor*",
+      "*f:actr_iță_, doctor_iță_*"
+     ],
+     [
+      "*-toare* (з *-tor*)",
+      "*m:vânzător, scriitor*",
+      "*f:vânză_toare_, scrii_toare_*"
+     ],
+     [
+      "*-că* (після *-an, -ean*)",
+      "*m:american, ucrainean*",
+      "*f:american_că_, ucrainean_că_*"
+     ],
+     [
+      "*-oaică*",
+      "*m:turc, grec*",
+      "*f:turc_oaică_, grec_oaică_*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Країна, людина, мова",
+    "head": [
+     "Країна",
+     "Він / вона",
+     "Мова"
+    ],
+    "rows": [
+     [
+      "*Ucraina*",
+      "*m:ucrainean* / *f:ucraineancă*",
+      "*ucraineană*"
+     ],
+     [
+      "*România*",
+      "*m:român* / *f:româncă*",
+      "*română*"
+     ],
+     [
+      "*Germania*",
+      "*m:neamț* / *f:nemțoaică*",
+      "*germană*"
+     ],
+     [
+      "*Franța*",
+      "*m:francez* / *f:franțuzoaică*",
+      "*franceză*"
+     ],
+     [
+      "*Italia*",
+      "*m:italian* / *f:italiancă*",
+      "*italiană*"
+     ],
+     [
+      "*Polonia*",
+      "*m:polonez* / *f:poloneză*",
+      "*polonă*"
+     ],
+     [
+      "*Turcia*",
+      "*m:turc* / *f:turcoaică*",
+      "*turcă*"
+     ]
+    ]
+   }
+  },
+  "Зверни увагу: жінка й мова — часто **різні слова**. *ucraineancă* — українка, *ucraineană* — українська мова.",
+  "Єдиного правила, яке закінчення взяти, нема. Слова на *-ez* майже завжди беруть *-ă*, слова на *-an / -ean* — *-că*, короткі слова на приголосний — часто *-oaică*."
+ ],
+ "steps": [
+  "Скажи, хто ти: *Sunt …*",
+  "Обери форму за статтю: *student* чи *studentă*.",
+  "Перевір: професія або національність сама? Тоді **без** *un / o*.",
+  "Є слово «який»? Додай артикль: *Sunt _un_ student bun.*",
+  "Кажеш, звідки: *Sunt din Ucraina.*",
+  "Кажеш, чим займаєшся на факультеті: *Sunt student la drept.*"
+ ],
+ "examples": [
+  {
+   "ro": "Sunt ucrainean.",
+   "ua": "Я українець."
+  },
+  {
+   "ro": "Sunt ucraineancă.",
+   "ua": "Я українка."
+  },
+  {
+   "ro": "Ea este studentă la medicină.",
+   "ua": "Вона студентка медичного."
+  },
+  {
+   "ro": "Domnul Popescu este profesor de limba română.",
+   "ua": "Пан Попеску — викладач румунської мови."
+  },
+  {
+   "ro": "Maria este româncă, iar Hans este neamț.",
+   "ua": "Марія румунка, а Ганс німець."
+  },
+  {
+   "ro": "Mama mea este doctoriță.",
+   "ua": "Моя мама лікарка."
+  },
+  {
+   "ro": "El este un student bun.",
+   "ua": "Він хороший студент."
+  },
+  {
+   "ro": "Vorbesc ucraineană și engleză.",
+   "ua": "Я розмовляю українською та англійською."
+  },
+  {
+   "ro": "Ce ești tu? Sunt inginer.",
+   "ua": "Хто ти за професією? Я інженер."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Sunt un student.",
+   "good": "Sunt student.",
+   "why": "Сама професія після *a fi* йде без артикля."
+  },
+  {
+   "bad": "Sunt student bun.",
+   "good": "Sunt un student bun.",
+   "why": "А з уточненням артикль потрібен."
+  },
+  {
+   "bad": "Ana este student.",
+   "good": "Ana este studentă.",
+   "why": "Про жінку — жіноча форма."
+  },
+  {
+   "bad": "Vorbesc ucraineancă.",
+   "good": "Vorbesc ucraineană.",
+   "why": "*ucraineancă* — це жінка. Мова — *ucraineană*."
+  },
+  {
+   "bad": "Sunt din Ucrainean.",
+   "good": "Sunt din Ucraina.",
+   "why": "Після *din* — країна. Людина — *ucrainean*."
+  },
+  {
+   "bad": "Sunt Ucrainean.",
+   "good": "Sunt ucrainean.",
+   "why": "Національність пишемо з малої літери."
+  }
+ ],
+ "remember": [
+  "Професія сама → без артикля: *Sunt student.*",
+  "Професія з «який» → з артиклем: *Sunt un student bun.*",
+  "*-ă, -iță, -toare, -că, -oaică* — п'ять жіночих закінчень.",
+  "Жінка — *ucraineancă*, мова — *ucraineană*."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*El este student, iar ea este ___.*",
+   "ua": "Він студент, а вона студентка.",
+   "opts": [
+    "studentă",
+    "student",
+    "studente"
+   ],
+   "a": 0,
+   "why": "Жіноча форма: *student* + *-ă*.",
+   "rule": "gender"
+  },
+  {
+   "t": "choice",
+   "q": "*El este actor, iar ea este ___.*",
+   "ua": "Він актор, а вона акторка.",
+   "opts": [
+    "actriță",
+    "actoră",
+    "actoare"
+   ],
+   "a": 0,
+   "why": "*actor* бере *-iță* і губить *o*: *actriță*.",
+   "rule": "gender"
+  },
+  {
+   "t": "choice",
+   "q": "*El este vânzător, iar ea este ___.*",
+   "ua": "Він продавець, а вона продавчиня.",
+   "opts": [
+    "vânzătoare",
+    "vânzătoră",
+    "vânzătoriță"
+   ],
+   "a": 0,
+   "why": "*-tor* → *-toare*.",
+   "rule": "gender"
+  },
+  {
+   "t": "choice",
+   "q": "*El este turc, iar ea este ___.*",
+   "ua": "Він турок, а вона туркеня.",
+   "opts": [
+    "turcoaică",
+    "turcă",
+    "turceancă"
+   ],
+   "a": 0,
+   "why": "*turc* → *turcoaică*. А *turcă* — це мова.",
+   "rule": "gender"
+  },
+  {
+   "t": "choice",
+   "q": "*Sunt ___.*",
+   "ua": "Я студент.",
+   "opts": [
+    "student",
+    "un student",
+    "studentul"
+   ],
+   "a": 0,
+   "why": "Професія після *a fi* — без артикля.",
+   "rule": "no-art-prof"
+  },
+  {
+   "t": "choice",
+   "q": "*El este ___ bun.*",
+   "ua": "Він хороший лікар.",
+   "opts": [
+    "un medic",
+    "medic",
+    "medicul"
+   ],
+   "a": 0,
+   "why": "Є уточнення «хороший» → з'являється *un*.",
+   "rule": "no-art-prof"
+  },
+  {
+   "t": "choice",
+   "q": "*Vorbesc ___.*",
+   "ua": "Я розмовляю українською.",
+   "opts": [
+    "ucraineană",
+    "ucraineancă",
+    "ucrainean"
+   ],
+   "a": 0,
+   "why": "Мова — *ucraineană*.",
+   "rule": "nationalitate"
+  },
+  {
+   "t": "choice",
+   "q": "*Sunt din ___.*",
+   "ua": "Я з України.",
+   "opts": [
+    "Ucraina",
+    "ucrainean",
+    "ucraineană"
+   ],
+   "a": 0,
+   "why": "Після *din* називаємо країну.",
+   "rule": "nationalitate"
+  },
+  {
+   "t": "table",
+   "q": "Утвори жіночу форму.",
+   "rows": [
+    [
+     "student",
+     "studentă"
+    ],
+    [
+     "doctor",
+     "doctoriță"
+    ],
+    [
+     "scriitor",
+     "scriitoare"
+    ],
+    [
+     "american",
+     "americancă"
+    ],
+    [
+     "grec",
+     "grecoaică"
+    ],
+    [
+     "polonez",
+     "poloneză"
+    ]
+   ],
+   "why": "П'ять закінчень: *-ă, -iță, -toare, -că, -oaică*.",
+   "rule": "gender"
+  },
+  {
+   "t": "table",
+   "q": "Хто він? Напиши національність чоловіка.",
+   "rows": [
+    [
+     "Ucraina",
+     "ucrainean"
+    ],
+    [
+     "România",
+     "român"
+    ],
+    [
+     "Italia",
+     "italian"
+    ],
+    [
+     "Franța",
+     "francez"
+    ],
+    [
+     "Germania",
+     "neamț"
+    ]
+   ],
+   "why": "*Germania* → *neamț* — це слово просто запам'ятай.",
+   "rule": "nationalitate"
+  },
+  {
+   "t": "input",
+   "q": "Maria este din România. Ea este ___.",
+   "ua": "Марія з Румунії. Вона румунка.",
+   "a": [
+    "româncă"
+   ],
+   "why": "*român* → *româncă*.",
+   "rule": "gender"
+  },
+  {
+   "t": "input",
+   "q": "Mama mea este ___. (*profesor*)",
+   "ua": "Моя мама вчителька.",
+   "a": [
+    "profesoară"
+   ],
+   "why": "*profesor* + *-ă*, а *o* під наголосом стає *oa*: *profesoară*.",
+   "rule": "gender"
+  },
+  {
+   "t": "order",
+   "ua": "Я студент медичного.",
+   "ro": [
+    "Sunt student la medicină."
+   ],
+   "extra": [
+    "un",
+    "sunteți"
+   ],
+   "why": "Професія без артикля, факультет після *la*.",
+   "rule": "no-art-prof"
+  },
+  {
+   "t": "tr",
+   "ua": "Вона лікарка.",
+   "ro": [
+    "Ea este doctoriță.",
+    "Este doctoriță.",
+    "Ea este medic.",
+    "Ea este doctor."
+   ],
+   "why": "Без *o*. Про жінку-лікаря кажуть і *medic*, і *doctoriță*.",
+   "rule": "no-art-prof"
+  },
+  {
+   "t": "tr",
+   "ua": "Я з України.",
+   "ro": [
+    "Sunt din Ucraina.",
+    "Eu sunt din Ucraina."
+   ],
+   "why": "«З» країни → *din*.",
+   "rule": "nationalitate"
+  },
+  {
+   "t": "tr",
+   "ua": "Він хороший викладач.",
+   "ro": [
+    "El este un profesor bun.",
+    "Este un profesor bun."
+   ],
+   "why": "Є «хороший», тому потрібне *un*. Прикметник стоїть після.",
+   "rule": "no-art-prof"
+  }
+ ]
+}

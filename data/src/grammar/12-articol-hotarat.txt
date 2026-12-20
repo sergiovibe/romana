@@ -1,0 +1,91 @@
+title: Означений артикль: casă → casa
+lead: Український «той самий» румунською — це кілька літер, приклеєних до кінця слова.
+
+== what
+Артикль показує, чи йдеться про **якусь** річ, чи про **саме ту**, яку ми обоє знаємо.
+*f:o casă* — «якийсь дім». *f:cas_a_* — «дім, про який ідеться». В англійській це the, тільки в румунській воно стоїть **не перед словом, а в кінці**, як хвостик.
+Без нього не назвати підмет: «**Викладач** удома», «Де **ключ**?» — тут мова про певного викладача і певний ключ.
+
+== compare
+В українській артиклів нема, тому ми про них забуваємо. Допоможе проста перевірка: якщо можна вставити «той самий» або «цей», потрібен означений артикль.
+| Українською | Про що мова | Румунською
+| Я бачу студента. | якогось | *Văd m:un student.*
+| Студент удома. | той, про якого говоримо | *m:Student_ul_ este acasă.*
+| Це книжка. | якась | *Este f:o carte.*
+| Книжка на столі. | та сама | *f:Carte_a_ este pe masă.*
+На роль хвостика схоже наше «-то»: «книжка-**то** на столі».
+
+== formula
+= іменник + хвостик за родом
+^ Однина
+| Рід | Кінець слова | Додай | Приклад
+| {m|чол.} і {n|сер.} | приголос­ний | **-ul** | *m:student → student_ul_*, *n:telefon → telefon_ul_*
+| {m|чол.} і {n|сер.} | **-u** | **-l** | *m:fiu → fiu_l_*, *n:birou → birou_l_*
+| {m|чол.} і {n|сер.} | **-e** | **-le** | *m:câine → câine_le_*, *n:nume → nume_le_*
+| {f|жін.} | **-ă** | **-ă → -a** | *f:casă → cas_a_*
+| {f|жін.} | **-e** | **-a** | *f:carte → carte_a_*
+| {f|жін.} | **-ie** | **-ie → -ia** | *f:familie → famili_a_*
+| {f|жін.} | наголошене **-a**, **-ea** | **-ua** | *f:cafea → cafea_ua_*
+^ Множина: спершу утвори її, потім додай
+| Рід | Додай | Приклад
+| {m|чол.} | **-i** | *m:studenți → studenți_i_*
+| {f|жін.} | **-le** | *f:case → case_le_*, *f:cărți → cărți_le_*
+| {n|сер.} | **-le** | *n:telefoane → telefoane_le_*, *n:orașe → orașe_le_*
+- Середній рід в однині поводиться як чоловічий (*-ul*), а в множині — як жіночий (*-le*).
+- У живій мові кінцеве *-l* часто не вимовляють: *studentul* звучить як [студе́нту]. Пишемо його завжди.
+- Окремо запам'ятай: *f:zi → zi_ua_* (день).
+
+== steps
+Спитай себе: «якийсь» чи «той самий»? Якщо «той самий», іди далі.
+Визнач рід: {m|un student}, {f|o casă}, {n|un telefon}.
+Подивися на **останню літеру** слова.
+Приклей хвостик за таблицею: *telefon* → *telefonul*, *casă* → *casa*.
+Мова про багато? Спершу утвори множину, а тоді додай *-i* або *-le*: *casă* → *case* → *casele*.
+Є прикметник? Хвостик лишається на іменнику: *casa mare*, *telefonul nou*.
+Перед словом стоїть *la*, *în*, *pe*? Якщо нічого не уточнюєш, хвостик **не потрібен**: *la școală*, *în casă*, *pe masă*. Виняток — *cu*: *cu mașina*.
+
+== examples
+Telefonul este pe masă. | Телефон на столі.
+Casa este mare. | Дім великий.
+Unde este cartea? | Де книжка?
+Câinele este afară. | Собака надворі.
+Cafeaua este bună. | Кава смачна.
+Studenții sunt la universitate. | Студенти в університеті.
+Florile sunt frumoase. | Квіти гарні.
+Familia mea este în Ucraina. | Моя родина в Україні.
+Orașul nu este mare, dar este frumos. | Місто невелике, але гарне.
+Merg la școală cu autobuzul. | Я їду до школи автобусом.
+
+== mistakes
+Student este acasă. | Studentul este acasă. | Підмет тут певний: «той студент». Без хвостика речення звучить обірвано.
+Casaua este mare. | Casa este mare. | *-ua* лише після наголошеного *-a* або *-ea* (*cafeaua*). Слова на *-ă* просто міняють *-ă* на *-a*.
+Un studentul bun. | Un student bun. | «Якийсь» і «той самий» разом не бувають: або *un* спереду, або *-ul* у кінці.
+Merg la școala. | Merg la școală. | Після *la*, *în*, *pe* без уточнення хвостик не ставимо. З уточненням він повертається: *la școala mea*.
+Telefoanii sunt noi. | Telefoanele sunt noi. | Множина середнього роду бере *-le*, як жіночий рід. *-i* лише для чоловічого.
+Studenți sunt la universitate. | Studenții sunt la universitate. | Множина чоловічого роду має дві *i*: одна від множини, друга від артикля. Вимова: [студе́нцій].
+
+== remember
+{m|Чоловічий}: *-ul, -l, -le* → множина *-i*.
+{f|Жіночий}: *-a, -ua* → множина *-le*.
+{n|Середній}: *-ul, -l, -le* → множина *-le*.
+Після *la, în, pe* без уточнення — без хвостика. Після *cu* — з хвостиком.
+
+== ex
+c | art-m | *student* + «той самий» = | - | studentul / studenta / studentle | Чоловічий рід, у кінці приголосний → *-ul*.
+c | art-f | *casă* + «той самий» = | - | casa / casaua / casăa | Жіночий рід на *-ă*: міняємо *-ă* на *-a*.
+c | art-f | *cafea* + «той самий» = | - | cafeaua / cafeaa / cafeaul | Наголошене *-ea* → додаємо *-ua*.
+c | art-m | *câine* + «той самий» = | - | câinele / câineul / câinea | Чоловічий рід на *-e* → додаємо *-le*.
+c | art-pl | *telefoane* + «ті самі» = | - | telefoanele / telefoanei / telefoaneul | Середній рід у множині бере *-le*, як жіночий.
+c | art-pl | *studenți* + «ті самі» = | - | studenții / studențile / studentul | Чоловічий рід у множині → ще одне *-i*.
+t | art-m | Додай означений артикль. Однина. | un telefon = telefonul ; o carte = cartea ; un birou = biroul ; o mașină = mașina ; o familie = familia ; un frate = fratele | Дивись на рід і на останню літеру: приголосний → *-ul*, *-u* → *-l*, *-e* чоловічого роду → *-le*, *-ă* → *-a*, *-e* жіночого роду → *-ea*.
+t | art-pl | Додай означений артикль. Множина. | băieți = băieții ; fete = fetele ; orașe = orașele ; cărți = cărțile ; prieteni = prietenii | Чоловічий рід → *-i*. Жіночий і середній → *-le*.
+i | art-f | Unde este ___? (*carte*) | Де книжка? | cartea | Питаємо про певну книжку: *carte* → *cartea*.
+i | art-m | ___ este acasă. (*profesor*) | Викладач удома. | profesorul | Певний викладач, чоловічий рід на приголосний → *-ul*.
+i | art-pl | ___ sunt frumoase. (*floare*) | Квіти гарні. | florile | Спершу множина: *floare* → *flori*. Тоді *-le*: *florile*.
+c | art-prep | *Sunt la ___.* | Я в школі. | școală / școala / școlile | Після *la* без уточнення хвостика нема.
+c | art-prep | *Merg cu ___.* | Я їду автобусом. | autobuzul / autobuz / un autobuzul | Після *cu* транспорт беремо з артиклем: *cu autobuzul*, *cu mașina*, *cu trenul*.
+o | adj-after | Новий телефон на столі. | Telefonul nou este pe masă. | telefon, masa | Артикль на іменнику (*telefonul*), прикметник після нього, а після *pe* слово без артикля.
+o | art-pl | Студенти не вдома. | Studenții nu sunt acasă. | studenți, este | Певні студенти → *studenții*. Їх багато → *sunt*.
+r | art-f | Дім великий. | Casa este mare. | *casă* → *casa*, і не забудь *este*.
+r | art-m | Де телефон? | Unde este telefonul? | Питання «де» ставимо на початок, далі *este* і певний предмет із хвостиком.
+r | art-pl | Книжки на столі. | Cărțile sunt pe masă. | *carte* → *cărți* → *cărțile*. Книжок багато, тому *sunt*.

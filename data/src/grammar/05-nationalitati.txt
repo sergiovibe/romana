@@ -1,0 +1,77 @@
+title: Національності та професії: він і вона
+lead: Студент — studentă, українець — ucraineancă. П'ять закінчень для жінки, і можна розповідати про себе.
+== what
+Перше питання на усному іспиті буде про тебе: хто ти, звідки, ким працюєш. Для цього треба знати дві форми кожного слова: для чоловіка і для жінки.
+І ще одне правило: після «я є» професія йде **без артикля**.
+== compare
+В українській так само є пари: студент — студент**ка**, українець — україн**ка**. Тільки закінчення інші.
+| Українською | Румунською | Різниця
+| Я українець. | *Sunt m:ucrainean.* | є дієслово *sunt*
+| Я студентка. | *Sunt f:studentă.* | без *o* перед словом
+| Я хороша студентка. | *Sunt _o_ studentă bună.* | є уточнення «хороша», тому з'являється *o*
+Назви національностей пишемо **з малої** літери, як і в нас: *ucrainean*. А країни — з великої: *Ucraina*.
+== formula
+^ Як зробити жіночу форму
+| Закінчення | Він | Вона
+| *-ă* | *m:student* | *f:student_ă_*
+| *-iță* | *m:actor, doctor* | *f:actr_iță_, doctor_iță_*
+| *-toare* (з *-tor*) | *m:vânzător, scriitor* | *f:vânză_toare_, scrii_toare_*
+| *-că* (після *-an, -ean*) | *m:american, ucrainean* | *f:american_că_, ucrainean_că_*
+| *-oaică* | *m:turc, grec* | *f:turc_oaică_, grec_oaică_*
+^ Країна, людина, мова
+| Країна | Він / вона | Мова
+| *Ucraina* | *m:ucrainean* / *f:ucraineancă* | *ucraineană*
+| *România* | *m:român* / *f:româncă* | *română*
+| *Germania* | *m:neamț* / *f:nemțoaică* | *germană*
+| *Franța* | *m:francez* / *f:franțuzoaică* | *franceză*
+| *Italia* | *m:italian* / *f:italiancă* | *italiană*
+| *Polonia* | *m:polonez* / *f:poloneză* | *polonă*
+| *Turcia* | *m:turc* / *f:turcoaică* | *turcă*
+Зверни увагу: жінка й мова — часто **різні слова**. *ucraineancă* — українка, *ucraineană* — українська мова.
+Єдиного правила, яке закінчення взяти, нема. Слова на *-ez* майже завжди беруть *-ă*, слова на *-an / -ean* — *-că*, короткі слова на приголосний — часто *-oaică*.
+== steps
+Скажи, хто ти: *Sunt …*
+Обери форму за статтю: *student* чи *studentă*.
+Перевір: професія або національність сама? Тоді **без** *un / o*.
+Є слово «який»? Додай артикль: *Sunt _un_ student bun.*
+Кажеш, звідки: *Sunt din Ucraina.*
+Кажеш, чим займаєшся на факультеті: *Sunt student la drept.*
+== examples
+Sunt ucrainean. | Я українець.
+Sunt ucraineancă. | Я українка.
+Ea este studentă la medicină. | Вона студентка медичного.
+Domnul Popescu este profesor de limba română. | Пан Попеску — викладач румунської мови.
+Maria este româncă, iar Hans este neamț. | Марія румунка, а Ганс німець.
+Mama mea este doctoriță. | Моя мама лікарка.
+El este un student bun. | Він хороший студент.
+Vorbesc ucraineană și engleză. | Я розмовляю українською та англійською.
+Ce ești tu? Sunt inginer. | Хто ти за професією? Я інженер.
+== mistakes
+Sunt un student. | Sunt student. | Сама професія після *a fi* йде без артикля.
+Sunt student bun. | Sunt un student bun. | А з уточненням артикль потрібен.
+Ana este student. | Ana este studentă. | Про жінку — жіноча форма.
+Vorbesc ucraineancă. | Vorbesc ucraineană. | *ucraineancă* — це жінка. Мова — *ucraineană*.
+Sunt din Ucrainean. | Sunt din Ucraina. | Після *din* — країна. Людина — *ucrainean*.
+Sunt Ucrainean. | Sunt ucrainean. | Національність пишемо з малої літери.
+== remember
+Професія сама → без артикля: *Sunt student.*
+Професія з «який» → з артиклем: *Sunt un student bun.*
+*-ă, -iță, -toare, -că, -oaică* — п'ять жіночих закінчень.
+Жінка — *ucraineancă*, мова — *ucraineană*.
+== ex
+c | gender | *El este student, iar ea este ___.* | Він студент, а вона студентка. | studentă / student / studente | Жіноча форма: *student* + *-ă*.
+c | gender | *El este actor, iar ea este ___.* | Він актор, а вона акторка. | actriță / actoră / actoare | *actor* бере *-iță* і губить *o*: *actriță*.
+c | gender | *El este vânzător, iar ea este ___.* | Він продавець, а вона продавчиня. | vânzătoare / vânzătoră / vânzătoriță | *-tor* → *-toare*.
+c | gender | *El este turc, iar ea este ___.* | Він турок, а вона туркеня. | turcoaică / turcă / turceancă | *turc* → *turcoaică*. А *turcă* — це мова.
+c | no-art-prof | *Sunt ___.* | Я студент. | student / un student / studentul | Професія після *a fi* — без артикля.
+c | no-art-prof | *El este ___ bun.* | Він хороший лікар. | un medic / medic / medicul | Є уточнення «хороший» → з'являється *un*.
+c | nationalitate | *Vorbesc ___.* | Я розмовляю українською. | ucraineană / ucraineancă / ucrainean | Мова — *ucraineană*.
+c | nationalitate | *Sunt din ___.* | Я з України. | Ucraina / ucrainean / ucraineană | Після *din* називаємо країну.
+t | gender | Утвори жіночу форму. | student = studentă ; doctor = doctoriță ; scriitor = scriitoare ; american = americancă ; grec = grecoaică ; polonez = poloneză | П'ять закінчень: *-ă, -iță, -toare, -că, -oaică*.
+t | nationalitate | Хто він? Напиши національність чоловіка. | Ucraina = ucrainean ; România = român ; Italia = italian ; Franța = francez ; Germania = neamț | *Germania* → *neamț* — це слово просто запам'ятай.
+i | gender | Maria este din România. Ea este ___. | Марія з Румунії. Вона румунка. | româncă | *român* → *româncă*.
+i | gender | Mama mea este ___. (*profesor*) | Моя мама вчителька. | profesoară | *profesor* + *-ă*, а *o* під наголосом стає *oa*: *profesoară*.
+o | no-art-prof | Я студент медичного. | Sunt student la medicină. | un, sunteți | Професія без артикля, факультет після *la*.
+r | no-art-prof | Вона лікарка. | Ea este doctoriță. / Este doctoriță. / Ea este medic. / Ea este doctor. | Без *o*. Про жінку-лікаря кажуть і *medic*, і *doctoriță*.
+r | nationalitate | Я з України. | Sunt din Ucraina. / Eu sunt din Ucraina. | «З» країни → *din*.
+r | no-art-prof | Він хороший викладач. | El este un profesor bun. / Este un profesor bun. | Є «хороший», тому потрібне *un*. Прикметник стоїть після.

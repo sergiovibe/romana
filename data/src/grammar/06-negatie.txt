@@ -1,0 +1,66 @@
+title: Подвійне заперечення: nimeni, nimic, nici
+lead: Гарна новина: тут усе як в українській. «Ніхто не знає» — два «не».
+== what
+Слова «ніхто», «нічого», «ніколи» дозволяють сказати, чого **нема**. В англійській тут одне заперечення, а в румунській — два, як і в нас.
+== compare
+| Українською | Румунською
+| Ніхто **не** знає. | *Nimeni _nu_ știe.*
+| Я нічого **не** маю. | *_Nu_ am nimic.*
+| Я ніколи **не** запізнююся. | *_Nu_ întârzii niciodată.*
+Логіка однакова: заперечне слово **плюс** *nu* перед дієсловом. Не заважай собі й перекладай прямо.
+== formula
+= nimeni / nimic / niciodată + nu + дієслово
+= nu + дієслово + nimeni / nimic / niciodată
+^ Заперечні слова
+| Слово | Значення | Протилежне
+| *nimeni* | ніхто, нікого | *cineva* (хтось)
+| *nimic* | нічого | *ceva* (щось)
+| *niciodată* | ніколи | *mereu* (завжди)
+| *nicăieri* | ніде, нікуди | *undeva* (десь)
+| *niciun* / *nicio* | жоден / жодна | *un* / *o*
+| *nici … nici* | ні … ні | *și … și* (і … і)
+- *niciun* — для чоловічого й середнього роду, *nicio* — для жіночого: *m:niciun student*, *f:nicio carte*.
+- *nu am* часто зливається в *n-am*, *nu are* — у *n-are*. Це те саме.
+- *și eu* — «і я, я теж». *Nici eu* — «і я не, я теж ні».
+== steps
+Обери заперечне слово: людина → *nimeni*, річ → *nimic*, час → *niciodată*.
+Постав **nu** перед дієсловом. Завжди, навіть якщо *nimeni* стоїть на початку.
+Є іменник («жодна книжка»)? Візьми *niciun* або *nicio* за родом.
+Перелічуєш два «ні»? Постав *nici* перед кожним: *Nu am nici timp, nici bani.*
+== examples
+Nimeni nu este acasă. | Нікого нема вдома.
+Nu este nimeni în clasă. | В аудиторії нікого нема.
+Nu am nimic pe masă. | У мене нічого нема на столі.
+Nu înțeleg nimic. | Я нічого не розумію.
+Nu am niciun creion. | У мене нема жодного олівця.
+Nu am nicio întrebare. | У мене нема жодного питання.
+Nu am nici timp, nici bani. | У мене нема ні часу, ні грошей.
+Nu sunt obosit. Nici eu. | Я не втомлений. Я теж ні.
+Nu merg niciodată cu taxiul. | Я ніколи не їжджу на таксі.
+== mistakes
+Nimeni este acasă. | Nimeni nu este acasă. | *nimeni* саме по собі не заперечує. Потрібне ще *nu*.
+Am nimic. | Nu am nimic. | Те саме: без *nu* речення неправильне.
+Nu am niciun carte. | Nu am nicio carte. | *f:carte* — жіночий рід → *nicio*.
+Nu am nu timp, nu bani. | Nu am nici timp, nici bani. | «Ні … ні» — це *nici … nici*.
+Și eu nu sunt obosit. | Nici eu nu sunt obosit. | «Я теж не» — це *nici eu*, а не *și eu*.
+Nimic nu este aici. (про людей) | Nimeni nu este aici. | *nimic* — про речі, *nimeni* — про людей.
+== remember
+Два заперечення, як в українській: *nimeni _nu_*, *_nu_ … nimic*.
+Люди → *nimeni*, речі → *nimic*, час → *niciodată*.
+*m:niciun* / *f:nicio* + однина.
+== ex
+c | nici | *Nimeni ___ este acasă.* | Нікого нема вдома. | nu / nici / — | Після *nimeni* все одно потрібне *nu*.
+c | nici | *Nu este ___ în clasă.* | В аудиторії нікого нема. | nimeni / nimic / cineva | Про людей — *nimeni*.
+c | nici | *Nu am ___ pe masă.* | У мене нічого нема на столі. | nimic / nimeni / ceva | Про речі — *nimic*.
+c | nici | *Nu am ___ carte.* | Я не маю жодної книжки. | nicio / niciun / nici | *f:carte* — жіночий рід → *nicio*.
+c | nici | *Nu am ___ caiet.* | Я не маю жодного зошита. | niciun / nicio / nimic | *n:caiet* — середній рід, в однині як чоловічий → *niciun*.
+c | nici | *Nu sunt ___ student, ___ profesor.* | Я ні студент, ні викладач. | nici, nici / și, și / nu, nu | «Ні … ні» → *nici … nici*.
+c | nici | *— Nu sunt obosit. — ___ eu.* | — Я не втомлений. — Я теж ні. | Nici / Și / Nu | «Я теж ні» → *nici eu*.
+i | nici | Nu înțeleg ___. | Я нічого не розумію. | nimic | Про речі й слова — *nimic*.
+i | nici | ___ nu știe. | Ніхто не знає. | Nimeni | Про людей — *nimeni*.
+i | nici | Nu merg ___ cu taxiul. | Я ніколи не їжджу на таксі. | niciodată | Про час — *niciodată*.
+t | nici | Напиши протилежне слово. | cineva = nimeni ; ceva = nimic ; mereu = niciodată ; undeva = nicăieri | Хтось → ніхто, щось → нічого, завжди → ніколи, десь → ніде.
+o | nici | У мене нема ні часу, ні грошей. | Nu am nici timp, nici bani. | și, nimic | *nu* перед дієсловом і *nici* перед кожним словом.
+o | nici | Нікого нема вдома. | Nimeni nu este acasă. / Nu este nimeni acasă. | nimic, sunt | Можна почати з *nimeni* або з *nu*, але *nu* має бути завжди.
+r | nici | У мене нема нічого. | Nu am nimic. / N-am nimic. / Eu nu am nimic. | *nu* + дієслово + *nimic*.
+r | nici | Я нічого не розумію. | Nu înțeleg nimic. / Eu nu înțeleg nimic. | Порядок: *nu*, дієслово, *nimic*.

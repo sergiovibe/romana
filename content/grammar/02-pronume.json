@@ -1,0 +1,417 @@
+{
+ "n": 2,
+ "title": "Особові займенники і ввічливе «Ви»",
+ "lead": "Вісім слів замість імен, і ще одне довге слово для викладача.",
+ "what": [
+  "Займенник каже, **хто** діє: я, ти, він. Від нього залежить форма дієслова, тому з нього починається кожне речення в голові.",
+  "У румунській «вони» ділиться на два слова: *ei* для чоловіків або змішаної групи, *ele* — лише для жінок.",
+  "До викладача на іспиті звертаємося тільки *dumneavoastră* («Ви»)."
+ ],
+ "compare": [
+  {
+   "table": {
+    "head": [
+     "Українською",
+     "Румунською",
+     "На що зважати"
+    ],
+    "rows": [
+     [
+      "я",
+      "*eu* [є́у]",
+      "у реченні зазвичай пропускаємо"
+     ],
+     [
+      "ти",
+      "*tu*",
+      "до друзів"
+     ],
+     [
+      "він / вона",
+      "*m:el* [єл] / *f:ea* [я]",
+      "«воно» нема"
+     ],
+     [
+      "ми",
+      "*noi*",
+      ""
+     ],
+     [
+      "ви (кілька друзів)",
+      "*voi*",
+      "не для ввічливості!"
+     ],
+     [
+      "вони",
+      "*m:ei* [єй] / *f:ele* [є́ле]",
+      "чоловіки або змішана група / лише жінки"
+     ],
+     [
+      "Ви (ввічливо)",
+      "*dumneavoastră*",
+      "до однієї людини й до кількох"
+     ]
+    ]
+   }
+  },
+  "«Воно» в румунській не існує. Про предмет кажемо *m:el* або *f:ea* за родом, а найчастіше просто пропускаємо: *Este pe masă* — «Воно на столі».",
+  "Головна різниця: українською «Ви» — це той самий займенник, що й «ви» для друзів. Румунською це **два різні слова**: *voi* і *dumneavoastră*."
+ ],
+ "formula": [
+  {
+   "table": {
+    "cap": "Хто діє",
+    "head": [
+     "Особа",
+     "Однина",
+     "Множина"
+    ],
+    "rows": [
+     [
+      "1",
+      "*eu*",
+      "*noi*"
+     ],
+     [
+      "2",
+      "*tu*",
+      "*voi*"
+     ],
+     [
+      "3",
+      "*m:el* / *f:ea*",
+      "*m:ei* / *f:ele*"
+     ]
+    ]
+   }
+  },
+  {
+   "table": {
+    "cap": "Ввічливі форми",
+    "head": [
+     "Слово",
+     "Кому",
+     "Дієслово"
+    ],
+    "rows": [
+     [
+      "*dumneavoastră*",
+      "викладач, лікар, незнайома людина",
+      "форма «ви»: *_sunteți_, _aveți_*"
+     ],
+     [
+      "*dumneata*",
+      "старший сусід, знайомий; напівофіційно",
+      "форма «ти»: *_ești_, _ai_*"
+     ],
+     [
+      "*dumnealui* / *dumneaei*",
+      "«він / вона» з повагою",
+      "форма «він»: *_este_*"
+     ],
+     [
+      "*dumnealor*",
+      "«вони» з повагою",
+      "форма «вони»: *_sunt_*"
+     ]
+    ]
+   }
+  },
+  "Займенник зазвичай **пропускаємо**, бо особу видно з дієслова: *Sunt student* = *Eu sunt student*.",
+  "Залишаємо його, коли протиставляємо: *_Eu_ sunt student, iar _el_ este profesor.*",
+  "На письмі *dumneavoastră* скорочують до *dvs.*"
+ ],
+ "steps": [
+  "Спитай: хто діє? Я → *eu*, ми → *noi*.",
+  "Говориш **до** людини? До друга — *tu*, до кількох друзів — *voi*, до викладача — *dumneavoastră*.",
+  "Говориш **про** людей? Один чоловік — *el*, одна жінка — *ea*.",
+  "Про кількох: є хоч один чоловік → *ei*. Самі жінки → *ele*.",
+  "Після *dumneavoastră* бери форму «ви», навіть якщо людина одна: *Dumneavoastră sunteți*.",
+  "Протиставлення нема? Прибери займенник, так природніше."
+ ],
+ "examples": [
+  {
+   "ro": "Eu sunt student, iar ea este profesoară.",
+   "ua": "Я студент, а вона викладачка."
+  },
+  {
+   "ro": "Tu ești din Ucraina?",
+   "ua": "Ти з України?"
+  },
+  {
+   "ro": "El este medic.",
+   "ua": "Він лікар."
+  },
+  {
+   "ro": "Noi suntem la universitate.",
+   "ua": "Ми в університеті."
+  },
+  {
+   "ro": "Voi sunteți prieteni?",
+   "ua": "Ви друзі?"
+  },
+  {
+   "ro": "Ana și Maria sunt acasă. Ele sunt obosite.",
+   "ua": "Ана і Марія вдома. Вони втомлені."
+  },
+  {
+   "ro": "Ion și Maria sunt aici. Ei sunt colegi.",
+   "ua": "Йон і Марія тут. Вони колеги."
+  },
+  {
+   "ro": "Dumneavoastră sunteți profesor?",
+   "ua": "Ви викладач?"
+  },
+  {
+   "ro": "Ce mai faceți dumneavoastră?",
+   "ua": "Як Ваші справи?"
+  },
+  {
+   "ro": "Dumnealui este domnul profesor.",
+   "ua": "Це (він) пан викладач."
+  }
+ ],
+ "mistakes": [
+  {
+   "bad": "Voi sunteți profesor?",
+   "good": "Dumneavoastră sunteți profesor?",
+   "why": "*voi* — це кілька друзів. До однієї людини з повагою — *dumneavoastră*."
+  },
+  {
+   "bad": "Dumneavoastră ești din România?",
+   "good": "Dumneavoastră sunteți din România?",
+   "why": "З *dumneavoastră* завжди форма «ви»: *sunteți*, а не *ești*."
+  },
+  {
+   "bad": "Ana și Maria sunt aici. Ei sunt studente.",
+   "good": "Ele sunt studente.",
+   "why": "Самі жінки → *ele*. *ei* — коли є хоч один чоловік."
+  },
+  {
+   "bad": "Ion și Ana: ele sunt colegi.",
+   "good": "Ei sunt colegi.",
+   "why": "Змішана група → *ei*."
+  },
+  {
+   "bad": "Ea este obosit.",
+   "good": "Ea este obosită.",
+   "why": "Прикметник має бути того самого роду, що й займенник."
+  },
+  {
+   "bad": "Eu sunt Ion. Eu sunt student. Eu sunt din Ucraina.",
+   "good": "Sunt Ion. Sunt student și sunt din Ucraina.",
+   "why": "Помилки нема, але повторювати *eu* щоразу неприродно."
+  }
+ ],
+ "remember": [
+  "*eu, tu, el, ea, noi, voi, ei, ele*.",
+  "Є чоловік у групі → *ei*. Самі жінки → *ele*.",
+  "Викладачеві: *dumneavoastră* + *sunteți, aveți, faceți*.",
+  "Займенник пропускай, якщо не протиставляєш."
+ ],
+ "ex": [
+  {
+   "t": "choice",
+   "q": "*Ana este acasă. ___ este obosită.*",
+   "ua": "Ана вдома. Вона втомлена.",
+   "opts": [
+    "Ea",
+    "El",
+    "Ele"
+   ],
+   "a": 0,
+   "why": "Одна жінка → *ea*.",
+   "rule": "pronoun"
+  },
+  {
+   "t": "choice",
+   "q": "*Ana și Maria: ___ sunt prietene.*",
+   "ua": "вони",
+   "opts": [
+    "ele",
+    "ei",
+    "noi"
+   ],
+   "a": 0,
+   "why": "Самі жінки → *ele*.",
+   "rule": "pronoun"
+  },
+  {
+   "t": "choice",
+   "q": "*Ion și Ana: ___ sunt colegi.*",
+   "ua": "вони",
+   "opts": [
+    "ei",
+    "ele",
+    "voi"
+   ],
+   "a": 0,
+   "why": "Є чоловік → *ei*.",
+   "rule": "pronoun"
+  },
+  {
+   "t": "choice",
+   "q": "*Ion și eu: ___ suntem studenți.*",
+   "ua": "Йон і я",
+   "opts": [
+    "noi",
+    "voi",
+    "ei"
+   ],
+   "a": 0,
+   "why": "«Він і я» — це «ми» → *noi*.",
+   "rule": "pronoun"
+  },
+  {
+   "t": "choice",
+   "q": "*Tu și Maria: ___ sunteți din Ucraina.*",
+   "ua": "ти і Марія",
+   "opts": [
+    "voi",
+    "noi",
+    "ei"
+   ],
+   "a": 0,
+   "why": "«Ти і вона» — це «ви» → *voi*.",
+   "rule": "pronoun"
+  },
+  {
+   "t": "choice",
+   "q": "Ти питаєш викладача, чи він із Румунії.",
+   "opts": [
+    "Dumneavoastră sunteți din România?",
+    "Tu ești din România?",
+    "Dumneavoastră ești din România?"
+   ],
+   "a": 0,
+   "why": "До викладача — *dumneavoastră*, і дієслово у формі «ви»: *sunteți*.",
+   "rule": "politete"
+  },
+  {
+   "t": "choice",
+   "q": "Ти питаєш двох друзів, чи вони вдома.",
+   "opts": [
+    "Voi sunteți acasă?",
+    "Dumneavoastră ești acasă?",
+    "Tu ești acasă?"
+   ],
+   "a": 0,
+   "why": "Кілька друзів → *voi sunteți*.",
+   "rule": "politete"
+  },
+  {
+   "t": "input",
+   "q": "Dumneavoastră ___ profesor? (*a fi*)",
+   "ua": "Ви викладач?",
+   "a": [
+    "sunteți"
+   ],
+   "why": "*dumneavoastră* бере форму «ви».",
+   "rule": "politete"
+  },
+  {
+   "t": "input",
+   "q": "___ suntem studenți.",
+   "ua": "Ми студенти.",
+   "a": [
+    "Noi"
+   ],
+   "why": "*suntem* — форма для «ми».",
+   "rule": "pronoun"
+  },
+  {
+   "t": "input",
+   "q": "___ sunt colege.",
+   "ua": "Вони (жінки) колеги.",
+   "a": [
+    "Ele"
+   ],
+   "why": "*colege* — жіноча множина, тому *ele*.",
+   "rule": "pronoun"
+  },
+  {
+   "t": "table",
+   "q": "Заміни імена займенником.",
+   "rows": [
+    [
+     "Ion",
+     "el"
+    ],
+    [
+     "Maria",
+     "ea"
+    ],
+    [
+     "Ion și Maria",
+     "ei"
+    ],
+    [
+     "Ana și Maria",
+     "ele"
+    ],
+    [
+     "Maria și eu",
+     "noi"
+    ]
+   ],
+   "why": "Дивись, хто в групі: є «я» → *noi*, є чоловік → *ei*, самі жінки → *ele*.",
+   "rule": "pronoun"
+  },
+  {
+   "t": "order",
+   "ua": "Я студент, а він викладач.",
+   "ro": [
+    "Eu sunt student, iar el este profesor."
+   ],
+   "extra": [
+    "tu",
+    "ești"
+   ],
+   "why": "Тут протиставлення, тому займенники потрібні.",
+   "rule": "pronoun"
+  },
+  {
+   "t": "order",
+   "ua": "Ви з України? (до викладача)",
+   "ro": [
+    "Dumneavoastră sunteți din Ucraina?",
+    "Sunteți din Ucraina?"
+   ],
+   "extra": [
+    "voi",
+    "ești"
+   ],
+   "why": "Ввічливо — *dumneavoastră* з формою *sunteți*.",
+   "rule": "politete"
+  },
+  {
+   "t": "tr",
+   "ua": "Ви (ввічливо) вдома?",
+   "ro": [
+    "Dumneavoastră sunteți acasă?",
+    "Sunteți acasă?"
+   ],
+   "why": "*dumneavoastră* можна пропустити: форма *sunteți* уже ввічлива.",
+   "rule": "politete"
+  },
+  {
+   "t": "tr",
+   "ua": "Вона студентка, а він викладач.",
+   "ro": [
+    "Ea este studentă, iar el este profesor."
+   ],
+   "why": "Жінка → *studentă*, протиставлення «а» → *iar*.",
+   "rule": "pronoun"
+  },
+  {
+   "t": "tr",
+   "ua": "Ми в університеті.",
+   "ro": [
+    "Noi suntem la universitate.",
+    "Suntem la universitate."
+   ],
+   "why": "«ми» → *suntem*. *Noi* можна не казати.",
+   "rule": "pronoun"
+  }
+ ]
+}
