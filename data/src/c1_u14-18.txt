@@ -186,7 +186,7 @@ n|atletIsm|n|-|легка атлетика|152
 n|hOchei|n|-|хокей|152
 n|înOt|n|-|плавання|152
 n|bAschet|n|-|баскетбол|152
-n|patinAj|n|-|фігурне катання|152
+n|patinAj|n|-|катання на ковзанах|152
 n|căciUlă|f|căciuli|зимова шапка|152
 n|costUm|n|costume|костюм|152
 n|patInă|f|patine|ковзан|152

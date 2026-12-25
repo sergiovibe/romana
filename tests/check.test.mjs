@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { buildForms } from '../js/forms.js';
-import { check, normalize } from '../js/check.js';
-import { grade, pick, isDue, STEPS } from '../js/srs.js';
+import { check, normalize, others } from '../js/check.js';
+import { grade, pick, isDue, freshNow, STEPS } from '../js/srs.js';
 
 const dir = new URL('../data/vocab/', import.meta.url);
 const vocab = Object.fromEntries(readdirSync(dir).map(f => [f.replace('.json', ''), JSON.parse(readFileSync(new URL(f, dir), 'utf8'))]));
@@ -47,6 +47,32 @@ test('переплутано все', () => {
   assert.deepEqual(r.msgs.map(m => m.rule), ['order']);
   assert.ok(first('eu acasa vreau bun masă student', 'Nu avem cursuri azi.').msgs.length <= 3);
 });
+test('коли — на початку, в кінці або після дієслова', () => {
+  const yes = [['Mâine pleacă', 'El pleacă mâine.'], ['Mâine el pleacă', 'El pleacă mâine.'], ['Mâine eu merg la bibliotecă', 'Merg la bibliotecă mâine.'],
+    ['Merg mâine la bibliotecă', 'Mâine merg la bibliotecă.'], ['În fiecare seară învață', 'Ea învață în fiecare seară.'], ['Am fost ieri la universitate', 'Ieri am fost la universitate.'],
+    ['Seara beau ceai', 'Beau ceai seara.'], ['La ora opt începe cursul', 'Începe cursul la ora opt.'], ['Beau ceai dimineața', 'Dimineața beau ceai.'],
+    ['Azi nu am timp', 'Nu am timp azi.'], ['Magazinul este închis duminica', 'Duminica magazinul este închis.'], ['O să merg mâine la bibliotecă', 'Mâine o să merg la bibliotecă.'],
+    ['Vreau să vin mâine la curs', 'Mâine vreau să vin la curs.'], ['Voi merge mâine la bibliotecă', 'Mâine voi merge la bibliotecă.'], ['Peste două zile vom pleca', 'Vom pleca peste două zile.']];
+  for (const [u, a] of yes) { const r = first(u, a); assert.equal(r.ok, true, u); assert.equal(r.dia, undefined, u); assert.equal(r.best, a); }
+  const no = [['Am ieri fost la universitate', 'Ieri am fost la universitate.'], ['Luni sunt în România de trei', 'Sunt în România de trei luni.'], ['Diseară ce faci', 'Ce faci diseară?'],
+    ['Seara bună', 'Bună seara!'], ['Azi cursul de este greu', 'Cursul de azi este greu.'], ['Mâine ea pleacă', 'El pleacă mâine.'], ['Mâine tu pleacă', 'El pleacă mâine.'],
+    ['Mâine nu vin, pentru că lucrez', 'Nu vin, pentru că lucrez mâine.'], ['Eu mâine nu merg', 'Nu merg acasă mâine.'], ['Vreau mâine să vin', 'Vreau să vin mâine.'], ['Pot mâine veni', 'Pot veni mâine.']];
+  for (const [u, a] of no) assert.equal(first(u, a).ok, false, u);
+  const r = first('Maine merg la biblioteca', 'Merg la bibliotecă mâine.'); assert.equal(r.ok, true); assert.equal(r.dia, true);
+  assert.equal(rule('Mâine mergi la bibliotecă', 'Eu merg la bibliotecă mâine.'), 'verb-form');
+});
+test('la ora opt = la opt', () => {
+  assert.equal(first('Cursul începe la opt', 'Cursul începe la ora opt.').ok, true);
+  assert.equal(first('Mă culc la ora unsprezece', 'Mă culc la unsprezece.').ok, true);
+  assert.equal(first('Lucrez de la nouă', 'Lucrez de la ora nouă.').ok, true);
+});
+test('voi merge не втрачає voi', () => assert.equal(first('Vorbi mâine', 'Voi vorbi mâine.').ok, false));
+test('інші правильні варіанти без повторів', () => {
+  const l = ['Plouă, deci stau acasă.', 'Plouă, așadar stau acasă.'];
+  assert.deepEqual(others('Plouă, deci stau acasă', l, F), [l[1]]);
+  assert.deepEqual(others('Merg acasă', ['Mergem acasă.', 'Noi mergem acasă.', 'Merg acasă.', 'Eu merg acasă.'], F), ['Mergem acasă.']);
+  assert.deepEqual(others('Azi merg acasă', ['Merg acasă azi.', 'Eu merg acasă azi.'], F), []);
+});
 test('nu пропущено', () => assert.equal(rule('Sunt acasă', 'Nu sunt acasă.'), 'nu'));
 test('прикметник перед іменником', () => assert.equal(rule('Am o nouă carte', 'Am o carte nouă.'), 'adj-after'));
 test('бракує артикля', () => {
@@ -89,4 +115,12 @@ test('Лейтнер: правильні відповіді просувають
 test('добірка: спершу прострочені, потім нові', () => {
   const cards = { a: [1, 5, 0, 1], b: [3, 99, 0, 1], c: [0, 4, 2, 3] };
   assert.deepEqual(pick(['a', 'b', 'c', 'd', 'e'], cards, { limit: 4, fresh: 5, day: 10 }), ['c', 'a', 'd', 'e'].slice(0, 4));
+});
+test('нові слова: не більше, ніж у плані, доки є повторення', () => {
+  assert.equal(freshNow({ set: 10, plan: 30, done: 0, due: 50 }), 10);
+  assert.equal(freshNow({ set: 10, plan: 30, done: 26, due: 50 }), 4);
+  assert.equal(freshNow({ set: 10, plan: 30, done: 40, due: 5 }), 0);
+  assert.equal(freshNow({ set: 10, plan: 0, done: 0, due: 5 }), 0);     // тиждень повторення
+  assert.equal(freshNow({ set: 10, plan: 0, done: 0, due: 0 }), 10);    // повторень нема: людина хоче ще
+  assert.equal(freshNow({ set: 10, plan: null, done: 0, due: 5 }), 10); // день поза планом
 });

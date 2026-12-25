@@ -677,16 +677,16 @@ Ea este sus, la etaj. | Вона вгорі, на поверсі. | sus
 Ce mai faci? Așa și așa. | Як справи? Так собі. | așa și așa
 Beau zilnic doi litri de apă. | Я щодня випиваю два літри води. | zilnic
 Trebuie să ajung cumva la gară. | Мені треба якось дістатися вокзалу. | cumva
-Mama are întotdeauna dreptate. | Мама завжди має рацію. | întotdeauna, totdeauna
-Merg deseori la bibliotecă. | Я часто ходжу до бібліотеки. | deseori, adesea, frecvent
+Mama are întotdeauna dreptate. | Мама завжди має рацію. | întotdeauna
+Merg deseori la bibliotecă. | Я часто ходжу до бібліотеки. | deseori
 Câteodată gătesc, dar rareori fac prăjituri. | Інколи я готую, але рідко печу тістечка. | câteodată, rareori
-Este ora cinci și jumătate. | Зараз половина шостої. | jumate
+Ne vedem la cinci și jumate. | Побачимося о пів на шосту. | jumate
 Textul este destul de greu. | Текст досить важкий. | destul de
 Veniți imediat! | Ідіть негайно сюди! | imediat
 Oare unde este telefonul meu? | Де ж це мій телефон? | oare
 Mâine probabil o să ningă. | Завтра, мабуть, падатиме сніг. | probabil
 Nu înțeleg deloc. | Я зовсім не розумію. | deloc
-Desigur, vă ajut cu plăcere. | Звичайно, я залюбки Вам допоможу. | desigur, bineînțeles
+Desigur, vă ajut cu plăcere. | Звичайно, я залюбки Вам допоможу. | desigur
 Plătesc chiria lunar. | Я щомісяця плачу за квартиру. | lunar
 Iată cheile tale! | Ось твої ключі! | iată
 Tai ceapa mărunt. | Я дрібно ріжу цибулю. | mărunt
@@ -710,17 +710,17 @@ Așa este! | Так і є! | așa
 Vreau să merg cândva la Londra. | Я хочу колись поїхати до Лондона. | cândva
 Astă-vară am fost la mare. | Цього літа я {був|була} на морі. | astă-vară
 Am învățat destul pentru astăzi. | На сьогодні я {вивчив|вивчила} досить. | destul
-Mă întorc înapoi la ora cinci. | Я повернуся назад о п'ятій. | înapoi
+Dă-mi cartea înapoi, te rog! | Поверни мені книжку, будь ласка! | înapoi
 Ziua lucrez, iar seara învăț. | Удень я працюю, а ввечері вчуся. | ziua
 Abia am ajuns acasă. | Я щойно {дійшов|дійшла} додому. | abia
 Mama și tata sunt acasă. | Мама і тато вдома. | și
 După ce termin cursurile, merg acasă. | Після того як закінчу заняття, я йду додому. | după ce
 Știu că ai dreptate. | Я знаю, що ти маєш рацію. | că
-Plouă, așadar rămânem acasă. | Іде дощ, отже, залишаємося вдома. | așadar, prin urmare
+Plouă, așadar rămânem acasă. | Іде дощ, отже, залишаємося вдома. | așadar
 Învăț mult ca să iau examenul. | Я багато вчуся, щоб скласти іспит. | ca să
 Ascult muzică în timp ce gătesc. | Я слухаю музику, у той час як готую. | în timp ce
 Este scump, însă foarte bun. | Це дорого, однак дуже добре. | însă
-Nu vin, fiindcă sunt {bolnav|bolnavă}. | Я не прийду, тому що {хворий|хвора}. | fiindcă, deoarece
+Nu vin, fiindcă sunt {bolnav|bolnavă}. | Я не прийду, тому що {хворий|хвора}. | fiindcă
 Este târziu, așa că plec. | Уже пізно, тож я йду. | așa că
 Vin chiar dacă plouă. | Я прийду, навіть якщо буде дощ. | chiar dacă
 Mi-e frig, de aceea port o haină groasă. | Мені холодно, тому на мені тепле пальто. | de aceea
@@ -749,18 +749,18 @@ Cartea este pe masă. | Книжка на столі. | pe
 Vorbesc cu profesorul. | Я розмовляю з викладачем. | cu
 Beau apă dintr-un pahar. | Я п'ю воду зі склянки. | dintr-un / dintr-o
 Locuiesc într-un oraș mic. | Я живу в маленькому місті. | într-un / într-o
-Merg spre centru. | Я йду до центру, у бік центру. | spre, înspre, către
+Merg spre centru. | Я йду до центру, у бік центру. | spre
 Locuiesc departe de universitate. | Я живу далеко від університету. | departe de
 Unul dintre colegi este din Moldova. | Один із колег — з Молдови. | dintre, unul
 Banca este în stânga farmaciei. | Банк ліворуч від аптеки. | în stânga
 În jurul casei este o grădină. | Навколо будинку сад. | în jurul
 Mă plimb printre copaci. | Я гуляю серед дерев. | printre
 Vin împreună cu sora mea. | Я прийду разом зі своєю сестрою. | împreună cu
-Am o întrebare referitor la examen. | У мене запитання стосовно іспиту. | referitor la, privitor la
+Vreau să vă întreb ceva referitor la examen. | Я хочу Вас дещо запитати стосовно іспиту. | referitor la
 Pe lângă română, învăț și engleza. | Окрім румунської, я вчу ще й англійську. | pe lângă
 Ne vedem înaintea cursului. | Побачимося перед заняттям. | înaintea
-Toți sunt împotriva războiului. | Усі проти війни. | împotriva, contra
-Am reușit datorită profesorului. | Мені вдалося завдяки викладачеві. | datorită, mulțumită, grație
+Toți sunt împotriva războiului. | Усі проти війни. | împotriva
+Am reușit datorită profesorului. | Мені вдалося завдяки викладачеві. | datorită
 Lucrăm conform planului. | Ми працюємо згідно з планом. | conform
 Este frumoasă ca o floare. | Вона гарна, як квітка. | ca
 Vin pe la ora șase. | Я прийду приблизно о шостій. | pe la
@@ -802,7 +802,7 @@ Avem același profesor. | У нас той самий викладач. | acela�
 Ție îți place cafeaua? | Тобі подобається кава? | ție
 Nouă ne place aici. | Нам тут подобається. | p-nouă
 Vouă vă place la mare? | Вам подобається на морі? | vouă
-Amândouă surorile sunt studente. | Обидві сестри — студентки. | amândouă, ambele
+Amândouă surorile sunt studente. | Обидві сестри — студентки. | amândouă
 Ambii frați lucrează. | Обидва брати працюють. | ambii
 Poți să alegi orice. | Ти можеш вибрати будь-що. | orice
 Oricine poate să învețe o limbă. | Будь-хто може вивчити мову. | oricine
@@ -990,7 +990,7 @@ Fratele meu se însoară în mai. | Мій брат одружується в т
 Sora mea se mărită în iunie. | Моя сестра виходить заміж у червні. | a se mărita
 Vă cer scuze. | Прошу вибачення. | a cere
 Vă mulțumesc mult! | Дуже Вам дякую! | a mulțumi
-Frig un ou în tigaie. | Я смажу яйце на сковороді. | a frige
+Tata frige carnea pe grătar. | Тато смажить м'ясо на грилі. | a frige
 Sui scările încet. | Я повільно піднімаюся сходами. | a sui
 Mă obișnuiesc cu frigul. | Я звикаю до холоду. | a obișnui
 Îmi scot haina și mă descalț. | Я знімаю пальто і роззуваюся. | a descălța
@@ -1148,3 +1148,18 @@ Aș vrea o apă plată. | Я б {хотів|хотіла} негазовану �
 ! p-ei | Casa ei
 Ei sunt studenți la medicină. | Вони студенти медичного. | p-ei
 Cursul începe la ora nouă. | Заняття починається о дев'ятій. | m-nouă
+El este totdeauna punctual. | Він завжди пунктуальний. | totdeauna
+Merg frecvent la teatru. | Я часто ходжу в театр. | frecvent
+Toamna plouă adesea. | Восени часто йде дощ. | adesea
+Bineînțeles că vin! | Звісно, я прийду! | bineînțeles
+! după-masă | tabletă după masă
+Azi după-masă merg la cumpărături. | Сьогодні після обіду я йду за покупками. | după-masă
+Este bolnav, prin urmare nu vine la curs. | Він хворий, отже, не прийде на заняття. | prin urmare
+Stau acasă, deoarece plouă. | Я сиджу вдома, бо йде дощ. | deoarece
+Autobuzul merge către centru. | Автобус їде в бік центру. | către
+Drumul duce înspre pădure. | Дорога веде в бік лісу. | înspre
+Nu știu nimic privitor la acest curs. | Я нічого не знаю щодо цього курсу. | privitor la
+Echipa noastră joacă contra echipei voastre. | Наша команда грає проти вашої. | contra
+Mulțumită profesorului înțeleg gramatica. | Завдяки викладачеві я розумію граматику. | mulțumită
+Grație ajutorului tău am reușit. | Завдяки твоїй допомозі мені вдалося. | grație
+Ambele surori sunt studente. | Обидві сестри — студентки. | ambele

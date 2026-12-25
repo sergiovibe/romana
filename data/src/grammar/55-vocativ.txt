@@ -54,7 +54,7 @@ c | vocativ | *Bună ziua, ___ profesor!* | Доброго дня, пане ви
 c | vocativ | *___ profesoară, am o întrebare.* | Пані викладачко, у мене питання. | Doamnă / Doamna / Domnule | До жінки → *doamnă*.
 c | vocativ | *___ profesor este în clasă.* | Пан викладач в аудиторії. | Domnul / Domnule / Doamnă | Говоримо **про** нього → *domnul*.
 c | vocativ | Ти заходиш на іспит. Що скажеш? | - | Bună ziua! / Salut! / Pa! | До викладачів → *Bună ziua!*
-c | vocativ | *___, vino aici!* | Іване, йди сюди! | Ioane / Ionule / Iono | Чоловіче ім'я → *-e*.
+c | vocativ | *___, vino aici!* | Іване, йди сюди! | Ioane / Ioni / Iono | Чоловіче ім'я → *-e*.
 t | vocativ | Звернися до людини. | domnul profesor = domnule profesor ; doamna profesoară = doamnă profesoară ; domnul doctor = domnule doctor ; doamna Popescu = doamnă Popescu | *domnul → domnule*, *doamna → doamnă*.
 i | vocativ | ___ Ana, ce mai faci? (дорога) | Дорога Ано, як справи? | Dragă | Початок листа.
 i | vocativ | Nu vă ___, unde este gara? | Вибачте, де вокзал? | supărați | Ввічливий початок до незнайомої людини.

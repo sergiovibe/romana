@@ -290,3 +290,6 @@ trEnului
 vegetariAnă
 zIlei
 zoolOgică
+ajutOrului
+echIpei
+punctuAl

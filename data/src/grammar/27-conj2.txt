@@ -64,7 +64,7 @@ t | putea | Скажи інакше: інфінітив → *să*. | Pot merge =
 i | conj2 | ___ repeta, vă rog? (*a putea*) | Можете повторити, будь ласка? | Puteți | Ввічливо → форма «ви».
 i | conj2 | Ei ___ marea. (*a vedea*) | Вони бачать море. | văd | «вони» = «я».
 i | putea | Nu ___ veni azi. (*a putea*, eu) | Я не можу прийти сьогодні. | pot | *nu* + *pot*.
-o | putea | Можеш прийти завтра? | Poți să vii mâine? | a, veni | *poți* + *să* + *vii* — обидва «ти».
+o | putea | Можеш прийти завтра? | Poți să vii mâine? / Poți veni mâine? | a, veni | *poți* + *să* + *vii* — обидва «ти». Або без *să*: *poți veni*.
 o | putea | Я не можу зараз говорити. | Nu pot vorbi acum. / Acum nu pot vorbi. | a, vorbesc | *nu* перед *pot*, далі інфінітив без *a*.
 r | putea | Ми можемо піти в кіно. | Putem merge la film. / Putem să mergem la film. / Putem merge la cinema. / Putem să mergem la cinema. / Noi putem merge la film. | Обидва способи правильні.
 r | conj2 | Я бачу червону машину. | Văd o mașină roșie. / Eu văd o mașină roșie. | *a vedea*, «я» → *văd*.

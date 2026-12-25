@@ -382,13 +382,14 @@
    "t": "order",
    "ua": "Можеш прийти завтра?",
    "ro": [
-    "Poți să vii mâine?"
+    "Poți să vii mâine?",
+    "Poți veni mâine?"
    ],
    "extra": [
     "a",
     "veni"
    ],
-   "why": "*poți* + *să* + *vii* — обидва «ти».",
+   "why": "*poți* + *să* + *vii* — обидва «ти». Або без *să*: *poți veni*.",
    "rule": "putea"
   },
   {

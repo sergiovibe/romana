@@ -65,7 +65,7 @@ async function templates(box) {
 
 // ---------- вправи ----------
 // теми, які за планом уже пройдено (або людина вже робила їхні вправи)
-async function passed() {
+export async function passed() {
   const plan = await load('content/plan.json'), now = iso();
   const days = plan.days.filter((d, i) => d.d <= now || !i);
   return new Set([...days.flatMap(d => d.topics), ...Object.keys(S.topics).map(Number)]);

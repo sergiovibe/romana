@@ -110,7 +110,7 @@ for s in sents:
         need(any(re.search(rf"(^|\W){re.escape(g['w'])}($|\W)", r) for r in s['ro']), w, 'слова gap нема у зразку:', g['w'])
         need(g['w'] not in g['opts'] and len(g['opts']) >= 2 and g.get('why') and g.get('rule') in rules, w, 'gap неповний')
     if s.get('neg'):
-        need(all(re.search(r'(^|\s)(nu|n-)', r, re.I) for r in s['neg']['ro']), w, 'заперечення без nu')
+        need(re.search(r'(^|\s)(nu|n-)', s['neg']['ro'][0], re.I), w, 'заперечення: перший зразок без nu')
     if s.get('q'):
         need(all(r.endswith('?') for r in s['q']['ro']), w, 'питання без «?»')
     for e in s.get('ext', []):
@@ -131,9 +131,19 @@ for t in (load('content/oral/monolog.json') or {'topics': []})['topics']:
     need(12 <= n <= 15, 'monolog:', t['id'], 'речень', n, '(треба 12–15)')
     need(all(s.get('ro') and s.get('ua') and s.get('k') for p in t['parts'] for s in p['s']), 'monolog:', t['id'], 'неповне речення')
 
-vid = {r['id'] for f in os.listdir(os.path.join(ROOT, 'data', 'vocab')) for r in load('data/vocab/' + f)}
+vid = {r['id']: r for f in os.listdir(os.path.join(ROOT, 'data', 'vocab')) for r in load('data/vocab/' + f)}
+
+
+def forms(r):
+    """Усі форми слова: у прикладі має бути хоч одна з них, а не лише синонім."""
+    out = {x for k in ('ro', 'inf', 'conj', 'part', 'pl', 'sgd', 'pld', 'limba', 'm', 'f') for x in re.split(r' / | … ', r.get(k) or '')}
+    return {x.lower().strip(' !?.…') for x in out | set(r.get('prez') or []) | set(r.get('forme') or []) if x} - {''}
+
+
 for k, v in (load('content/examples.json') or {}).items():
     need(k in vid, 'examples: нема слова', k)
+    for ro_ in (p[0].lower() for p in v if k in vid):
+        need(any(re.search(rf'(?<!\w){re.escape(x)}(?!\w)', ro_) for x in forms(vid[k])), 'examples:', k, 'нема самого слова в реченні', ro_)
     need(1 <= len(v) <= 2 and all(len(p) == 2 and all(p) for p in v), 'examples: неповне', k)
 
 plan = load('content/plan.json')

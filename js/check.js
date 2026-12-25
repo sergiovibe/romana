@@ -22,8 +22,9 @@ export function normalize(s) {
     .replace(/\s+/g, ' ').trim();
 }
 
-// скорочення, які означають те саме: nu-l = nu îl, e = este
-const SHORT = [[/(^| )(nu|să|că|o)-(l|i|mi|ți|și)(?= |$)/g, '$1$2 î$3'], [/(^| )(mi|ți|i)-e(?= |$)/g, '$1î$2 este'],
+// скорочення, які означають те саме: nu-l = nu îl, e = este, la ora opt = la opt
+const HOUR = '(?:una|două|trei|patru|cinci|șase|șapte|opt|nouă|zece|unsprezece|douăsprezece|\\d+)';
+const SHORT = [[new RegExp(`(^| )la ora (?=${HOUR}(?: |$))`, 'g'), '$1la '], [/(^| )(nu|să|că|o)-(l|i|mi|ți|și)(?= |$)/g, '$1$2 î$3'], [/(^| )(mi|ți|i)-e(?= |$)/g, '$1î$2 este'],
   [/(^| )n-(?=[ao])/g, '$1nu '], [/(^| )e(?= |$)/g, '$1este']];
 export function tokens(s) {
   let t = normalize(s);
@@ -70,7 +71,68 @@ function dropPronoun(t, forms) {
   let i = 1;
   while (t[i] === 'nu' || CLIT.has(t[i])) i++;
   const p = persons(forms, t[i]);
+  // voi vorbi — майбутній час: тут voi не займенник
+  if (!p.size && t[0] === 'voi' && verb(forms, t[i], 'inf')) return t;
   return !p.size || p.has(PRON[t[0]]) ? t.slice(1) : t;
+}
+const verb = (forms, w, feat) => (forms?.get(w) || []).some(e => e.pos === 'verbe' && (!feat || e.feat === feat));
+
+// ---------- «коли» може стояти на початку, в кінці або одразу після дієслова ----------
+const DAYS = 'azi|astăzi|mâine|poimâine|ieri|alaltăieri|luni|marți|miercuri|joi|vineri|sâmbătă|duminică';
+const PART = 'dimineața|seara|noaptea|vara|iarna|toamna|primăvara';
+const WHEN = new RegExp(`^(?:(?:${DAYS})(?: (?:dimineață|dimineața|seară|seara|după-masă|după-amiază))?|${PART}|aseară|diseară|acum|zilnic|lunea|marțea|miercurea|joia|vinerea|sâmbăta|duminica`
+  + `|în fiecare [a-zăâîșț]+|în weekend|toată (?:ziua|seara|noaptea)|peste (?:un|o|doi|două|trei|patru|cinci) [a-zăâîșț]+|după (?:curs|cursuri|examen|ore)|la ${HOUR}(?: (?:și|fără) (?:jumătate|jumate|un sfert|cinci|zece|douăzeci))?)(?= |$)`);
+const whenLen = (t, i) => WHEN.exec(t.slice(i).join(' '))?.[0].split(' ').length || 0;
+// після цих слів «коли» належить іменнику або числу: cursul de azi, trei luni, bună seara
+const TIED = new Set([...PREP, 'până', 'bună', 'un', 'doi', 'două', 'trei', 'patru', 'cinci', 'șase', 'câteva', 'multe', 'această', 'toată', 'fiecare']);
+const JOIN = new Set(['că', 'care', 'dar', 'iar', 'când', 'dacă', 'deci', 'fiindcă', 'însă', 'ci', 'deoarece', 'așadar', 'apoi']);
+const ASK = new Set(['ce', 'cine', 'cui', 'unde', 'cum', 'cât', 'câtă', 'câți', 'câte']);
+
+// де закінчується присудок: am fost | , vreau să vin | , pot veni |
+function verbEnd(t, forms) {
+  let i = t.findIndex(w => persons(forms, w).size || verb(forms, w, 'inf'));
+  if (i < 0) return -1;
+  for (i++; i < t.length;) {
+    if (verb(forms, t[i], 'part') || verb(forms, t[i], 'inf')) { i++; continue; }
+    let j = i + 1;
+    while (t[j] === 'nu' || CLIT.has(t[j])) j++;
+    if (t[i] !== 'să' || !verb(forms, t[j])) break;
+    i = j + 1;
+  }
+  return i;
+}
+function shifts(m, forms) {
+  const out = [];
+  for (let i = 0; i < m.length; i++) {
+    const n = whenLen(m, i);
+    if (!n || (i && TIED.has(m[i - 1]))) continue;
+    const ph = m.slice(i, i + n), rest = [...m.slice(0, i), ...m.slice(i + n)], v = verbEnd(rest, forms);
+    if (v < 0 || rest.some(w => JOIN.has(w))) continue;          // два речення: «коли» належить лише одному з них
+    if (!rest.slice(0, 3).some(w => ASK.has(w))) out.push([...ph, ...rest]);
+    out.push([...rest, ...ph], [...rest.slice(0, v), ...ph, ...rest.slice(v)]);
+  }
+  return out;
+}
+// речення без займенника-підмета, навіть якщо перед ним стоїть «коли»: mâine el pleacă → mâine pleacă
+function canon(t, forms) {
+  const n = whenLen(t, 0), rest = t.slice(n), d = dropPronoun(rest, forms);
+  return d === rest ? { p: null, t } : { p: rest[0], t: [...t.slice(0, n), ...d] };
+}
+const samePron = (a, b) => !a.p || !b.p || a.p === b.p;
+const variants = (list, forms) => {
+  const own = list.map(a => ({ a, m: tokens(a) }));
+  return [...own, ...own.flatMap(({ a, m }) => shifts(m, forms).map(m => ({ a, m })))].map(x => ({ ...x, c: canon(x.m, forms) }));
+};
+
+// інші правильні відповіді, які справді відрізняються від сказаного (не лише займенником чи місцем «коли»)
+export function others(input, list, forms) {
+  const seen = new Set([canon(tokens(input), forms).t.join(' ')]), out = [];
+  for (const a of list) {
+    const ks = variants([a], forms).map(x => x.c.t.join(' '));
+    if (!ks.some(k => seen.has(k))) out.push(a);
+    ks.forEach(k => seen.add(k));
+  }
+  return out;
 }
 
 const eq = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
@@ -83,23 +145,18 @@ export function check(input, answers, forms) {
   const list = Array.isArray(answers) ? answers : [answers];
   const u0 = tokens(input);
   if (!u0.length) return { ok: false, empty: true, best: list[0], marks: [], msgs: [] };
-  for (const a of list) {
-    const m = tokens(a);
-    if (eq(u0, m) || (eq(dropPronoun(u0, forms), dropPronoun(m, forms)) && !(u0[0] in PRON && m[0] in PRON && u0[0] !== m[0])))
-      return { ok: true, best: a, marks: u0.map(w => ({ w, s: 'ok' })), msgs: [] };
-  }
+  const all = variants(list, forms), cu = canon(u0, forms);
+  const hit = all.find(x => eq(u0, x.m)) || all.find(x => eq(cu.t, x.c.t) && samePron(cu, x.c));
+  if (hit) return { ok: true, best: hit.a, marks: u0.map(w => ({ w, s: 'ok' })), msgs: [] };
   const sorted = t => t.map(strip).sort().join(' ');
-  // ті самі слова, інший порядок
-  for (const a of list) for (const [u, m] of [[u0, tokens(a)], [dropPronoun(u0, forms), tokens(a)], [u0, dropPronoun(tokens(a), forms)]])
+  // ті самі слова, інший порядок (якщо бракує лише значків, порядок правильний)
+  if (!all.some(x => strip(cu.t.join(' ')) === strip(x.c.t.join(' ')))) for (const a of list) for (const [u, m] of [[u0, tokens(a)], [dropPronoun(u0, forms), tokens(a)], [u0, dropPronoun(tokens(a), forms)]])
     if (sorted(u) === sorted(m) && u.map(strip).join() !== m.map(strip).join()) return moved(u, m, a, forms);
   const cost = wordCost(forms);
   let best = null;
-  for (const a of list) {
-    const m0 = tokens(a);
-    let u = u0, m = m0;
+  for (const { a, m: m0, c } of all) {
     // займенник є лише з одного боку: порівнюємо без нього
-    if (u0[0] in PRON && !(m0[0] in PRON)) u = dropPronoun(u0, forms);
-    if (m0[0] in PRON && !(u0[0] in PRON)) m = m0.slice(1);
+    const u = cu.p && !c.p ? cu.t : u0, m = c.p && !cu.p ? c.t : m0;
     const r = align(u, m, cost);
     if (!best || r.cost < best.cost) best = { ...r, a, u, m };
   }

@@ -1,7 +1,7 @@
 import { h, fillEl, head, btn, bar, ro, sayBtn, icon, md, link, shuffle, plural } from '../ui.js';
 import { load, vocab, POS, D } from '../data.js';
 import { S, save, log, iso } from '../store.js';
-import { grade, pick, isDue, isLearned } from '../srs.js';
+import { grade, pick, isDue, isLearned, freshNow } from '../srs.js';
 import { check, normalize } from '../check.js';
 import { roInput, feedback, showResult } from '../exercise.js';
 import { speak } from '../speech.js';
@@ -71,7 +71,8 @@ function question(mode, r, seen) {
 const cfg = { mode: 'ru', unit: '' };
 export async function train(box, [m]) {
   if (MODES.some(x => x[0] === m)) cfg.mode = m;
-  const [V, units] = await Promise.all([vocab(), load('content/units.json')]);
+  const [V, units, plan] = await Promise.all([vocab(), load('content/units.json'), load('content/plan.json')]);
+  const fresh = due => freshNow({ set: S.set.fresh, plan: plan.days.find(d => d.d === iso())?.new, done: S.log[iso()]?.new || 0, due });
   const stat = mode => { const ids = Object.entries(S.srs).filter(([k]) => k.startsWith(mode + ':')); return { due: ids.filter(([, c]) => isDue(c)).length, all: ids.length, ok: ids.filter(([, c]) => isLearned(c)).length }; };
   const menu = () => {
     const s = stat(cfg.mode);
@@ -81,6 +82,7 @@ export async function train(box, [m]) {
       h('label.sel', null, h('small', null, 'Звідки брати нові слова'), h('select', { onchange: e => { cfg.unit = e.target.value; } }, h('option', { value: '' }, 'За планом: спершу слова, що є в обох книгах'), units.filter(u => u.u > 0 && u.u < 19).map(u => h('option', { value: u.u, selected: String(cfg.unit) === String(u.u) }, `${u.u}. ${u.title}`)))),
       h('label.sel', null, h('small', null, 'Нових слів за один підхід'), h('select', { onchange: e => { S.set.fresh = +e.target.value; save(); } }, [0, 5, 10, 15, 20].map(n => h('option', { value: n, selected: S.set.fresh === n }, n ? String(n) : 'лише повторення')))),
       btn(s.due ? `Почати: ${s.due} на повторення` : 'Почати', go, 'pri wide', 'next'),
+      s.due > 0 && S.set.fresh > 0 && fresh(s.due) === 0 && h('p.mut', null, 'Нових слів за планом сьогодні вже досить: у підході будуть лише повторення.'),
       h('p.mut', null, `Сьогодні: нових ${l.new || 0}, повторень ${l.rev || 0}. У цьому режимі ${s.all} ${plural(s.all, 'картка', 'картки', 'карток')}, вивчено ${s.ok}.`));
   };
   const go = () => {
@@ -88,7 +90,7 @@ export async function train(box, [m]) {
     // повторення беремо з усіх розділів, нові — лише з вибраного
     const dueIds = Object.keys(S.srs).filter(k => k.startsWith(mode + ':') && D.byId.has(k.slice(mode.length + 1)));
     const ids = [...new Set([...dueIds, ...P.map(r => `${mode}:${r.id}`)])];
-    const q = pick(ids, S.srs, { limit: 20, fresh: S.set.fresh });
+    const q = pick(ids, S.srs, { limit: 20, fresh: fresh(dueIds.filter(k => isDue(S.srs[k])).length) });
     if (!q.length) return fillEl(box, head('На сьогодні все', 'Карток на повторення нема. Додай нові слова або вибери інший вид вправи.'), h('div.row', null, btn('До вибору', menu, 'pri'), link('Речення', '#/sentences')));
     const queue = shuffle(q).map(k => ({ k, first: true }));
     let pos = 0, good = 0;

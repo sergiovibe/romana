@@ -16,6 +16,9 @@ export function grade(card, g, day = today()) {
 export const isDue = (c, day = today()) => !!c && c[1] <= day;
 export const isLearned = c => !!c && c[0] >= 3;
 
+// скільки нових слів додати до підходу: доки є повторення, не більше, ніж лишилося за планом дня
+export const freshNow = ({ set, plan, done, due }) => (due && plan != null ? Math.min(set, Math.max(0, plan - done)) : set);
+
 // прострочені (слабкі першими), далі нові в заданому порядку
 export function pick(ids, cards, { limit = 20, fresh = 10, day = today() } = {}) {
   const due = ids.filter(i => isDue(cards[i], day)).sort((a, b) => cards[a][0] - cards[b][0] || cards[a][1] - cards[b][1]);

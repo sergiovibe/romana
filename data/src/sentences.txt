@@ -344,7 +344,7 @@ q | Ти живеш у гуртожитку? | Locuiești la cămin? / Stai la c
 
 s69 | 29 | Ми добре спимо. | Dormim bine. / Noi dormim bine. | dorm
 gap | Dormim / Dorm / Dormiți | conj4 | «Ми» → *-im*: *dormim*.
-neg | Ми погано спимо. | Nu dormim bine.
+neg | Ми погано спимо. | Nu dormim bine. / Dormim prost. / Dormim rău.
 q | Ви добре спите? | Dormiți bine?
 
 s70 | 30 | Що ти робиш сьогодні ввечері? | Ce faci diseară? / Ce faci în seara asta? / Ce faci astă-seară? / Ce faci tu diseară? | fac

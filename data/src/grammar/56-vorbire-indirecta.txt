@@ -38,7 +38,7 @@ Ea întreabă unde este biblioteca. | Вона питає, де бібліоте
 Mama îmi spune să dorm mai mult. | Мама каже мені більше спати.
 Ion a răspuns că nu știe. | Йон відповів, що не знає.
 Cred că ai dreptate. | Я думаю, що ти маєш рацію.
-Știu că este greu, dar vreau să reușesc. | Я знаю, що це важко, але хочу, щоб вийшло.
+Știu că este greu, dar vreau să reușesc. | Я знаю, що це важко, але хочу, щоб у мене вийшло.
 == mistakes
 Ana spune este obosită. | Ana spune că este obosită. | «Що» пропускати не можна → *că*.
 El întreabă că vin. | El întreabă dacă vin. | «Чи» → *dacă*.

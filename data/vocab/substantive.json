@@ -1254,7 +1254,7 @@
 {"ro":"hochei","g":"n","pl":null,"ua":"хокей","sgd":"hocheiul","pld":null,"pr":"хо́кей","prd":"хо́кеюл","src":[{"b":"c1","u":15,"p":152}],"id":"n-hochei"},
 {"ro":"înot","g":"n","pl":null,"ua":"плавання","sgd":"înotul","pld":null,"pr":"ино́т","prd":"ино́тул","src":[{"b":"c1","u":15,"p":152}],"id":"n-înot"},
 {"ro":"baschet","g":"n","pl":null,"ua":"баскетбол","sgd":"baschetul","pld":null,"pr":"ба́скет","prd":"ба́скетул","src":[{"b":"c1","u":15,"p":152},{"b":"c2","u":4,"p":29}],"id":"n-baschet"},
-{"ro":"patinaj","g":"n","pl":null,"ua":"фігурне катання","sgd":"patinajul","pld":null,"pr":"патіна́ж","prd":"патіна́жул","src":[{"b":"c1","u":15,"p":152}],"id":"n-patinaj"},
+{"ro":"patinaj","g":"n","pl":null,"ua":"катання на ковзанах","sgd":"patinajul","pld":null,"pr":"патіна́ж","prd":"патіна́жул","src":[{"b":"c1","u":15,"p":152}],"id":"n-patinaj"},
 {"ro":"căciulă","g":"f","pl":"căciuli","ua":"зимова шапка","sgd":"căciula","pld":"căciulile","pr":"кəчу́лə","prpl":"кəчу́ль","prd":"кəчу́ла","prpd":"кəчу́ліле","src":[{"b":"c1","u":15,"p":152}],"id":"n-căciulă"},
 {"ro":"costum","g":"n","pl":"costume","ua":"костюм","sgd":"costumul","pld":"costumele","pr":"косту́м","prpl":"косту́ме","prd":"косту́мул","prpd":"косту́меле","src":[{"b":"c1","u":15,"p":152},{"b":"c2","u":8,"p":57}],"id":"n-costum"},
 {"ro":"patină","g":"f","pl":"patine","ua":"ковзан","sgd":"patina","pld":"patinele","pr":"паті́нə","prpl":"паті́не","prd":"паті́на","prpd":"паті́неле","src":[{"b":"c1","u":15,"p":152}],"id":"n-patină"},

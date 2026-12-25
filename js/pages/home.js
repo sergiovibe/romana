@@ -13,13 +13,15 @@ const left = s => Math.round((at(s) - at(iso())) / DAY);
 // завдання дня; done рахується саме, якщо робота зроблена на сайті
 export function tasks(day) {
   const l = S.log[day.d] || {}, t = [];
+  // «усі повторення» зараховано, коли жодна картка вже не чекає
+  const now = day.d === iso(), due = now ? dueCount() : 0, wait = due ? `Чекають на повторення: ${due}` : 'Повторень не лишилося';
   for (const n of day.topics) {
     const x = D.topics.get(n), st = S.topics[n];
     t.push({ k: 'g' + n, t: x.title, s: x.file ? `Граматика, тема ${n}` : `Тема ${n} готується. ${[x.c1 && 'К1, с. ' + x.c1, x.c2 && 'К2, с. ' + x.c2].filter(Boolean).join('; ')}`, href: x.file ? '#/grammar/' + n : null, auto: st?.best >= 0.7, ic: 'book' });
   }
   if (day.review) t.push({ k: 'rev', t: `Повторити теми ${day.review[0]}–${day.review[1]}`, s: 'Граматика: перечитай «Запам\'ятай» і пройди вправи', href: '#/grammar', ic: 'book' });
-  if (day.new) t.push({ k: 'w', t: `${day.new} нових слів і всі повторення`, s: `Сьогодні нових: ${l.new || 0} з ${day.new}`, href: '#/train', auto: (l.new || 0) >= day.new, ic: 'cards' });
-  else t.push({ k: 'w', t: 'Повторити картки', s: 'Нових слів сьогодні нема', href: '#/train', auto: (l.rev || 0) >= 30, ic: 'cards' });
+  if (day.new) t.push({ k: 'w', t: `${day.new} нових слів і всі повторення`, s: `Нових: ${l.new || 0} з ${day.new}` + (due ? `. ${wait}` : ''), href: '#/train', auto: (l.new || 0) >= day.new && !due, ic: 'cards' });
+  else t.push({ k: 'w', t: 'Повторити картки', s: (now ? wait + '. ' : '') + 'Нових слів у цей день нема', href: '#/train', auto: now ? !due : (l.rev || 0) > 0, ic: 'cards' });
   t.push({ k: 's', t: 'Скласти 10 речень', s: `Зроблено: ${Math.min(10, l.sent || 0)} з 10`, href: '#/sentences/practice', auto: (l.sent || 0) >= 10, ic: 'puzzle' });
   t.push({ k: 'd', t: 'Відповісти вголос на 5 запитань', s: 'Діалог: ' + day.dialog, href: '#/oral/dialog/' + (day.dq || 'go'), auto: (l.oral || 0) >= 5, ic: 'mic' });
   t.push({ k: 'm', t: 'Розповісти монолог', s: day.monolog, href: '#/oral/monolog' + (day.mq ? '/' + day.mq : ''), auto: (l.mono || 0) >= 1, ic: 'mic' });

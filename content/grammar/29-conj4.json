@@ -517,7 +517,10 @@
     "Ei vin mâine.",
     "Vin mâine.",
     "Ele vin mâine.",
-    "Mâine ei vin."
+    "Ei vor veni mâine.",
+    "Ele vor veni mâine.",
+    "Ei o să vină mâine.",
+    "Ele o să vină mâine."
    ],
    "why": "Про близькі плани — теперішній час.",
    "rule": "conj4"

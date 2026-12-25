@@ -1,11 +1,11 @@
 // Вправи: вибір, вставити слово, скласти з плиток, перекласти, таблиця. Кожна помилка пояснюється правилом.
 import { h, md, ro, icon, btn, bar, fillEl, sayBtn, pronEl, shuffle, link } from './ui.js';
 import { D, vocab } from './data.js';
-import { check, normalize } from './check.js';
+import { check, normalize, others } from './check.js';
 import { speak } from './speech.js';
 import { S, log } from './store.js';
 
-const NAMES = new Set(['Ana', 'Ion', 'Maria', 'Suceava', 'România', 'Ucraina', 'Iași']);
+const NAMES = new Set(['Ana', 'Ion', 'Maria', 'Mihai', 'Suceava', 'București', 'Iași', 'România', 'Ucraina', 'Polonia']);
 
 // поле вводу з панеллю румунських літер
 export function roInput({ label, value = '', onenter, area } = {}) {
@@ -30,21 +30,26 @@ const MARK = { dia: 'інша літера', form: 'інша форма', typo: 
 const marks = list => h('p.marks', { lang: 'ro' }, list.map(m => h('span', { class: 'mk-' + m.s }, m.w, m.s !== 'ok' && h('small', { lang: 'uk' }, MARK[m.s]))));
 
 // підсумок під вправою
-export function feedback({ ok, dia, marks: mk, msgs = [], best, why, rule, skipBest }) {
+export function feedback({ ok, dia, marks: mk, msgs = [], best, why, rule, skipBest, more = [] }) {
   return h('div.fb', { class: ok ? (dia ? 'fb-dia' : 'fb-ok') : 'fb-no', role: 'status' },
     h('div.fb-h', null, icon(ok ? 'ok' : 'no'), ok ? (dia ? 'Зараховано, але перевір літери' : 'Правильно') : 'Ще ні'),
     mk?.length && (!ok || dia) ? marks(mk) : null,
     best && (!ok || dia) && !skipBest ? h('div.best', null, sayBtn(best), h('div', null, h('small', null, 'Правильно:'), ro(best), pronEl(best))) : null,
     msgs.map(m => ruleCard(m.rule, m.x)),
     why && h('p.why', null, md(why)),
+    ok && more.length > 0 && h('div.more', null, h('small', null, 'Можна сказати й так:'), more.map(t => h('div.best', null, sayBtn(t), h('div', null, ro(t), pronEl(t))))),
     !ok && !msgs.length && rule ? ruleCard(rule) : null);
 }
 
 const clean = s => s.replace(/[.,!?…„”]/g, '').replace(/\s+/g, ' ').trim();
 // складання речення з плиток
 export function tiles(answer, extra = [], onchange) {
-  const words = clean(answer).split(' ');
-  if (!NAMES.has(words[0])) words[0] = words[0].toLowerCase();
+  // велика літера підказала б, що слово перше, тому лишаємо її тільки в іменах
+  const words = answer.split(/[.?!…]\s+/).flatMap(p => {
+    const w = clean(p).split(' ');
+    if (!NAMES.has(w[0])) w[0] = w[0].toLowerCase();
+    return w;
+  });
   const all = shuffle([...words, ...extra]).map((w, i) => ({ w, i }));
   let sel = [], locked = false;
   const out = h('div.slots', { 'aria-label': 'Твоє речення' }), bank = h('div.bank', { 'aria-label': 'Слова' });
@@ -123,7 +128,7 @@ export function exercise(x, done, { silent = false } = {}) {
       if (!f.inp.value.trim()) return f.inp.focus();
       const r = check(f.inp.value, x.ro, D.forms);
       f.inp.disabled = true;
-      if (r.ok && !r.dia && x.ro.length > 1) r.more = x.ro;
+      if (r.ok && !r.dia) r.more = others(f.inp.value, x.ro, D.forms).slice(0, 2);
       finish(r, r.ok ? r.best : '');
     };
     foot.append(go);

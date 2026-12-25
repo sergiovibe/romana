@@ -1,8 +1,9 @@
 import { h, fillEl, head, btn, link, shuffle, md } from '../ui.js';
 import { load, vocab, D, fill } from '../data.js';
-import { S, log } from '../store.js';
+import { S, save, log } from '../store.js';
 import { exercise, ruleCard } from '../exercise.js';
 import { askCard, micBox } from './oral.js';
+import { passed } from './sentences.js';
 
 const clock = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
@@ -24,20 +25,28 @@ function timer(sec, onEnd) {
 
 const COUNT = 20, LIMIT = 25 * 60;
 const readyTopics = () => [...D.topics.values()].filter(t => t.file);
+// тест за замовчуванням лише з пройденого за планом: завдання з невивчених тем нічого не показують
+async function examTopics() {
+  const all = readyTopics(), seen = await passed(), mine = all.filter(t => seen.has(t.n));
+  return { all, mine, use: S.set.examAll || !mine.length ? all : mine };
+}
 
-export function exam(box, [kind]) {
+export async function exam(box, [kind]) {
   if (kind === 'grammar') return grammar(box);
   if (kind === 'oral') return oralSim(box);
-  const ready = readyTopics(), last = S.exams.slice(-8).reverse();
+  const { all, mine, use } = await examTopics(), last = S.exams.slice(-8).reverse();
+  const choose = v => { S.set.examAll = v; save(); exam(box, []); };
   fillEl(box, head('Пробні іспити', 'Без підказок і на час, як на справжньому. Розбір помилок — у кінці.', ['#/', 'Сьогодні']),
-    h('section.tpl', null, h('h2', null, 'Граматика'), h('p', null, `${COUNT} завдань, ${LIMIT / 60} хвилин. Завдання є з ${ready.length} готових тем: ${ready.map(t => '№ ' + t.n).join(', ')}.`), link('Почати тест', '#/exam/grammar', 'pri', 'next')),
+    h('section.tpl', null, h('h2', null, 'Граматика'), h('p', null, `${COUNT} завдань, ${LIMIT / 60} хвилин.`),
+      h('div.seg', { role: 'radiogroup', 'aria-label': 'З яких тем завдання' }, [[false, `Пройдені теми · ${mine.length}`], [true, `Усі теми · ${all.length}`]].map(([v, t]) => h('button', { type: 'button', role: 'radio', 'aria-checked': String((use === all) === v), onclick: () => choose(v) }, t))),
+      h('p.mut', null, use === all ? 'Завдання з усіх тем, як на справжньому іспиті.' : `Завдання з тем: ${use.map(t => t.n).join(', ')}.`), link('Почати тест', '#/exam/grammar', 'pri', 'next')),
     h('section.tpl', null, h('h2', null, 'Усний іспит'), h('p', null, '5 випадкових запитань викладача, потім тема для монологу: 2 хвилини подумати і 3 хвилини говорити.'), link('Почати усний', '#/exam/oral', 'pri', 'mic')),
     last.length > 0 && h('section', null, h('h2', null, 'Твої результати'), h('ul.plain', null, last.map(e => h('li', null, h('b', null, `${e.ok} з ${e.n}`), `, ${new Date(e.ts).toLocaleDateString('uk-UA', { day: 'numeric', month: 'long' })}, час ${clock(e.sec)}`)))));
 }
 
 async function grammar(box) {
   await vocab();
-  const files = await Promise.all(readyTopics().map(t => load(`content/grammar/${t.file}.json`)));
+  const files = await Promise.all((await examTopics()).use.map(t => load(`content/grammar/${t.file}.json`)));
   const set = shuffle(files.flatMap(x => x.ex.map(e => ({ ...e, n: x.n })))).slice(0, COUNT);
   const res = [], body = h('div'), num = h('small');
   let over = false;

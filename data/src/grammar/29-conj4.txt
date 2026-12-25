@@ -81,4 +81,4 @@ o | conj-esc | Вона читає цікаву книжку. | Ea citește o ca
 o | conj4 | Ти йдеш із нами в кіно? | Vii la film cu noi? / Vii cu noi la film? | vin, vine | «ти» → *vii*.
 r | conj-esc | Я живу в Сучаві. | Locuiesc la Suceava. / Locuiesc în Suceava. / Eu locuiesc la Suceava. / Eu locuiesc în Suceava. | «я» → *locuiesc*.
 r | conj-esc | Я розмовляю українською і трохи румунською. | Vorbesc ucraineană și puțin română. / Vorbesc ucraineană și puțină română. / Eu vorbesc ucraineană și puțin română. | Мова — без артикля й без «на».
-r | conj4 | Вони прийдуть завтра. | Ei vin mâine. / Vin mâine. / Ele vin mâine. / Mâine ei vin. | Про близькі плани — теперішній час.
+r | conj4 | Вони прийдуть завтра. | Ei vin mâine. / Vin mâine. / Ele vin mâine. / Ei vor veni mâine. / Ele vor veni mâine. / Ei o să vină mâine. / Ele o să vină mâine. | Про близькі плани — теперішній час.

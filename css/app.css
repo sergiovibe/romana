@@ -248,6 +248,7 @@ td { min-width: 68px; }
 .mk-form, .mk-wrong, .mk-typo, .mk-move { text-decoration: underline wavy var(--no) 1.5px; text-underline-offset: 4px; } .mk-extra { text-decoration: line-through var(--no) 2px; } .mk-dia { text-decoration: underline dotted var(--dia) 3px; text-underline-offset: 4px; }
 .mk-miss { color: var(--no); border-bottom: 2px dashed var(--no); } .mk-dia small { color: var(--dia); } .marks small { text-decoration: none; display: inline-block; }
 .best { display: flex; gap: 12px; align-items: flex-start; } .best > div { display: grid; } .best .ro { font-size: 1.2rem; font-weight: 600; } .fb .say { background: var(--card); } .fb .say:hover { background: var(--acc); }
+.more { display: grid; gap: 8px; } .more .best .ro { font-size: 1.05rem; }
 .rule { display: grid; gap: 6px; padding: 12px 14px; border-radius: 10px; background: var(--card); font-size: .98rem; } .rule-x { font-weight: 600; }
 .done { display: grid; gap: 14px; justify-items: start; background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 24px 20px; } .done-n { font: 700 2.6rem/1 var(--ro); font-variant-numeric: lining-nums; }
 

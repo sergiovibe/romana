@@ -13,6 +13,6 @@ npm test >/dev/null 2>&1
 python tools/build_sw.py
 [ -n "$1" ] || exit 0
 git add -A -- . ':!.github'
-git commit -q -m "$1" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+git commit -q -m "$1" -m "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
 git -c credential.helper= -c credential.helper='!gh auth git-credential' push -q origin main
 git log --oneline -1
