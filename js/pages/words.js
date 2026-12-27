@@ -47,7 +47,7 @@ function card(r) {
   if (p === 'tari') body.push(h('div.forms', null, cell('він', r.m), cell('вона', r.f), cell('мова', r.limba)));
   const c = S.srs[k];
   return h('div.w-body', null, examples(r), body, h('p.src', null, r.extra ? 'Додатково, у книгах нема' : src),
-    c ? h('p.mut', null, isLearned(c) ? 'Слово вивчено.' : 'Слово у твоїх картках.') : h('button.mini', { type: 'button', onclick: e => { S.srs[k] = [0, today(), 0, 0]; save(); e.target.replaceWith(h('p.mut', null, 'Додано в картки.')); } }, 'Додати в картки'));
+    c ? h('p.mut', null, isLearned(S.srs['ur:' + r.id]) ? 'Слово вивчено: ти вже набираєш його сам.' : isLearned(c) ? 'Слово впізнаєш. Далі тренажер попросить набрати його румунською.' : 'Слово у твоїх картках.') : h('button.mini', { type: 'button', onclick: e => { S.srs[k] = [0, today(), 0, 0]; save(); e.target.replaceWith(h('p.mut', null, 'Додано в картки.')); } }, 'Додати в картки'));
 }
 
 export function wordRow(r) {

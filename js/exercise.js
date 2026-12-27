@@ -168,7 +168,7 @@ export function showResult(box, foot) {
 }
 
 /** Серія вправ: помилкові повертаються в кінець черги. onEnd(частка правильних з першого разу) */
-export async function runner(box, list, { onEnd, onItem, back, again, repeat = true } = {}) {
+export async function runner(box, list, { onEnd, onItem, back, again, againText = 'Ще раз', endText, repeat = true } = {}) {
   await vocab();
   const queue = list.map((x, i) => ({ x, i, first: true }));
   let right = 0, pos = 0;
@@ -191,8 +191,8 @@ export async function runner(box, list, { onEnd, onItem, back, again, repeat = t
   const end = () => {
     const share = total ? right / total : 0;
     onEnd?.(share, right);
-    fillEl(box, h('div.done', null, h('p.done-n', null, `${right} з ${total}`), h('p', null, share === 1 ? 'Усе правильно з першого разу.' : share >= 0.7 ? 'Добре. Помилки вже виправлено в повторах.' : 'Варто перечитати пояснення і пройти ще раз.'),
-      h('div.row', null, again && btn('Ще раз', again, 'pri'), back && link(back[1], back[0]))));
+    fillEl(box, h('div.done', null, h('p.done-n', null, `${right} з ${total}`), h('p', null, endText ? endText(share) : share === 1 ? 'Усе правильно з першого разу.' : share >= 0.7 ? 'Добре. Помилки вже виправлено в повторах.' : 'Варто перечитати пояснення і пройти ще раз.'),
+      h('div.row', null, again && btn(againText, again, 'pri'), back && link(back[1], back[0]))));
   };
   step();
 }

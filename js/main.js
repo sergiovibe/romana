@@ -11,13 +11,14 @@ import { sentences } from './pages/sentences.js';
 import { oral } from './pages/oral.js';
 import { exam } from './pages/exam.js';
 import { progress } from './pages/progress.js';
+import { review } from './pages/review.js';
 
 const NAV = [['', 'Сьогодні', 'home'], ['grammar', 'Граматика', 'book'], ['words', 'Слова', 'cards'], ['sentences', 'Речення', 'puzzle'], ['oral', 'Усно', 'mic']];
 // адреса -> [сторінка, пункт меню, заголовок вкладки]
 const ROUTES = {
   '': [home, '', 'Сьогодні'], day: [home, '', 'План'], grammar: [(b, a) => (a[0] ? topic(b, a) : list(b)), 'grammar', 'Граматика'],
   words: [words, 'words', 'Словник'], train: [train, 'words', 'Тренажер слів'], sentences: [sentences, 'sentences', 'Речення'],
-  oral: [oral, 'oral', 'Усні іспити'], exam: [exam, '', 'Пробні іспити'], progress: [progress, '', 'Прогрес']
+  oral: [oral, 'oral', 'Усні іспити'], exam: [exam, '', 'Пробні іспити'], review: [review, '', 'Повторення'], progress: [progress, '', 'Прогрес']
 };
 
 const nav = h('nav.nav', { 'aria-label': 'Головне меню' }, NAV.map(([k, t, i]) => h('a', { href: '#/' + k, 'data-k': k }, icon(i), h('span', null, t))));

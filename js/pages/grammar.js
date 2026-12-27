@@ -2,6 +2,7 @@ import { h, fillEl, md, block, line, head, icon, btn, link, ro, sayBtn } from '.
 import { load, D } from '../data.js';
 import { S, save } from '../store.js';
 import { runner } from '../exercise.js';
+import { meet, noteEx } from '../review.js';
 
 export function list(box) {
   fillEl(box, head('Граматика', 'Усі теми з двох підручників. **К1** — Dafinoiu і Pascale, **К2** — Sterpu.'),
@@ -19,7 +20,7 @@ export async function topic(box, [n]) {
   const x = await load(`content/grammar/${t.file}.json`);
   const ex = h('div.runbox'), sents = (await load('content/sentences.json')).filter(s => s.n === t.n).length;
   const st = () => (S.topics[t.n] ||= {});
-  const start = () => runner(ex, x.ex, { again: start, back: ['#/grammar', 'Усі теми'], onEnd: r => { const s = st(); s.last = r; s.best = Math.max(s.best || 0, r); s.ts = Date.now(); save(); } });
+  const start = () => runner(ex, x.ex, { again: start, back: ['#/grammar', 'Усі теми'], onItem: (e, ok) => { noteEx(S.rep, t.n, e, ok); save(); }, onEnd: r => { const s = st(); s.last = r; s.best = Math.max(s.best || 0, r); s.ts = Date.now(); meet(S.rep, 'g:' + t.n, r >= 0.7); save(); } });
   fillEl(ex, h('p', null, `${x.ex.length} вправ. Після кожної відповіді видно, чому так.`, S.topics[t.n]?.best != null && ` Твій найкращий результат: ${Math.round(S.topics[t.n].best * 100)}%.`), btn('Почати вправи', start, 'pri wide', 'next'));
   const toc = [['what', 'Що це'], ['compare', 'Порівняння'], ['formula', 'Таблиця'], ['steps', 'Кроки'], ['examples', 'Приклади'], ['mistakes', 'Помилки'], ['ex', 'Вправи']];
   const sec = (id, title, ...kids) => h('section', { id: 's-' + id }, h('h2', { tabindex: -1 }, title), kids);

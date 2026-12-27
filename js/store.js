@@ -1,7 +1,7 @@
 // Прогрес у localStorage. Один об'єкт, щоб легко зберегти у файл і перенести на інший пристрій.
-import { today } from './srs.js';
+import { dueKeys } from './srs.js';
 const KEY = 'romana.v1';
-const empty = () => ({ v: 1, srs: {}, topics: {}, sent: {}, oral: {}, days: {}, log: {}, exams: [], my: {}, set: { theme: 'auto', rate: 0.85, fresh: 10, auto: true, g: 'm' } });
+const empty = () => ({ v: 1, srs: {}, topics: {}, sent: {}, oral: {}, days: {}, log: {}, exams: [], my: {}, rep: {}, set: { theme: 'auto', rate: 0.85, fresh: 10, auto: true, g: 'm' } });
 
 function read() {
   try {
@@ -32,7 +32,7 @@ export function streak() {
   while (S.log[iso(d)]) { n++; d.setDate(d.getDate() - 1); }
   return n;
 }
-export const dueCount = () => { const t = today(); return Object.values(S.srs).filter(c => c[1] <= t).length; };
+export const dueCount = () => dueKeys(S.srs).length;
 
 export function exportFile() {
   const a = document.createElement('a');

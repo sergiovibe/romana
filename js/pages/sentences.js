@@ -3,6 +3,7 @@ import { load, vocab, fill, D } from '../data.js';
 import { S, save, log, iso } from '../store.js';
 import { runner, exercise } from '../exercise.js';
 import { speak } from '../speech.js';
+import { meet } from '../review.js';
 
 const TABS = [['practice', 'Вправи', '#/sentences/practice'], ['templates', 'Шаблони', '#/sentences/templates'], ['order', 'Порядок слів', '#/sentences/order']];
 const LV = [
@@ -100,7 +101,7 @@ async function practice(box, lv, topic) {
     fillEl(box, head(title, '', [home, 'Усі рівні']), run);
     runner(run, set.flatMap(s => make(n, s)), {
       again: start, back: [home, 'Усі рівні'],
-      onItem: (x, ok) => { const r = (S.sent[`${n}:${x.sid}`] ||= [0, 0]); r[ok ? 0 : 1]++; save(); log('sent'); }
+      onItem: (x, ok) => { const r = (S.sent[`${n}:${x.sid}`] ||= [0, 0]); r[ok ? 0 : 1]++; meet(S.rep, 's:' + x.sid, ok); save(); log('sent'); }
     });
   };
   return start();

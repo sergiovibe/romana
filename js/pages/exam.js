@@ -4,6 +4,7 @@ import { S, save, log } from '../store.js';
 import { exercise, ruleCard } from '../exercise.js';
 import { askCard, micBox } from './oral.js';
 import { passed } from './sentences.js';
+import { noteEx } from '../review.js';
 
 const clock = s => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
@@ -67,6 +68,7 @@ async function grammar(box) {
     tm.stop();
     const sec = LIMIT - tm.left(), ok = res.filter(r => r.ok).length, share = ok / set.length;
     S.exams.push({ ts: Date.now(), ok, n: set.length, sec });
+    for (const r of res) if (!r.skip) noteEx(S.rep, r.x.n, r.x, r.ok);     // помилки тесту повернуться в «Повторенні дня»
     log('exam');
     const bad = [...res.filter(r => !r.ok), ...set.slice(res.length).map(x => ({ x, skip: true }))], by = {};
     for (const b of bad) by[b.x.n] = (by[b.x.n] || 0) + 1;
