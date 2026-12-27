@@ -34,15 +34,17 @@ export function speak(text, { rate = S.set.rate, quiet = false } = {}) {
 const Rec = globalThis.SpeechRecognition || globalThis.webkitSpeechRecognition;
 export const canListen = !!Rec;
 const WHY = { 'not-allowed': 'Браузер не має дозволу на мікрофон. Дозволь його в налаштуваннях сайту.', 'no-speech': 'Нічого не чути. Говори ближче до мікрофона.', network: 'Розпізнавання працює лише з інтернетом.', 'audio-capture': 'Мікрофон не знайдено.', 'language-not-supported': 'Цей браузер не розпізнає румунську.' };
-export function listen(onText) {
-  const r = new Rec();
-  r.lang = 'ro-RO'; r.interimResults = true; r.continuous = true;
+// word: одне слово. Мікрофон вимкнеться сам, а alts() віддасть усі варіанти, які почув браузер
+export function listen(onText, { word = false } = {}) {
+  const r = new Rec(), alts = [];
+  r.lang = 'ro-RO'; r.interimResults = true; r.continuous = !word;
+  if (word) r.maxAlternatives = 5;
   const p = new Promise((ok, no) => {
     let fin = '', err = null;
-    r.onresult = e => { let t = ''; for (const x of e.results) t += x[0].transcript + ' '; fin = t.trim(); onText(fin); };
+    r.onresult = e => { let t = ''; for (const x of e.results) t += x[0].transcript + ' '; fin = t.trim(); if (word) for (const x of e.results) for (const a of x) alts.push(a.transcript); onText(fin); };
     r.onerror = e => { if (e.error !== 'aborted') err = WHY[e.error] || 'Розпізнати не вдалося. Спробуй ще раз.'; };
     r.onend = () => (err && !fin ? no(new Error(err)) : ok(fin));
   });
   r.start();
-  return { stop: () => r.stop(), done: p };
+  return { stop: () => r.stop(), done: p, alts: () => alts };
 }

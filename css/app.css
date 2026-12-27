@@ -282,6 +282,7 @@ summary { cursor: pointer; list-style: none; } summary::-webkit-details-marker {
 .r0 { border-color: var(--no) !important; color: var(--no) !important; } .r1 { border-color: var(--dia) !important; color: var(--dia) !important; } .r2 { border-color: var(--ok) !important; color: var(--ok) !important; }
 .gb-m { border-color: var(--m) !important; color: var(--m) !important; } .gb-f { border-color: var(--f) !important; color: var(--f) !important; } .gb-n { border-color: var(--n) !important; color: var(--n) !important; }
 .flash-f .center { margin-bottom: 10px; }
+.flash > div:empty { display: none; } .flash .tips { width: 100%; text-align: left; } .tips ul { display: grid; gap: 6px; padding-left: 20px; } .read-a { display: grid; gap: 12px; justify-items: center; } .flash .mic { justify-items: center; } details.tips summary { text-align: center; color: var(--mut); padding: 8px; cursor: pointer; }
 
 /* ---------- речення, усно ---------- */
 .p-oral > div > section { display: grid; gap: 8px; margin-top: 24px; } .p-oral > div > .row, .p-oral > div > .mic { margin-top: 20px; }

@@ -10,7 +10,7 @@ import build_vocab as bv, ro
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 CYR = re.compile('[а-яіїєґ]', re.I)
 TOK = re.compile('[A-Za-zăâîșțĂÂÎȘȚ]+')
-SKIP = {'id', 'rule', 'file', 'to', 'd', 'c1', 'c2', 'kind', 'dq', 'mq'}
+SKIP = {'id', 'rule', 'file', 'to', 'd', 'c1', 'c2', 'kind', 'dq', 'mq', 'k', 'name', 're', 'pr', 'no', 'loan'}
 TYPES = {'choice', 'input', 'order', 'tr', 'table'}
 LOOSE = {'bad', 'opts', 'extra'}          # тут бувають навмисні помилки
 
@@ -60,8 +60,25 @@ def forms():
     return f
 
 
+def citire():
+    """data/src/citire.txt -> content/citire.json: правила читання."""
+    out = {'rules': [], 'loan': []}
+    for line in open(os.path.join(ROOT, 'data', 'src', 'citire.txt'), encoding='utf-8'):
+        if not line.strip() or line[0] == '#':
+            continue
+        p = [x.strip() for x in line.split(';;')]
+        if p[0] == '!':
+            out['loan'] = p[1].split()
+            continue
+        k, name, rx, pr, x = p[:5]
+        out['rules'].append({'k': k, 'name': name, 're': rx, 'pr': pr, 'x': x, 'no': p[5].split() if len(p) > 5 else []})
+    with open(os.path.join(ROOT, 'content', 'citire.json'), 'w', encoding='utf-8') as o:
+        json.dump(out, o, ensure_ascii=False, indent=1)
+
+
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
+    citire()
     bv.build()
     bv.NOSTRESS.clear()
     words = {}

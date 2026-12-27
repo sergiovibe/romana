@@ -93,7 +93,7 @@ export async function words(box) {
   const inp = h('input.inp', { type: 'search', placeholder: 'Шукати румунською або українською', 'aria-label': 'Пошук у словнику', value: st.q, oninput: () => { clearTimeout(tm); tm = setTimeout(() => { st.q = inp.value; run(); }, 120); } });
   const sel = (key, label, opts) => h('label.sel', null, h('small', null, label), h('select', { onchange: e => { st[key] = e.target.value; run(); } }, opts.map(([v, t]) => h('option', { value: v, selected: String(st[key]) === String(v) }, t))));
   fillEl(box, head('Словник', `${total} слів і фраз з обох підручників. Торкнися слова, щоб побачити всі форми.`),
-    h('div.row', null, link('Вчити картками', '#/train', 'pri', 'cards')),
+    h('div.row', null, link('Вчити картками', '#/train/day', 'pri', 'cards'), link('Читати вголос', '#/train/cit', '', 'mic')),
     h('div.search', null, inp),
     h('details.filters', { open: !!(st.book || st.unit !== '' || st.g) }, h('summary', null, icon('filter'), 'Фільтри'), h('div.fgrid', null,
       sel('book', 'Підручник', [['', 'Обидва'], ['both', 'Є в обох, вчити першими'], ['c1', 'К1, Dafinoiu'], ['c2', 'К2, Sterpu']]),

@@ -105,7 +105,7 @@ f|fără un sfert|за чверть (без чверті)|60
 f|și un sfert|і чверть (п'ятнадцять хвилин на…)|61
 f|Așa este!|Так і є!|59
 f|Ce bine!|Як добре!|59
-v|a putEa|II|pot,poți,poAte,putem,puteți,pot|poată|putut|могти|63
+v|a puteA|II|pot,poți,poAte,putem,puteți,pot|poată|putut|могти|63
 v|a vreA|II|vreau,vrei,vrea,vrem,vreți,vor|vrea|vrut|хотіти|62
 v|a terminA|I|tErmin,termini,termină,terminăm,terminați,termină|termine|terminat|закінчувати|59
 v|a încEpe|III|încEp,începi,începe,începem,începeți,încep|înceapă|început|починати(ся)|59

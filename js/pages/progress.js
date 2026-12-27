@@ -3,7 +3,7 @@ import { D } from '../data.js';
 import { S, save, exportFile, importFile, reset, streak } from '../store.js';
 import { speak, roVoices, voiceState } from '../speech.js';
 import { MODES } from './train.js';
-import { isLearned, isDue } from '../srs.js';
+import { isLearned, isDue, isRead, dueRead } from '../srs.js';
 import { theme } from '../theme.js';
 
 const voiceHelp = () => h('div', null, h('p', null, 'На цьому пристрої нема румунського голосу, тому озвучення мовчить. Його можна додати безкоштовно:'),
@@ -23,10 +23,12 @@ export function progress(box) {
     } });
     const seg = (key, label, opts, after) => h('div', null, h('p.lbl', null, label), h('div.seg', { role: 'radiogroup', 'aria-label': label },
       opts.map(([v, t]) => h('button', { type: 'button', role: 'radio', 'aria-checked': String(S.set[key] === v), onclick: () => { S.set[key] = v; save(); after?.(); draw(); } }, t))));
-    const modes = MODES.map(([k, t]) => [t, cards.filter(([x]) => x.startsWith(k + ':')).map(x => x[1])]).filter(x => x[1].length);
+    const read = cards.filter(([k]) => k.startsWith('cit:')).map(x => x[1]);
+    const modes = MODES.filter(([k]) => k !== 'cit').map(([k, t]) => [t, cards.filter(([x]) => x.startsWith(k + ':')).map(x => x[1])]).filter(x => x[1].length);
     fillEl(box, head('Прогрес і налаштування', n ? `Ти займаєшся ${n} ${plural(n, 'день', 'дні', 'днів')} поспіль.` : '', ['#/', 'Сьогодні']),
-      h('section', null, h('h2', null, 'Картки'), modes.length
-        ? h('ul.plain', null, modes.map(([t, c]) => { const ok = c.filter(isLearned).length; return h('li', null, h('b', null, t), bar(ok / c.length, t), h('small', null, `вивчено ${ok} з ${c.length}, чекають на повторення: ${c.filter(x => isDue(x)).length}`)); }))
+      h('section', null, h('h2', null, 'Картки'), modes.length || read.length
+        ? h('ul.plain', null, modes.map(([t, c]) => { const ok = c.filter(isLearned).length; return h('li', null, h('b', null, t), bar(ok / c.length, t), h('small', null, `вивчено ${ok} з ${c.length}, чекають на повторення: ${c.filter(x => isDue(x)).length}`)); }),
+          read.length ? h('li', null, h('b', null, 'Читання вголос'), bar(read.filter(isRead).length / read.length, 'Читання вголос'), h('small', null, `прочитано без помилки ${read.filter(isRead).length} з ${read.length}, повернеться через помилку: ${dueRead(S.srs).length}`)) : null)
         : h('p.mut', null, 'Карток ще нема. Почни з тренажера слів.')),
       h('section', null, h('h2', null, 'Теми'), h('ul.plain', null, ready.map(t => { const b = S.topics[t.n]?.best || 0; return h('li', null, h('a', { href: '#/grammar/' + t.n }, t.title), bar(b, t.title), h('small', null, b ? `найкращий результат ${Math.round(b * 100)}%` : 'вправи ще не пройдено')); }))),
       h('section', null, h('h2', null, 'Перенести прогрес'), h('p', null, 'Прогрес зберігається в цьому браузері. Щоб продовжити на іншому пристрої або не втратити його, збережи файл.'),

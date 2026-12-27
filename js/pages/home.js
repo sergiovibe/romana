@@ -4,8 +4,10 @@ import { S, save, iso, streak, dueCount } from '../store.js';
 import { waiting, choose } from '../review.js';
 import { carry, missed } from '../plan.js';
 import { isLearned } from '../srs.js';
+import { READ } from '../read.js';
 
 const DAY = 864e5;
+const READ_FROM = '2026-12-27';              // відколи в плані є читання вголос: давніші дні лишаються виконаними
 const at = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
 const MON = ['січня', 'лютого', 'березня', 'квітня', 'травня', 'червня', 'липня', 'серпня', 'вересня', 'жовтня', 'листопада', 'грудня'];
 export const dateUa = s => { const d = at(s); return `${d.getDate()} ${MON[d.getMonth()]}`; };
@@ -26,8 +28,9 @@ export function tasks(day, moved = []) {
     t.push({ k: 'g' + n, t: x.title, s: x.file ? `Граматика, тема ${n}` : `Тема ${n} готується. ${[x.c1 && 'К1, с. ' + x.c1, x.c2 && 'К2, с. ' + x.c2].filter(Boolean).join('; ')}`, href: x.file ? '#/grammar/' + n : null, auto: st?.best >= 0.7, ic: 'book' });
   }
   if (day.review) t.push({ k: 'rev', t: `Повторити теми ${day.review[0]}–${day.review[1]}`, s: '20 завдань з усіх цих тем упереміш', href: `#/review/range/${day.review[0]}/${day.review[1]}`, auto: !!l.range, ic: 'book' });
-  if (day.new) t.push({ k: 'w', t: `${day.new} нових слів і всі повторення`, s: `Нових: ${l.new || 0} з ${day.new}` + (due ? `. ${wait}` : ''), href: '#/train', auto: (l.new || 0) >= day.new && !due, ic: 'cards' });
-  else t.push({ k: 'w', t: 'Повторити картки', s: (now ? wait + '. ' : '') + 'Нових слів у цей день нема', href: '#/train', auto: now ? !due : (l.rev || 0) > 0, ic: 'cards' });
+  if (day.new) t.push({ k: 'w', t: `${day.new} нових слів і всі повторення`, s: `Нових: ${l.new || 0} з ${day.new}` + (due ? `. ${wait}` : ''), href: '#/train/day', auto: (l.new || 0) >= day.new && !due, ic: 'cards' });
+  else t.push({ k: 'w', t: 'Повторити картки', s: (now ? wait + '. ' : '') + 'Нових слів у цей день нема', href: '#/train/day', auto: now ? !due : (l.rev || 0) > 0, ic: 'cards' });
+  if (day.d >= READ_FROM) t.push({ k: 'r', t: `Прочитати вголос ${READ} слів`, s: `Прочитано: ${Math.min(READ, l.read || 0)} з ${READ}`, href: '#/train/cit', auto: (l.read || 0) >= READ, ic: 'mic' });
   t.push({ k: 's', t: 'Скласти 10 речень', s: `Зроблено: ${Math.min(10, l.sent || 0)} з 10`, href: '#/sentences/practice', auto: (l.sent || 0) >= 10, ic: 'puzzle' });
   t.push({ k: 'd', t: 'Відповісти вголос на 5 запитань', s: 'Діалог: ' + day.dialog, href: '#/oral/dialog/' + (day.dq || 'go'), auto: (l.oral || 0) >= 5, ic: 'mic' });
   t.push({ k: 'm', t: 'Розповісти монолог', s: day.monolog, href: '#/oral/monolog' + (day.mq ? '/' + day.mq : ''), auto: (l.mono || 0) >= 1, ic: 'mic' });
@@ -88,6 +91,6 @@ export async function home(box, [sel]) {
   fillEl(box, hero, body,
     h('section', null, h('h2', null, 'План до іспиту'), calBox, h('p.legend', null, h('span.l-full', null, 'виконано'), h('span.l-part', null, 'почато'), h('span.l-rest', null, 'лише повторення'), h('span.l-exam', null, 'іспит'))),
     h('section', null, h('h2', null, 'Прогрес'), h('div.stats', null,
-      stat(due, plural(due, 'картка чекає', 'картки чекають', 'карток чекають'), '#/train'), words(can('ru:'), 'упізнаєш'), words(can('ur:'), 'пишеш без підказки'),
+      stat(due, plural(due, 'картка чекає', 'картки чекають', 'карток чекають'), '#/train/day'), words(can('ru:'), 'упізнаєш'), words(can('ur:'), 'пишеш без підказки'),
       stat(ready.filter(t => S.topics[t.n]?.best >= 0.7).length, `з ${ready.length} готових тем`, '#/grammar'), stat(st, plural(st, 'день поспіль', 'дні поспіль', 'днів поспіль'), '#/progress'))));
 }

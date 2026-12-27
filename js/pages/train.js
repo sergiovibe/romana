@@ -1,16 +1,18 @@
 import { h, fillEl, head, btn, bar, ro, sayBtn, icon, md, link, shuffle, plural } from '../ui.js';
 import { load, vocab, POS, D } from '../data.js';
 import { S, save, log, iso } from '../store.js';
-import { grade, pick, isLearned, freshNow, dueKeys, dayQueue, ACT } from '../srs.js';
+import { grade, pick, isLearned, freshNow, dueKeys, dayQueue, dueRead, isRead, ACT } from '../srs.js';
+import { analyse, pickRead, readable, heardAs, READ } from '../read.js';
 import { check, normalize } from '../check.js';
 import { roInput, feedback, showResult } from '../exercise.js';
-import { speak } from '../speech.js';
+import { speak, stop, listen, canListen } from '../speech.js';
 import { PERS_UA } from '../forms.js';
 import { examples } from './words.js';
 
 export const MODES = [
   ['ru', 'Румунська → українська', 'Бачиш слово, згадуєш переклад'],
   ['ur', 'Українська → румунська', 'Бачиш переклад, набираєш слово'],
+  ['cit', 'Читання вголос', 'Бачиш слово без вимови, читаєш, потім слухаєш і звіряєш'],
   ['gen', 'Рід іменника', 'un чи o, чоловічий, жіночий чи середній'],
   ['pl', 'Множина', 'casă → case'],
   ['art', 'Означений артикль', 'casă → casa, case → casele'],
@@ -30,7 +32,7 @@ const order = l => [...l].sort((a, b) => both(b) - both(a) || first(a).u - first
 function pool(mode, V, unit) {
   const inU = r => !unit || r.src.some(s => s.b === 'c1' && s.u === +unit);
   let l;
-  if (mode === 'ru' || mode === 'ur') l = POS.flatMap(([f]) => V[f]).filter(r => r.src.some(s => s.b !== 'c1' || (s.u > 0 && s.u < 19)));
+  if (mode === 'ru' || mode === 'ur' || mode === 'cit') l = POS.flatMap(([f]) => V[f]).filter(r => r.src.some(s => s.b !== 'c1' || (s.u > 0 && s.u < 19)));
   else if (mode === 'gen') l = V.substantive;
   else if (mode === 'pl') l = V.substantive.filter(r => r.pl && r.pl !== r.ro);
   else if (mode === 'art') l = V.substantive.filter(r => r.sgd);
@@ -71,43 +73,52 @@ function question(mode, r, seen) {
   return null;
 }
 
-const cfg = { mode: 'day', unit: '' };
+const cfg = { mode: 'day', unit: '', rule: '' };
 export async function train(box, [m]) {
   if ([DAY, ...MODES].some(x => x[0] === m)) cfg.mode = m;
-  const [V, units, plan] = await Promise.all([vocab(), load('content/units.json'), load('content/plan.json')]);
+  const [V, units, plan, rules] = await Promise.all([vocab(), load('content/units.json'), load('content/plan.json'), load('content/citire.json')]);
+  const an = r => analyse(rules, r), fits = r => !cfg.rule || an(r).keys.includes(cfg.rule);
+  let rec = null;                              // увімкнений мікрофон
   const fresh = due => freshNow({ set: S.set.fresh, plan: plan.days.find(d => d.d === iso())?.new, done: S.log[iso()]?.new || 0, due });
   const of = mode => k => mode === 'day' || k.startsWith(mode + ':');
-  const stat = mode => { const ids = Object.keys(S.srs).filter(of(mode)); return { due: dueKeys(S.srs).filter(of(mode)).length, all: ids.length, ok: ids.filter(k => isLearned(S.srs[k])).length }; };
+  const stat = mode => { const ids = Object.keys(S.srs).filter(of(mode)); if (mode === 'cit') return { due: dueRead(S.srs).length, all: ids.length, ok: ids.filter(k => isRead(S.srs[k])).length }; return { due: dueKeys(S.srs).filter(of(mode)).length, all: ids.length, ok: ids.filter(k => isLearned(S.srs[k])).length }; };
   const menu = () => {
-    const s = stat(cfg.mode);
+    rec?.stop();
+    const s = stat(cfg.mode), cit = cfg.mode === 'cit';
     const l = S.log[iso()] || {};
     fillEl(box, head('Тренажер слів', 'Слово, яке вдалося згадати, повернеться пізніше. Помилка повернеться вже сьогодні.', ['#/words', 'Словник']),
       h('div.modes', { role: 'radiogroup', 'aria-label': 'Вид вправи' }, [DAY, ...MODES].map(([k, t, d]) => { const q = stat(k); return h('button.mode', { type: 'button', role: 'radio', 'aria-checked': String(k === cfg.mode), onclick: () => { cfg.mode = k; menu(); } }, h('b', null, t), h('small', null, d), q.due ? h('span.due', { title: 'чекають на повторення' }, String(q.due)) : null); })),
       h('label.sel', null, h('small', null, 'Звідки брати нові слова'), h('select', { onchange: e => { cfg.unit = e.target.value; } }, h('option', { value: '' }, 'За планом: спершу слова, що є в обох книгах'), units.filter(u => u.u > 0 && u.u < 19).map(u => h('option', { value: u.u, selected: String(cfg.unit) === String(u.u) }, `${u.u}. ${u.title}`)))),
-      h('label.sel', null, h('small', null, 'Нових слів за один підхід'), h('select', { onchange: e => { S.set.fresh = +e.target.value; save(); } }, [0, 5, 10, 15, 20].map(n => h('option', { value: n, selected: S.set.fresh === n }, n ? String(n) : 'лише повторення')))),
-      btn(s.due ? `Почати: ${s.due} на повторення` : 'Почати', go, 'pri wide', 'next'),
-      s.due > 0 && S.set.fresh > 0 && fresh(s.due) === 0 && h('p.mut', null, 'Нових слів за планом сьогодні вже досить: у підході будуть лише повторення.'),
-      h('p.mut', null, `Сьогодні: нових ${l.new || 0}, повторень ${l.rev || 0}${l.act ? `, перейшло до набору ${l.act}` : ''}.` + (cfg.mode === 'day' ? '' : ` У цьому режимі ${s.all} ${plural(s.all, 'картка', 'картки', 'карток')}, вивчено ${s.ok}.`)));
+      cit ? h('label.sel', null, h('small', null, 'Що тренувати'), h('select', { onchange: e => { cfg.rule = e.target.value; } }, h('option', { value: '' }, 'Усі правила потроху'), rules.rules.map(x => h('option', { value: x.k, selected: cfg.rule === x.k }, x.name))))
+        : h('label.sel', null, h('small', null, 'Нових слів за один підхід'), h('select', { onchange: e => { S.set.fresh = +e.target.value; save(); } }, [0, 5, 10, 15, 20].map(n => h('option', { value: n, selected: S.set.fresh === n }, n ? String(n) : 'лише повторення')))),
+      btn(s.due && !cit ? `Почати: ${s.due} на повторення` : 'Почати', go, 'pri wide', 'next'),
+      !cit && s.due > 0 && S.set.fresh > 0 && fresh(s.due) === 0 && h('p.mut', null, 'Нових слів за планом сьогодні вже досить: у підході будуть лише повторення.'),
+      cit ? h('p.mut', null, `Сьогодні прочитано ${l.read || 0} ${plural(l.read || 0, 'слово', 'слова', 'слів')}, усього без помилки: ${s.ok}.` + (s.due ? ` Повернеться через помилку: ${s.due}.` : ''))
+        : h('p.mut', null, `Сьогодні: нових ${l.new || 0}, повторень ${l.rev || 0}${l.act ? `, перейшло до набору ${l.act}` : ''}.` + (cfg.mode === 'day' ? '' : ` У цьому режимі ${s.all} ${plural(s.all, 'картка', 'картки', 'карток')}, вивчено ${s.ok}.`)));
   };
   const go = () => {
-    const day = cfg.mode === 'day', P = pool(day ? 'ru' : cfg.mode, V, cfg.unit);
+    const day = cfg.mode === 'day', cit = cfg.mode === 'cit', P = pool(day ? 'ru' : cfg.mode, V, cfg.unit);
     // повторення беремо з усіх розділів, нові — лише з вибраного
     const known = k => D.byId.has(k.slice(k.indexOf(':') + 1)), due = dueKeys(S.srs).filter(k => of(cfg.mode)(k) && known(k));
     const news = P.map(r => `${day ? 'ru' : cfg.mode}:${r.id}`).filter(k => !S.srs[k]), f = fresh(due.length);
     // коли повторень назбиралося багато, нових слів для набору не додаємо
     const act = due.length > 80 ? 0 : Math.min(5, Math.max(0, ACT - (S.log[iso()]?.act || 0)));
-    const q = day ? dayQueue(S.srs, news, { limit: 20, fresh: f, act }).filter(known) : pick([...due, ...news], S.srs, { limit: 20, fresh: f });
+    // читання: спершу колишні помилки, далі слова, у яких є що читати за правилами
+    const back = cit ? dueRead(S.srs).filter(k => known(k) && fits(D.byId.get(k.slice(4)))).slice(0, READ) : [];
+    const q = cit ? [...back, ...pickRead(P.filter(r => !S.srs['cit:' + r.id] && readable(r) && !an(r).loan && fits(r)), r => S.srs['ru:' + r.id], r => an(r).keys, READ - back.length).map(r => 'cit:' + r.id)]
+      : day ? dayQueue(S.srs, news, { limit: 20, fresh: f, act }).filter(known) : pick([...due, ...news], S.srs, { limit: 20, fresh: f });
     if (!q.length) return fillEl(box, head('На сьогодні все', 'Карток на повторення нема. Додай нові слова або вибери інший вид вправи.'), h('div.row', null, btn('До вибору', menu, 'pri'), link('Речення', '#/sentences')));
     const queue = shuffle(q).map(k => ({ k, first: true }));
     let pos = 0, good = 0;
     const total = queue.length, wrong = [];
     const step = () => {
+      rec?.stop();
       const it = queue[pos];
       if (!it) return end();
       const mode = it.k.slice(0, it.k.indexOf(':')), r = D.byId.get(it.k.slice(mode.length + 1)), c = S.srs[it.k];
       const rate = g => {
         if (it.first) {
-          log(c ? 'rev' : mode === 'ur' && S.srs['ru:' + r.id] ? 'act' : 'new');
+          log(mode === 'cit' ? 'read' : c ? 'rev' : mode === 'ur' && S.srs['ru:' + r.id] ? 'act' : 'new');
           S.srs[it.k] = grade(c, g); save();
           if (g) good++; else wrong.push(r);
         }
@@ -127,6 +138,8 @@ export async function train(box, [m]) {
           fillEl(foot, h('div.rate', null, a(0, 'Не знаю', 'ще раз', 'r0'), a(1, 'Важко', it.first ? 'завтра' : 'далі', 'r1'), a(2, 'Знаю', !days ? 'далі' : days > 1 ? `через ${days} ${plural(days, 'день', 'дні', 'днів')}` : 'завтра', 'r2')));
         };
         fillEl(foot, btn('Показати переклад', show, 'pri wide', 'eye'));
+      } else if (mode === 'cit') {
+        reading(r, stage, foot, it.first ? c : null, it.first, g => { rate(g); pos++; step(); });
       } else if (mode === 'gen') {
         fillEl(stage, h('p.big.ro', { lang: 'ro' }, r.ro), h('p.ans', null, r.ua), sayBtn(r.ro, 'big'));
         const opts = [['m', 'Чоловічий', 'un, doi'], ['f', 'Жіночий', 'o, două'], ['n', 'Середній', 'un, două']];
@@ -171,9 +184,44 @@ export async function train(box, [m]) {
       }
     };
     const end = () => fillEl(box, h('div.done', null, h('p.done-n', null, `${good} з ${total}`), h('p', null, wrong.length ? 'Ці слова повернуться ще сьогодні:' : 'Жодної помилки.'),
-      wrong.length ? h('ul.plain', null, wrong.map(r => h('li', null, h('span.ro', { lang: 'ro' }, r.ro), ' — ', r.ua))) : '',
+      wrong.length ? h('ul.plain', null, wrong.map(r => h('li', null, h('span.ro', { lang: 'ro' }, r.ro), cit && h('span.pron', null, ` [${r.pr}]`), ' — ', r.ua))) : '',
       h('div.row', null, btn('Ще підхід', go, 'pri', 'next'), btn('Змінити вправу', menu), link('На головну', '#/'))));
     step();
+  };
+  // картка читання: слово без вимови → прочитати вголос → підказка за правилами → вимова, голос і оцінка
+  const reading = (r, stage, foot, c, first, done) => {
+    const a = an(r), tips = rules.rules.filter(x => a.keys.includes(x.k));
+    const word = h('p.big', null, ro(r.ro, { tap: false })), tip = h('div.tips'), ans = h('div.read-a', { role: 'status' }), mic = h('div.mic', { role: 'status' });
+    const why = () => h('ul', null, a.loan ? h('li', null, 'Запозичене слово: воно читається не за румунськими правилами, його треба запам\'ятати.') : tips.length ? tips.map(x => h('li', null, md(x.x))) : h('li', null, 'Тут усе читається так, як написано.'));
+    const mark = () => fillEl(word, ro(a.marked, { tap: false }));
+    const show = () => {
+      if (!stage.isConnected) return;
+      mark(); tip.replaceChildren(); micB?.remove();
+      fillEl(ans, h('p.pron', null, `[${r.pr}]`), sayBtn(r.ro, 'big'), h('p.ans', null, r.ua), h('details.tips', null, h('summary', null, 'Чому так читається'), why()));
+      speak(r.ro, { quiet: true });
+      const b = (g, t, d, cls) => h('button.btn', { type: 'button', class: cls, onclick: () => done(g) }, h('b', null, t), h('small', null, d));
+      fillEl(foot, h('p.center', null, 'Як вийшло прочитати?'), h('div.rate', null, b(0, 'Помилка', 'ще раз', 'r0'), b(1, 'Важко', first ? 'завтра' : 'далі', 'r1'), b(2, 'Добре', first && c && c[0] < 1 ? 'ще раз завтра' : 'далі', 'r2')));
+      requestAnimationFrame(() => foot.scrollIntoView({ block: 'nearest' }));
+    };
+    const NOTE = ['Не збіглося зі словом. Браузер теж помиляється, тож послухай зразок і порівняй.', 'Майже те саме, різниця лише у значках. Звір їх зі зразком.', 'Браузер почув саме це слово.', 'Браузер записує числа цифрами. Звір зі зразком на слух.'];
+    const micB = canListen && btn('Прочитати в мікрофон', async () => {
+      if (rec) return rec.stop();
+      stop();
+      micB.classList.add('rec'); micB.lastChild.textContent = 'Слухаю…';
+      const mine = rec = { stop() {} };
+      try {
+        const l = listen(() => {}, { word: true });
+        mine.stop = l.stop;
+        const t = await l.done, n = heardAs(l.alts(), r.ro);
+        if (t) { fillEl(mic, h('p', null, h('small', null, 'Почуто: '), h('span.heard', { lang: 'ro' }, n === 2 ? r.ro : t)), h('p.mut', null, NOTE[n])); show(); }
+        else fillEl(mic, h('p.mut', null, 'Нічого не почуто. Спробуй ще раз або натисни «Перевірити».'));
+      } catch (e) { fillEl(mic, h('p.warn', null, e.message || 'Мікрофон не запустився.')); }
+      if (rec === mine) rec = null;
+      micB.classList.remove('rec'); micB.lastChild.textContent = 'Прочитати в мікрофон';
+    }, '', 'mic');
+    const hint = btn('Підказка', () => { hint.remove(); mark(); fillEl(tip, why()); }, '', 'eye');
+    fillEl(stage, h('span.tag', null, 'прочитай уголос'), word, tip, mic, ans, micB);
+    fillEl(foot, h('div.row', null, hint, btn('Перевірити', show, 'pri', 'say')));
   };
   menu();
 }

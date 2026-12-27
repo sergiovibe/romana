@@ -78,6 +78,7 @@ bowling~ = бо́улінґ
 fresh~ = фреш
 boeuf = бьоф
 boxeur~ = боксьо́р
+kiwi~ = кі́ві
 spray~ = спрей
 catering~ = ке́йтерінґ
 cappuccino = капучі́но

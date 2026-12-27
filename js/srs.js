@@ -15,8 +15,13 @@ export function grade(card, g, day = today()) {
 
 export const isDue = (c, day = today()) => !!c && c[1] <= day;
 export const isLearned = c => !!c && c[0] >= 3;
-// картки, що чекають. Якщо слово вже набираєш румунською (ur), впізнавання (ru) більше не питаємо
-export const dueKeys = (srs, day = today()) => Object.keys(srs).filter(k => isDue(srs[k], day) && !(k.startsWith('ru:') && srs['ur:' + k.slice(3)]));
+// картки, що чекають. Якщо слово вже набираєш румунською (ur), впізнавання (ru) більше не питаємо.
+// Читання вголос (cit) має свою чергу, див. dueRead
+export const dueKeys = (srs, day = today()) => Object.keys(srs).filter(k => !k.startsWith('cit:') && isDue(srs[k], day) && !(k.startsWith('ru:') && srs['ur:' + k.slice(3)]));
+
+// читання вголос: прочитане правильно з першого разу більше не питаємо, а помилку — доки не вийде двічі в різні дні
+export const isRead = c => !!c && c[0] >= 2;
+export const dueRead = (srs, day = today()) => Object.keys(srs).filter(k => k.startsWith('cit:') && !isRead(srs[k]) && isDue(srs[k], day));
 
 // скільки нових слів додати до підходу: доки є повторення, не більше, ніж лишилося за планом дня
 export const freshNow = ({ set, plan, done, due }) => (due && plan != null ? Math.min(set, Math.max(0, plan - done)) : set);

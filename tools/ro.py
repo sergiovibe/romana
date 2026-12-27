@@ -47,7 +47,7 @@ def nuclei(w, stress=None):
             if prev in 'cg' and nxt in ('u', 'o') and nxt:      # ciudat
                 i += 1
                 continue
-            if prev == 'h' and i > 1 and w[i - 2] in 'cg' and nxt and nxt in 'aou':   # chiar
+            if prev == 'h' and i > 1 and w[i - 2] in 'cg' and nxt and nxt in 'aou' and not split_chi(w, i):   # chiar
                 i += 1
                 continue
             if prev and prev in 'pbfvm' and nxt and nxt in 'ae' and stress == i + 1 and not w.startswith('pian') and not (w.endswith(HIATUS) and len(w) > 4):  # piept
@@ -59,6 +59,11 @@ def nuclei(w, stress=None):
         out.append(i)
         i += 1
     return out
+
+
+def split_chi(w, i):
+    """chi, ghi перед голосною: schi-or і rochi-a читаються двома складами, chiar одним."""
+    return w.startswith('schi') or (w[i + 1:] == 'a' and len(w) > 4)
 
 
 def stress_like(src, si, dst):
@@ -103,7 +108,8 @@ def pron_word(w, si):
         return OVERRIDE[key]
     for st, p in STEM.items():
         if key.startswith(st):
-            return p + pron_word(key[len(st):], None)
+            rest = key[len(st):]             # закінчення читаємо як частину слова: -ele, а не «єле»
+            return p + (pron_word('ar' + rest, None)[2:] if rest and rest[0] in V else pron_word(rest, None))
     w = key
     n = len(w)
     nuc = nuclei(w, si)
@@ -142,12 +148,15 @@ def pron_word(w, si):
                 a = w[j + 1] if j + 1 < n else ''
                 if nx2 == 'e' and a == 'a' and si != j:
                     out.append(hard); vow('я', j + 1); i = j + 2; continue
-                if nx2 == 'i' and a in V and a and si != j and not (a == 'e') and not (a == 'i'):
+                if nx2 == 'i' and a in V and a and si != j and a not in 'ei' and not split_chi(w, j):
                     out.append(hard); vow({'a': 'я', 'o': 'ьо', 'u': 'ю', 'ă': 'ьə'}.get(a, 'і'), j + 1); i = j + 2; continue
                 if nx2 == 'i' and j == n - 1 and si != j and not only_i:
                     out.append(hard + 'ь'); i = j + 1; continue
                 out.append(hard); w2 = 'е' if nx2 == 'e' else 'і'
-                vow(w2, j); i = j + 1; continue
+                vow(w2, j); i = j + 1
+                if nx2 == 'i' and a in ('e', 'a') and (a == 'e' or split_chi(w, j)):    # rochie, schiază
+                    vow(SOFT[a], i); i += 1
+                continue
             if nx == 'e':
                 j = i + 1
                 if nx2 == 'a' and si != j:
